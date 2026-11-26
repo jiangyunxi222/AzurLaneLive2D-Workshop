@@ -1,6 +1,6 @@
 # 碧蓝航线 Live2D 创意工坊版
 
-[按阵营查看角色和下载 WPK](workshop/SHOWCASE.md) · [查看素材索引](workshop/index.json) · [历史测试包](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases)
+[按阵营查看角色和下载 WPK](workshop/SHOWCASE.md) · [查看素材索引](workshop/index.json) · [制作与验收流程](workshop/WORKFLOW.md) · [历史测试包](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases)
 
 工坊底包由 EX Studio 导出。模型配置保存原生触控网格、动作和语音定义，语音按皮肤 ID 对应。GitHub 私库用于下载调试。
 
