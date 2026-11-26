@@ -1,6 +1,6 @@
 {
   "Version": 3,
-  "Name": "埃吉尔 · 金龙腾祥云",
+  "Name": "埃吉尔（AzurLane） · 金龙腾祥云",
   "FileReferences": {
     "Moc": "aijier_3.moc3",
     "Textures": [
@@ -189,6 +189,24 @@
             }
           ]
         }
+      ],
+      "Start": [
+        {
+          "Name": "first_import_login",
+          "Command": "start_mtn select:login",
+          "VarFloats": [
+            {
+              "Name": "azurlane_first_import_login",
+              "Type": 1,
+              "Code": "equal 0"
+            },
+            {
+              "Name": "azurlane_first_import_login",
+              "Type": 2,
+              "Code": "assign 1"
+            }
+          ]
+        }
       ]
     },
     "Expressions": []
@@ -213,7 +231,7 @@
   ],
   "Type": 3,
   "Options": {
-    "Name": "埃吉尔 · 金龙腾祥云",
+    "Name": "埃吉尔（AzurLane） · 金龙腾祥云",
     "TexFixed": true,
     "TexType": 0,
     "ScaleFactor": 0.23

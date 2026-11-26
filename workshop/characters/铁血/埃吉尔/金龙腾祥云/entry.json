@@ -1,5 +1,5 @@
 {
-  "name": "埃吉尔 · 金龙腾祥云",
+  "name": "埃吉尔（AzurLane） · 金龙腾祥云",
   "character": "埃吉尔",
   "skin": "金龙腾祥云",
   "skinId": 499052,
@@ -125,13 +125,18 @@
       "main_1",
       "main_2",
       "main_3"
-    ]
+    ],
+    "firstImport": {
+      "motion": "select:login",
+      "marker": "azurlane_first_import_login",
+      "manualReplay": true
+    }
   },
   "package": {
-    "file": "azurlane_499052_Workshop_qa02.wpk",
-    "bytes": 31141890,
-    "sha256": "d8f63e24d5e95b1a558e95cb1c3d1c991581db1de513c67d8b71828244e509cb",
-    "download": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-02/azurlane_499052_Workshop_qa02.wpk"
+    "file": "azurlane_499052_Workshop_qa03.wpk",
+    "bytes": 31476058,
+    "sha256": "19c1433bd4e7f6c26f59968ebabbd3ef518342cf535770140a2445f9c585f0c5",
+    "download": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-03/azurlane_499052_Workshop_qa03.wpk"
   },
   "build": {
     "tool": "EX Studio",
@@ -140,21 +145,30 @@
     "wpk": "Workshop Uploader → Export"
   },
   "verified": [
-    "EX Studio 导出原生 WPK",
-    "EX Studio 改版预览点测柜门语音菜单、登录动作、字幕和动作结束回待机",
-    "LuvPet Windows 从改版 WPK 出画并点测柜门菜单与登录字幕",
-    "LuvPet Android 改版原生 WPK 导入器回读检查"
+    "EX Studio 导出原生 WPK，回读核对标题、介绍、封面与 11 条语音",
+    "EX Studio 载入时自动登录，播放后回到待机",
+    "LuvPet Windows 预览通过首次自动登录、重开不再播放、柜门菜单手动重播",
+    "LuvPet Android 原生导入器确认启动事件、8 个菜单项和 11 条语音"
   ],
   "checksPending": [
-    "独立 Live2DViewerEX 上对改版 WPK 重新导入、出画并回归点击、菜单、语音和拖拽",
+    "独立 Live2DViewerEX 回归新版 WPK 的首次导入、重开、点击和拖拽",
     "LuvPet Windows 安装版模型记录切换回归",
-    "LuvPet Android 界面出画、菜单、触控和语音",
+    "LuvPet Android 界面出画、首次导入登录、重开、菜单、触控和语音",
     "连续擦动、圆形拖拽和待机切换条件"
   ],
   "previousTestBuild": {
-    "file": "azurlane_499052_Workshop.wpk",
-    "bytes": 31141782,
-    "sha256": "0096794131a3ce4cc92c231db48ebafc1e7d3568088785e51fd766b74bf371f5",
-    "download": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-01/azurlane_499052_Workshop.wpk"
+    "file": "azurlane_499052_Workshop_qa02.wpk",
+    "bytes": 31141890,
+    "sha256": "d8f63e24d5e95b1a558e95cb1c3d1c991581db1de513c67d8b71828244e509cb",
+    "download": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-02/azurlane_499052_Workshop_qa02.wpk"
+  },
+  "workshopDescription": "版权归《碧蓝航线》官方所有，\n仅供学习，禁止商用，侵删！",
+  "cover": {
+    "source": "EX Studio camera",
+    "pixels": [
+      512,
+      512
+    ],
+    "edgeToEdge": true
   }
 }
