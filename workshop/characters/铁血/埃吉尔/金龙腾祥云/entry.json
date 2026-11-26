@@ -35,7 +35,12 @@
       "TouchIdle1 的状态条件",
       "TouchDrag4 的圆形触发",
       "全局 touchX / touchY"
-    ]
+    ],
+    "menu": {
+      "mesh": "ArtMesh204",
+      "location": "角色右侧柜门",
+      "motion": "menu#9:voices"
+    }
   },
   "voice": {
     "skinId": 499052,
@@ -110,13 +115,23 @@
         "file": "voices/touch2.ogg",
         "sha256": "06cd5a38ee6e455264afc4ad7c9d879fcd6619bdbf7b3e80139054f2e0cb01f3"
       }
+    ],
+    "menuOrder": [
+      "login",
+      "mission",
+      "mission_complete",
+      "home",
+      "complete",
+      "main_1",
+      "main_2",
+      "main_3"
     ]
   },
   "package": {
-    "file": "azurlane_499052_Workshop.wpk",
-    "bytes": 31141782,
-    "sha256": "0096794131a3ce4cc92c231db48ebafc1e7d3568088785e51fd766b74bf371f5",
-    "download": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-01/azurlane_499052_Workshop.wpk"
+    "file": "azurlane_499052_Workshop_qa02.wpk",
+    "bytes": 31141890,
+    "sha256": "d8f63e24d5e95b1a558e95cb1c3d1c991581db1de513c67d8b71828244e509cb",
+    "download": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-02/azurlane_499052_Workshop_qa02.wpk"
   },
   "build": {
     "tool": "EX Studio",
@@ -125,16 +140,21 @@
     "wpk": "Workshop Uploader → Export"
   },
   "verified": [
-    "EX Studio 模型预览",
-    "LuvPet Windows 原生导入器",
-    "LuvPet Android 原生导入器",
-    "Live2DViewerEX Windows 工坊列表从本地 WPK 导入并打开渲染预览",
-    "LuvPet Windows 当前预览后端实际出画，摸头动作可启动"
+    "EX Studio 导出原生 WPK",
+    "EX Studio 改版预览点测柜门语音菜单、登录动作、字幕和动作结束回待机",
+    "LuvPet Windows 从改版 WPK 出画并点测柜门菜单与登录字幕",
+    "LuvPet Android 改版原生 WPK 导入器回读检查"
   ],
   "checksPending": [
-    "独立 Live2DViewerEX 上对点击、语音菜单和拖拽做逐项交互回归",
+    "独立 Live2DViewerEX 上对改版 WPK 重新导入、出画并回归点击、菜单、语音和拖拽",
     "LuvPet Windows 安装版模型记录切换回归",
-    "LuvPet Android 使用 APK 验证出画、菜单和触控",
-    "重新导出并验收缩放及独立语音菜单的改进版本"
-  ]
+    "LuvPet Android 界面出画、菜单、触控和语音",
+    "连续擦动、圆形拖拽和待机切换条件"
+  ],
+  "previousTestBuild": {
+    "file": "azurlane_499052_Workshop.wpk",
+    "bytes": 31141782,
+    "sha256": "0096794131a3ce4cc92c231db48ebafc1e7d3568088785e51fd766b74bf371f5",
+    "download": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-01/azurlane_499052_Workshop.wpk"
+  }
 }

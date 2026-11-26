@@ -18,78 +18,6 @@
           "Interruptable": true
         }
       ],
-      "login": [
-        {
-          "Name": "登录",
-          "File": "motions/login.motion3.json",
-          "Sound": "voices/login.ogg",
-          "Text": "回来了？呵呵，是想我了么？还是只是单纯的累了？",
-          "Interruptable": true
-        }
-      ],
-      "home": [
-        {
-          "Name": "回港",
-          "File": "motions/home.motion3.json",
-          "Sound": "voices/home.ogg",
-          "Text": "叱咤海洋的猛兽，也有需要休息的时刻。正好屋内有静心养神的香薰，到我身边来好好坐会吧？",
-          "Interruptable": true
-        }
-      ],
-      "main_1": [
-        {
-          "Name": "闲聊一",
-          "File": "motions/main_1.motion3.json",
-          "Sound": "voices/main1.ogg",
-          "Text": "毛笔……应该怎么握来着？这样？还是……这样？嗯……我知道你会这个，别光看着了，快来教教我！",
-          "Interruptable": true
-        }
-      ],
-      "main_2": [
-        {
-          "Name": "闲聊二",
-          "File": "motions/main_2.motion3.json",
-          "Sound": "voices/main2.ogg",
-          "Text": "原来“舞龙”是这样的啊……当初听到这个名字时，我还以为要弄一个像铁血舰装那样“龙”呢。",
-          "Interruptable": true
-        }
-      ],
-      "main_3": [
-        {
-          "Name": "闲聊三",
-          "File": "motions/main_3.motion3.json",
-          "Sound": "voices/main3.ogg",
-          "Text": "布伦希尔德，这些是你收藏的东煌古玩么。这个碗确实做工精致……你的品位还挺不错的。",
-          "Interruptable": true
-        }
-      ],
-      "mission": [
-        {
-          "Name": "任务提醒",
-          "File": "motions/mission.motion3.json",
-          "Sound": "voices/mission.ogg",
-          "Text": "正值佳节时，指挥官却因任务而无法抽身……这种事情我可不允许，我也来帮你一把好了。",
-          "Interruptable": true
-        }
-      ],
-      "mission_complete": [
-        {
-          "Name": "任务完成",
-          "File": "motions/mission_complete.motion3.json",
-          "Sound": "voices/mission_complete.ogg",
-          "Text": "任务完成了，接下来就该专心享受节日了。",
-          "Interruptable": true
-        }
-      ],
-      "complete": [
-        {
-          "Name": "委托完成",
-          "File": "motions/complete.motion3.json",
-          "Sound": "voices/expedition.ogg",
-          "Text": "委托完成了哦。去吧，别冷落了在节日还在辛苦付出的同伴们。",
-          "Interruptable": true
-        }
-      ],
       "touch_head": [
         {
           "Name": "摸头",
@@ -153,45 +81,113 @@
           "File": "motions/touch_idle1.motion3.json"
         }
       ],
-      "Tap": [
+      "select": [
         {
-          "Name": "语音菜单",
+          "Name": "login",
+          "File": "motions/login.motion3.json",
+          "Sound": "voices/login.ogg",
+          "Text": "回来了？呵呵，是想我了么？还是只是单纯的累了？",
+          "Interruptable": false,
+          "MotionDuration": 14433,
+          "FadeIn": 0
+        },
+        {
+          "Name": "mission",
+          "File": "motions/mission.motion3.json",
+          "Sound": "voices/mission.ogg",
+          "Text": "正值佳节时，指挥官却因任务而无法抽身……这种事情我可不允许，我也来帮你一把好了。",
+          "Interruptable": false,
+          "MotionDuration": 11383
+        },
+        {
+          "Name": "mission_complete",
+          "File": "motions/mission_complete.motion3.json",
+          "Sound": "voices/mission_complete.ogg",
+          "Text": "任务完成了，接下来就该专心享受节日了。",
+          "Interruptable": false,
+          "MotionDuration": 6000
+        },
+        {
+          "Name": "home",
+          "File": "motions/home.motion3.json",
+          "Sound": "voices/home.ogg",
+          "Text": "叱咤海洋的猛兽，也有需要休息的时刻。正好屋内有静心养神的香薰，到我身边来好好坐会吧？",
+          "Interruptable": false,
+          "MotionDuration": 12000,
+          "FadeIn": 0
+        },
+        {
+          "Name": "complete",
+          "File": "motions/complete.motion3.json",
+          "Sound": "voices/expedition.ogg",
+          "Text": "委托完成了哦。去吧，别冷落了在节日还在辛苦付出的同伴们。",
+          "Interruptable": false,
+          "MotionDuration": 7667
+        },
+        {
+          "Name": "main_1",
+          "File": "motions/main_1.motion3.json",
+          "Sound": "voices/main1.ogg",
+          "Text": "毛笔……应该怎么握来着？这样？还是……这样？嗯……我知道你会这个，别光看着了，快来教教我！",
+          "Interruptable": false,
+          "MotionDuration": 17500
+        },
+        {
+          "Name": "main_2",
+          "File": "motions/main_2.motion3.json",
+          "Sound": "voices/main2.ogg",
+          "Text": "原来“舞龙”是这样的啊……当初听到这个名字时，我还以为要弄一个像铁血舰装那样“龙”呢。",
+          "Interruptable": false,
+          "MotionDuration": 10500
+        },
+        {
+          "Name": "main_3",
+          "File": "motions/main_3.motion3.json",
+          "Sound": "voices/main3.ogg",
+          "Text": "布伦希尔德，这些是你收藏的东煌古玩么。这个碗确实做工精致……你的品位还挺不错的。",
+          "Interruptable": false,
+          "MotionDuration": 13500
+        }
+      ],
+      "menu#9": [
+        {
+          "Name": "voices",
           "Text": "语音鉴赏",
+          "TextDuration": 5000,
           "Choices": [
             {
               "Text": "登录",
-              "NextMtn": "login"
-            },
-            {
-              "Text": "回港",
-              "NextMtn": "home"
-            },
-            {
-              "Text": "闲聊一",
-              "NextMtn": "main_1"
-            },
-            {
-              "Text": "闲聊二",
-              "NextMtn": "main_2"
-            },
-            {
-              "Text": "闲聊三",
-              "NextMtn": "main_3"
+              "NextMtn": "select:login"
             },
             {
               "Text": "任务提醒",
-              "NextMtn": "mission"
+              "NextMtn": "select:mission"
             },
             {
               "Text": "任务完成",
-              "NextMtn": "mission_complete"
+              "NextMtn": "select:mission_complete"
+            },
+            {
+              "Text": "回港",
+              "NextMtn": "select:home"
             },
             {
               "Text": "委托完成",
-              "NextMtn": "complete"
+              "NextMtn": "select:complete"
+            },
+            {
+              "Text": "闲聊一",
+              "NextMtn": "select:main_1"
+            },
+            {
+              "Text": "闲聊二",
+              "NextMtn": "select:main_2"
+            },
+            {
+              "Text": "闲聊三",
+              "NextMtn": "select:main_3"
             }
-          ],
-          "TextDuration": 5000
+          ]
         }
       ]
     },
@@ -219,7 +215,8 @@
   "Options": {
     "Name": "埃吉尔 · 金龙腾祥云",
     "TexFixed": true,
-    "TexType": 0
+    "TexType": 0,
+    "ScaleFactor": 0.23
   },
   "Controllers": {
     "ParamHit": {
@@ -288,6 +285,11 @@
     {
       "Name": "TouchDrag3",
       "Id": "TouchDrag3"
+    },
+    {
+      "Name": "语音菜单",
+      "Id": "ArtMesh204",
+      "Motion": "menu#9:voices"
     }
   ]
 }
