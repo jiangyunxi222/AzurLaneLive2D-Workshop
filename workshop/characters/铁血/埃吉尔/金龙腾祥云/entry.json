@@ -127,6 +127,14 @@
   "verified": [
     "EX Studio 模型预览",
     "LuvPet Windows 原生导入器",
-    "LuvPet Android 原生导入器"
+    "LuvPet Android 原生导入器",
+    "Live2DViewerEX Windows 工坊列表从本地 WPK 导入并打开渲染预览",
+    "LuvPet Windows 当前预览后端实际出画，摸头动作可启动"
+  ],
+  "checksPending": [
+    "独立 Live2DViewerEX 上对点击、语音菜单和拖拽做逐项交互回归",
+    "LuvPet Windows 安装版模型记录切换回归",
+    "LuvPet Android 使用 APK 验证出画、菜单和触控",
+    "重新导出并验收缩放及独立语音菜单的改进版本"
   ]
 }
