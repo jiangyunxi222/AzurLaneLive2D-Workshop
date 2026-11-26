@@ -7,8 +7,9 @@
 | 角色 | 工坊包 | 交互 |
 | --- | --- | --- |
 | 明石 | [LuvPetTool 版](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-qa-1/AzurLane-Mingshi-LuvPetTool.wpk) · [EX Studio 版](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-qa-1/AzurLane-Mingshi-EXStudio.wpk) | 可从动作列表播放摸头 |
+| 埃吉尔、安克雷奇及其余 8 个样本 | [第二批 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-qa-2) | 可从动作列表播放摸头 |
 
-在模型导入界面选择下载的 `.wpk` 文件。两份明石工坊包均已在 LuvPet Windows 和 Android 15 模拟器验证显示与摸头动作。Live2DViewerEX 独立客户端的导入仍待复测。
+在模型导入界面选择下载的 `.wpk` 文件。两批工坊包均已在 LuvPet Windows 和 Android 15 模拟器验证显示与摸头动作。Live2DViewerEX 独立客户端的导入仍待复测。
 
 ## 打包资料
 
