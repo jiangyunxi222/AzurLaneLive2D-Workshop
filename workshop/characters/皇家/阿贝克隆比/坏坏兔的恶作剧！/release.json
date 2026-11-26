@@ -1,0 +1,19 @@
+{
+  "modelId": "abeikelongbi_3",
+  "skinId": 213042,
+  "name": "阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！",
+  "affiliation": "皇家",
+  "status": "released",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop/azurlane_213042_Workshop.wpk",
+    "sha256": "f12d0bb828433183a25fb89587c4ac7747694bfa5f022e9615bd8fa4fc0649ca",
+    "bytes": 10758362
+  },
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-213042-workshop",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop/authoring.json",
+  "verified": [
+    "LuvPet Windows",
+    "LuvPet Android 15 模拟器"
+  ]
+}

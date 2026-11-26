@@ -3,13 +3,14 @@
     {
       "modelId": "abeikelongbi_3",
       "source": "Live2D/abeikelongbi_3/abeikelongbi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 213042,
       "character": "阿贝克隆比",
       "skin": "坏坏兔的恶作剧！",
       "name": "阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/阿贝克隆比/坏坏兔的恶作剧！/release.json"
     },
     {
       "modelId": "abeikelongbi_3_hx",
