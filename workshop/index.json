@@ -41,13 +41,14 @@
     {
       "modelId": "adaerbote_3",
       "source": "Live2D/adaerbote_3/adaerbote_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403102,
       "character": "阿达尔伯特亲王",
       "skin": "浴室中的小小意外",
       "name": "阿达尔伯特亲王（AzurLane） · 浴室中的小小意外",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/阿达尔伯特亲王/浴室中的小小意外/release.json"
     },
     {
       "modelId": "aerbien_3",

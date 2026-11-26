@@ -1,0 +1,19 @@
+{
+  "modelId": "adaerbote_3",
+  "skinId": 403102,
+  "name": "阿达尔伯特亲王（AzurLane） · 浴室中的小小意外",
+  "affiliation": "铁血",
+  "status": "released",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403102-workshop/azurlane_403102_Workshop.wpk",
+    "sha256": "6d8bb47d5e33697ac2e888ced5c9b4653c154b4327c99e680be07716b38756ae",
+    "bytes": 26600502
+  },
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-403102-workshop",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403102-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403102-workshop/authoring.json",
+  "verified": [
+    "LuvPet Windows",
+    "LuvPet Android 15 模拟器"
+  ]
+}
