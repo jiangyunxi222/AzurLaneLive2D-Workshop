@@ -14,6 +14,7 @@
 | 角色与皮肤 | 内容 | WPK |
 | --- | --- | --- |
 | [埃吉尔（AzurLane） · 金龙腾祥云](characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%90%89%E5%B0%94/%E9%87%91%E9%BE%99%E8%85%BE%E7%A5%A5%E4%BA%91/entry.json) | 11 条语音及简体字幕 · 3 个点击点 · 3 个拖拽区 · 点右侧柜门打开语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-03/azurlane_499052_Workshop_qa03.wpk) · 30.0 MiB |
+| [阿达尔伯特亲王（AzurLane） · 闭店后的特别时光](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json) | 首次登录 · 3 个原始触框 · 10 项吧凳上的啾啾语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403101-workshop/azurlane_403101_Workshop.wpk) · 14.0 MiB |
 
 ## 白鹰
 

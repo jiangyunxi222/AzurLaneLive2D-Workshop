@@ -1,0 +1,19 @@
+{
+  "modelId": "adaerbote_2",
+  "skinId": 403101,
+  "name": "阿达尔伯特亲王（AzurLane） · 闭店后的特别时光",
+  "affiliation": "铁血",
+  "status": "released",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403101-workshop/azurlane_403101_Workshop.wpk",
+    "sha256": "6ae3e838d2c2a335db75d62b19b2e1f9bf8f121607384304f6d9e29d866a1aa8",
+    "bytes": 14648857
+  },
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-403101-workshop",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403101-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403101-workshop/authoring.json",
+  "verified": [
+    "LuvPet Windows",
+    "LuvPet Android 15 模拟器"
+  ]
+}

@@ -29,13 +29,14 @@
     {
       "modelId": "adaerbote_2",
       "source": "Live2D/adaerbote_2/adaerbote_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403101,
       "character": "阿达尔伯特亲王",
       "skin": "闭店后的特别时光",
       "name": "阿达尔伯特亲王（AzurLane） · 闭店后的特别时光",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/阿达尔伯特亲王/闭店后的特别时光/release.json"
     },
     {
       "modelId": "adaerbote_3",
