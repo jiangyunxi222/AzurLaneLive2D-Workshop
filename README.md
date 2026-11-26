@@ -22,3 +22,5 @@
 | `AzurLane-Mingshi-EXStudio.wpk` | EX Studio 导出 LPK，由 LuvPetTool 加工坊外层。内层 LPK 校验值相同 | 显示 16 项动作，摸头可播放 | 显示 16 项动作，摸头可播放 |
 
 两份 WPK 使用 EX Studio 渲染的明石封面。独立的 ViewerEX 桌面客户端仍需补 WPK 导入复测，本机控制面板启动时报告连接错误。
+
+[制作配置](packaging.json)记录原始模型入口、工具产物和发布附件的 SHA-256。原始工程与下载缓存保留在本地。

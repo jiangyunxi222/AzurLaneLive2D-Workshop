@@ -1,0 +1,24 @@
+{
+  "upstream": {
+    "repository": "https://github.com/bungaku-moe/AzurLaneLive2D",
+    "commit": "5435d971c655ff6f2efb40d13de33e815fe6c199"
+  },
+  "models": {
+    "mingshi": {
+      "name": "明石",
+      "source": "Live2D/mingshi/mingshi.model3.json",
+      "preview": "mingshi-preview.png",
+      "packages": {
+        "LuvPetTool": {
+          "file": "AzurLane-Mingshi-LuvPetTool.wpk",
+          "sha256": "fbba4bf248df3f4ecb964307d5b7ce33ef456af4de8f8bf81a349f6025e0838f"
+        },
+        "EX Studio": {
+          "lpk": "AzurLane-Mingshi-EXStudio.lpk",
+          "file": "AzurLane-Mingshi-EXStudio.wpk",
+          "sha256": "03db7413147cf8bfb8920d7682c832c16991279078a68cdac251a4b8cc6dc753"
+        }
+      }
+    }
+  }
+}
