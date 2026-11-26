@@ -5,15 +5,17 @@
   "affiliation": "皇家",
   "status": "released",
   "wpk": {
-    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop/azurlane_213042_Workshop.wpk",
-    "sha256": "f12d0bb828433183a25fb89587c4ac7747694bfa5f022e9615bd8fa4fc0649ca",
-    "bytes": 10758362
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/azurlane_213042_Workshop_r2.wpk",
+    "sha256": "43c2cfcd552b586f3294f04147336b5498bbb470c68e20f10682a14d5e9e2446",
+    "bytes": 10889540
   },
-  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-213042-workshop",
-  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop/sources.md",
-  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop/authoring.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-213042-workshop-r2",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/authoring.json",
   "verified": [
     "LuvPet Windows",
     "LuvPet Android 15 模拟器"
-  ]
+  ],
+  "revision": 2,
+  "previousRelease": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-213042-workshop"
 }
