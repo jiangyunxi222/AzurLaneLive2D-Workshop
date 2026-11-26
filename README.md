@@ -1,20 +1,11 @@
 # 碧蓝航线 Live2D 创意工坊版
 
-本仓库维护《碧蓝航线》的 Live2D 创意工坊 WPK。按角色查看可下载的版本和交互说明。[GitHub 发布](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases)
+[按阵营查看角色和下载 WPK](workshop/SHOWCASE.md) · [查看素材索引](workshop/index.json) · [历史测试包](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases)
 
-## 角色下载
-
-| 角色 | 工坊包 | 交互 |
-| --- | --- | --- |
-| 明石 | [LuvPetTool 版](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-qa-1/AzurLane-Mingshi-LuvPetTool.wpk) · [EX Studio 版](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-qa-1/AzurLane-Mingshi-EXStudio.wpk) | 可从动作列表播放摸头 |
-| 埃吉尔、安克雷奇及其余 8 个样本 | [第二批 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-qa-2) | 可从动作列表播放摸头 |
-
-在模型导入界面选择下载的 `.wpk` 文件。两批工坊包均已在 LuvPet Windows 和 Android 15 模拟器验证显示与摸头动作。Live2DViewerEX 独立客户端的导入仍待复测。
-
-## 打包资料
-
-LuvPetTool 版直接由模型素材打包。EX Studio 版由 EX Studio 导出 LPK，再由 LuvPetTool 封装为 WPK。[制作配置](packaging.json)记录模型入口及 WPK 的 SHA-256。
+工坊底包由 EX Studio 导出。模型配置保存原生触控网格、动作和语音定义，语音按皮肤 ID 对应。GitHub 私库用于下载调试。
 
 ## 素材来源
 
-素材来自 [bungaku-moe/AzurLaneLive2D](https://github.com/bungaku-moe/AzurLaneLive2D)，对应提交为 [`5435d97`](https://github.com/bungaku-moe/AzurLaneLive2D/tree/5435d971c655ff6f2efb40d13de33e815fe6c199)。
+- Live2D 模型来自 [bungaku-moe/AzurLaneLive2D](https://github.com/bungaku-moe/AzurLaneLive2D/tree/5435d971c655ff6f2efb40d13de33e815fe6c199)。
+- 触控配置和简体字幕来自 [AzurLaneTools/AzurLaneData](https://github.com/AzurLaneTools/AzurLaneData/tree/4cca5c2437007b62d30a6235fcfc0c0203231378/CN)。
+- 语音来自 [Fernando2603/AzurLane](https://github.com/Fernando2603/AzurLane/tree/b2bad4ad4e1ff9e7bafa227812d0cfba3c2ef18c/audio/voiceline)。

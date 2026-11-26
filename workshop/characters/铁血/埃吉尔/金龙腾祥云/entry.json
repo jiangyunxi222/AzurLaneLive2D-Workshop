@@ -1,0 +1,132 @@
+{
+  "name": "埃吉尔 · 金龙腾祥云",
+  "character": "埃吉尔",
+  "skin": "金龙腾祥云",
+  "skinId": 499052,
+  "affiliation": "铁血",
+  "modelId": "aijier_3",
+  "format": "WPK",
+  "status": "test-build",
+  "source": "https://github.com/bungaku-moe/AzurLaneLive2D/tree/5435d971c655ff6f2efb40d13de33e815fe6c199/Live2D/aijier_3",
+  "authoringConfig": "aijier_3.model3.json",
+  "touch": {
+    "sourceIds": [
+      4990521,
+      4990522,
+      4990523,
+      4990524,
+      4990525,
+      4990526,
+      4990527,
+      4990528
+    ],
+    "tap": {
+      "TouchHead": "touch_head",
+      "TouchBody": "touch_body",
+      "TouchSpecial": "touch_special"
+    },
+    "drag": [
+      "TouchDrag1",
+      "TouchDrag2",
+      "TouchDrag3"
+    ],
+    "pending": [
+      "TouchIdle 的连续擦动",
+      "TouchIdle1 的状态条件",
+      "TouchDrag4 的圆形触发",
+      "全局 touchX / touchY"
+    ]
+  },
+  "voice": {
+    "skinId": 499052,
+    "repository": "https://github.com/Fernando2603/AzurLane",
+    "commit": "b2bad4ad4e1ff9e7bafa227812d0cfba3c2ef18c",
+    "directory": "audio/voiceline/499052",
+    "subtitleSource": "CN/sharecfgdata/ship_skin_words.json",
+    "cues": [
+      {
+        "cue": "login",
+        "motion": "login",
+        "file": "voices/login.ogg",
+        "sha256": "db246a5819508d553b8877e00ed5c16807af6983f2c35574bd00ebe459651ba5"
+      },
+      {
+        "cue": "home",
+        "motion": "home",
+        "file": "voices/home.ogg",
+        "sha256": "e4fadc100f87fd40f8b5722b3e7bb37697312a12887262d97f3d7e71295966d2"
+      },
+      {
+        "cue": "main1",
+        "motion": "main_1",
+        "file": "voices/main1.ogg",
+        "sha256": "2a95e0fe9f5d3a4405334511dacf3b4dc0db63e3ca96a31d1d4f5f2a690f7ecd"
+      },
+      {
+        "cue": "main2",
+        "motion": "main_2",
+        "file": "voices/main2.ogg",
+        "sha256": "d3379bd2712e10fc0531a332f48f2531d94bce1c99ad91d6d26aca9c4210cea4"
+      },
+      {
+        "cue": "main3",
+        "motion": "main_3",
+        "file": "voices/main3.ogg",
+        "sha256": "ae093e5ac97acd87e32a4d90219cafcde8dbb91f12cad0bcad7b0b4cbc204441"
+      },
+      {
+        "cue": "mission",
+        "motion": "mission",
+        "file": "voices/mission.ogg",
+        "sha256": "c3dedd5d4c626b7d5af5e620abafd09040d8d8aaa92434ae7276d18ed6cea320"
+      },
+      {
+        "cue": "mission_complete",
+        "motion": "mission_complete",
+        "file": "voices/mission_complete.ogg",
+        "sha256": "f3549ea3995dabfa5f761da93cf990cb45219f748cb7f811b86b46e308d3936a"
+      },
+      {
+        "cue": "expedition",
+        "motion": "complete",
+        "file": "voices/expedition.ogg",
+        "sha256": "78ee5aa728cab0208395873977698419789154e4ce434653250c9e9726a65db4"
+      },
+      {
+        "cue": "headtouch",
+        "motion": "touch_head",
+        "file": "voices/headtouch.ogg",
+        "sha256": "5213b06f1b55e1cb8e07455d0cb6797bf4cef750903457e7775218ceeec22761"
+      },
+      {
+        "cue": "touch",
+        "motion": "touch_body",
+        "file": "voices/touch.ogg",
+        "sha256": "a19f2cce4d0d5b9063e7adbffe343446a368bbd4ad7455610e718ac943afe69b"
+      },
+      {
+        "cue": "touch2",
+        "motion": "touch_special",
+        "file": "voices/touch2.ogg",
+        "sha256": "06cd5a38ee6e455264afc4ad7c9d879fcd6619bdbf7b3e80139054f2e0cb01f3"
+      }
+    ]
+  },
+  "package": {
+    "file": "azurlane_499052_Workshop.wpk",
+    "bytes": 31141782,
+    "sha256": "0096794131a3ce4cc92c231db48ebafc1e7d3568088785e51fd766b74bf371f5",
+    "download": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-01/azurlane_499052_Workshop.wpk"
+  },
+  "build": {
+    "tool": "EX Studio",
+    "version": "2025.11.20",
+    "lpk": "LPK Generator",
+    "wpk": "Workshop Uploader → Export"
+  },
+  "verified": [
+    "EX Studio 模型预览",
+    "LuvPet Windows 原生导入器",
+    "LuvPet Android 原生导入器"
+  ]
+}
