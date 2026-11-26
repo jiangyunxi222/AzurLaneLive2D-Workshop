@@ -15,8 +15,16 @@
     {
       "modelId": "abeikelongbi_3_hx",
       "source": "Live2D/abeikelongbi_3_hx/abeikelongbi_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "released",
+      "skinId": 213042,
+      "character": "阿贝克隆比",
+      "skin": "坏坏兔的恶作剧！",
+      "name": "阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！（HX版）",
+      "affiliation": "皇家",
+      "voiceListed": true,
+      "variant": "hx",
+      "variantOf": "abeikelongbi_3",
+      "entry": "characters/皇家/阿贝克隆比/坏坏兔的恶作剧！/release-hx.json"
     },
     {
       "modelId": "adaerbote_2",

@@ -7,6 +7,7 @@
 | 角色与皮肤 | 内容 | WPK |
 | --- | --- | --- |
 | [阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json) | 首次登录 · 头部与身体触控 · 10 项饮料杯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop/azurlane_213042_Workshop.wpk) · 10.3 MiB |
+| [阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！（HX版）](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json) | 同皮肤 HX 模型 · 首次登录 · 10 项饮料杯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/azurlane_213042_HX_Workshop.wpk) · 10.3 MiB |
 
 ## 铁血
 
