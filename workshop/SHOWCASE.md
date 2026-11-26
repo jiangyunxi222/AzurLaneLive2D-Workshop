@@ -8,6 +8,12 @@
 | --- | --- | --- |
 | [埃吉尔（AzurLane） · 金龙腾祥云](characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%90%89%E5%B0%94/%E9%87%91%E9%BE%99%E8%85%BE%E7%A5%A5%E4%BA%91/entry.json) | 11 条语音及简体字幕 · 3 个点击点 · 3 个拖拽区 · 点右侧柜门打开语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-03/azurlane_499052_Workshop_qa03.wpk) · 30.0 MiB |
 
+## 白鹰
+
+| 角色与皮肤 | 内容 | WPK |
+| --- | --- | --- |
+| [安克雷奇（AzurLane） · 舟畔共明月](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json) | 首次登录 · 多场景切换 · 道具拖动 · 11 项水灯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/azurlane_199032_Workshop.wpk) · 36.2 MiB |
+
 上游共 271 个模型入口，其中 218 个目前能唯一匹配皮肤 ID。[素材索引](index.json)记录匹配及制作进度。
 
 首个包用于私库调试。触控区域选用模型原生网格。连续擦动、圆形拖拽及对应的状态切换仍需补测。

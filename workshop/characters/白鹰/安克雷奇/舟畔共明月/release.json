@@ -1,0 +1,19 @@
+{
+  "modelId": "ankeleiqi_3",
+  "skinId": 199032,
+  "name": "安克雷奇（AzurLane） · 舟畔共明月",
+  "affiliation": "白鹰",
+  "status": "released",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/azurlane_199032_Workshop.wpk",
+    "sha256": "a5face005cc7b39d2c629246aca88ae69e9bef54b0be75c93d22a47b7e10d977",
+    "bytes": 37906604
+  },
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-199032-workshop",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/authoring.json",
+  "verified": [
+    "LuvPet Windows",
+    "LuvPet Android 15 模拟器"
+  ]
+}

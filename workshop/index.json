@@ -249,13 +249,14 @@
     {
       "modelId": "ankeleiqi_3",
       "source": "Live2D/ankeleiqi_3/ankeleiqi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 199032,
       "character": "安克雷奇",
       "skin": "舟畔共明月",
       "name": "安克雷奇（AzurLane） · 舟畔共明月",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/安克雷奇/舟畔共明月/release.json"
     },
     {
       "modelId": "ankeleiqi_4",
