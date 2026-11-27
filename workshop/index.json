@@ -2122,13 +2122,14 @@
     {
       "modelId": "taiyuan_2",
       "source": "Live2D/taiyuan_2/taiyuan_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 501041,
       "character": "太原",
       "skin": "金蛇闹春",
       "name": "太原（AzurLane） · 金蛇闹春",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/太原/金蛇闹春/release.json"
     },
     {
       "modelId": "telafaerjia_2",

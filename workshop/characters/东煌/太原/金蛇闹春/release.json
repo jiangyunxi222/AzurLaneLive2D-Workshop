@@ -1,0 +1,21 @@
+{
+  "modelId": "taiyuan_2",
+  "skinId": 501041,
+  "name": "太原（AzurLane） · 金蛇闹春",
+  "affiliation": "东煌",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-501041-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-501041-workshop/azurlane_501041_Workshop.wpk",
+    "sha256": "d39e509bad2d2fc6d8463a088a1287404e989cc8ee0e41c672f72f1468056896",
+    "bytes": 5767441
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-501041-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-501041-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

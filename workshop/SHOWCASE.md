@@ -32,6 +32,12 @@
 | <img src="characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/cover.png" alt="白凤（AzurLane） · 缭乱之花的忍者游戏" width="112"> | [白凤（AzurLane） · 缭乱之花的忍者游戏](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/release.json)<br>首次登录 · 屏风与近景切换 · 绳结互动 · 语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307161-workshop/azurlane_307161_Workshop.wpk)<br>38.6 MiB |
 | <img src="characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E9%BE%99/%E4%B8%9D%E7%AB%B9%E5%96%A7%E9%98%97/cover.png" alt="白龙（AzurLane） · 丝竹喧阗" width="112"> | [白龙（AzurLane） · 丝竹喧阗](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E9%BE%99/%E4%B8%9D%E7%AB%B9%E5%96%A7%E9%98%97/release.json)<br>首次登录 · 两种场景 · 道具拖动 · 语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399052-workshop/azurlane_399052_Workshop.wpk)<br>13.9 MiB |
 
+## 东煌
+
+| 封面 | 角色与皮肤 | WPK |
+| --- | --- | --- |
+| <img src="characters/%E4%B8%9C%E7%85%8C/%E5%A4%AA%E5%8E%9F/%E9%87%91%E8%9B%87%E9%97%B9%E6%98%A5/cover.png" alt="太原（AzurLane） · 金蛇闹春" width="112"> | [太原（AzurLane） · 金蛇闹春](characters/%E4%B8%9C%E7%85%8C/%E5%A4%AA%E5%8E%9F/%E9%87%91%E8%9B%87%E9%97%B9%E6%98%A5/release.json)<br>首次登录 · 三处原始触控 · 10 项语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-501041-workshop/azurlane_501041_Workshop.wpk)<br>5.5 MiB |
+
 ## 白鹰
 
 | 封面 | 角色与皮肤 | WPK |
