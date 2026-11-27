@@ -1122,13 +1122,14 @@
     {
       "modelId": "jian_3",
       "source": "Live2D/jian_3/jian_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 502092,
       "character": "济安",
       "skin": "异域绮梦",
       "name": "济安（AzurLane） · 异域绮梦",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/济安/异域绮梦/release.json"
     },
     {
       "modelId": "jianwu_2",

@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 2,
+  "skinId": 502092,
+  "modelId": "jian_3",
+  "initialScene": 0,
+  "initialScale": 0.027,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    },
+    {
+      "id": 2,
+      "motion": "idle2"
+    }
+  ],
+  "routes": [
+    {
+      "id": "open-right",
+      "sourceRule": 50209201,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "gesture": "click",
+      "motion": "touch_idle1"
+    },
+    {
+      "id": "return-right",
+      "sourceRule": 50209203,
+      "mesh": "TouchDrag1",
+      "from": [
+        1
+      ],
+      "to": 0,
+      "gesture": "click",
+      "motion": "touch_idle2"
+    },
+    {
+      "id": "open-left",
+      "sourceRule": 50209202,
+      "mesh": "TouchIdle2",
+      "from": [
+        0
+      ],
+      "to": 2,
+      "gesture": "click",
+      "motion": "touch_idle3"
+    },
+    {
+      "id": "return-left",
+      "sourceRule": 50209204,
+      "mesh": "TouchDrag2",
+      "from": [
+        2
+      ],
+      "to": 0,
+      "gesture": "click",
+      "motion": "touch_idle4"
+    }
+  ],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchDrag1",
+    "TouchDrag2",
+    "TouchHead",
+    "TouchIdle1",
+    "TouchIdle2",
+    "TouchSpecial"
+  ],
+  "clientRulesWithoutPointer": [
+    50209205,
+    50209206
+  ],
+  "derivedRules": [],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh327",
+    "object": "右下方的莲花",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "right",
+      "routes": [
+        "open-right",
+        "return-right"
+      ]
+    },
+    {
+      "id": "left",
+      "routes": [
+        "open-left",
+        "return-left"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 左右两条场景分支 · 10 项语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。点击主场景左右两侧的入口可进入不同分支，点击分支中的道具可返回。右下方的莲花可打开语音菜单。"
+}
