@@ -349,13 +349,14 @@
     {
       "modelId": "bailong_3",
       "source": "Live2D/bailong_3/bailong_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 399052,
       "character": "白龙",
       "skin": "丝竹喧阗",
       "name": "白龙（AzurLane） · 丝竹喧阗",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/白龙/丝竹喧阗/release.json"
     },
     {
       "modelId": "baiyanjuren_4",

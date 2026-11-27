@@ -1,0 +1,21 @@
+{
+  "modelId": "bailong_3",
+  "skinId": 399052,
+  "name": "白龙（AzurLane） · 丝竹喧阗",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-399052-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399052-workshop/azurlane_399052_Workshop.wpk",
+    "sha256": "8e50109d913826c260cd240525d10c91ccba8c93349910715297281b7b994ca4",
+    "bytes": 14533301
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399052-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399052-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

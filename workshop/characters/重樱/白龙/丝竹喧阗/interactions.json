@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 2,
+  "modelId": "bailong_3",
+  "skinId": 399052,
+  "initialScene": 0,
+  "initialScale": 0.03,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    }
+  ],
+  "routes": [
+    {
+      "id": "open-side-scene",
+      "sourceRule": 3990526,
+      "from": [
+        0
+      ],
+      "to": 1,
+      "mesh": "TouchIdle1",
+      "gesture": "held-drag",
+      "motion": "touch_idle1",
+      "releaseFallback": true,
+      "sourceDwellSeconds": 0.1
+    },
+    {
+      "id": "return-to-stage",
+      "sourceRule": 3990527,
+      "from": [
+        1
+      ],
+      "to": 0,
+      "mesh": "TouchIdle",
+      "gesture": "click",
+      "motion": "touch_idle"
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 3990522,
+      "mesh": "TouchDrag2",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "distance": -200,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "releaseMs": 10,
+      "resetOnRelease": true
+    },
+    {
+      "sourceRule": 3990525,
+      "mesh": "TouchDrag5",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag5",
+          "axis": 1,
+          "distance": -150,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "releaseMs": 0,
+      "resetOnRelease": false
+    },
+    {
+      "sourceRule": 3990526,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "Paramtouch_idle1",
+          "axis": 0,
+          "distance": -300,
+          "range": [
+            0,
+            1.5
+          ]
+        }
+      ],
+      "releaseMs": 200,
+      "resetOnRelease": true,
+      "atMaximum": "open-side-scene"
+    }
+  ],
+  "toggles": [],
+  "parameterActions": [
+    {
+      "sourceRule": 3990521,
+      "mesh": "TouchDrag1",
+      "from": [
+        0,
+        1
+      ],
+      "gesture": "click",
+      "parameter": "touch_drag1",
+      "value": 1,
+      "easingMs": 10,
+      "resetAfterMs": 400,
+      "defaultValue": 0,
+      "resetEasingMs": 10
+    },
+    {
+      "sourceRule": 3990523,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "gesture": "click",
+      "parameter": "touch_drag3",
+      "value": 1.5,
+      "easingMs": 400
+    },
+    {
+      "sourceRule": 3990524,
+      "mesh": "TouchDrag4",
+      "from": [
+        0
+      ],
+      "gesture": "click",
+      "parameter": "touch_drag4",
+      "value": 1.5,
+      "easingMs": 400
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchHead",
+    "TouchBody",
+    "TouchDrag2",
+    "TouchIdle1",
+    "TouchDrag1",
+    "TouchSpecial",
+    "TouchDrag5",
+    "TouchIdle",
+    "TouchDrag3",
+    "TouchDrag4"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh646",
+    "object": "左侧屏风上的虎头",
+    "priority": 6,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "scene-return",
+      "routes": [
+        "open-side-scene",
+        "return-to-stage",
+        "open-side-scene",
+        "return-to-stage"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 两种场景 · 道具拖动 · 语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。向左拖角色左下方的桌沿可切换场景，点击侧场景右侧的红色道具返回。点击主场景左侧屏风上的虎头可打开语音菜单。"
+}
