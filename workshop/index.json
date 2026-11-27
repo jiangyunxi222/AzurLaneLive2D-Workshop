@@ -1812,13 +1812,14 @@
     {
       "modelId": "pinghai_6",
       "source": "Live2D/pinghai_6/pinghai_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 502035,
       "character": "平海",
       "skin": "甜蜜嫣红",
       "name": "平海（AzurLane） · 甜蜜嫣红",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/平海/甜蜜嫣红/release.json"
     },
     {
       "modelId": "pizibao_2",

@@ -13,7 +13,7 @@
 | 太原 | 金蛇闹春 | 501041 | `taiyuan_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%A4%AA%E5%8E%9F/%E9%87%91%E8%9B%87%E9%97%B9%E6%98%A5/release.json) |
 | 宁海 | 东煌姐妹！·N | 502023 | `ninghai_4` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%AE%81%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7N/release.json) |
 | 平海 | 东煌姐妹！·P | 502033 | `pinghai_4` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7P/release.json) |
-| 平海 | 甜蜜嫣红 | 502035 | `pinghai_6` | 待制作 |
+| 平海 | 甜蜜嫣红 | 502035 | `pinghai_6` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E7%94%9C%E8%9C%9C%E5%AB%A3%E7%BA%A2/release.json) |
 | 应瑞 | 松戏梅·其上 | 502042 | `yingrui_3` | 待制作 |
 | 建武 | 妆点，只为今夜 | 503011 | `jianwu_2` | 待制作 |
 | 彰武 | 一枝春欲放 | 503021 | `zhangwu_2` | 待制作 |

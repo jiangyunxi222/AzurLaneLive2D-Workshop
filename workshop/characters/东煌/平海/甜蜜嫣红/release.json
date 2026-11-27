@@ -1,0 +1,20 @@
+{
+  "modelId": "pinghai_6",
+  "skinId": 502035,
+  "name": "平海（AzurLane） · 甜蜜嫣红",
+  "affiliation": "东煌",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-502035-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502035-workshop/azurlane_502035_Workshop.wpk",
+    "sha256": "e4b52107d44d692a1c29ddb8eb83b5871d59e44eaac2051aeb1dbcf43aa19bc9",
+    "bytes": 11048908
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502035-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502035-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
