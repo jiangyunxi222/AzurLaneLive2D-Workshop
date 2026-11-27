@@ -1530,13 +1530,14 @@
     {
       "modelId": "longwu_2",
       "source": "Live2D/longwu_2/longwu_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 501051,
       "character": "龙武",
       "skin": "腾龙新春宴",
       "name": "龙武（AzurLane） · 腾龙新春宴",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/龙武/腾龙新春宴/release.json"
     },
     {
       "modelId": "luoen_4",

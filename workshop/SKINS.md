@@ -2,7 +2,7 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 22 · 测试包 0 · 待制作 197 · 待核对皮肤 52
+已发布 23 · 测试包 0 · 待制作 196 · 待核对皮肤 52
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -19,7 +19,7 @@
 | 彰武 | 一枝春欲放 | 503021 | `zhangwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BD%B0%E6%AD%A6/%E4%B8%80%E6%9E%9D%E6%98%A5%E6%AC%B2%E6%94%BE/release.json) |
 | 济安 | 异域绮梦 | 502092 | `jian_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E6%B5%8E%E5%AE%89/%E5%BC%82%E5%9F%9F%E7%BB%AE%E6%A2%A6/release.json) |
 | 肇和 | 松戏梅·其下 | 502052 | `zhaohe_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E8%82%87%E5%92%8C/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8B/release.json) |
-| 龙武 | 腾龙新春宴 | 501051 | `longwu_2` | 待制作 |
+| 龙武 | 腾龙新春宴 | 501051 | `longwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E9%BE%99%E6%AD%A6/%E8%85%BE%E9%BE%99%E6%96%B0%E6%98%A5%E5%AE%B4/release.json) |
 
 ## 其他
 

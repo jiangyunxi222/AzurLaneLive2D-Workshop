@@ -1,0 +1,20 @@
+{
+  "modelId": "longwu_2",
+  "skinId": 501051,
+  "name": "龙武（AzurLane） · 腾龙新春宴",
+  "affiliation": "东煌",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-501051-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-501051-workshop/azurlane_501051_Workshop.wpk",
+    "sha256": "1e758660a52bba47f0379334dcd10a4866b9aeaae143c994aeae2bc4b0b56f4e",
+    "bytes": 41896572
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-501051-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-501051-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
