@@ -2732,13 +2732,14 @@
     {
       "modelId": "zhala_2",
       "source": "Live2D/zhala_2/zhala_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 603021,
       "character": "扎拉",
       "skin": "泳池边的“偶遇”",
       "name": "扎拉（AzurLane） · 泳池边的“偶遇”",
       "affiliation": "撒丁帝国",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/撒丁帝国/扎拉/泳池边的“偶遇”/release.json"
     },
     {
       "modelId": "zhangwu_2",
