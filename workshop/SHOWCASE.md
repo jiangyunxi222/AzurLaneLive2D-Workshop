@@ -18,6 +18,12 @@
 | <img src="characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/cover.png" alt="阿达尔伯特亲王（AzurLane） · 闭店后的特别时光" width="112"> | [阿达尔伯特亲王（AzurLane） · 闭店后的特别时光](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json)<br>首次登录 · 3 个原始触框 · 10 项吧凳上的啾啾语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403101-workshop/azurlane_403101_Workshop.wpk) · 14.0 MiB |
 | <img src="characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/cover.png" alt="阿达尔伯特亲王（AzurLane） · 浴室中的小小意外" width="112"> | [阿达尔伯特亲王（AzurLane） · 浴室中的小小意外](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/release.json)<br>首次登录 · 10 条原生场景触发 · 10 项泡沫旁的啾啾语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403102-workshop/azurlane_403102_Workshop.wpk) · 25.4 MiB |
 
+## 自由鸢尾
+
+| 封面 | 角色与皮肤 | WPK |
+| --- | --- | --- |
+| <img src="characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/cover.png" alt="阿尔萨斯（AzurLane） · 盛夏的圣迹" width="112"> | [阿尔萨斯（AzurLane） · 盛夏的圣迹](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/release.json)<br>首次登录 · 原始触框 · 排球场景 · 11 项语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/azurlane_805031_Workshop.wpk)<br>37.3 MiB |
+
 ## 白鹰
 
 | 封面 | 角色与皮肤 | WPK |

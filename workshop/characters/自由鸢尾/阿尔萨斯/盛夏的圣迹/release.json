@@ -1,0 +1,20 @@
+{
+  "modelId": "aersasi_2",
+  "skinId": 805031,
+  "name": "阿尔萨斯（AzurLane） · 盛夏的圣迹",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-805031-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/azurlane_805031_Workshop.wpk",
+    "sha256": "2a5e0dd4e76613b57645089fe64b97cbbe9058b1b1e0e80d29c64b17a50f38b3",
+    "bytes": 39086998
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

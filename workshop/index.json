@@ -65,13 +65,14 @@
     {
       "modelId": "aersasi_2",
       "source": "Live2D/aersasi_2/aersasi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 805031,
       "character": "阿尔萨斯",
       "skin": "盛夏的圣迹",
       "name": "阿尔萨斯（AzurLane） · 盛夏的圣迹",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/阿尔萨斯/盛夏的圣迹/release.json"
     },
     {
       "modelId": "aersasi_3",
