@@ -1,0 +1,20 @@
+{
+  "modelId": "jiluofu_3",
+  "skinId": 702042,
+  "name": "基洛夫（AzurLane） · 疾速截击",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-702042-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-702042-workshop/azurlane_702042_Workshop.wpk",
+    "sha256": "1273c9e624d637246773ba4dbbb3b0448a3060ed13659a5d5042fb92f62e70cb",
+    "bytes": 17734325
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-702042-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-702042-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

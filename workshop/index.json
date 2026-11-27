@@ -1186,13 +1186,14 @@
     {
       "modelId": "jiluofu_3",
       "source": "Live2D/jiluofu_3/jiluofu_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 702042,
       "character": "基洛夫",
       "skin": "疾速截击",
       "name": "基洛夫（AzurLane） · 疾速截击",
       "affiliation": "北方联合",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/北方联合/基洛夫/疾速截击/release.json"
     },
     {
       "modelId": "jinjiang_2",
