@@ -1,0 +1,21 @@
+{
+  "modelId": "aersasi_3",
+  "skinId": 805032,
+  "name": "阿尔萨斯（AzurLane） · 圣宵之鬼的微醺",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-805032-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805032-workshop/azurlane_805032_Workshop.wpk",
+    "sha256": "a278f1271cea1b76b85d4d527822b94c4936bcc89b5529701ee82e1e88feaa0c",
+    "bytes": 56851473
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805032-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805032-workshop/authoring.json",
+  "interactionMap": "interaction-map.md",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

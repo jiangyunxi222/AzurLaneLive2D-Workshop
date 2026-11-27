@@ -2,7 +2,7 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 7 · 测试包 1 · 待制作 211 · 待核对皮肤 52
+已发布 8 · 测试包 1 · 待制作 210 · 待核对皮肤 52
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -173,7 +173,7 @@
 | 贝劳森林 | 水色疗愈 | 806011 | `beilaosenlin_2` | 待制作 |
 | 路易九世 | 华服的圣骑士 | 899011 | `luyijiushi_2` | 待制作 |
 | 阿尔萨斯 | 盛夏的圣迹 | 805031 | `aersasi_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/release.json) |
-| 阿尔萨斯 | 圣宵之鬼的微醺 | 805032 | `aersasi_3` | 待制作 |
+| 阿尔萨斯 | 圣宵之鬼的微醺 | 805032 | `aersasi_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E5%9C%A3%E5%AE%B5%E4%B9%8B%E9%AC%BC%E7%9A%84%E5%BE%AE%E9%86%BA/release.json) |
 | 马塞纳 | 醉甜之泉 | 804011 | `masaina_2` | 待制作 |
 | 黎塞留 | 潮风的Fleuron | 805011 | `lisailiu_2` | 待制作 |
 | 黎塞留 | 常緑Rêve prophétique | 805012 | `lisailiu_3` | 待制作 |

@@ -77,13 +77,14 @@
     {
       "modelId": "aersasi_3",
       "source": "Live2D/aersasi_3/aersasi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 805032,
       "character": "阿尔萨斯",
       "skin": "圣宵之鬼的微醺",
       "name": "阿尔萨斯（AzurLane） · 圣宵之鬼的微醺",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/阿尔萨斯/圣宵之鬼的微醺/release.json"
     },
     {
       "modelId": "aidang_2",
