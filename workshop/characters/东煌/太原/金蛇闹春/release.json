@@ -17,5 +17,10 @@
   "verified": [
     "LuvPet Android 模拟器",
     "Live2DViewerEX Android 模拟器"
-  ]
+  ],
+  "steam": {
+    "id": "3846667057",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846667057",
+    "sourceWpkSha256": "d39e509bad2d2fc6d8463a088a1287404e989cc8ee0e41c672f72f1468056896"
+  }
 }
