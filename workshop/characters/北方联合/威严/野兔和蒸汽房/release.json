@@ -1,0 +1,20 @@
+{
+  "modelId": "weiyan_6",
+  "skinId": 701025,
+  "name": "威严（AzurLane） · 野兔和蒸汽房",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-701025-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701025-workshop/azurlane_701025_Workshop.wpk",
+    "sha256": "4dcbf49cf99f1df8fae8421a2dcd11de5761f79004518b6a3e4c3eb94d2c93fe",
+    "bytes": 9250387
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701025-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701025-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

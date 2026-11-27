@@ -2275,13 +2275,14 @@
     {
       "modelId": "weiyan_6",
       "source": "Live2D/weiyan_6/weiyan_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 701025,
       "character": "威严",
       "skin": "野兔和蒸汽房",
       "name": "威严（AzurLane） · 野兔和蒸汽房",
       "affiliation": "北方联合",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/北方联合/威严/野兔和蒸汽房/release.json"
     },
     {
       "modelId": "weizhang_3",
