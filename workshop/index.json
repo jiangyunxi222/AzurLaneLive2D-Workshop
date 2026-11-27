@@ -2230,13 +2230,14 @@
     {
       "modelId": "weineituo_2",
       "source": "Live2D/weineituo_2/weineituo_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 605011,
       "character": "维托里奥·维内托",
       "skin": "拉斯佩齐亚之花",
       "name": "维托里奥·维内托（AzurLane） · 拉斯佩齐亚之花",
       "affiliation": "撒丁帝国",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/撒丁帝国/维托里奥·维内托/拉斯佩齐亚之花/release.json"
     },
     {
       "modelId": "weixi_2",
