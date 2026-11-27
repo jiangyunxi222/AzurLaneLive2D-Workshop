@@ -1,0 +1,21 @@
+{
+  "modelId": "aidang_2",
+  "skinId": 303121,
+  "name": "爱宕（AzurLane） · 盛夏进行曲",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-303121-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-303121-workshop/azurlane_303121_Workshop.wpk",
+    "sha256": "33e56b04ce2e03fd4516a0c5efb659895e70b2dd994ccf5b2420316b9f20931f",
+    "bytes": 7851526
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-303121-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-303121-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

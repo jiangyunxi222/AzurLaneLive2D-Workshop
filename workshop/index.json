@@ -89,13 +89,14 @@
     {
       "modelId": "aidang_2",
       "source": "Live2D/aidang_2/aidang_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 303121,
       "character": "爱宕",
       "skin": "盛夏进行曲",
       "name": "爱宕（AzurLane） · 盛夏进行曲",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/爱宕/盛夏进行曲/release.json"
     },
     {
       "modelId": "aierdeliqi_4",

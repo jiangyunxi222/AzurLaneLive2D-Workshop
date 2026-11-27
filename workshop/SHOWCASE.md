@@ -25,6 +25,12 @@
 | <img src="characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/cover.png" alt="阿尔萨斯（AzurLane） · 盛夏的圣迹" width="112"> | [阿尔萨斯（AzurLane） · 盛夏的圣迹](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/release.json)<br>首次登录 · 原始触框 · 排球场景 · 11 项语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/azurlane_805031_Workshop.wpk)<br>37.3 MiB |
 | <img src="characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E5%9C%A3%E5%AE%B5%E4%B9%8B%E9%AC%BC%E7%9A%84%E5%BE%AE%E9%86%BA/cover.png" alt="阿尔萨斯（AzurLane） · 圣宵之鬼的微醺" width="112"> | [阿尔萨斯（AzurLane） · 圣宵之鬼的微醺](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E5%9C%A3%E5%AE%B5%E4%B9%8B%E9%AC%BC%E7%9A%84%E5%BE%AE%E9%86%BA/release.json)<br>首次登录 · 坐姿和站姿分支 · 特别场景 · 语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805032-workshop/azurlane_805032_Workshop.wpk)<br>54.2 MiB |
 
+## 重樱
+
+| 封面 | 角色与皮肤 | WPK |
+| --- | --- | --- |
+| <img src="characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/cover.png" alt="爱宕（AzurLane） · 盛夏进行曲" width="112"> | [爱宕（AzurLane） · 盛夏进行曲](characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/release.json)<br>首次登录 · 三处原始触控 · 10 项语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-303121-workshop/azurlane_303121_Workshop.wpk)<br>7.5 MiB |
+
 ## 白鹰
 
 | 封面 | 角色与皮肤 | WPK |
