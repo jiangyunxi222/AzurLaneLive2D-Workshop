@@ -1,0 +1,20 @@
+{
+  "modelId": "kalangshitade_2",
+  "skinId": 718011,
+  "name": "喀琅施塔得（AzurLane） · 突击行动开始！",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-718011-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-718011-workshop/azurlane_718011_Workshop.wpk",
+    "sha256": "49ccf5f6fcda86410361bf83050a6a044d65bef64d21dea245fd7722621a3659",
+    "bytes": 10893121
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-718011-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-718011-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

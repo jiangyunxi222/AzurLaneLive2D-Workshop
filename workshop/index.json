@@ -1281,13 +1281,14 @@
     {
       "modelId": "kalangshitade_2",
       "source": "Live2D/kalangshitade_2/kalangshitade_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 718011,
       "character": "喀琅施塔得",
       "skin": "突击行动开始！",
       "name": "喀琅施塔得（AzurLane） · 突击行动开始！",
       "affiliation": "北方联合",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/北方联合/喀琅施塔得/突击行动开始！/release.json"
     },
     {
       "modelId": "kalvbudisi_2",
