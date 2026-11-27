@@ -1,6 +1,6 @@
 # 碧蓝航线 Live2D 创意工坊版
 
-[按阵营查看角色和下载 WPK](workshop/SHOWCASE.md) · [查看素材索引](workshop/index.json) · [制作与验收流程](workshop/WORKFLOW.md) · [历史测试包](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases)
+[按阵营查看封面和下载 WPK](workshop/SHOWCASE.md) · [查看全部皮肤和进度](workshop/SKINS.md) · [制作与验收流程](workshop/WORKFLOW.md) · [GitHub 发布](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases)
 
 工坊底包由 LuvPetTool 内置 MCP 导出为原生 WPK。模型配置保留原生触控网格、动作和语音定义，语音按皮肤 ID 对应。每包在 LuvPet 验收通过后，发到 GitHub 私库供下载调试。
 
