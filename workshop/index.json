@@ -332,13 +332,14 @@
     {
       "modelId": "baifeng_2",
       "source": "Live2D/baifeng_2/baifeng_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307161,
       "character": "白凤",
       "skin": "缭乱之花的忍者游戏",
       "name": "白凤（AzurLane） · 缭乱之花的忍者游戏",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/白凤/缭乱之花的忍者游戏/release.json"
     },
     {
       "modelId": "baifeng_3",

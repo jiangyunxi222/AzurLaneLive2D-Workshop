@@ -30,6 +30,7 @@
 | 封面 | 角色与皮肤 | WPK |
 | --- | --- | --- |
 | <img src="characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/cover.png" alt="爱宕（AzurLane） · 盛夏进行曲" width="112"> | [爱宕（AzurLane） · 盛夏进行曲](characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/release.json)<br>首次登录 · 三处原始触控 · 10 项语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-303121-workshop/azurlane_303121_Workshop.wpk)<br>7.5 MiB |
+| <img src="characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/cover.png" alt="白凤（AzurLane） · 缭乱之花的忍者游戏" width="112"> | [白凤（AzurLane） · 缭乱之花的忍者游戏](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/release.json)<br>首次登录 · 屏风与近景切换 · 绳结互动 · 语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307161-workshop/azurlane_307161_Workshop.wpk)<br>38.6 MiB |
 
 ## 白鹰
 
