@@ -1714,13 +1714,14 @@
     {
       "modelId": "naximofu_2",
       "source": "Live2D/naximofu_2/naximofu_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 799021,
       "character": "纳希莫夫海军上将",
       "skin": "聚光灯下的初体验",
       "name": "纳希莫夫海军上将（AzurLane） · 聚光灯下的初体验",
       "affiliation": "北方联合",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/北方联合/纳希莫夫海军上将/聚光灯下的初体验/release.json"
     },
     {
       "modelId": "nengdai_2",

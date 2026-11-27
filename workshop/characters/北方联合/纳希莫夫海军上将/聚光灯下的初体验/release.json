@@ -1,0 +1,20 @@
+{
+  "modelId": "naximofu_2",
+  "skinId": 799021,
+  "name": "纳希莫夫海军上将（AzurLane） · 聚光灯下的初体验",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-799021-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-799021-workshop/azurlane_799021_Workshop.wpk",
+    "sha256": "92b39b17492efd6a969b3f13c0bdba7287d02e8dd62b693c28d6f815070ffa3f",
+    "bytes": 31606536
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-799021-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-799021-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
