@@ -15,5 +15,10 @@
   "verified": [
     "LuvPet Windows",
     "LuvPet Android 15 模拟器"
-  ]
+  ],
+  "steam": {
+    "id": "3846606870",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846606870",
+    "sourceWpkSha256": "46cb06926e20387a68a47020879234c9fb954e8d4c91ea5c4b35af0de9e3b206"
+  }
 }
