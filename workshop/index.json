@@ -276,13 +276,14 @@
     {
       "modelId": "ankeleiqi_4",
       "source": "Live2D/ankeleiqi_4/ankeleiqi_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 199033,
       "character": "安克雷奇",
       "skin": "香甜牛奶味之夜",
       "name": "安克雷奇（AzurLane） · 香甜牛奶味之夜",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/安克雷奇/香甜牛奶味之夜/release.json"
     },
     {
       "modelId": "anninvwang_2",
