@@ -1604,13 +1604,14 @@
     {
       "modelId": "maliluosi_3_doa",
       "source": "Live2D/maliluosi_3_doa/maliluosi_3_doa.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 10600012,
       "character": "玛莉萝丝",
       "skin": "热气蒸腾的女神",
       "name": "玛莉萝丝（AzurLane） · 热气蒸腾的女神",
       "affiliation": "其他",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/其他/玛莉萝丝/热气蒸腾的女神/release.json"
     },
     {
       "modelId": "masaina_2",

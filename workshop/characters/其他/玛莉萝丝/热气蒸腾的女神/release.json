@@ -1,0 +1,20 @@
+{
+  "modelId": "maliluosi_3_doa",
+  "skinId": 10600012,
+  "name": "玛莉萝丝（AzurLane） · 热气蒸腾的女神",
+  "affiliation": "其他",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-10600012-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-10600012-workshop/azurlane_10600012_Workshop.wpk",
+    "sha256": "1e2478a9e71ba4284b2b0eb91578a94e797d08da7c5c1712ef40540c08a32481",
+    "bytes": 31606321
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-10600012-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-10600012-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
