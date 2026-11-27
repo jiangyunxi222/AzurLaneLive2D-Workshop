@@ -1,0 +1,20 @@
+{
+  "modelId": "nabulesi_2",
+  "skinId": 699021,
+  "name": "那不勒斯（AzurLane） · Dreamy Night",
+  "affiliation": "撒丁帝国",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-699021-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-699021-workshop/azurlane_699021_Workshop.wpk",
+    "sha256": "19cbe527f958a9a439d56660065eb2e688478dfaf885f2d7f12b2c4289eaae3f",
+    "bytes": 34726835
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-699021-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-699021-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

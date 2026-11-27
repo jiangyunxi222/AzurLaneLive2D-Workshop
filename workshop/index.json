@@ -1707,13 +1707,14 @@
     {
       "modelId": "nabulesi_2",
       "source": "Live2D/nabulesi_2/nabulesi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 699021,
       "character": "那不勒斯",
       "skin": "Dreamy Night",
       "name": "那不勒斯（AzurLane） · Dreamy Night",
       "affiliation": "撒丁帝国",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/撒丁帝国/那不勒斯/Dreamy Night/release.json"
     },
     {
       "modelId": "naximofu_2",
