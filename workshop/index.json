@@ -1561,13 +1561,14 @@
     {
       "modelId": "luoma_2",
       "source": "Live2D/luoma_2/luoma_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 605031,
       "character": "罗马",
       "skin": "午夜的白天鹅",
       "name": "罗马（AzurLane） · 午夜的白天鹅",
       "affiliation": "撒丁帝国",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/撒丁帝国/罗马/午夜的白天鹅/release.json"
     },
     {
       "modelId": "lupuleixite_2",

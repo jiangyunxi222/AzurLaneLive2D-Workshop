@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "skinId": 605031,
+  "modelId": "luoma_2",
+  "initialScene": 0,
+  "initialScale": 0.1,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 6050311,
+      "mesh": "TouchDrag",
+      "from": [
+        0
+      ],
+      "id": "client-01",
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag",
+      "dragWindow": {
+        "contact": "azurlane_roma_mirror_held",
+        "holdMs": 500,
+        "axes": [
+          [
+            "touchdrag",
+            0.751,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 6050311,
+      "mesh": "TouchDrag",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touchdrag",
+          "axis": 1,
+          "distance": 230,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "contact": "azurlane_roma_mirror_held",
+      "clearContactOnRelease": true,
+      "resetOnRelease": true,
+      "lingerMs": 200,
+      "releaseMs": 200
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchDrag",
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [
+    "effect"
+  ],
+  "independentPropChecks": true,
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh187",
+    "object": "右上方吊灯",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "mirror-drag-repeat",
+      "routes": [
+        "client-01",
+        "client-01"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 镜面下拉互动 · 10 项语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。向下拖住左侧镜面可触发互动，点击右上方吊灯可打开语音菜单。"
+}

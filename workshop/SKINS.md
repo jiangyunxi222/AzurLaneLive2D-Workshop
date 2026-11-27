@@ -2,7 +2,7 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 41 · 测试包 0 · 待制作 178 · 待核对皮肤 52
+已发布 42 · 测试包 0 · 待制作 177 · 待核对皮肤 52
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -53,7 +53,7 @@
 | 拉斐尔 | 爱与美的秘密珍藏 | 605081 | `lafeier_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%8B%89%E6%96%90%E5%B0%94/%E7%88%B1%E4%B8%8E%E7%BE%8E%E7%9A%84%E7%A7%98%E5%AF%86%E7%8F%8D%E8%97%8F/release.json) |
 | 波拉 | 水边的事故？ | 603031 | `bola_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%B3%A2%E6%8B%89/%E6%B0%B4%E8%BE%B9%E7%9A%84%E4%BA%8B%E6%95%85%EF%BC%9F/release.json) |
 | 维托里奥·维内托 | 拉斯佩齐亚之花 | 605011 | `weineituo_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E7%BB%B4%E5%86%85%E6%89%98/%E6%8B%89%E6%96%AF%E4%BD%A9%E9%BD%90%E4%BA%9A%E4%B9%8B%E8%8A%B1/release.json) |
-| 罗马 | 午夜的白天鹅 | 605031 | `luoma_2` | 待制作 |
+| 罗马 | 午夜的白天鹅 | 605031 | `luoma_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E7%BD%97%E9%A9%AC/%E5%8D%88%E5%A4%9C%E7%9A%84%E7%99%BD%E5%A4%A9%E9%B9%85/release.json) |
 | 那不勒斯 | Dreamy Night | 699021 | `nabulesi_2` | 待制作 |
 
 ## 白鹰

@@ -1,0 +1,20 @@
+{
+  "modelId": "luoma_2",
+  "skinId": 605031,
+  "name": "罗马（AzurLane） · 午夜的白天鹅",
+  "affiliation": "撒丁帝国",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-605031-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-605031-workshop/azurlane_605031_Workshop.wpk",
+    "sha256": "ae4e924f70df1d4de1a79cf9a965faa835fd3eafbd1a5858d7cd685145135621",
+    "bytes": 27284029
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-605031-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-605031-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
