@@ -1,0 +1,20 @@
+{
+  "modelId": "bola_2",
+  "skinId": 603031,
+  "name": "波拉（AzurLane） · 水边的事故？",
+  "affiliation": "撒丁帝国",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-603031-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-603031-workshop/azurlane_603031_Workshop.wpk",
+    "sha256": "25e78defed4b28b97ca7f0cdd944d5a8545d055e9d95fd8c86c4e54b5c4b88b5",
+    "bytes": 10860259
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-603031-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-603031-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

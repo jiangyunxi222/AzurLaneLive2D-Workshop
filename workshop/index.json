@@ -501,13 +501,14 @@
     {
       "modelId": "bola_2",
       "source": "Live2D/bola_2/bola_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 603031,
       "character": "波拉",
       "skin": "水边的事故？",
       "name": "波拉（AzurLane） · 水边的事故？",
       "affiliation": "撒丁帝国",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/撒丁帝国/波拉/水边的事故？/release.json"
     },
     {
       "modelId": "boyixi_2",
