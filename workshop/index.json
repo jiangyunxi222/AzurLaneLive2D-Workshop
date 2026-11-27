@@ -2125,13 +2125,14 @@
     {
       "modelId": "suweiaitongmeng_3",
       "source": "Live2D/suweiaitongmeng_3/suweiaitongmeng_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 705022,
       "character": "苏维埃同盟",
       "skin": "缠丝审讯",
       "name": "苏维埃同盟（AzurLane） · 缠丝审讯",
       "affiliation": "北方联合",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/北方联合/苏维埃同盟/缠丝审讯/release.json"
     },
     {
       "modelId": "taiyuan_2",

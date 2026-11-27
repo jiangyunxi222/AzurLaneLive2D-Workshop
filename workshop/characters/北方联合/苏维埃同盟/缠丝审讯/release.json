@@ -1,0 +1,20 @@
+{
+  "modelId": "suweiaitongmeng_3",
+  "skinId": 705022,
+  "name": "苏维埃同盟（AzurLane） · 缠丝审讯",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-705022-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705022-workshop/azurlane_705022_Workshop.wpk",
+    "sha256": "fcc43f0e8bb65c1ad54fcac7ec16576888def11aadc14e00aaa0c18889bc6e1a",
+    "bytes": 82270612
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705022-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705022-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
