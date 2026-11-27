@@ -2,7 +2,7 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 18 · 测试包 0 · 待制作 201 · 待核对皮肤 52
+已发布 19 · 测试包 0 · 待制作 200 · 待核对皮肤 52
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -15,7 +15,7 @@
 | 平海 | 东煌姐妹！·P | 502033 | `pinghai_4` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7P/release.json) |
 | 平海 | 甜蜜嫣红 | 502035 | `pinghai_6` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E7%94%9C%E8%9C%9C%E5%AB%A3%E7%BA%A2/release.json) |
 | 应瑞 | 松戏梅·其上 | 502042 | `yingrui_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BA%94%E7%91%9E/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8A/release.json) |
-| 建武 | 妆点，只为今夜 | 503011 | `jianwu_2` | 待制作 |
+| 建武 | 妆点，只为今夜 | 503011 | `jianwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BB%BA%E6%AD%A6/%E5%A6%86%E7%82%B9%EF%BC%8C%E5%8F%AA%E4%B8%BA%E4%BB%8A%E5%A4%9C/release.json) |
 | 彰武 | 一枝春欲放 | 503021 | `zhangwu_2` | 待制作 |
 | 济安 | 异域绮梦 | 502092 | `jian_3` | 待制作 |
 | 肇和 | 松戏梅·其下 | 502052 | `zhaohe_3` | 待制作 |

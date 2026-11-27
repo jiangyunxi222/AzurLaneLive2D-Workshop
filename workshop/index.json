@@ -1133,13 +1133,14 @@
     {
       "modelId": "jianwu_2",
       "source": "Live2D/jianwu_2/jianwu_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 503011,
       "character": "建武",
       "skin": "妆点，只为今夜",
       "name": "建武（AzurLane） · 妆点，只为今夜",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/建武/妆点，只为今夜/release.json"
     },
     {
       "modelId": "jianye_2",

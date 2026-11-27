@@ -1,0 +1,20 @@
+{
+  "modelId": "jianwu_2",
+  "skinId": 503011,
+  "name": "建武（AzurLane） · 妆点，只为今夜",
+  "affiliation": "东煌",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-503011-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-503011-workshop/azurlane_503011_Workshop.wpk",
+    "sha256": "f8d6609282cd655a91bbaf3ff608795aa960c13eb3aec6d8c997d5ccc16137cb",
+    "bytes": 30113853
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-503011-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-503011-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
