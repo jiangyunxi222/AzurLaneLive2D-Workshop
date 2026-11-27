@@ -1382,13 +1382,14 @@
     {
       "modelId": "kuersike_2",
       "source": "Live2D/kuersike_2/kuersike_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 703021,
       "character": "库尔斯克",
       "skin": "雾中雪狼",
       "name": "库尔斯克（AzurLane） · 雾中雪狼",
       "affiliation": "北方联合",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/北方联合/库尔斯克/雾中雪狼/release.json"
     },
     {
       "modelId": "lafei",

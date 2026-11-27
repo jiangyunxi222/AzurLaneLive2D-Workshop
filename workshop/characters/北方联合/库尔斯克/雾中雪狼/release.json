@@ -1,0 +1,20 @@
+{
+  "modelId": "kuersike_2",
+  "skinId": 703021,
+  "name": "库尔斯克（AzurLane） · 雾中雪狼",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-703021-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-703021-workshop/azurlane_703021_Workshop.wpk",
+    "sha256": "596051ca765827e82b02545c2830d6a7d1fe3f559a7742008e809c3e65073334",
+    "bytes": 11123976
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-703021-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-703021-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
