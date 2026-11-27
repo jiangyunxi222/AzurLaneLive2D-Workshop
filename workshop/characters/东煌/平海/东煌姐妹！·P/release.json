@@ -1,0 +1,21 @@
+{
+  "modelId": "pinghai_4",
+  "skinId": 502033,
+  "name": "平海（AzurLane） · 东煌姐妹！·P",
+  "affiliation": "东煌",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-502033-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502033-workshop/azurlane_502033_Workshop.wpk",
+    "sha256": "aa7d37dbc6a2bd6e42d39bb777093c5d54ace011ccbdf27f80ef237de2927bd6",
+    "bytes": 7970845
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502033-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502033-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

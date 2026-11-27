@@ -1800,13 +1800,14 @@
     {
       "modelId": "pinghai_4",
       "source": "Live2D/pinghai_4/pinghai_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 502033,
       "character": "平海",
       "skin": "东煌姐妹！·P",
       "name": "平海（AzurLane） · 东煌姐妹！·P",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/平海/东煌姐妹！·P/release.json"
     },
     {
       "modelId": "pinghai_6",

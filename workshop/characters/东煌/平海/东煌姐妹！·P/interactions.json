@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "modelId": "pinghai_4",
+  "initialScene": "idle",
+  "initialScale": 0.05,
+  "actionPriority": 3,
+  "scenes": [
+    {
+      "id": "idle",
+      "motion": "idle"
+    }
+  ],
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": "idle"
+  },
+  "touches": [
+    {
+      "from": "idle",
+      "gesture": "click",
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3,
+      "allowInvisible": true,
+      "returnsTo": "idle"
+    },
+    {
+      "from": "idle",
+      "gesture": "click",
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2,
+      "allowInvisible": true,
+      "returnsTo": "idle"
+    },
+    {
+      "from": "idle",
+      "gesture": "click",
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1,
+      "allowInvisible": true,
+      "returnsTo": "idle"
+    }
+  ],
+  "menu": {
+    "from": "idle",
+    "gesture": "click",
+    "mesh": "youshouhuanS2",
+    "object": "伸向外侧的袖口",
+    "choices": [
+      {
+        "label": "登录",
+        "motion": "login",
+        "cue": "login",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "任务提醒",
+        "motion": "mission",
+        "cue": "mission",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "任务完成",
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "邮件提醒",
+        "motion": "mail",
+        "cue": "mail",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "回港",
+        "motion": "home",
+        "cue": "home",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "誓约",
+        "motion": "wedding",
+        "cue": "propose",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "委托完成",
+        "motion": "complete",
+        "cue": "expedition",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "闲聊一",
+        "motion": "main_1",
+        "cue": "main1",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "闲聊二",
+        "motion": "main_2",
+        "cue": "main2",
+        "returnsTo": "idle"
+      },
+      {
+        "label": "闲聊三",
+        "motion": "main_3",
+        "cue": "main3",
+        "returnsTo": "idle"
+      }
+    ]
+  },
+  "releaseSummary": "首次导入会播放登台动作。点击角色可触发互动，点击伸向外侧的袖口可打开语音菜单。",
+  "initialPosition": {
+    "x": -1.49,
+    "y": -0.45
+  }
+}
