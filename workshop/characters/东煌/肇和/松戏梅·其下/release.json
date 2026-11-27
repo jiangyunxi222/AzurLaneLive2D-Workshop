@@ -1,0 +1,20 @@
+{
+  "modelId": "zhaohe_3",
+  "skinId": 502052,
+  "name": "肇和（AzurLane） · 松戏梅·其下",
+  "affiliation": "东煌",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-502052-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502052-workshop/azurlane_502052_Workshop.wpk",
+    "sha256": "f9161ef68a09876402f7f816dab81d2d2051e6d562c071a9e2fd45f9b95767cb",
+    "bytes": 22869841
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502052-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502052-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

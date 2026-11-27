@@ -2741,13 +2741,14 @@
     {
       "modelId": "zhaohe_3",
       "source": "Live2D/zhaohe_3/zhaohe_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 502052,
       "character": "肇和",
       "skin": "松戏梅·其下",
       "name": "肇和（AzurLane） · 松戏梅·其下",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/肇和/松戏梅·其下/release.json"
     },
     {
       "modelId": "zhenzhuhao_2",
