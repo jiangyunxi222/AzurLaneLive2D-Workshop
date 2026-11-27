@@ -8,8 +8,8 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-805031-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/azurlane_805031_Workshop.wpk",
-    "sha256": "2a5e0dd4e76613b57645089fe64b97cbbe9058b1b1e0e80d29c64b17a50f38b3",
-    "bytes": 39086998
+    "sha256": "cefc8d1d3455d035b14d3e0fa20976fc3f8e74c2dcdae972a10acbc160302c18",
+    "bytes": 39087160
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/authoring.json",
@@ -20,6 +20,6 @@
   "steam": {
     "id": "3846603192",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846603192",
-    "sourceWpkSha256": "2a5e0dd4e76613b57645089fe64b97cbbe9058b1b1e0e80d29c64b17a50f38b3"
+    "sourceWpkSha256": "cefc8d1d3455d035b14d3e0fa20976fc3f8e74c2dcdae972a10acbc160302c18"
   }
 }
