@@ -1,0 +1,20 @@
+{
+  "modelId": "jinluhao_2",
+  "skinId": 9600031,
+  "name": "金鹿号（AzurLane） · 古堡中的恐怖淑女",
+  "affiliation": "其他",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-9600031-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600031-workshop/azurlane_9600031_Workshop.wpk",
+    "sha256": "5f0909156ed8c063c2aaded5149345bfd15587cecbfac6954ed3f9eb2d30721f",
+    "bytes": 29816059
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600031-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600031-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

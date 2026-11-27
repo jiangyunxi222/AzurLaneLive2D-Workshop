@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "skinId": 9600031,
+  "modelId": "jinluhao_2",
+  "initialScene": 0,
+  "initialScale": 0.027,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-11-0",
+      "sourceRule": 96000311,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "gesture": "click",
+      "motion": "touch_idle1"
+    },
+    {
+      "id": "client-12-1",
+      "sourceRule": 96000312,
+      "mesh": "TouchIdle",
+      "from": [
+        1
+      ],
+      "to": 0,
+      "gesture": "click",
+      "motion": "touch_idle"
+    },
+    {
+      "id": "client-21-0",
+      "sourceRule": 96000321,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag2",
+      "dragWindow": {
+        "contact": "azurlane_held_21",
+        "axes": [
+          [
+            "touch_drag2",
+            0.7501,
+            1
+          ]
+        ],
+        "holdMs": 100
+      }
+    },
+    {
+      "id": "client-21-1",
+      "sourceRule": 96000321,
+      "mesh": "TouchDrag2",
+      "from": [
+        1
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag2",
+      "dragWindow": {
+        "contact": "azurlane_held_21",
+        "axes": [
+          [
+            "touch_drag2",
+            0.7501,
+            1
+          ]
+        ],
+        "holdMs": 100
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 96000311,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "Paramtouch_idle1",
+          "axis": 0,
+          "distance": 19200,
+          "range": [
+            0,
+            1
+          ],
+          "mode": 0,
+          "sourceDistance": 150
+        }
+      ],
+      "releaseMs": 200,
+      "resetOnRelease": true,
+      "transitionClick": true
+    },
+    {
+      "sourceRule": 96000312,
+      "mesh": "TouchIdle",
+      "from": [
+        1
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "Paramtouch_idle",
+          "axis": 0,
+          "distance": 19200,
+          "range": [
+            0,
+            1
+          ],
+          "mode": 0,
+          "sourceDistance": 150
+        }
+      ],
+      "releaseMs": 100,
+      "resetOnRelease": true,
+      "transitionClick": true
+    },
+    {
+      "sourceRule": 96000313,
+      "mesh": "TouchDrag",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 1,
+          "distance": 19200,
+          "range": [
+            0,
+            1
+          ],
+          "mode": 1,
+          "sourceDistance": 150
+        }
+      ],
+      "releaseMs": 100,
+      "resetOnRelease": true
+    },
+    {
+      "sourceRule": 96000321,
+      "mesh": "TouchDrag2",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "distance": -12800,
+          "range": [
+            0,
+            1
+          ],
+          "mode": 0,
+          "sourceDistance": -100
+        }
+      ],
+      "releaseMs": 100,
+      "resetOnRelease": true,
+      "contact": "azurlane_held_21"
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3,
+      "from": [
+        0,
+        1
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2,
+      "from": [
+        0,
+        1
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1,
+      "from": [
+        0,
+        1
+      ]
+    }
+  ],
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.05,
+    "Items": [
+      {
+        "Enabled": true,
+        "Id": "ParamAngleX2",
+        "Axis": 0,
+        "Min": -30.0,
+        "Max": 0.0,
+        "DefaultValue": -15.0,
+        "Weight": 1,
+        "BlendMode": 1
+      },
+      {
+        "Enabled": true,
+        "Id": "ParamBodyAngleX2",
+        "Axis": 0,
+        "Min": -10.0,
+        "Max": 10.0,
+        "DefaultValue": 0.0,
+        "Weight": 1,
+        "BlendMode": 1
+      },
+      {
+        "Enabled": true,
+        "Id": "ParamBodyAngleX",
+        "Axis": 0,
+        "Min": -10.0,
+        "Max": 10.0,
+        "DefaultValue": 0.0,
+        "Weight": 1,
+        "BlendMode": 1
+      },
+      {
+        "Enabled": true,
+        "Id": "ParamLowerBodyX",
+        "Axis": 0,
+        "Min": -10.0,
+        "Max": 10.0,
+        "DefaultValue": 0.0,
+        "Weight": 1,
+        "BlendMode": 1
+      },
+      {
+        "Enabled": true,
+        "Id": "ParamBodyAngleY2",
+        "Axis": 1,
+        "Min": -10.0,
+        "Max": 10.0,
+        "DefaultValue": 0.0,
+        "Weight": 1,
+        "BlendMode": 1
+      },
+      {
+        "Enabled": true,
+        "Id": "ParamBodyAngleY",
+        "Axis": 1,
+        "Min": -10.0,
+        "Max": 10.0,
+        "DefaultValue": 0.0,
+        "Weight": 1,
+        "BlendMode": 1
+      },
+      {
+        "Enabled": true,
+        "Id": "ParamLowerBodyY",
+        "Axis": 1,
+        "Min": -10.0,
+        "Max": 10.0,
+        "DefaultValue": 0.0,
+        "Weight": 1,
+        "BlendMode": 1
+      }
+    ]
+  },
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchDrag",
+    "TouchDrag2",
+    "TouchHead",
+    "TouchIdle",
+    "TouchIdle1",
+    "TouchSpecial"
+  ],
+  "clientRulesWithoutPointer": [
+    96000314,
+    96000315,
+    96000316,
+    96000317,
+    96000318,
+    96000319,
+    96000320
+  ],
+  "derivedRules": [],
+  "sceneControlCheck": true,
+  "menu": {
+    "from": 0,
+    "mesh": "Chushou_L13",
+    "object": "画面右侧的触腕",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "main-drag-and-return",
+      "routes": [
+        "client-21-0",
+        "client-11-0",
+        "client-21-1",
+        "client-12-1"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 场景往返 · 道具拖动 · 语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。保留原始场景切换和道具拖动。点击画面右侧的触腕可打开语音菜单。"
+}
