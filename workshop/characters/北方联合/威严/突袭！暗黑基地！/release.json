@@ -1,0 +1,20 @@
+{
+  "modelId": "weiyan_4",
+  "skinId": 701023,
+  "name": "威严（AzurLane） · 突袭！暗黑基地！",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-701023-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701023-workshop/azurlane_701023_Workshop.wpk",
+    "sha256": "7644f6de0b0aaef5b9893cd7e118594911013ddca255d1cb19010d5cce0c77ed",
+    "bytes": 11491201
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701023-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701023-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
