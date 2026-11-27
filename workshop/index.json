@@ -288,13 +288,14 @@
     {
       "modelId": "anninvwang_2",
       "source": "Live2D/anninvwang_2/anninvwang_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 9600121,
       "character": "安妮女王复仇号",
       "skin": "隐秘之拥的呼唤",
       "name": "安妮女王复仇号（AzurLane） · 隐秘之拥的呼唤",
       "affiliation": "其他",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/其他/安妮女王复仇号/隐秘之拥的呼唤/release.json"
     },
     {
       "modelId": "antu_2",

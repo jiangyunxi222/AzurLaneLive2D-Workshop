@@ -1,0 +1,20 @@
+{
+  "modelId": "anninvwang_2",
+  "skinId": 9600121,
+  "name": "安妮女王复仇号（AzurLane） · 隐秘之拥的呼唤",
+  "affiliation": "其他",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-9600121-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/azurlane_9600121_Workshop.wpk",
+    "sha256": "af8e726cb5b72784d0355213b926cd5999ef0d32c2d132e39b3faa7259fec542",
+    "bytes": 43955056
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
