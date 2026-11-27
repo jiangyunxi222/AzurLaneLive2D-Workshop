@@ -37,6 +37,7 @@
 | 封面 | 角色与皮肤 | WPK |
 | --- | --- | --- |
 | <img src="characters/%E4%B8%9C%E7%85%8C/%E5%A4%AA%E5%8E%9F/%E9%87%91%E8%9B%87%E9%97%B9%E6%98%A5/cover.png" alt="太原（AzurLane） · 金蛇闹春" width="112"> | [太原（AzurLane） · 金蛇闹春](characters/%E4%B8%9C%E7%85%8C/%E5%A4%AA%E5%8E%9F/%E9%87%91%E8%9B%87%E9%97%B9%E6%98%A5/release.json)<br>首次登录 · 三处原始触控 · 10 项语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-501041-workshop/azurlane_501041_Workshop.wpk)<br>5.5 MiB |
+| <img src="characters/%E4%B8%9C%E7%85%8C/%E5%AE%81%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7N/cover.png" alt="宁海（AzurLane） · 东煌姐妹！·N" width="112"> | [宁海（AzurLane） · 东煌姐妹！·N](characters/%E4%B8%9C%E7%85%8C/%E5%AE%81%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7N/release.json)<br>首次登录 · 三处原始触控 · 10 项语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502023-workshop/azurlane_502023_Workshop.wpk)<br>7.8 MiB |
 
 ## 白鹰
 

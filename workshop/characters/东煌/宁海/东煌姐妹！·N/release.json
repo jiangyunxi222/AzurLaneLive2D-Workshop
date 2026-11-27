@@ -1,0 +1,21 @@
+{
+  "modelId": "ninghai_4",
+  "skinId": 502023,
+  "name": "宁海（AzurLane） · 东煌姐妹！·N",
+  "affiliation": "东煌",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-502023-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502023-workshop/azurlane_502023_Workshop.wpk",
+    "sha256": "66aece7cda2acf70cb65d1f3e0beafac326812b6e09e10ca4fa88433e2078ecf",
+    "bytes": 8153961
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502023-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502023-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

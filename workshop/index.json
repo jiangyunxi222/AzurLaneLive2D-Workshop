@@ -1738,13 +1738,14 @@
     {
       "modelId": "ninghai_4",
       "source": "Live2D/ninghai_4/ninghai_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 502023,
       "character": "宁海",
       "skin": "东煌姐妹！·N",
       "name": "宁海（AzurLane） · 东煌姐妹！·N",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/宁海/东煌姐妹！·N/release.json"
     },
     {
       "modelId": "ougen_5",
