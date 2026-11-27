@@ -2113,13 +2113,14 @@
     {
       "modelId": "suweiaitongmeng_2",
       "source": "Live2D/suweiaitongmeng_2/suweiaitongmeng_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 705021,
       "character": "苏维埃同盟",
       "skin": "天幕危机",
       "name": "苏维埃同盟（AzurLane） · 天幕危机",
       "affiliation": "北方联合",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/北方联合/苏维埃同盟/天幕危机/release.json"
     },
     {
       "modelId": "suweiaitongmeng_3",

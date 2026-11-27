@@ -1,0 +1,20 @@
+{
+  "modelId": "suweiaitongmeng_2",
+  "skinId": 705021,
+  "name": "苏维埃同盟（AzurLane） · 天幕危机",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-705021-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705021-workshop/azurlane_705021_Workshop.wpk",
+    "sha256": "c4d8bb571baa8e6d8fe3a81928c5db0ce040bba93d9aca0c83e089529fe602e1",
+    "bytes": 23930894
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705021-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705021-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

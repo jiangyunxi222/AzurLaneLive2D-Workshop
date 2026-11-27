@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 2,
+  "skinId": 705021,
+  "modelId": "suweiaitongmeng_2",
+  "initialScene": 0,
+  "initialScale": 0.098,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-11",
+      "sourceRule": 70502111,
+      "mesh": "TouchDrag12",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag12",
+      "dragWindow": {
+        "contact": "azurlane_held_12",
+        "axes": [
+          [
+            "touch_drag12",
+            22.501,
+            30
+          ]
+        ]
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 70502103,
+      "additionalSourceRules": [
+        70502104
+      ],
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 0,
+          "distance": 6,
+          "range": [
+            -30,
+            30
+          ]
+        },
+        {
+          "parameter": "touch_drag4",
+          "axis": 1,
+          "distance": -6,
+          "range": [
+            -30,
+            30
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 100
+    },
+    {
+      "sourceRule": 70502111,
+      "additionalSourceRules": [],
+      "mesh": "TouchDrag12",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag12",
+          "axis": 1,
+          "distance": -5,
+          "range": [
+            0,
+            30
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 100,
+      "contact": "azurlane_held_12"
+    }
+  ],
+  "toggles": [
+    {
+      "sourceRule": 70502101,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag1",
+      "values": [
+        0,
+        1
+      ],
+      "easingMs": 100,
+      "cooldownMs": 3000,
+      "tapRelease": true
+    },
+    {
+      "sourceRule": 70502102,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag2",
+      "values": [
+        0,
+        1
+      ],
+      "easingMs": 100,
+      "cooldownMs": 3000,
+      "tapRelease": true
+    },
+    {
+      "sourceRule": 70502105,
+      "mesh": "TouchDrag5",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag5",
+      "values": [
+        0,
+        1.0
+      ],
+      "easingMs": 100,
+      "cooldownMs": 1000,
+      "tapRelease": true
+    },
+    {
+      "sourceRule": 70502106,
+      "mesh": "TouchDrag6",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag6",
+      "values": [
+        0,
+        30
+      ],
+      "easingMs": 100,
+      "cooldownMs": 1000,
+      "tapRelease": true,
+      "guards": [
+        [
+          "touch_drag11",
+          "greater_equal",
+          25
+        ]
+      ]
+    },
+    {
+      "sourceRule": 70502107,
+      "mesh": "TouchDrag7",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag7",
+      "values": [
+        0,
+        30
+      ],
+      "easingMs": 100,
+      "cooldownMs": 1000,
+      "tapRelease": true,
+      "guards": [
+        [
+          "touch_drag11",
+          "greater_equal",
+          25
+        ]
+      ]
+    },
+    {
+      "sourceRule": 70502108,
+      "mesh": "TouchDrag8",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag8",
+      "values": [
+        0,
+        30
+      ],
+      "easingMs": 100,
+      "cooldownMs": 1000,
+      "tapRelease": true,
+      "guards": [
+        [
+          "touch_drag11",
+          "greater_equal",
+          25
+        ]
+      ]
+    },
+    {
+      "sourceRule": 70502109,
+      "mesh": "TouchDrag9",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag9",
+      "values": [
+        0,
+        30
+      ],
+      "easingMs": 100,
+      "cooldownMs": 1000,
+      "tapRelease": true,
+      "guards": [
+        [
+          "touch_drag11",
+          "greater_equal",
+          25
+        ]
+      ]
+    },
+    {
+      "sourceRule": 70502110,
+      "mesh": "TouchDrag11",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag11",
+      "values": [
+        0,
+        50
+      ],
+      "easingMs": 100,
+      "cooldownMs": 1000,
+      "tapRelease": true
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchDrag1",
+    "TouchDrag11",
+    "TouchDrag12",
+    "TouchDrag2",
+    "TouchDrag3",
+    "TouchDrag5",
+    "TouchDrag6",
+    "TouchDrag7",
+    "TouchDrag8",
+    "TouchDrag9",
+    "TouchHead",
+    "TouchSpecial"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [
+    "effect"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "Pingmu1",
+    "object": "左上方显示屏",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "main_4",
+        "cue": "main4",
+        "label": "闲聊四"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "repeat-held-action",
+      "routes": [
+        "client-11",
+        "client-11"
+      ]
+    }
+  ],
+  "independentPropChecks": true,
+  "showcaseSummary": "首次登录 · 道具触控 · 双轴拖动 · 11 项语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。保留道具开关、双轴拖动及拖动触发动作。点击左上方显示屏可打开语音菜单。"
+}
