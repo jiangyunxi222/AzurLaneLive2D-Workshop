@@ -2756,13 +2756,14 @@
     {
       "modelId": "zhenzhuhao_2",
       "source": "Live2D/zhenzhuhao_2/zhenzhuhao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 9600141,
       "character": "珍珠号",
       "skin": "魔堡中的堕天使",
       "name": "珍珠号（AzurLane） · 魔堡中的堕天使",
       "affiliation": "其他",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/其他/珍珠号/魔堡中的堕天使/release.json"
     }
   ]
 }
