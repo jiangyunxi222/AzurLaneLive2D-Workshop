@@ -1,0 +1,20 @@
+{
+  "modelId": "yingrui_3",
+  "skinId": 502042,
+  "name": "应瑞（AzurLane） · 松戏梅·其上",
+  "affiliation": "东煌",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-502042-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502042-workshop/azurlane_502042_Workshop.wpk",
+    "sha256": "43a4511f384a49468ee8ac147cf71fe211846918772e9de04ff94d88c0b8dd6c",
+    "bytes": 24235321
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502042-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-502042-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

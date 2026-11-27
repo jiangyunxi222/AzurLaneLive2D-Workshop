@@ -2579,13 +2579,14 @@
     {
       "modelId": "yingrui_3",
       "source": "Live2D/yingrui_3/yingrui_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 502042,
       "character": "应瑞",
       "skin": "松戏梅·其上",
       "name": "应瑞（AzurLane） · 松戏梅·其上",
       "affiliation": "东煌",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/东煌/应瑞/松戏梅·其上/release.json"
     },
     {
       "modelId": "yingxianzuo_3",
