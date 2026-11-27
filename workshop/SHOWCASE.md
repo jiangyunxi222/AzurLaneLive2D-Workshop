@@ -4,24 +4,25 @@
 
 ## 皇家
 
-| 角色与皮肤 | 内容 | WPK |
+| 封面 | 角色与皮肤 | WPK |
 | --- | --- | --- |
-| [阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json) | 首次登录 · 3 个原始触框 · 10 项饮料杯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/azurlane_213042_Workshop_r2.wpk) · 10.3 MiB |
-| [阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！（HX版）](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json) | 同皮肤 HX 模型 · 首次登录 · 10 项饮料杯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/azurlane_213042_HX_Workshop.wpk) · 10.3 MiB |
+| <img src="characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/cover.png" alt="阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！" width="112"> | [阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json)<br>首次登录 · 3 个原始触框 · 10 项饮料杯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/azurlane_213042_Workshop_r2.wpk) · 10.3 MiB |
+| <img src="characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/cover-hx.png" alt="阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！（HX版）" width="112"> | [阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！（HX版）](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json)<br>同皮肤 HX 模型 · 首次登录 · 10 项饮料杯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/azurlane_213042_HX_Workshop.wpk) · 10.3 MiB |
+| <img src="characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E5%B0%94%E6%AF%94%E6%81%A9/%E9%A6%99%E6%B0%94%E6%9D%A5%E6%9C%B1%E9%98%81/cover.png" alt="阿尔比恩（AzurLane） · 香气来朱阁" width="112"> | [阿尔比恩（AzurLane） · 香气来朱阁](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E5%B0%94%E6%AF%94%E6%81%A9/%E9%A6%99%E6%B0%94%E6%9D%A5%E6%9C%B1%E9%98%81/release.json)<br>首次登录 · 5 个分支场景 · 10 项茶杯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206072-workshop/azurlane_206072_Workshop.wpk)<br>40.9 MiB |
 
 ## 铁血
 
-| 角色与皮肤 | 内容 | WPK |
+| 封面 | 角色与皮肤 | WPK |
 | --- | --- | --- |
-| [埃吉尔（AzurLane） · 金龙腾祥云](characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%90%89%E5%B0%94/%E9%87%91%E9%BE%99%E8%85%BE%E7%A5%A5%E4%BA%91/entry.json) | 11 条语音及简体字幕 · 3 个点击点 · 3 个拖拽区 · 点右侧柜门打开语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-03/azurlane_499052_Workshop_qa03.wpk) · 30.0 MiB |
-| [阿达尔伯特亲王（AzurLane） · 闭店后的特别时光](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json) | 首次登录 · 3 个原始触框 · 10 项吧凳上的啾啾语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403101-workshop/azurlane_403101_Workshop.wpk) · 14.0 MiB |
-| [阿达尔伯特亲王（AzurLane） · 浴室中的小小意外](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/release.json) | 首次登录 · 10 条原生场景触发 · 10 项泡沫旁的啾啾语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403102-workshop/azurlane_403102_Workshop.wpk) · 25.4 MiB |
+| <img src="characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%90%89%E5%B0%94/%E9%87%91%E9%BE%99%E8%85%BE%E7%A5%A5%E4%BA%91/cover.png" alt="埃吉尔（AzurLane） · 金龙腾祥云" width="112"> | [埃吉尔（AzurLane） · 金龙腾祥云](characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%90%89%E5%B0%94/%E9%87%91%E9%BE%99%E8%85%BE%E7%A5%A5%E4%BA%91/entry.json)<br>11 条语音及简体字幕 · 3 个点击点 · 3 个拖拽区 · 点右侧柜门打开语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-exstudio-qa-03/azurlane_499052_Workshop_qa03.wpk) · 30.0 MiB |
+| <img src="characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/cover.png" alt="阿达尔伯特亲王（AzurLane） · 闭店后的特别时光" width="112"> | [阿达尔伯特亲王（AzurLane） · 闭店后的特别时光](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json)<br>首次登录 · 3 个原始触框 · 10 项吧凳上的啾啾语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403101-workshop/azurlane_403101_Workshop.wpk) · 14.0 MiB |
+| <img src="characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/cover.png" alt="阿达尔伯特亲王（AzurLane） · 浴室中的小小意外" width="112"> | [阿达尔伯特亲王（AzurLane） · 浴室中的小小意外](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/release.json)<br>首次登录 · 10 条原生场景触发 · 10 项泡沫旁的啾啾语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403102-workshop/azurlane_403102_Workshop.wpk) · 25.4 MiB |
 
 ## 白鹰
 
-| 角色与皮肤 | 内容 | WPK |
+| 封面 | 角色与皮肤 | WPK |
 | --- | --- | --- |
-| [安克雷奇（AzurLane） · 舟畔共明月](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json) | 首次登录 · 多场景切换 · 道具拖动 · 11 项水灯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/azurlane_199032_Workshop.wpk) · 36.2 MiB |
+| <img src="characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/cover.png" alt="安克雷奇（AzurLane） · 舟畔共明月" width="112"> | [安克雷奇（AzurLane） · 舟畔共明月](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json)<br>首次登录 · 多场景切换 · 道具拖动 · 11 项水灯语音菜单 | [下载 WPK](https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/azurlane_199032_Workshop.wpk) · 36.2 MiB |
 
 上游共 271 个模型入口，其中 218 个目前能唯一匹配皮肤 ID。[素材索引](index.json)记录匹配及制作进度。
 

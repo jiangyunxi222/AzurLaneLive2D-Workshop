@@ -1,0 +1,20 @@
+{
+  "modelId": "aerbien_3",
+  "skinId": 206072,
+  "name": "阿尔比恩（AzurLane） · 香气来朱阁",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-206072-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206072-workshop/azurlane_206072_Workshop.wpk",
+    "sha256": "36fe577bd4639a25f9d06706e102fd3248b7be457d2bf73ed82f55895a99b532",
+    "bytes": 42842596
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206072-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206072-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

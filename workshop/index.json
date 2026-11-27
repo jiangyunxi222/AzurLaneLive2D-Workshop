@@ -53,13 +53,14 @@
     {
       "modelId": "aerbien_3",
       "source": "Live2D/aerbien_3/aerbien_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 206072,
       "character": "阿尔比恩",
       "skin": "香气来朱阁",
       "name": "阿尔比恩（AzurLane） · 香气来朱阁",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/阿尔比恩/香气来朱阁/release.json"
     },
     {
       "modelId": "aersasi_2",
