@@ -2245,13 +2245,14 @@
     {
       "modelId": "weiyan_2",
       "source": "Live2D/weiyan_2/weiyan_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 701021,
       "character": "威严",
       "skin": "囚牢里的危险兔",
       "name": "威严（AzurLane） · 囚牢里的危险兔",
       "affiliation": "北方联合",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/北方联合/威严/囚牢里的危险兔/release.json"
     },
     {
       "modelId": "weiyan_4",

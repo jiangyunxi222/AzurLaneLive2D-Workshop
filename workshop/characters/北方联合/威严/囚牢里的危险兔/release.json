@@ -1,0 +1,20 @@
+{
+  "modelId": "weiyan_2",
+  "skinId": 701021,
+  "name": "威严（AzurLane） · 囚牢里的危险兔",
+  "affiliation": "北方联合",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-701021-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701021-workshop/azurlane_701021_Workshop.wpk",
+    "sha256": "230faa30324fee3d9a2aa9257c1ec82193ebefdedfd731662f27b983cc79bf74",
+    "bytes": 7247844
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701021-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-701021-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
