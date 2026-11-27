@@ -1,0 +1,20 @@
+{
+  "modelId": "lafeier_2",
+  "skinId": 605081,
+  "name": "拉斐尔（AzurLane） · 爱与美的秘密珍藏",
+  "affiliation": "撒丁帝国",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-605081-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-605081-workshop/azurlane_605081_Workshop.wpk",
+    "sha256": "224ebcaee4021922624c1d642722ecaf1b671b37dacb4369851fd8c013fdb9a5",
+    "bytes": 35297452
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-605081-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-605081-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

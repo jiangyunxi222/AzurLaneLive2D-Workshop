@@ -1415,13 +1415,14 @@
     {
       "modelId": "lafeier_2",
       "source": "Live2D/lafeier_2/lafeier_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 605081,
       "character": "拉斐尔",
       "skin": "爱与美的秘密珍藏",
       "name": "拉斐尔（AzurLane） · 爱与美的秘密珍藏",
       "affiliation": "撒丁帝国",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/撒丁帝国/拉斐尔/爱与美的秘密珍藏/release.json"
     },
     {
       "modelId": "lafeiII_3",
