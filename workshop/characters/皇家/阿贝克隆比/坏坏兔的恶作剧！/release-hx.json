@@ -8,15 +8,15 @@
   "variantOf": "abeikelongbi_3",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/azurlane_213042_HX_Workshop.wpk",
-    "sha256": "858e0e174be567b04ea3e617e772b3ef752279cbc0a7f24f86822ec3a4296172",
-    "bytes": 10777497
+    "sha256": "ce4c231784a75f466a44ee147278b666cb00c4f9d6c8caeadcd338ef57c8e928",
+    "bytes": 10777516
   },
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-213042-hx-workshop",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/authoring.json",
   "verified": [
-    "LuvPet Windows",
-    "LuvPet Android 15 模拟器"
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
   ],
   "steam": {
     "id": "3846608397",
