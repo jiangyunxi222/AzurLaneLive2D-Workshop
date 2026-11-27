@@ -1,0 +1,20 @@
+{
+  "modelId": "geliqiya_2",
+  "skinId": 603061,
+  "name": "戈里齐亚（AzurLane） · 办公室的“隔阂”",
+  "affiliation": "撒丁帝国",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-603061-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-603061-workshop/azurlane_603061_Workshop.wpk",
+    "sha256": "7905bee0e677b284750a4c398d4aed642963f74e635ab25e8e9522a999c4bd84",
+    "bytes": 26539255
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-603061-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-603061-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

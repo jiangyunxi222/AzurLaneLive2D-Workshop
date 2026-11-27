@@ -929,13 +929,14 @@
     {
       "modelId": "geliqiya_2",
       "source": "Live2D/geliqiya_2/geliqiya_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 603061,
       "character": "戈里齐亚",
       "skin": "办公室的“隔阂”",
       "name": "戈里齐亚（AzurLane） · 办公室的“隔阂”",
       "affiliation": "撒丁帝国",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/撒丁帝国/戈里齐亚/办公室的“隔阂”/release.json"
     },
     {
       "modelId": "genaisennao_2",
