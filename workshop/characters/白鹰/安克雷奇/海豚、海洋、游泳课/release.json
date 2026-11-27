@@ -1,0 +1,21 @@
+{
+  "modelId": "ankeleiqi_2",
+  "skinId": 199031,
+  "name": "安克雷奇（AzurLane） · 海豚、海洋、游泳课",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-199031-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-workshop/azurlane_199031_Workshop.wpk",
+    "sha256": "9bcfe72a32194d6ad7af685dcaa494a9dcb7a34f8c6e650c6f9fd7e0d6daf4cc",
+    "bytes": 27300470
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器",
+    "Live2DViewerEX Android 模拟器"
+  ]
+}

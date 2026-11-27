@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 2,
+  "modelId": "ankeleiqi_2",
+  "skinId": 199031,
+  "initialScene": 0,
+  "initialScale": 0.037,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "id": "tap-left-float",
+      "sourceRule": 1990313,
+      "from": [
+        0
+      ],
+      "to": null,
+      "mesh": "TouchDrag3",
+      "gesture": "click",
+      "motion": "touch_drag3"
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 1990311,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 1,
+          "distance": -15,
+          "range": [
+            -10,
+            0
+          ]
+        }
+      ],
+      "releaseMs": 0,
+      "resetOnRelease": false
+    },
+    {
+      "sourceRule": 1990312,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "distance": 15,
+          "range": [
+            0,
+            10
+          ]
+        }
+      ],
+      "releaseMs": 500,
+      "resetOnRelease": true
+    }
+  ],
+  "toggles": [],
+  "parameterActions": [],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "transparentHitMeshes": [
+    "TouchDrag2",
+    "TouchDrag1",
+    "TouchHead",
+    "TouchSpecial",
+    "TouchBody",
+    "TouchDrag3"
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh48",
+    "object": "右侧水面上的小鸭浮圈",
+    "priority": 6,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "float-interaction-and-standby",
+      "routes": [
+        "tap-left-float"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 两处拖动 · 小鸭浮圈语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。可在原触区拖动道具，点击左侧浮圈可触发动作，点击右侧水面上的小鸭浮圈可打开语音菜单。"
+}

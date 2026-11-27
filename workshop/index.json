@@ -246,13 +246,14 @@
     {
       "modelId": "ankeleiqi_2",
       "source": "Live2D/ankeleiqi_2/ankeleiqi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 199031,
       "character": "安克雷奇",
       "skin": "海豚、海洋、游泳课",
       "name": "安克雷奇（AzurLane） · 海豚、海洋、游泳课",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/安克雷奇/海豚、海洋、游泳课/release.json"
     },
     {
       "modelId": "ankeleiqi_2_hx",
