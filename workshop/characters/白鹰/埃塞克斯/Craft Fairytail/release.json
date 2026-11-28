@@ -1,0 +1,20 @@
+{
+  "modelId": "aisaikesi_4",
+  "skinId": 107092,
+  "name": "埃塞克斯（AzurLane） · Craft Fairytail",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-107092-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107092-workshop/azurlane_107092_Workshop.wpk",
+    "sha256": "389f6f92dff48ecf835f15eefba9049527745284c6a0f00c32345268e2e93064",
+    "bytes": 11749686
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107092-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107092-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

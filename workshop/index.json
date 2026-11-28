@@ -235,13 +235,14 @@
     {
       "modelId": "aisaikesi_4",
       "source": "Live2D/aisaikesi_4/aisaikesi_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 107092,
       "character": "埃塞克斯",
       "skin": "Craft Fairytail",
       "name": "埃塞克斯（AzurLane） · Craft Fairytail",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/埃塞克斯/Craft Fairytail/release.json"
     },
     {
       "modelId": "ankeleiqi_2",
