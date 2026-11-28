@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 2,
+  "skinId": 137060,
+  "modelId": "qiye_9",
+  "initialScene": 0,
+  "initialScale": 0.076,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 1370603,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "id": "client-03",
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag3",
+      "dragWindow": {
+        "contact": "azurlane_sky_diver_held_3",
+        "holdMs": 100,
+        "axes": [
+          [
+            "touch_drag3",
+            0.751,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "sourceRule": 1370604,
+      "mesh": "TouchDrag4",
+      "from": [
+        0
+      ],
+      "id": "client-04",
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag4",
+      "dragWindow": {
+        "contact": "azurlane_sky_diver_held_4",
+        "holdMs": 100,
+        "axes": [
+          [
+            "touch_drag4",
+            0.751,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 1370601,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 0,
+          "distance": 150,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 0,
+      "lingerMs": 0,
+      "persist": true
+    },
+    {
+      "sourceRule": 1370602,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "distance": -150,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 30,
+      "lingerMs": 30
+    },
+    {
+      "sourceRule": 1370603,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 1,
+          "distance": 150,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 150,
+      "lingerMs": 150,
+      "contact": "azurlane_sky_diver_held_3",
+      "clearContactOnRelease": true
+    },
+    {
+      "sourceRule": 1370604,
+      "mesh": "TouchDrag4",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag4",
+          "axis": 1,
+          "distance": 150,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 150,
+      "lingerMs": 150,
+      "contact": "azurlane_sky_diver_held_4",
+      "clearContactOnRelease": true
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchDrag1",
+    "TouchDrag2",
+    "TouchDrag3",
+    "TouchDrag4",
+    "TouchHead",
+    "TouchSpecial"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [
+    "effect"
+  ],
+  "bakeRepeatParameters": [
+    "Eagle_Wing",
+    "FENG1",
+    "FENG2",
+    "FENG3",
+    "MB_suduxianxunhuan",
+    "MB_suduxianxunhuanBGB",
+    "MB_xiantiaobianhuaA",
+    "MB_xiantiaobianhuaB",
+    "MB_xiantiaobianhuaC",
+    "shuimianwen",
+    "yunxunhuan"
+  ],
+  "independentPropChecks": true,
+  "menu": {
+    "from": 0,
+    "mesh": "jiyanjingpian",
+    "object": "右侧啾啾的潜水镜",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "client-03-repeat",
+      "routes": [
+        "client-03",
+        "client-03"
+      ]
+    },
+    {
+      "id": "client-04-repeat",
+      "routes": [
+        "client-04",
+        "client-04"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 4 处原始拖动 · 10 项语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。保留四处原始拖动与角色触控。点击右侧啾啾的潜水镜可打开语音菜单。"
+}

@@ -1,0 +1,20 @@
+{
+  "modelId": "qiye_9",
+  "skinId": 137060,
+  "name": "企业（AzurLane） · 天际的潜水者",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-137060-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-137060-workshop/azurlane_137060_Workshop.wpk",
+    "sha256": "30a74ecca9083cca491f2ff21125a650addb793a54311910b3886d4d9cf3a935",
+    "bytes": 25074905
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-137060-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-137060-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

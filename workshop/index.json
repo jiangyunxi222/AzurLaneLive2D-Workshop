@@ -1940,13 +1940,14 @@
     {
       "modelId": "qiye_9",
       "source": "Live2D/qiye_9/qiye_9.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 137060,
       "character": "企业",
       "skin": "天际的潜水者",
       "name": "企业（AzurLane） · 天际的潜水者",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/企业/天际的潜水者/release.json"
     },
     {
       "modelId": "rangbaer_3",
