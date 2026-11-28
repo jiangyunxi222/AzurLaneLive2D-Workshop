@@ -1,0 +1,20 @@
+{
+  "modelId": "lafeiII_3",
+  "skinId": 101511,
+  "name": "拉菲II（AzurLane） · 睡意满满忙碌DAY",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101511-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101511-workshop/azurlane_101511_Workshop.wpk",
+    "sha256": "119a79fc0fa216e569e1e83cf34e14540e82863d53e2edd85511311d7f5cebf6",
+    "bytes": 37076792
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101511-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101511-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

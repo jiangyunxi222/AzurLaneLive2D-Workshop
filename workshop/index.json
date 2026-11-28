@@ -1626,13 +1626,14 @@
     {
       "modelId": "lafeiII_3",
       "source": "Live2D/lafeiII_3/lafeiII_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101511,
       "character": "拉菲II",
       "skin": "睡意满满忙碌DAY",
       "name": "拉菲II（AzurLane） · 睡意满满忙碌DAY",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/拉菲II/睡意满满忙碌DAY/release.json"
     },
     {
       "modelId": "Leigensibao_2",
