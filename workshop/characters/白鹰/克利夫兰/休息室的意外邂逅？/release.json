@@ -1,0 +1,20 @@
+{
+  "modelId": "kelifulan_8",
+  "skinId": 102097,
+  "name": "克利夫兰（AzurLane） · 休息室的意外邂逅？",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102097-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102097-workshop/azurlane_102097_Workshop.wpk",
+    "sha256": "f36c4ad088eee5bf7f7aca0093dc006def88876858f8e889160d5ba203b7bc22",
+    "bytes": 13585147
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102097-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102097-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

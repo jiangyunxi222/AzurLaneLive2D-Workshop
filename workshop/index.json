@@ -1341,13 +1341,14 @@
     {
       "modelId": "kelifulan_8",
       "source": "Live2D/kelifulan_8/kelifulan_8.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102097,
       "character": "克利夫兰",
       "skin": "休息室的意外邂逅？",
       "name": "克利夫兰（AzurLane） · 休息室的意外邂逅？",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/克利夫兰/休息室的意外邂逅？/release.json"
     },
     {
       "modelId": "kewei_4",

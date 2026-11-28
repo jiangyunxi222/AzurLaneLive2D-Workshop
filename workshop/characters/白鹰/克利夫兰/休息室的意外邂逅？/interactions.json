@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 2,
+  "skinId": 102097,
+  "modelId": "kelifulan_8",
+  "initialScene": 0,
+  "initialScale": 0.091,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle",
+      "fixedHitParameters": {
+        "Storyboard_1": 0,
+        "All_X": 0,
+        "All_Y": 0,
+        "All_Size": 0,
+        "ParamFoodRChange2": -3
+      }
+    },
+    {
+      "id": 1,
+      "motion": "idle1",
+      "fixedHitParameters": {
+        "Storyboard_1": 1,
+        "All_X": 5.07,
+        "All_Y": 10.92,
+        "All_Size": 17.16,
+        "ParamFoodRChange2": 3
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "enter-lounge",
+      "sourceRule": 10209702,
+      "mesh": "TouchDrag2",
+      "gesture": "click",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "motion": "touch_idle1",
+      "tapRelease": true,
+      "alternateHitMesh": "ArtMesh398",
+      "alternateHitReason": "Source TouchDrag2 is above the artwork in the main standby. The pictured gamepad is an additional entrance."
+    },
+    {
+      "id": "return-lounge",
+      "sourceRule": 10209703,
+      "mesh": "TouchDrag3",
+      "gesture": "click",
+      "from": [
+        1
+      ],
+      "to": 0,
+      "motion": "touch_idle2",
+      "tapRelease": true
+    }
+  ],
+  "drags": [],
+  "toggles": [
+    {
+      "sourceRule": 10209701,
+      "mesh": "TouchDrag1",
+      "from": [
+        0,
+        1
+      ],
+      "parameter": "touch_drag1",
+      "values": [
+        0,
+        1
+      ],
+      "easingMs": 20,
+      "cooldownMs": 0,
+      "persist": true
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchDrag1",
+    "TouchDrag2",
+    "TouchDrag3",
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [
+    "effect"
+  ],
+  "initialFramingMeshes": [
+    "TouchDrag1",
+    "ArtMesh398"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh388",
+    "object": "右侧紫色啾啾灯",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "lounge-round-trip",
+      "routes": [
+        "enter-lounge",
+        "return-lounge"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 姿势切换 · 道具开关 · 10 项语音菜单",
+  "releaseSummary": "点击地上的手柄切换姿势，点击角色膝前区域返回。电视旁可切换道具，右侧紫色啾啾灯可打开语音菜单。"
+}
