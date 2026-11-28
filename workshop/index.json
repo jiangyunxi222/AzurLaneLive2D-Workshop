@@ -2007,13 +2007,14 @@
     {
       "modelId": "shengluyisi_2",
       "source": "Live2D/shengluyisi_2/shengluyisi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102131,
       "character": "圣路易斯",
       "skin": "春之华",
       "name": "圣路易斯（AzurLane） · 春之华",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/圣路易斯/春之华/release.json"
     },
     {
       "modelId": "shengluyisi_2_hx",

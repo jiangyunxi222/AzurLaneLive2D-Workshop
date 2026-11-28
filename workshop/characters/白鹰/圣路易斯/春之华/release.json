@@ -1,0 +1,20 @@
+{
+  "modelId": "shengluyisi_2",
+  "skinId": 102131,
+  "name": "圣路易斯（AzurLane） · 春之华",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102131-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102131-workshop/azurlane_102131_Workshop.wpk",
+    "sha256": "f06547d801d7263573a6b5b752d4d77d465581593632b28963dd6a9ccc3a52e8",
+    "bytes": 6137807
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102131-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102131-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
