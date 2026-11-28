@@ -338,14 +338,26 @@
     {
       "modelId": "antu_2",
       "source": "Live2D/antu_2/antu_2.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 304091,
+      "character": "Azuchi",
+      "skin": "Testing Courage in Crimson",
+      "name": "Azuchi（AzurLane） · Testing Courage in Crimson",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "aogusite_4",
       "source": "Live2D/aogusite_4/aogusite_4.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 499063,
+      "character": "奥古斯特·冯·帕塞瓦尔",
+      "skin": "Night Rendezvous with the Unhulde",
+      "name": "奥古斯特·冯·帕塞瓦尔（AzurLane） · Night Rendezvous with the Unhulde",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "baerdimo_5",
@@ -385,8 +397,14 @@
     {
       "modelId": "baifeng_3",
       "source": "Live2D/baifeng_3/baifeng_3.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 307162,
+      "character": "白凤",
+      "skin": "Sunshower Fox Bride",
+      "name": "白凤（AzurLane） · Sunshower Fox Bride",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "bailong_3",
@@ -495,8 +513,14 @@
     {
       "modelId": "benningdun_2",
       "source": "Live2D/benningdun_2/benningdun_2.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 107201,
+      "character": "Bennington",
+      "skin": "Sunshine Chaser",
+      "name": "Bennington（AzurLane） · Sunshine Chaser",
+      "affiliation": "白鹰",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "biaoqiang",
@@ -650,8 +674,14 @@
     {
       "modelId": "bunao_3",
       "source": "Live2D/bunao_3/bunao_3.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 207122,
+      "character": "不挠",
+      "skin": "The Laid-Back Navigator",
+      "name": "不挠（AzurLane） · The Laid-Back Navigator",
+      "affiliation": "皇家",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "chaijun_3",
@@ -702,8 +732,14 @@
     {
       "modelId": "chaijun_6",
       "source": "Live2D/chaijun_6/chaijun_6.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 299035,
+      "character": "柴郡",
+      "skin": "Cheshire Cat's Fairytale Maze",
+      "name": "柴郡（AzurLane） · Cheshire Cat's Fairytale Maze",
+      "affiliation": "皇家",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "chicheng_5",
@@ -978,8 +1014,14 @@
     {
       "modelId": "feiteliekaer_4",
       "source": "Live2D/feiteliekaer_4/feiteliekaer_4.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 403143,
+      "character": "腓特烈·卡尔",
+      "skin": "The Midnight Channel",
+      "name": "腓特烈·卡尔（AzurLane） · The Midnight Channel",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "fengyun_4",
@@ -1006,8 +1048,14 @@
     {
       "modelId": "gangyishawa_3",
       "source": "Live2D/gangyishawa_3/gangyishawa_3.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 9600072,
+      "character": "冈依沙瓦号",
+      "skin": "My Innermost Self",
+      "name": "冈依沙瓦号（AzurLane） · My Innermost Self",
+      "affiliation": "风帆",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "gaoxiong_7",
@@ -1046,8 +1094,14 @@
     {
       "modelId": "gezi_2",
       "source": "Live2D/gezi_2/gezi_2.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 405071,
+      "character": "Götz von Berlichingen",
+      "skin": "Rapture Beneath the Blood Moon",
+      "name": "Götz von Berlichingen（AzurLane） · Rapture Beneath the Blood Moon",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "guandao_2",
@@ -1087,8 +1141,14 @@
     {
       "modelId": "guanghui_9",
       "source": "Live2D/guanghui_9/guanghui_9.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 237031,
+      "character": "光辉",
+      "skin": "Wandering Glow of Midnight",
+      "name": "光辉（AzurLane） · Wandering Glow of Midnight",
+      "affiliation": "皇家",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "guangrong_3",
@@ -1332,8 +1392,14 @@
     {
       "modelId": "jinluhao_3",
       "source": "Live2D/jinluhao_3/jinluhao_3.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 9600032,
+      "character": "金鹿号",
+      "skin": "The Pale Phantom's Smile",
+      "name": "金鹿号（AzurLane） · The Pale Phantom's Smile",
+      "affiliation": "风帆",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "jinshi_2",
@@ -1724,8 +1790,14 @@
     {
       "modelId": "luyijiushi_4",
       "source": "Live2D/luyijiushi_4/luyijiushi_4.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 899013,
+      "character": "路易九世",
+      "skin": "Holiness to Haziness",
+      "name": "路易九世（AzurLane） · Holiness to Haziness",
+      "affiliation": "自由鸢尾",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "lvzuofu_2",
@@ -1830,8 +1902,14 @@
     {
       "modelId": "mojiaduoer_4",
       "source": "Live2D/mojiaduoer_4/mojiaduoer_4.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 901073,
+      "character": "莫加多尔",
+      "skin": "Diving for Desire",
+      "name": "莫加多尔（AzurLane） · Diving for Desire",
+      "affiliation": "维希教廷",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "nabulesi_2",
@@ -1987,8 +2065,14 @@
     {
       "modelId": "pulimaosi_3",
       "source": "Live2D/pulimaosi_3/pulimaosi_3.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 299052,
+      "character": "普利茅斯",
+      "skin": "An Angelic Physical",
+      "name": "普利茅斯（AzurLane） · An Angelic Physical",
+      "affiliation": "皇家",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "qianjian_2",
@@ -2131,14 +2215,26 @@
     {
       "modelId": "sailimiye_2",
       "source": "Live2D/sailimiye_2/sailimiye_2.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 9600191,
+      "character": "Selimiye",
+      "skin": "Seer in a Bind",
+      "name": "Selimiye（AzurLane） · Seer in a Bind",
+      "affiliation": "风帆",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "sebao_2",
       "source": "Live2D/sebao_2/sebao_2.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 818011,
+      "character": "Cherbourg",
+      "skin": "What's Inside the Bear",
+      "name": "Cherbourg（AzurLane） · What's Inside the Bear",
+      "affiliation": "自由鸢尾",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "shengluyisi_2",
@@ -2215,8 +2311,14 @@
     {
       "modelId": "shi_3",
       "source": "Live2D/shi_3/shi_3.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 205162,
+      "character": "狮",
+      "skin": "Alleyway Temptress",
+      "name": "狮（AzurLane） · Alleyway Temptress",
+      "affiliation": "皇家",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "shitelasai_2",
@@ -2232,8 +2334,14 @@
     {
       "modelId": "shuixinghao_2",
       "source": "Live2D/shuixinghao_2/shuixinghao_2.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 9600171,
+      "character": "Merkuriy",
+      "skin": "Envoy Angel of Love",
+      "name": "Merkuriy（AzurLane） · Envoy Angel of Love",
+      "affiliation": "风帆",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "sipeibojue_5",
@@ -2353,8 +2461,14 @@
     {
       "modelId": "tiancheng_cv_3",
       "source": "Live2D/tiancheng_cv_3/tiancheng_cv_3.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 307152,
+      "character": "天城",
+      "skin": "The Mermaid of the Emerald Sea",
+      "name": "天城（AzurLane） · The Mermaid of the Emerald Sea",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "tianlangxing_3",
@@ -2392,8 +2506,14 @@
     {
       "modelId": "u2501_2",
       "source": "Live2D/u2501_2/u2501_2.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 408151,
+      "character": "U-2501",
+      "skin": "Treasure Behind the Water Curtain",
+      "name": "U-2501（AzurLane） · Treasure Behind the Water Curtain",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "weineituo_2",
@@ -2549,8 +2669,14 @@
     {
       "modelId": "wuzang_4",
       "source": "Live2D/wuzang_4/wuzang_4.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 305103,
+      "character": "武藏",
+      "skin": "Cheering For You Alone",
+      "name": "武藏（AzurLane） · Cheering For You Alone",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "xiafei_4",
@@ -2757,8 +2883,14 @@
     {
       "modelId": "yanusi_7",
       "source": "Live2D/yanusi_7/yanusi_7.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 201355,
+      "character": "雅努斯",
+      "skin": "Shimmering Splashes Above the Clouds",
+      "name": "雅努斯（AzurLane） · Shimmering Splashes Above the Clouds",
+      "affiliation": "皇家",
+      "voiceListed": true,
+      "skinMapping": "upstream-asset-list"
     },
     {
       "modelId": "yibei_3",
