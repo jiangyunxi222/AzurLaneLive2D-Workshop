@@ -1566,13 +1566,14 @@
     {
       "modelId": "kubo_2",
       "source": "Live2D/kubo_2/kubo_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101441,
       "character": "库珀",
       "skin": "烈日的网球场",
       "name": "库珀（AzurLane） · 烈日的网球场",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/库珀/烈日的网球场/release.json"
     },
     {
       "modelId": "kuersike_2",

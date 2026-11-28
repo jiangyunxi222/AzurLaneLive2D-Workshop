@@ -1,0 +1,20 @@
+{
+  "modelId": "kubo_2",
+  "skinId": 101441,
+  "name": "库珀（AzurLane） · 烈日的网球场",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101441-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101441-workshop/azurlane_101441_Workshop.wpk",
+    "sha256": "03b6812074fbcdcca1e249829e657d14dd73c3741f9cadd52f078b042cec9d59",
+    "bytes": 7663173
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101441-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101441-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
