@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 71 · 测试包 0 · 待制作 200 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 55
+GitHub WPK · 已发布 72 · 测试包 0 · 待制作 199 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 56
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -97,7 +97,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 55
 | 布莱默顿 | Happy Dating！ | 103243 | `bulaimodun_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/Happy%20Dating%EF%BC%81/release.json) | 未上架 |
 | 布莱默顿 | 悠然放松时光 | 103244 | `bulaimodun_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E6%82%A0%E7%84%B6%E6%94%BE%E6%9D%BE%E6%97%B6%E5%85%89/release.json) | 未上架 |
 | 库珀 | 烈日的网球场 | 101441 | `kubo_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%BA%93%E7%8F%80/%E7%83%88%E6%97%A5%E7%9A%84%E7%BD%91%E7%90%83%E5%9C%BA/release.json) | 未上架 |
-| 拉菲 | 默认衣装 | 101170 | `lafei` | 待制作 | 未上架 |
+| 拉菲 | 默认衣装 | 101170 | `lafei` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | 未上架 |
 | 拉菲 | 白兔迎春 | 101173 | `lafei_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2/%E7%99%BD%E5%85%94%E8%BF%8E%E6%98%A5/release.json) | 未上架 |
 | 拉菲II | 睡意满满忙碌DAY | 101511 | `lafeiII_3` | 待制作 | 未上架 |
 | 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | 待制作 | 未上架 |

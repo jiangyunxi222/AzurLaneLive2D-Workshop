@@ -1,0 +1,20 @@
+{
+  "modelId": "lafei",
+  "skinId": 101170,
+  "name": "拉菲（AzurLane） · 默认衣装",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101170-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101170-workshop/azurlane_101170_Workshop.wpk",
+    "sha256": "6c09f9b5864408f992a7ace242c64c87d54d825674909181cf9785f2c17b600a",
+    "bytes": 5588292
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101170-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101170-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

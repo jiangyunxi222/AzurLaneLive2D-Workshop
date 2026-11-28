@@ -1590,13 +1590,14 @@
     {
       "modelId": "lafei",
       "source": "Live2D/lafei/lafei.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101170,
       "character": "拉菲",
       "skin": "默认衣装",
       "name": "拉菲（AzurLane） · 默认衣装",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/拉菲/默认衣装/release.json"
     },
     {
       "modelId": "lafei_4",
