@@ -147,8 +147,15 @@
     {
       "modelId": "aijier_3_hx",
       "source": "Live2D/aijier_3_hx/aijier_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 499052,
+      "character": "埃吉尔",
+      "skin": "金龙腾祥云",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "name": "埃吉尔（AzurLane） · 金龙腾祥云（HX版）",
+      "variant": "hx",
+      "variantOf": "aijier_3"
     },
     {
       "modelId": "aijier_4",
@@ -175,8 +182,15 @@
     {
       "modelId": "ailunsamuna_2_hx",
       "source": "Live2D/ailunsamuna_2_hx/ailunsamuna_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 101451,
+      "character": "艾伦·萨姆纳",
+      "skin": "Charming Rabbit",
+      "affiliation": "白鹰",
+      "voiceListed": true,
+      "name": "艾伦·萨姆纳（AzurLane） · Charming Rabbit（HX版）",
+      "variant": "hx",
+      "variantOf": "ailunsamuna_2"
     },
     {
       "modelId": "ailunsamuna_3",
@@ -214,8 +228,15 @@
     {
       "modelId": "aimierbeierding_3_hx",
       "source": "Live2D/aimierbeierding_3_hx/aimierbeierding_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 802012,
+      "character": "埃米尔·贝尔汀",
+      "skin": "「女仆」浪漫",
+      "affiliation": "自由鸢尾",
+      "voiceListed": true,
+      "name": "埃米尔·贝尔汀（AzurLane） · 「女仆」浪漫（HX版）",
+      "variant": "hx",
+      "variantOf": "aimierbeierding_3"
     },
     {
       "modelId": "aimudeng_2",
@@ -231,8 +252,15 @@
     {
       "modelId": "aimudeng_2_hx",
       "source": "Live2D/aimudeng_2_hx/aimudeng_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 402071,
+      "character": "埃姆登",
+      "skin": "黑白的夜之主",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "name": "埃姆登（AzurLane） · 黑白的夜之主（HX版）",
+      "variant": "hx",
+      "variantOf": "aimudeng_2"
     },
     {
       "modelId": "aisaikesi_4",
@@ -261,8 +289,15 @@
     {
       "modelId": "ankeleiqi_2_hx",
       "source": "Live2D/ankeleiqi_2_hx/ankeleiqi_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 199031,
+      "character": "安克雷奇",
+      "skin": "海豚、海洋、游泳课",
+      "affiliation": "白鹰",
+      "voiceListed": true,
+      "name": "安克雷奇（AzurLane） · 海豚、海洋、游泳课（HX版）",
+      "variant": "hx",
+      "variantOf": "ankeleiqi_2"
     },
     {
       "modelId": "ankeleiqi_3",
@@ -435,8 +470,15 @@
     {
       "modelId": "beikaluolaina_2_hx",
       "source": "Live2D/beikaluolaina_2_hx/beikaluolaina_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 105121,
+      "character": "北卡罗来纳",
+      "skin": "秘密的换装练习？",
+      "affiliation": "白鹰",
+      "voiceListed": true,
+      "name": "北卡罗来纳（AzurLane） · 秘密的换装练习？（HX版）",
+      "variant": "hx",
+      "variantOf": "beikaluolaina_2"
     },
     {
       "modelId": "beilaosenlin_2",
@@ -458,11 +500,13 @@
     {
       "modelId": "biaoqiang",
       "source": "Live2D/biaoqiang/biaoqiang.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": [
-        201210,
-        900241
-      ]
+      "status": "pending",
+      "skinId": 201210,
+      "character": "标枪",
+      "skin": "默认衣装",
+      "name": "标枪（AzurLane） · 默认衣装",
+      "affiliation": "皇家",
+      "voiceListed": true
     },
     {
       "modelId": "biaoqiang_3",
@@ -489,8 +533,15 @@
     {
       "modelId": "bisimai_2_hx",
       "source": "Live2D/bisimai_2_hx/bisimai_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 405011,
+      "character": "俾斯麦",
+      "skin": "铁血的辉光",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "name": "俾斯麦（AzurLane） · 铁血的辉光（HX版）",
+      "variant": "hx",
+      "variantOf": "bisimai_2"
     },
     {
       "modelId": "bisimai_4",
@@ -552,8 +603,15 @@
     {
       "modelId": "bulaimodun_4_hx",
       "source": "Live2D/bulaimodun_4_hx/bulaimodun_4_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 103242,
+      "character": "布莱默顿",
+      "skin": "功夫少女！",
+      "affiliation": "白鹰",
+      "voiceListed": true,
+      "name": "布莱默顿（AzurLane） · 功夫少女！（HX版）",
+      "variant": "hx",
+      "variantOf": "bulaimodun_4"
     },
     {
       "modelId": "bulaimodun_5",
@@ -619,8 +677,15 @@
     {
       "modelId": "chaijun_4_hx",
       "source": "Live2D/chaijun_4_hx/chaijun_4_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 299033,
+      "character": "柴郡",
+      "skin": "冰雪公主",
+      "affiliation": "皇家",
+      "voiceListed": true,
+      "name": "柴郡（AzurLane） · 冰雪公主（HX版）",
+      "variant": "hx",
+      "variantOf": "chaijun_4"
     },
     {
       "modelId": "chaijun_5",
@@ -686,8 +751,15 @@
     {
       "modelId": "dafeng_2_hx",
       "source": "Live2D/dafeng_2_hx/dafeng_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 307071,
+      "character": "大凤",
+      "skin": "毒苹果",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "name": "大凤（AzurLane） · 毒苹果（HX版）",
+      "variant": "hx",
+      "variantOf": "dafeng_2"
     },
     {
       "modelId": "dafeng_3",
@@ -758,8 +830,15 @@
     {
       "modelId": "daofeng_5_hx",
       "source": "Live2D/daofeng_5_hx/daofeng_5_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 301292,
+      "character": "岛风",
+      "skin": "不思议国度的白兔",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "name": "岛风（AzurLane） · 不思议国度的白兔（HX版）",
+      "variant": "hx",
+      "variantOf": "daofeng_5"
     },
     {
       "modelId": "dewenjun_2",
@@ -841,8 +920,15 @@
     {
       "modelId": "edu_3_hx",
       "source": "Live2D/edu_3_hx/edu_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 901112,
+      "character": "恶毒",
+      "skin": "秘密基地的Mercredi",
+      "affiliation": "维希教廷",
+      "voiceListed": true,
+      "name": "恶毒（AzurLane） · 秘密基地的Mercredi（HX版）",
+      "variant": "hx",
+      "variantOf": "edu_3"
     },
     {
       "modelId": "edu_4",
@@ -1116,8 +1202,15 @@
     {
       "modelId": "jialisuoniye_3_hx",
       "source": "Live2D/jialisuoniye_3_hx/jialisuoniye_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 902013,
+      "character": "拉·加利索尼埃",
+      "skin": "黑猫与南瓜之夜",
+      "affiliation": "维希教廷",
+      "voiceListed": true,
+      "name": "拉·加利索尼埃（AzurLane） · 黑猫与南瓜之夜（HX版）",
+      "variant": "hx",
+      "variantOf": "jialisuoniye_3"
     },
     {
       "modelId": "jialisuoniye_4",
@@ -1168,8 +1261,15 @@
     {
       "modelId": "jianye_2_hx",
       "source": "Live2D/jianye_2_hx/jianye_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 319011,
+      "character": "樫野",
+      "skin": "温泉放松时间",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "name": "樫野（AzurLane） · 温泉放松时间（HX版）",
+      "variant": "hx",
+      "variantOf": "jianye_2"
     },
     {
       "modelId": "jianye_3",
@@ -1406,11 +1506,13 @@
     {
       "modelId": "lafei",
       "source": "Live2D/lafei/lafei.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": [
-        101170,
-        900240
-      ]
+      "status": "pending",
+      "skinId": 101170,
+      "character": "拉菲",
+      "skin": "默认衣装",
+      "name": "拉菲（AzurLane） · 默认衣装",
+      "affiliation": "白鹰",
+      "voiceListed": true
     },
     {
       "modelId": "lafei_4",
@@ -1472,12 +1574,13 @@
     {
       "modelId": "lingbo",
       "source": "Live2D/lingbo/lingbo.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": [
-        301050,
-        900040,
-        900243
-      ]
+      "status": "pending",
+      "skinId": 301050,
+      "character": "绫波",
+      "skin": "默认衣装",
+      "name": "绫波（AzurLane） · 默认衣装",
+      "affiliation": "重樱",
+      "voiceListed": true
     },
     {
       "modelId": "lingbo_10",
@@ -1504,8 +1607,15 @@
     {
       "modelId": "linuo_3_hx",
       "source": "Live2D/linuo_3_hx/linuo_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 102263,
+      "character": "里诺",
+      "skin": "bunny·reno！",
+      "affiliation": "白鹰",
+      "voiceListed": true,
+      "name": "里诺（AzurLane） · bunny·reno！（HX版）",
+      "variant": "hx",
+      "variantOf": "linuo_3"
     },
     {
       "modelId": "lisailiu_2",
@@ -1543,8 +1653,15 @@
     {
       "modelId": "longfeng_2_hx",
       "source": "Live2D/longfeng_2_hx/longfeng_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 306071,
+      "character": "龙凤",
+      "skin": "凤舞新年",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "name": "龙凤（AzurLane） · 凤舞新年（HX版）",
+      "variant": "hx",
+      "variantOf": "longfeng_2"
     },
     {
       "modelId": "longwu_2",
@@ -1798,8 +1915,15 @@
     {
       "modelId": "ougen_6_hx",
       "source": "Live2D/ougen_6_hx/ougen_6_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 403035,
+      "character": "欧根亲王",
+      "skin": "沉醉于夜",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "name": "欧根亲王（AzurLane） · 沉醉于夜（HX版）",
+      "variant": "hx",
+      "variantOf": "ougen_6"
     },
     {
       "modelId": "ougen_8",
@@ -1948,8 +2072,15 @@
     {
       "modelId": "qiye_7_hx",
       "source": "Live2D/qiye_7_hx/qiye_7_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 107066,
+      "character": "企业",
+      "skin": "Wind Catcher",
+      "affiliation": "白鹰",
+      "voiceListed": true,
+      "name": "企业（AzurLane） · Wind Catcher（HX版）",
+      "variant": "hx",
+      "variantOf": "qiye_7"
     },
     {
       "modelId": "qiye_9",
@@ -2023,8 +2154,15 @@
     {
       "modelId": "shengluyisi_2_hx",
       "source": "Live2D/shengluyisi_2_hx/shengluyisi_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 102131,
+      "character": "圣路易斯",
+      "skin": "春之华",
+      "affiliation": "白鹰",
+      "voiceListed": true,
+      "name": "圣路易斯（AzurLane） · 春之华（HX版）",
+      "variant": "hx",
+      "variantOf": "shengluyisi_2"
     },
     {
       "modelId": "shengluyisi_3",
@@ -2121,8 +2259,15 @@
     {
       "modelId": "sitelasibao_2_hx",
       "source": "Live2D/sitelasibao_2_hx/sitelasibao_2_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 904021,
+      "character": "斯特拉斯堡",
+      "skin": "赛场上的电子妖精",
+      "affiliation": "维希教廷",
+      "voiceListed": true,
+      "name": "斯特拉斯堡（AzurLane） · 赛场上的电子妖精（HX版）",
+      "variant": "hx",
+      "variantOf": "sitelasibao_2"
     },
     {
       "modelId": "siwanshi_3",
@@ -2299,8 +2444,15 @@
     {
       "modelId": "weiyan_4_hx",
       "source": "Live2D/weiyan_4_hx/weiyan_4_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 701023,
+      "character": "威严",
+      "skin": "突袭！暗黑基地！",
+      "affiliation": "北方联合",
+      "voiceListed": true,
+      "name": "威严（AzurLane） · 突袭！暗黑基地！（HX版）",
+      "variant": "hx",
+      "variantOf": "weiyan_4"
     },
     {
       "modelId": "weiyan_6",
@@ -2372,17 +2524,26 @@
     {
       "modelId": "wuqi_3_hx",
       "source": "Live2D/wuqi_3_hx/wuqi_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 399042,
+      "character": "吾妻",
+      "skin": "心向何方的指导课",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "name": "吾妻（AzurLane） · 心向何方的指导课（HX版）",
+      "variant": "hx",
+      "variantOf": "wuqi_3"
     },
     {
       "modelId": "wuzang_3",
       "source": "Live2D/wuzang_3/wuzang_3.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": [
-        305102,
-        900458
-      ]
+      "status": "pending",
+      "skinId": 305102,
+      "character": "武藏",
+      "skin": "堇色兔的狙击游戏",
+      "name": "武藏（AzurLane） · 堇色兔的狙击游戏",
+      "affiliation": "重樱",
+      "voiceListed": true
     },
     {
       "modelId": "wuzang_4",
@@ -2448,8 +2609,15 @@
     {
       "modelId": "xinnong_3_hx",
       "source": "Live2D/xinnong_3_hx/xinnong_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 307082,
+      "character": "信浓",
+      "skin": "轰鸣的银轮",
+      "affiliation": "重樱",
+      "voiceListed": true,
+      "name": "信浓（AzurLane） · 轰鸣的银轮（HX版）",
+      "variant": "hx",
+      "variantOf": "xinnong_3"
     },
     {
       "modelId": "xinnong_4",
@@ -2564,8 +2732,15 @@
     {
       "modelId": "xukufu_3_hx",
       "source": "Live2D/xukufu_3_hx/xukufu_3_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 808012,
+      "character": "絮库夫",
+      "skin": "Loisirs balnéaires",
+      "affiliation": "自由鸢尾",
+      "voiceListed": true,
+      "name": "絮库夫（AzurLane） · Loisirs balnéaires（HX版）",
+      "variant": "hx",
+      "variantOf": "xukufu_3"
     },
     {
       "modelId": "yanusi_3",
@@ -2698,17 +2873,26 @@
     {
       "modelId": "Z23",
       "source": "Live2D/Z23/Z23.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": [
-        401230,
-        900242
-      ]
+      "status": "pending",
+      "skinId": 401230,
+      "character": "Z23",
+      "skin": "默认衣装",
+      "name": "Z23（AzurLane） · 默认衣装",
+      "affiliation": "铁血",
+      "voiceListed": true
     },
     {
       "modelId": "z23_hx",
       "source": "Live2D/z23_hx/z23_hx.model3.json",
-      "status": "skin-id-review",
-      "skinCandidates": []
+      "status": "pending",
+      "skinId": 401230,
+      "character": "Z23",
+      "skin": "默认衣装",
+      "affiliation": "铁血",
+      "voiceListed": true,
+      "name": "Z23（AzurLane） · 默认衣装（HX版）",
+      "variant": "hx",
+      "variantOf": "Z23"
     },
     {
       "modelId": "Z46_2",
