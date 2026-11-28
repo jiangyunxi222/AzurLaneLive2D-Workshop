@@ -1,0 +1,1581 @@
+{
+  "schemaVersion": 2,
+  "skinId": 102134,
+  "modelId": "shengluyisi_5",
+  "initialScene": 0,
+  "initialScale": 0.05,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    },
+    {
+      "id": 2,
+      "motion": "idle2"
+    },
+    {
+      "id": 3,
+      "motion": "idle3"
+    },
+    {
+      "id": 4,
+      "motion": "idle4"
+    },
+    {
+      "id": 5,
+      "motion": "idle5"
+    },
+    {
+      "id": 6,
+      "motion": "idle6"
+    },
+    {
+      "id": 7,
+      "motion": "idle7"
+    },
+    {
+      "id": 8,
+      "motion": "idle8"
+    },
+    {
+      "id": 9,
+      "motion": "idle9"
+    },
+    {
+      "id": 10,
+      "motion": "idle10"
+    },
+    {
+      "id": 11,
+      "motion": "idle11"
+    },
+    {
+      "id": 12,
+      "motion": "idle12"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 10213401,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "id": "client-01",
+      "gesture": "click",
+      "motion": "touch_idle1",
+      "to": 1,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213402,
+      "mesh": "TouchDrag2",
+      "from": [
+        1
+      ],
+      "id": "client-02",
+      "gesture": "click",
+      "motion": "touch_idle2",
+      "to": 2,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213403,
+      "mesh": "TouchIdle1",
+      "from": [
+        2
+      ],
+      "id": "client-03",
+      "gesture": "click",
+      "motion": "touch_idle3",
+      "to": 0,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213404,
+      "mesh": "TouchDrag3",
+      "from": [
+        1
+      ],
+      "id": "client-04",
+      "gesture": "click",
+      "motion": "touch_idle4",
+      "to": 3,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213405,
+      "mesh": "TouchDrag4",
+      "from": [
+        3
+      ],
+      "id": "client-05",
+      "gesture": "click",
+      "motion": "touch_idle5",
+      "to": 4,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213406,
+      "mesh": "TouchIdle1",
+      "from": [
+        4
+      ],
+      "id": "client-06",
+      "gesture": "click",
+      "motion": "touch_idle6",
+      "to": 0,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213407,
+      "mesh": "TouchDrag5",
+      "from": [
+        3
+      ],
+      "id": "client-07",
+      "gesture": "click",
+      "motion": "touch_idle7",
+      "to": 5,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213408,
+      "mesh": "TouchDrag6",
+      "from": [
+        5
+      ],
+      "id": "client-08",
+      "gesture": "click",
+      "motion": "touch_idle8",
+      "to": 6,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213409,
+      "mesh": "TouchIdle1",
+      "from": [
+        6
+      ],
+      "id": "client-09",
+      "gesture": "click",
+      "motion": "touch_idle9",
+      "to": 0,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213410,
+      "mesh": "TouchDrag7",
+      "from": [
+        5
+      ],
+      "id": "client-10",
+      "gesture": "click",
+      "motion": "touch_idle10",
+      "to": 7,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213411,
+      "mesh": "TouchDrag8",
+      "from": [
+        7
+      ],
+      "id": "client-11",
+      "gesture": "click",
+      "motion": "touch_idle11",
+      "to": 8,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213412,
+      "mesh": "TouchIdle1",
+      "from": [
+        8
+      ],
+      "id": "client-12",
+      "gesture": "click",
+      "motion": "touch_idle12",
+      "to": 0,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213413,
+      "mesh": "TouchDrag9",
+      "from": [
+        7
+      ],
+      "id": "client-13",
+      "gesture": "click",
+      "motion": "touch_idle13",
+      "to": 9,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213414,
+      "mesh": "TouchDrag10",
+      "from": [
+        9
+      ],
+      "id": "client-14",
+      "gesture": "click",
+      "motion": "touch_idle14",
+      "to": 10,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213415,
+      "mesh": "TouchIdle1",
+      "from": [
+        10
+      ],
+      "id": "client-15",
+      "gesture": "click",
+      "motion": "touch_idle15",
+      "to": 0,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213416,
+      "mesh": "TouchDrag11",
+      "from": [
+        9
+      ],
+      "id": "client-16",
+      "gesture": "click",
+      "motion": "touch_idle16",
+      "to": 11,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213417,
+      "mesh": "TouchDrag12",
+      "from": [
+        11
+      ],
+      "id": "client-17",
+      "gesture": "click",
+      "motion": "touch_idle17",
+      "to": 12,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213418,
+      "mesh": "TouchIdle1",
+      "from": [
+        12
+      ],
+      "id": "client-18",
+      "gesture": "click",
+      "motion": "touch_idle18",
+      "to": 0,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213419,
+      "mesh": "TouchDrag13",
+      "from": [
+        11
+      ],
+      "id": "client-19",
+      "gesture": "click",
+      "motion": "touch_idle19",
+      "to": 1,
+      "tapRelease": true,
+      "reset": [
+        "ParamLegLStretch",
+        "ParamCrusLStretch",
+        "ParamLegRStretch",
+        "ParamCrusRStretch",
+        "PX",
+        "PY",
+        "ParamWaistZ",
+        "ParamArmRAngle",
+        "ParamNeckZ2",
+        "ParamLegRAngle",
+        "ParamLegLAngle"
+      ]
+    },
+    {
+      "sourceRule": 10213420,
+      "mesh": "TouchDrag14",
+      "from": [
+        0
+      ],
+      "id": "client-20",
+      "gesture": "click",
+      "motion": "touch_drag1",
+      "to": null,
+      "sourceCooldownSeconds": 0.5,
+      "actionCycle": {
+        "parameter": "touch_drag21",
+        "values": [
+          0,
+          1,
+          0,
+          -1
+        ],
+        "easingMs": 100
+      }
+    },
+    {
+      "sourceRule": 10213441,
+      "mesh": "TouchDrag20",
+      "from": [
+        0
+      ],
+      "id": "client-41",
+      "gesture": "click",
+      "motion": "touch_drag1",
+      "to": null,
+      "sourceCooldownSeconds": 0.5,
+      "actionCycle": {
+        "parameter": "touch_drag20",
+        "values": [
+          0,
+          1
+        ],
+        "easingMs": 100
+      }
+    }
+  ],
+  "toggles": [
+    {
+      "sourceRule": 10213433,
+      "mesh": "TouchDrag17",
+      "from": [
+        12
+      ],
+      "parameter": "touch_drag30",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": false,
+      "tapRelease": true,
+      "resetOnScenes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "sourceRule": 10213434,
+      "mesh": "TouchDrag18",
+      "from": [
+        12
+      ],
+      "parameter": "touch_drag31",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": false,
+      "tapRelease": true,
+      "resetOnScenes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "sourceRule": 10213435,
+      "mesh": "TouchDrag19",
+      "from": [
+        12
+      ],
+      "parameter": "touch_drag32",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": false,
+      "tapRelease": true,
+      "resetOnScenes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "sourceRule": 10213436,
+      "mesh": "TouchDrag23",
+      "from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "parameter": "touch_drag25",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "guards": [
+        [
+          "touch_drag29",
+          "greater_equal",
+          0.5
+        ]
+      ]
+    },
+    {
+      "sourceRule": 10213437,
+      "mesh": "TouchDrag24",
+      "from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "parameter": "touch_drag27",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "guards": [
+        [
+          "touch_drag29",
+          "greater_equal",
+          0.5
+        ]
+      ]
+    },
+    {
+      "sourceRule": 10213438,
+      "mesh": "TouchDrag25",
+      "from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "parameter": "touch_drag29",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": true,
+      "tapRelease": true
+    },
+    {
+      "sourceRule": 10213442,
+      "mesh": "TouchIdle10",
+      "from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "parameter": "touch_drag22",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "guards": [
+        [
+          "touch_drag29",
+          "greater_equal",
+          0.5
+        ]
+      ]
+    },
+    {
+      "sourceRule": 10213447,
+      "mesh": "TouchIdle12",
+      "from": [
+        12
+      ],
+      "parameter": "touch_drag36",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": false,
+      "tapRelease": true,
+      "resetOnScenes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "sourceRule": 10213448,
+      "mesh": "TouchIdle13",
+      "from": [
+        12
+      ],
+      "parameter": "touch_drag35",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 500,
+      "easingMs": 100,
+      "persist": false,
+      "tapRelease": true,
+      "resetOnScenes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "sourceRule": 10213450,
+      "mesh": "TouchIdle15",
+      "from": [
+        12
+      ],
+      "parameter": "ParamLegLAngle",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 2000,
+      "easingMs": 100,
+      "persist": true,
+      "tapRelease": false,
+      "resetOnScenes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "guards": [
+        [
+          "touch_drag35",
+          "greater_equal",
+          0.5
+        ]
+      ]
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 10213424,
+      "mesh": "TouchDrag16",
+      "from": [
+        12
+      ],
+      "additionalSourceRules": [
+        10213425
+      ],
+      "axes": [
+        {
+          "parameter": "ParamLegLStretch",
+          "axis": 1,
+          "range": [
+            0,
+            30
+          ],
+          "distance": 10
+        },
+        {
+          "parameter": "ParamCrusLStretch",
+          "axis": 1,
+          "range": [
+            0,
+            30
+          ],
+          "distance": 15
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 100,
+      "hiddenInitially": true,
+      "persist": false
+    },
+    {
+      "sourceRule": 10213426,
+      "mesh": "TouchDrag15",
+      "from": [
+        12
+      ],
+      "additionalSourceRules": [
+        10213427
+      ],
+      "axes": [
+        {
+          "parameter": "ParamLegRStretch",
+          "axis": 1,
+          "range": [
+            0,
+            30
+          ],
+          "distance": 10
+        },
+        {
+          "parameter": "ParamCrusRStretch",
+          "axis": 1,
+          "range": [
+            0,
+            30
+          ],
+          "distance": 15
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 100,
+      "hiddenInitially": true,
+      "persist": false
+    },
+    {
+      "sourceRule": 10213428,
+      "mesh": "TouchDrag28",
+      "from": [
+        12
+      ],
+      "additionalSourceRules": [
+        10213429
+      ],
+      "axes": [
+        {
+          "parameter": "PX",
+          "axis": 0,
+          "range": [
+            -30,
+            30
+          ],
+          "distance": 7
+        },
+        {
+          "parameter": "PY",
+          "axis": 1,
+          "range": [
+            -30,
+            30
+          ],
+          "distance": -7
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": true,
+      "persist": false
+    },
+    {
+      "sourceRule": 10213430,
+      "mesh": "TouchDrag29",
+      "from": [
+        12
+      ],
+      "additionalSourceRules": [
+        10213431
+      ],
+      "axes": [
+        {
+          "parameter": "ParamWaistZ",
+          "axis": 1,
+          "range": [
+            -30,
+            30
+          ],
+          "distance": 7
+        },
+        {
+          "parameter": "ParamArmRAngle",
+          "axis": 1,
+          "range": [
+            -12.5,
+            12.5
+          ],
+          "distance": 15.4
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": true,
+      "persist": false
+    },
+    {
+      "sourceRule": 10213432,
+      "mesh": "TouchDrag30",
+      "from": [
+        12
+      ],
+      "additionalSourceRules": [],
+      "axes": [
+        {
+          "parameter": "ParamNeckZ2",
+          "axis": 1,
+          "range": [
+            -20,
+            20
+          ],
+          "distance": 5
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": true,
+      "persist": false
+    },
+    {
+      "sourceRule": 10213439,
+      "mesh": "TouchDrag26",
+      "from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "additionalSourceRules": [],
+      "axes": [
+        {
+          "parameter": "touch_drag28",
+          "axis": 1,
+          "range": [
+            -1,
+            1
+          ],
+          "distance": -150
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": true,
+      "persist": true
+    },
+    {
+      "sourceRule": 10213440,
+      "mesh": "TouchDrag27",
+      "from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "additionalSourceRules": [],
+      "axes": [
+        {
+          "parameter": "touch_drag26",
+          "axis": 1,
+          "range": [
+            -1,
+            1
+          ],
+          "distance": -150
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": true,
+      "persist": true
+    },
+    {
+      "sourceRule": 10213443,
+      "mesh": "TouchIdle11",
+      "from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "additionalSourceRules": [
+        10213444
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag23",
+          "axis": 0,
+          "range": [
+            -1,
+            1
+          ],
+          "distance": 200
+        },
+        {
+          "parameter": "touch_drag24",
+          "axis": 1,
+          "range": [
+            -1,
+            1
+          ],
+          "distance": -200
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": true,
+      "persist": true
+    },
+    {
+      "sourceRule": 10213445,
+      "mesh": "TouchDrag21",
+      "from": [
+        0
+      ],
+      "additionalSourceRules": [],
+      "axes": [
+        {
+          "parameter": "touch_drag34",
+          "axis": 1,
+          "range": [
+            0,
+            1
+          ],
+          "distance": -200
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": false,
+      "persist": true
+    },
+    {
+      "sourceRule": 10213446,
+      "mesh": "TouchDrag22",
+      "from": [
+        0
+      ],
+      "additionalSourceRules": [],
+      "axes": [
+        {
+          "parameter": "touch_drag33",
+          "axis": 1,
+          "range": [
+            0,
+            1
+          ],
+          "distance": -200
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": false,
+      "persist": true
+    },
+    {
+      "sourceRule": 10213449,
+      "mesh": "TouchIdle14",
+      "from": [
+        12
+      ],
+      "additionalSourceRules": [],
+      "axes": [
+        {
+          "parameter": "ParamLegRAngle",
+          "axis": 0,
+          "range": [
+            -10,
+            10
+          ],
+          "distance": -14
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": true,
+      "persist": false
+    },
+    {
+      "sourceRule": 10213450,
+      "mesh": "TouchIdle15",
+      "from": [
+        12
+      ],
+      "additionalSourceRules": [],
+      "axes": [
+        {
+          "parameter": "ParamLegLAngle",
+          "axis": 0,
+          "range": [
+            -10,
+            10
+          ],
+          "distance": 14
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lingerMs": 0,
+      "hiddenInitially": true,
+      "persist": false
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "independentPropChecks": true,
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.05,
+    "Items": [
+      {
+        "Id": "Param2",
+        "Enabled": true,
+        "Axis": 0,
+        "Min": -30,
+        "Max": 30,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1
+      },
+      {
+        "Id": "Param15",
+        "Enabled": true,
+        "Axis": 1,
+        "Min": -30,
+        "Max": 30,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1
+      },
+      {
+        "Id": "ParamNeckZ",
+        "Enabled": true,
+        "Axis": 1,
+        "Min": -20,
+        "Max": 20,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1
+      }
+    ]
+  },
+  "clientRulesWithoutPointer": [
+    10213421,
+    10213422,
+    10213423
+  ],
+  "derivedRules": [],
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchDrag1",
+    "TouchDrag10",
+    "TouchDrag11",
+    "TouchDrag12",
+    "TouchDrag13",
+    "TouchDrag14",
+    "TouchDrag15",
+    "TouchDrag16",
+    "TouchDrag17",
+    "TouchDrag18",
+    "TouchDrag19",
+    "TouchDrag2",
+    "TouchDrag20",
+    "TouchDrag21",
+    "TouchDrag22",
+    "TouchDrag23",
+    "TouchDrag24",
+    "TouchDrag25",
+    "TouchDrag26",
+    "TouchDrag27",
+    "TouchDrag28",
+    "TouchDrag29",
+    "TouchDrag3",
+    "TouchDrag30",
+    "TouchDrag4",
+    "TouchDrag5",
+    "TouchDrag6",
+    "TouchDrag7",
+    "TouchDrag8",
+    "TouchDrag9",
+    "TouchHead",
+    "TouchIdle1",
+    "TouchIdle10",
+    "TouchIdle11",
+    "TouchIdle12",
+    "TouchIdle13",
+    "TouchIdle14",
+    "TouchIdle15",
+    "TouchSpecial"
+  ],
+  "bakeRepeatParameters": [
+    "GL1",
+    "GL10",
+    "GL11",
+    "GL12",
+    "GL13",
+    "GL14",
+    "GL2",
+    "GL3",
+    "GL4",
+    "GL5",
+    "GL6",
+    "GL7",
+    "GL8",
+    "GL9",
+    "Param161",
+    "Param162",
+    "Param163",
+    "Param165",
+    "Param3",
+    "Param4",
+    "Param66",
+    "Param67",
+    "Param89",
+    "Param90",
+    "Param92",
+    "Param94",
+    "Param95",
+    "Param96",
+    "Param97",
+    "shuibquian"
+  ],
+  "extraActions": [
+    "effect"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh33",
+    "object": "泳池右前方的浅色浮球",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "main_4",
+        "cue": "main4",
+        "label": "闲聊四"
+      },
+      {
+        "motion": "main_5",
+        "cue": "main5",
+        "label": "闲聊五"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "cruise-branch-1",
+      "routes": [
+        "client-01",
+        "client-02",
+        "client-03"
+      ]
+    },
+    {
+      "id": "cruise-branch-2",
+      "routes": [
+        "client-01",
+        "client-04",
+        "client-05",
+        "client-06"
+      ]
+    },
+    {
+      "id": "cruise-branch-3",
+      "routes": [
+        "client-01",
+        "client-04",
+        "client-07",
+        "client-08",
+        "client-09"
+      ]
+    },
+    {
+      "id": "cruise-branch-4",
+      "routes": [
+        "client-01",
+        "client-04",
+        "client-07",
+        "client-10",
+        "client-11",
+        "client-12"
+      ]
+    },
+    {
+      "id": "cruise-branch-5",
+      "routes": [
+        "client-01",
+        "client-04",
+        "client-07",
+        "client-10",
+        "client-13",
+        "client-14",
+        "client-15"
+      ]
+    },
+    {
+      "id": "cruise-branch-6",
+      "routes": [
+        "client-01",
+        "client-04",
+        "client-07",
+        "client-10",
+        "client-13",
+        "client-16",
+        "client-17",
+        "client-18"
+      ]
+    },
+    {
+      "id": "cruise-branch-7",
+      "routes": [
+        "client-01",
+        "client-04",
+        "client-07",
+        "client-10",
+        "client-13",
+        "client-16",
+        "client-19",
+        "client-02",
+        "client-03"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 多场景互动 · 道具拖动 · 12 项语音",
+  "releaseSummary": "首次导入自动播放登录。保留原始场景切换、姿态调整与道具拖动。点击泳池右前方的浅色浮球，可打开 12 项语音菜单。"
+}

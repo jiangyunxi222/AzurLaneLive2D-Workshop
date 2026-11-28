@@ -1,0 +1,20 @@
+{
+  "modelId": "shengluyisi_5",
+  "skinId": 102134,
+  "name": "圣路易斯（AzurLane） · 邮轮上的诱人午后",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102134-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102134-workshop/azurlane_102134_Workshop.wpk",
+    "sha256": "914e103bc1f0fcd14e87950e7c7dd1ece97ec1da1f09437ab85c80c7f89df367",
+    "bytes": 29282793
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102134-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102134-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

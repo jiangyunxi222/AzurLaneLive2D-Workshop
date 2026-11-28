@@ -2049,13 +2049,14 @@
     {
       "modelId": "shengluyisi_5",
       "source": "Live2D/shengluyisi_5/shengluyisi_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102134,
       "character": "圣路易斯",
       "skin": "邮轮上的诱人午后",
       "name": "圣路易斯（AzurLane） · 邮轮上的诱人午后",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/圣路易斯/邮轮上的诱人午后/release.json"
     },
     {
       "modelId": "shi_2",

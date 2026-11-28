@@ -2,7 +2,7 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 58 · 测试包 0 · 待制作 161 · 待核对皮肤 52
+已发布 59 · 测试包 0 · 待制作 160 · 待核对皮肤 52
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -75,7 +75,7 @@
 | 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release.json) |
 | 圣路易斯 | 雪下之饮 | 102132 | `shengluyisi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%9B%AA%E4%B8%8B%E4%B9%8B%E9%A5%AE/release.json) |
 | 圣路易斯 | Luxury Handle | 102133 | `shengluyisi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/Luxury%20Handle/release.json) |
-| 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | 待制作 |
+| 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%82%AE%E8%BD%AE%E4%B8%8A%E7%9A%84%E8%AF%B1%E4%BA%BA%E5%8D%88%E5%90%8E/release.json) |
 | 埃塞克斯 | Craft Fairytail | 107092 | `aisaikesi_4` | 待制作 |
 | 埃尔德里奇 | 正月的牵手 | 101263 | `aierdeliqi_4` | 待制作 |
 | 埃尔德里奇 | 喵喵偶像团？ | 101264 | `aierdeliqi_5` | 待制作 |
