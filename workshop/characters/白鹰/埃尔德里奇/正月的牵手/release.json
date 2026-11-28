@@ -1,0 +1,20 @@
+{
+  "modelId": "aierdeliqi_4",
+  "skinId": 101263,
+  "name": "埃尔德里奇（AzurLane） · 正月的牵手",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101263-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101263-workshop/azurlane_101263_Workshop.wpk",
+    "sha256": "6056e903b4558cd6d09ef2bb858cb855541c7c51a85fac6574c811f3f088f65d",
+    "bytes": 8734920
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101263-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101263-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

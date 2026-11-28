@@ -101,13 +101,14 @@
     {
       "modelId": "aierdeliqi_4",
       "source": "Live2D/aierdeliqi_4/aierdeliqi_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101263,
       "character": "埃尔德里奇",
       "skin": "正月的牵手",
       "name": "埃尔德里奇（AzurLane） · 正月的牵手",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/埃尔德里奇/正月的牵手/release.json"
     },
     {
       "modelId": "aierdeliqi_5",

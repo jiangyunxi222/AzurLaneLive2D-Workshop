@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 2,
+  "skinId": 101263,
+  "modelId": "aierdeliqi_4",
+  "initialScene": 0,
+  "initialScale": 0.052,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [
+    "effect"
+  ],
+  "bakeRepeatParameters": [
+    "Param1"
+  ],
+  "translatedSubtitles": {
+    "headtouch": {
+      "source": "Are you... interested in this? (Eldridge's cowlicks bob slightly.)",
+      "text": "指挥官……对这个感兴趣吗？（埃尔德里奇的呆毛轻轻晃了晃。）"
+    }
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "manjuuEXP",
+    "object": "右侧啾啾的脸",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "首次登录 · 三处角色触控 · 啾啾语音菜单",
+  "releaseSummary": "首次导入自动播放登录。点击右侧啾啾的脸可打开 10 项语音菜单。"
+}
