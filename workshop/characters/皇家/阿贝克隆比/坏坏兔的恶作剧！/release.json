@@ -4,6 +4,7 @@
   "name": "阿贝克隆比（AzurLane） · 坏坏兔的恶作剧！",
   "affiliation": "皇家",
   "status": "released",
+  "cover": "cover.png",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/azurlane_213042_Workshop_r2.wpk",
     "sha256": "f3b067ddbe6f389d23ecd073457f2aae16bf4430ae26875b726470837b34335f",

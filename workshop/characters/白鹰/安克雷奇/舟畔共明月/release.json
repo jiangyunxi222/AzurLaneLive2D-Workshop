@@ -4,6 +4,7 @@
   "name": "安克雷奇（AzurLane） · 舟畔共明月",
   "affiliation": "白鹰",
   "status": "released",
+  "cover": "cover.png",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/azurlane_199032_Workshop.wpk",
     "sha256": "1f0d6bb546cc386f09811d7a075527939d16fc44243419cb08185fced77d2803",

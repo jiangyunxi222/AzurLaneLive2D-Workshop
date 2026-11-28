@@ -4,6 +4,7 @@
   "name": "阿达尔伯特亲王（AzurLane） · 浴室中的小小意外",
   "affiliation": "铁血",
   "status": "released",
+  "cover": "cover.png",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403102-workshop/azurlane_403102_Workshop.wpk",
     "sha256": "5c73b6e39d9ca72e03e39286a38c755f31e76f9705d8a1102ff6fc0ec7afada4",

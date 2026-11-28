@@ -4,6 +4,7 @@
   "name": "阿达尔伯特亲王（AzurLane） · 闭店后的特别时光",
   "affiliation": "铁血",
   "status": "released",
+  "cover": "cover.png",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403101-workshop/azurlane_403101_Workshop.wpk",
     "sha256": "b5c27f28f606fe0111ab5c85efce50f0cb3601cec37f525b7eeb7d1a90d0bf5e",
