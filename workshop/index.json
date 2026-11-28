@@ -113,13 +113,14 @@
     {
       "modelId": "aierdeliqi_5",
       "source": "Live2D/aierdeliqi_5/aierdeliqi_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101264,
       "character": "埃尔德里奇",
       "skin": "喵喵偶像团？",
       "name": "埃尔德里奇（AzurLane） · 喵喵偶像团？",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/埃尔德里奇/喵喵偶像团？/release.json"
     },
     {
       "modelId": "aijier_2",

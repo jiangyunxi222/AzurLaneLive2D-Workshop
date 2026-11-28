@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 2,
+  "skinId": 101264,
+  "modelId": "aierdeliqi_5",
+  "initialScene": 0,
+  "initialScale": 0.062,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [
+    "effect"
+  ],
+  "bakeRepeatParameters": [
+    "ParamCat1RoatationX",
+    "ParamCatPTBGBig",
+    "ParamCatPTBGBig2",
+    "ParamCatPTBGBig3",
+    "ParamCubeRotate1",
+    "ParamCubeRotate2",
+    "ParamCubeRotate3",
+    "ParamCubeRotate4",
+    "ParamCut1BgLizi",
+    "ParamCut2Paticular01",
+    "ParamCut2Paticular02",
+    "ParamCut2Paticular03",
+    "ParamCut2Paticular04",
+    "ParamCut2Paticular05",
+    "ParamCut2Paticular06",
+    "ParamCut2Paticular07",
+    "ParamCut2Paticular08",
+    "ParamCut2Paticular09",
+    "ParamCut2Paticular10",
+    "ParamCut2X01",
+    "ParamCut2X02",
+    "ParamCut2X03",
+    "ParamCut2X04",
+    "ParamCut2X05",
+    "ParamCut2X06",
+    "ParamCut2X07",
+    "ParamCut2X08",
+    "ParamCut2X09",
+    "ParamCut2X10",
+    "ParamCut2X11",
+    "ParamCut2X12",
+    "ParamCut2X13",
+    "ParamGD1ZZ",
+    "ParamGD2ZZ",
+    "ParamGD3ZZ",
+    "ParamGD4ZZ",
+    "ParamGDJ1",
+    "ParamGDJ2",
+    "ParamGDQ1",
+    "ParamGDQ2",
+    "ParamGDQ3",
+    "ParamGDY1",
+    "ParamGDY2",
+    "ParamGDY3",
+    "ParamGDYan1",
+    "ParamGDYan2",
+    "ParamGDZY1",
+    "ParamGDZY2",
+    "ParamGDZY3",
+    "ParamMailFT",
+    "ParamMao2HandLSYH",
+    "ParamPC1Orbit",
+    "ParamPC2Orbit",
+    "ParamRingMainRotate",
+    "ParamRingRotate",
+    "ParamZhangPaticular01Scale"
+  ],
+  "translatedSubtitles": {
+    "headtouch": {
+      "source": "Are you... interested in this? (Eldridge's cowlicks bob slightly.)",
+      "text": "指挥官……对这个感兴趣吗？（埃尔德里奇的呆毛轻轻晃了晃。）"
+    }
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "mao2_body",
+    "object": "左下角戴帽子的猫",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "首次登录 · 三处角色触控 · 猫咪语音菜单",
+  "releaseSummary": "首次导入自动播放登录。点击左下角戴帽子的猫可打开 10 项语音菜单。"
+}

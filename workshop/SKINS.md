@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 61 · 测试包 0 · 待制作 158 · 待核对皮肤 52
-Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 45
+GitHub WPK · 已发布 62 · 测试包 0 · 待制作 157 · 待核对皮肤 52
+Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 46
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -79,7 +79,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 45
 | 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%82%AE%E8%BD%AE%E4%B8%8A%E7%9A%84%E8%AF%B1%E4%BA%BA%E5%8D%88%E5%90%8E/release.json) | 未上架 |
 | 埃塞克斯 | Craft Fairytail | 107092 | `aisaikesi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%A1%9E%E5%85%8B%E6%96%AF/Craft%20Fairytail/release.json) | 未上架 |
 | 埃尔德里奇 | 正月的牵手 | 101263 | `aierdeliqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%B0%94%E5%BE%B7%E9%87%8C%E5%A5%87/%E6%AD%A3%E6%9C%88%E7%9A%84%E7%89%B5%E6%89%8B/release.json) | 未上架 |
-| 埃尔德里奇 | 喵喵偶像团？ | 101264 | `aierdeliqi_5` | 待制作 | 未上架 |
+| 埃尔德里奇 | 喵喵偶像团？ | 101264 | `aierdeliqi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%B0%94%E5%BE%B7%E9%87%8C%E5%A5%87/%E5%96%B5%E5%96%B5%E5%81%B6%E5%83%8F%E5%9B%A2%EF%BC%9F/release.json) | 未上架 |
 | 奇尔沙治 | Allnight Charge | 199041 | `qiershazhi_2` | 待制作 | 未上架 |
 | 安克雷奇 | 海豚、海洋、游泳课 | 199031 | `ankeleiqi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E6%B5%B7%E8%B1%9A%E3%80%81%E6%B5%B7%E6%B4%8B%E3%80%81%E6%B8%B8%E6%B3%B3%E8%AF%BE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846627745) |
 | 安克雷奇 | 舟畔共明月 | 199032 | `ankeleiqi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846618262) |
