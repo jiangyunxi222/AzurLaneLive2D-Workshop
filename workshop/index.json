@@ -1454,13 +1454,14 @@
     {
       "modelId": "liekexingdunII_2",
       "source": "Live2D/liekexingdunII_2/liekexingdunII_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 107161,
       "character": "列克星敦II",
       "skin": "轻飘飘的拂拭时光",
       "name": "列克星敦II（AzurLane） · 轻飘飘的拂拭时光",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/列克星敦II/轻飘飘的拂拭时光/release.json"
     },
     {
       "modelId": "lingbo",

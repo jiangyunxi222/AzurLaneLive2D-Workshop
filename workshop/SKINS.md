@@ -2,7 +2,7 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 50 · 测试包 0 · 待制作 169 · 待核对皮肤 52
+已发布 51 · 测试包 0 · 待制作 168 · 待核对皮肤 52
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -67,7 +67,7 @@
 | 克利夫兰 | 休息室的意外邂逅？ | 102097 | `kelifulan_8` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E4%BC%91%E6%81%AF%E5%AE%A4%E7%9A%84%E6%84%8F%E5%A4%96%E9%82%82%E9%80%85%EF%BC%9F/release.json) |
 | 关岛 | 魅力舞台 | 118021 | `guandao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E9%AD%85%E5%8A%9B%E8%88%9E%E5%8F%B0/release.json) |
 | 关岛 | 女忍者的危险综艺秀 | 118022 | `guandao_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E5%A5%B3%E5%BF%8D%E8%80%85%E7%9A%84%E5%8D%B1%E9%99%A9%E7%BB%BC%E8%89%BA%E7%A7%80/release.json) |
-| 列克星敦II | 轻飘飘的拂拭时光 | 107161 | `liekexingdunII_2` | 待制作 |
+| 列克星敦II | 轻飘飘的拂拭时光 | 107161 | `liekexingdunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%88%97%E5%85%8B%E6%98%9F%E6%95%A6II/%E8%BD%BB%E9%A3%98%E9%A3%98%E7%9A%84%E6%8B%82%E6%8B%AD%E6%97%B6%E5%85%89/release.json) |
 | 北卡罗来纳 | 秘密的换装练习？ | 105121 | `beikaluolaina_2` | 待制作 |
 | 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | 待制作 |
 | 匹兹堡 | 斟酒女郎的赌局 | 103281 | `pizibao_2` | 待制作 |

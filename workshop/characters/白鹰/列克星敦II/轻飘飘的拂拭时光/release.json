@@ -1,0 +1,20 @@
+{
+  "modelId": "liekexingdunII_2",
+  "skinId": 107161,
+  "name": "列克星敦II（AzurLane） · 轻飘飘的拂拭时光",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-107161-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107161-workshop/azurlane_107161_Workshop.wpk",
+    "sha256": "def365fe2ce2638b7e4e78e401bed2bcc750a6e0d388a21aade1498531e23ec6",
+    "bytes": 58485306
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107161-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107161-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
