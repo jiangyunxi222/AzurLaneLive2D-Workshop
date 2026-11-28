@@ -1,0 +1,20 @@
+{
+  "modelId": "bulaimodun_4",
+  "skinId": 103242,
+  "name": "布莱默顿（AzurLane） · 功夫少女！",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-103242-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103242-workshop/azurlane_103242_Workshop.wpk",
+    "sha256": "c6e111edad1ca190ec46662c60814965c35d4423292e252f1d19540b9199105a",
+    "bytes": 11653094
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103242-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103242-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

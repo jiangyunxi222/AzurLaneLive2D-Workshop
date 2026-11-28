@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 65 · 测试包 0 · 待制作 206 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 49
+GitHub WPK · 已发布 66 · 测试包 0 · 待制作 205 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 50
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -92,7 +92,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 49
 | 安克雷奇 | 香甜牛奶味之夜 | 199033 | `ankeleiqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E9%A6%99%E7%94%9C%E7%89%9B%E5%A5%B6%E5%91%B3%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846661648) |
 | 巴尔的摩 | 夜风Minuet | 103163 | `baerdimo_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E5%A4%9C%E9%A3%8EMinuet/release.json) | 未上架 |
 | 巴尔的摩 | 迅疾的蓝星 | 103165 | `baerdimo_6` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E8%BF%85%E7%96%BE%E7%9A%84%E8%93%9D%E6%98%9F/release.json) | 未上架 |
-| 布莱默顿 | 功夫少女！ | 103242 | `bulaimodun_4` | 待制作 | 未上架 |
+| 布莱默顿 | 功夫少女！ | 103242 | `bulaimodun_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release.json) | 未上架 |
 | 布莱默顿 | 功夫少女！（HX版） | 103242 | `bulaimodun_4_hx` | 待制作 | 未上架 |
 | 布莱默顿 | Happy Dating！ | 103243 | `bulaimodun_2` | 待制作 | 未上架 |
 | 布莱默顿 | 悠然放松时光 | 103244 | `bulaimodun_5` | 待制作 | 未上架 |
