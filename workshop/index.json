@@ -2828,13 +2828,14 @@
     {
       "modelId": "xinzexi_5",
       "source": "Live2D/xinzexi_5/xinzexi_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 105174,
       "character": "新泽西",
       "skin": "漆黑的超极速前奏",
       "name": "新泽西（AzurLane） · 漆黑的超极速前奏",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/新泽西/漆黑的超极速前奏/release.json"
     },
     {
       "modelId": "xixuegui_4",
