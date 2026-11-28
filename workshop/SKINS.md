@@ -2,337 +2,338 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 59 · 测试包 0 · 待制作 160 · 待核对皮肤 52
+GitHub WPK · 已发布 59 · 测试包 0 · 待制作 160 · 待核对皮肤 52
+Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 43
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
 ## 东煌
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 太原 | 金蛇闹春 | 501041 | `taiyuan_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%A4%AA%E5%8E%9F/%E9%87%91%E8%9B%87%E9%97%B9%E6%98%A5/release.json) |
-| 宁海 | 东煌姐妹！·N | 502023 | `ninghai_4` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%AE%81%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7N/release.json) |
-| 平海 | 东煌姐妹！·P | 502033 | `pinghai_4` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7P/release.json) |
-| 平海 | 甜蜜嫣红 | 502035 | `pinghai_6` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E7%94%9C%E8%9C%9C%E5%AB%A3%E7%BA%A2/release.json) |
-| 应瑞 | 松戏梅·其上 | 502042 | `yingrui_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BA%94%E7%91%9E/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8A/release.json) |
-| 建武 | 妆点，只为今夜 | 503011 | `jianwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BB%BA%E6%AD%A6/%E5%A6%86%E7%82%B9%EF%BC%8C%E5%8F%AA%E4%B8%BA%E4%BB%8A%E5%A4%9C/release.json) |
-| 彰武 | 一枝春欲放 | 503021 | `zhangwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BD%B0%E6%AD%A6/%E4%B8%80%E6%9E%9D%E6%98%A5%E6%AC%B2%E6%94%BE/release.json) |
-| 济安 | 异域绮梦 | 502092 | `jian_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E6%B5%8E%E5%AE%89/%E5%BC%82%E5%9F%9F%E7%BB%AE%E6%A2%A6/release.json) |
-| 肇和 | 松戏梅·其下 | 502052 | `zhaohe_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E8%82%87%E5%92%8C/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8B/release.json) |
-| 龙武 | 腾龙新春宴 | 501051 | `longwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E9%BE%99%E6%AD%A6/%E8%85%BE%E9%BE%99%E6%96%B0%E6%98%A5%E5%AE%B4/release.json) |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 太原 | 金蛇闹春 | 501041 | `taiyuan_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%A4%AA%E5%8E%9F/%E9%87%91%E8%9B%87%E9%97%B9%E6%98%A5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846667057) |
+| 宁海 | 东煌姐妹！·N | 502023 | `ninghai_4` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%AE%81%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7N/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846674449) |
+| 平海 | 东煌姐妹！·P | 502033 | `pinghai_4` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E4%B8%9C%E7%85%8C%E5%A7%90%E5%A6%B9%EF%BC%81%C2%B7P/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846682745) |
+| 平海 | 甜蜜嫣红 | 502035 | `pinghai_6` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E7%94%9C%E8%9C%9C%E5%AB%A3%E7%BA%A2/release.json) | 未上架 |
+| 应瑞 | 松戏梅·其上 | 502042 | `yingrui_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BA%94%E7%91%9E/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8A/release.json) | 未上架 |
+| 建武 | 妆点，只为今夜 | 503011 | `jianwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BB%BA%E6%AD%A6/%E5%A6%86%E7%82%B9%EF%BC%8C%E5%8F%AA%E4%B8%BA%E4%BB%8A%E5%A4%9C/release.json) | 未上架 |
+| 彰武 | 一枝春欲放 | 503021 | `zhangwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BD%B0%E6%AD%A6/%E4%B8%80%E6%9E%9D%E6%98%A5%E6%AC%B2%E6%94%BE/release.json) | 未上架 |
+| 济安 | 异域绮梦 | 502092 | `jian_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E6%B5%8E%E5%AE%89/%E5%BC%82%E5%9F%9F%E7%BB%AE%E6%A2%A6/release.json) | 未上架 |
+| 肇和 | 松戏梅·其下 | 502052 | `zhaohe_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E8%82%87%E5%92%8C/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8B/release.json) | 未上架 |
+| 龙武 | 腾龙新春宴 | 501051 | `longwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E9%BE%99%E6%AD%A6/%E8%85%BE%E9%BE%99%E6%96%B0%E6%98%A5%E5%AE%B4/release.json) | 未上架 |
 
 ## 其他
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 安妮女王复仇号 | 隐秘之拥的呼唤 | 9600121 | `anninvwang_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E5%AE%89%E5%A6%AE%E5%A5%B3%E7%8E%8B%E5%A4%8D%E4%BB%87%E5%8F%B7/%E9%9A%90%E7%A7%98%E4%B9%8B%E6%8B%A5%E7%9A%84%E5%91%BC%E5%94%A4/release.json) |
-| 玛莉萝丝 | 热气蒸腾的女神 | 10600012 | `maliluosi_3_doa` | [已发布](characters/%E5%85%B6%E4%BB%96/%E7%8E%9B%E8%8E%89%E8%90%9D%E4%B8%9D/%E7%83%AD%E6%B0%94%E8%92%B8%E8%85%BE%E7%9A%84%E5%A5%B3%E7%A5%9E/release.json) |
-| 珍珠号 | 魔堡中的堕天使 | 9600141 | `zhenzhuhao_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E7%8F%8D%E7%8F%A0%E5%8F%B7/%E9%AD%94%E5%A0%A1%E4%B8%AD%E7%9A%84%E5%A0%95%E5%A4%A9%E4%BD%BF/release.json) |
-| 金鹿号 | 古堡中的恐怖淑女 | 9600031 | `jinluhao_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E9%87%91%E9%B9%BF%E5%8F%B7/%E5%8F%A4%E5%A0%A1%E4%B8%AD%E7%9A%84%E6%81%90%E6%80%96%E6%B7%91%E5%A5%B3/release.json) |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 安妮女王复仇号 | 隐秘之拥的呼唤 | 9600121 | `anninvwang_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E5%AE%89%E5%A6%AE%E5%A5%B3%E7%8E%8B%E5%A4%8D%E4%BB%87%E5%8F%B7/%E9%9A%90%E7%A7%98%E4%B9%8B%E6%8B%A5%E7%9A%84%E5%91%BC%E5%94%A4/release.json) | 未上架 |
+| 玛莉萝丝 | 热气蒸腾的女神 | 10600012 | `maliluosi_3_doa` | [已发布](characters/%E5%85%B6%E4%BB%96/%E7%8E%9B%E8%8E%89%E8%90%9D%E4%B8%9D/%E7%83%AD%E6%B0%94%E8%92%B8%E8%85%BE%E7%9A%84%E5%A5%B3%E7%A5%9E/release.json) | 未上架 |
+| 珍珠号 | 魔堡中的堕天使 | 9600141 | `zhenzhuhao_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E7%8F%8D%E7%8F%A0%E5%8F%B7/%E9%AD%94%E5%A0%A1%E4%B8%AD%E7%9A%84%E5%A0%95%E5%A4%A9%E4%BD%BF/release.json) | 未上架 |
+| 金鹿号 | 古堡中的恐怖淑女 | 9600031 | `jinluhao_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E9%87%91%E9%B9%BF%E5%8F%B7/%E5%8F%A4%E5%A0%A1%E4%B8%AD%E7%9A%84%E6%81%90%E6%80%96%E6%B7%91%E5%A5%B3/release.json) | 未上架 |
 
 ## 北方联合
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 喀琅施塔得 | 突击行动开始！ | 718011 | `kalangshitade_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%96%80%E7%90%85%E6%96%BD%E5%A1%94%E5%BE%97/%E7%AA%81%E5%87%BB%E8%A1%8C%E5%8A%A8%E5%BC%80%E5%A7%8B%EF%BC%81/release.json) |
-| 基洛夫 | 疾速截击 | 702042 | `jiluofu_3` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%9F%BA%E6%B4%9B%E5%A4%AB/%E7%96%BE%E9%80%9F%E6%88%AA%E5%87%BB/release.json) |
-| 威严 | 囚牢里的危险兔 | 701021 | `weiyan_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E5%9B%9A%E7%89%A2%E9%87%8C%E7%9A%84%E5%8D%B1%E9%99%A9%E5%85%94/release.json) |
-| 威严 | 突袭！暗黑基地！ | 701023 | `weiyan_4` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E7%AA%81%E8%A2%AD%EF%BC%81%E6%9A%97%E9%BB%91%E5%9F%BA%E5%9C%B0%EF%BC%81/release.json) |
-| 威严 | 野兔和蒸汽房 | 701025 | `weiyan_6` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E9%87%8E%E5%85%94%E5%92%8C%E8%92%B8%E6%B1%BD%E6%88%BF/release.json) |
-| 库尔斯克 | 雾中雪狼 | 703021 | `kuersike_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B/%E9%9B%BE%E4%B8%AD%E9%9B%AA%E7%8B%BC/release.json) |
-| 纳希莫夫海军上将 | 聚光灯下的初体验 | 799021 | `naximofu_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E7%BA%B3%E5%B8%8C%E8%8E%AB%E5%A4%AB%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E8%81%9A%E5%85%89%E7%81%AF%E4%B8%8B%E7%9A%84%E5%88%9D%E4%BD%93%E9%AA%8C/release.json) |
-| 苏维埃同盟 | 天幕危机 | 705021 | `suweiaitongmeng_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E8%8B%8F%E7%BB%B4%E5%9F%83%E5%90%8C%E7%9B%9F/%E5%A4%A9%E5%B9%95%E5%8D%B1%E6%9C%BA/release.json) |
-| 苏维埃同盟 | 缠丝审讯 | 705022 | `suweiaitongmeng_3` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E8%8B%8F%E7%BB%B4%E5%9F%83%E5%90%8C%E7%9B%9F/%E7%BC%A0%E4%B8%9D%E5%AE%A1%E8%AE%AF/release.json) |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 喀琅施塔得 | 突击行动开始！ | 718011 | `kalangshitade_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%96%80%E7%90%85%E6%96%BD%E5%A1%94%E5%BE%97/%E7%AA%81%E5%87%BB%E8%A1%8C%E5%8A%A8%E5%BC%80%E5%A7%8B%EF%BC%81/release.json) | 未上架 |
+| 基洛夫 | 疾速截击 | 702042 | `jiluofu_3` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%9F%BA%E6%B4%9B%E5%A4%AB/%E7%96%BE%E9%80%9F%E6%88%AA%E5%87%BB/release.json) | 未上架 |
+| 威严 | 囚牢里的危险兔 | 701021 | `weiyan_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E5%9B%9A%E7%89%A2%E9%87%8C%E7%9A%84%E5%8D%B1%E9%99%A9%E5%85%94/release.json) | 未上架 |
+| 威严 | 突袭！暗黑基地！ | 701023 | `weiyan_4` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E7%AA%81%E8%A2%AD%EF%BC%81%E6%9A%97%E9%BB%91%E5%9F%BA%E5%9C%B0%EF%BC%81/release.json) | 未上架 |
+| 威严 | 野兔和蒸汽房 | 701025 | `weiyan_6` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E9%87%8E%E5%85%94%E5%92%8C%E8%92%B8%E6%B1%BD%E6%88%BF/release.json) | 未上架 |
+| 库尔斯克 | 雾中雪狼 | 703021 | `kuersike_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B/%E9%9B%BE%E4%B8%AD%E9%9B%AA%E7%8B%BC/release.json) | 未上架 |
+| 纳希莫夫海军上将 | 聚光灯下的初体验 | 799021 | `naximofu_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E7%BA%B3%E5%B8%8C%E8%8E%AB%E5%A4%AB%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E8%81%9A%E5%85%89%E7%81%AF%E4%B8%8B%E7%9A%84%E5%88%9D%E4%BD%93%E9%AA%8C/release.json) | 未上架 |
+| 苏维埃同盟 | 天幕危机 | 705021 | `suweiaitongmeng_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E8%8B%8F%E7%BB%B4%E5%9F%83%E5%90%8C%E7%9B%9F/%E5%A4%A9%E5%B9%95%E5%8D%B1%E6%9C%BA/release.json) | 未上架 |
+| 苏维埃同盟 | 缠丝审讯 | 705022 | `suweiaitongmeng_3` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E8%8B%8F%E7%BB%B4%E5%9F%83%E5%90%8C%E7%9B%9F/%E7%BC%A0%E4%B8%9D%E5%AE%A1%E8%AE%AF/release.json) | 未上架 |
 
 ## 撒丁帝国
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 戈里齐亚 | 办公室的“隔阂” | 603061 | `geliqiya_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%88%88%E9%87%8C%E9%BD%90%E4%BA%9A/%E5%8A%9E%E5%85%AC%E5%AE%A4%E7%9A%84%E2%80%9C%E9%9A%94%E9%98%82%E2%80%9D/release.json) |
-| 扎拉 | 泳池边的“偶遇” | 603021 | `zhala_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%89%8E%E6%8B%89/%E6%B3%B3%E6%B1%A0%E8%BE%B9%E7%9A%84%E2%80%9C%E5%81%B6%E9%81%87%E2%80%9D/release.json) |
-| 拉斐尔 | 爱与美的秘密珍藏 | 605081 | `lafeier_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%8B%89%E6%96%90%E5%B0%94/%E7%88%B1%E4%B8%8E%E7%BE%8E%E7%9A%84%E7%A7%98%E5%AF%86%E7%8F%8D%E8%97%8F/release.json) |
-| 波拉 | 水边的事故？ | 603031 | `bola_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%B3%A2%E6%8B%89/%E6%B0%B4%E8%BE%B9%E7%9A%84%E4%BA%8B%E6%95%85%EF%BC%9F/release.json) |
-| 维托里奥·维内托 | 拉斯佩齐亚之花 | 605011 | `weineituo_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E7%BB%B4%E5%86%85%E6%89%98/%E6%8B%89%E6%96%AF%E4%BD%A9%E9%BD%90%E4%BA%9A%E4%B9%8B%E8%8A%B1/release.json) |
-| 罗马 | 午夜的白天鹅 | 605031 | `luoma_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E7%BD%97%E9%A9%AC/%E5%8D%88%E5%A4%9C%E7%9A%84%E7%99%BD%E5%A4%A9%E9%B9%85/release.json) |
-| 那不勒斯 | Dreamy Night | 699021 | `nabulesi_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E9%82%A3%E4%B8%8D%E5%8B%92%E6%96%AF/Dreamy%20Night/release.json) |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 戈里齐亚 | 办公室的“隔阂” | 603061 | `geliqiya_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%88%88%E9%87%8C%E9%BD%90%E4%BA%9A/%E5%8A%9E%E5%85%AC%E5%AE%A4%E7%9A%84%E2%80%9C%E9%9A%94%E9%98%82%E2%80%9D/release.json) | 未上架 |
+| 扎拉 | 泳池边的“偶遇” | 603021 | `zhala_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%89%8E%E6%8B%89/%E6%B3%B3%E6%B1%A0%E8%BE%B9%E7%9A%84%E2%80%9C%E5%81%B6%E9%81%87%E2%80%9D/release.json) | 未上架 |
+| 拉斐尔 | 爱与美的秘密珍藏 | 605081 | `lafeier_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%8B%89%E6%96%90%E5%B0%94/%E7%88%B1%E4%B8%8E%E7%BE%8E%E7%9A%84%E7%A7%98%E5%AF%86%E7%8F%8D%E8%97%8F/release.json) | 未上架 |
+| 波拉 | 水边的事故？ | 603031 | `bola_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E6%B3%A2%E6%8B%89/%E6%B0%B4%E8%BE%B9%E7%9A%84%E4%BA%8B%E6%95%85%EF%BC%9F/release.json) | 未上架 |
+| 维托里奥·维内托 | 拉斯佩齐亚之花 | 605011 | `weineituo_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E7%BB%B4%E5%86%85%E6%89%98/%E6%8B%89%E6%96%AF%E4%BD%A9%E9%BD%90%E4%BA%9A%E4%B9%8B%E8%8A%B1/release.json) | 未上架 |
+| 罗马 | 午夜的白天鹅 | 605031 | `luoma_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E7%BD%97%E9%A9%AC/%E5%8D%88%E5%A4%9C%E7%9A%84%E7%99%BD%E5%A4%A9%E9%B9%85/release.json) | 未上架 |
+| 那不勒斯 | Dreamy Night | 699021 | `nabulesi_2` | [已发布](characters/%E6%92%92%E4%B8%81%E5%B8%9D%E5%9B%BD/%E9%82%A3%E4%B8%8D%E5%8B%92%E6%96%AF/Dreamy%20Night/release.json) | 未上架 |
 
 ## 白鹰
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 企业 | Wind Catcher | 107066 | `qiye_7` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/Wind%20Catcher/release.json) |
-| 企业 | 天际的潜水者 | 137060 | `qiye_9` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85/release.json) |
-| 企业 | 雨霁于心晴之时 | 137061 | `qiye_10` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E9%9B%A8%E9%9C%81%E4%BA%8E%E5%BF%83%E6%99%B4%E4%B9%8B%E6%97%B6/release.json) |
-| 克利夫兰 | 骑士之夜 | 102092 | `kelifulan_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E9%AA%91%E5%A3%AB%E4%B9%8B%E5%A4%9C/release.json) |
-| 克利夫兰 | 休息室的意外邂逅？ | 102097 | `kelifulan_8` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E4%BC%91%E6%81%AF%E5%AE%A4%E7%9A%84%E6%84%8F%E5%A4%96%E9%82%82%E9%80%85%EF%BC%9F/release.json) |
-| 关岛 | 魅力舞台 | 118021 | `guandao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E9%AD%85%E5%8A%9B%E8%88%9E%E5%8F%B0/release.json) |
-| 关岛 | 女忍者的危险综艺秀 | 118022 | `guandao_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E5%A5%B3%E5%BF%8D%E8%80%85%E7%9A%84%E5%8D%B1%E9%99%A9%E7%BB%BC%E8%89%BA%E7%A7%80/release.json) |
-| 列克星敦II | 轻飘飘的拂拭时光 | 107161 | `liekexingdunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%88%97%E5%85%8B%E6%98%9F%E6%95%A6II/%E8%BD%BB%E9%A3%98%E9%A3%98%E7%9A%84%E6%8B%82%E6%8B%AD%E6%97%B6%E5%85%89/release.json) |
-| 北卡罗来纳 | 秘密的换装练习？ | 105121 | `beikaluolaina_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release.json) |
-| 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%AE%89%E6%99%AE%E6%95%A6II/%E7%AB%9E%E6%B3%B3%E4%B9%8B%E6%98%9F/release.json) |
-| 匹兹堡 | 斟酒女郎的赌局 | 103281 | `pizibao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%B9%E5%85%B9%E5%A0%A1/%E6%96%9F%E9%85%92%E5%A5%B3%E9%83%8E%E7%9A%84%E8%B5%8C%E5%B1%80/release.json) |
-| 博伊西 | 羞怯的蓝宝石 | 102291 | `boyixi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8D%9A%E4%BC%8A%E8%A5%BF/%E7%BE%9E%E6%80%AF%E7%9A%84%E8%93%9D%E5%AE%9D%E7%9F%B3/release.json) |
-| 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release.json) |
-| 圣路易斯 | 雪下之饮 | 102132 | `shengluyisi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%9B%AA%E4%B8%8B%E4%B9%8B%E9%A5%AE/release.json) |
-| 圣路易斯 | Luxury Handle | 102133 | `shengluyisi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/Luxury%20Handle/release.json) |
-| 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%82%AE%E8%BD%AE%E4%B8%8A%E7%9A%84%E8%AF%B1%E4%BA%BA%E5%8D%88%E5%90%8E/release.json) |
-| 埃塞克斯 | Craft Fairytail | 107092 | `aisaikesi_4` | 待制作 |
-| 埃尔德里奇 | 正月的牵手 | 101263 | `aierdeliqi_4` | 待制作 |
-| 埃尔德里奇 | 喵喵偶像团？ | 101264 | `aierdeliqi_5` | 待制作 |
-| 奇尔沙治 | Allnight Charge | 199041 | `qiershazhi_2` | 待制作 |
-| 安克雷奇 | 海豚、海洋、游泳课 | 199031 | `ankeleiqi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E6%B5%B7%E8%B1%9A%E3%80%81%E6%B5%B7%E6%B4%8B%E3%80%81%E6%B8%B8%E6%B3%B3%E8%AF%BE/release.json) |
-| 安克雷奇 | 舟畔共明月 | 199032 | `ankeleiqi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json) |
-| 安克雷奇 | 香甜牛奶味之夜 | 199033 | `ankeleiqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E9%A6%99%E7%94%9C%E7%89%9B%E5%A5%B6%E5%91%B3%E4%B9%8B%E5%A4%9C/release.json) |
-| 巴尔的摩 | 夜风Minuet | 103163 | `baerdimo_5` | 待制作 |
-| 巴尔的摩 | 迅疾的蓝星 | 103165 | `baerdimo_6` | 待制作 |
-| 布莱默顿 | 功夫少女！ | 103242 | `bulaimodun_4` | 待制作 |
-| 布莱默顿 | Happy Dating！ | 103243 | `bulaimodun_2` | 待制作 |
-| 布莱默顿 | 悠然放松时光 | 103244 | `bulaimodun_5` | 待制作 |
-| 库珀 | 烈日的网球场 | 101441 | `kubo_2` | 待制作 |
-| 拉菲 | 白兔迎春 | 101173 | `lafei_4` | 待制作 |
-| 拉菲II | 睡意满满忙碌DAY | 101511 | `lafeiII_3` | 待制作 |
-| 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | 待制作 |
-| 新泽西 | 漆黑的超极速前奏 | 105174 | `xinzexi_5` | 待制作 |
-| 海伦娜 | 耀眼的波纹 | 102053 | `hailunna_4` | 待制作 |
-| 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | 待制作 |
-| 火奴鲁鲁 | 两人的夏日祭 | 102124 | `huonululu_5` | 待制作 |
-| 科本斯 | 心动营养灌输中 | 107251 | `kebensi_2` | 待制作 |
-| 约克城II | 交错的温柔时光 | 107102 | `yuekechengII_3` | 待制作 |
-| 艾伦·萨姆纳 | Charming Rabbit | 101451 | `ailunsamuna_2` | 待制作 |
-| 艾伦·萨姆纳 | 双面侠盗 | 101452 | `ailunsamuna_3` | 待制作 |
-| 里诺 | bunny·reno！ | 102263 | `linuo_3` | 待制作 |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 企业 | Wind Catcher | 107066 | `qiye_7` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/Wind%20Catcher/release.json) | 未上架 |
+| 企业 | 天际的潜水者 | 137060 | `qiye_9` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85/release.json) | 未上架 |
+| 企业 | 雨霁于心晴之时 | 137061 | `qiye_10` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E9%9B%A8%E9%9C%81%E4%BA%8E%E5%BF%83%E6%99%B4%E4%B9%8B%E6%97%B6/release.json) | 未上架 |
+| 克利夫兰 | 骑士之夜 | 102092 | `kelifulan_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E9%AA%91%E5%A3%AB%E4%B9%8B%E5%A4%9C/release.json) | 未上架 |
+| 克利夫兰 | 休息室的意外邂逅？ | 102097 | `kelifulan_8` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E4%BC%91%E6%81%AF%E5%AE%A4%E7%9A%84%E6%84%8F%E5%A4%96%E9%82%82%E9%80%85%EF%BC%9F/release.json) | 未上架 |
+| 关岛 | 魅力舞台 | 118021 | `guandao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E9%AD%85%E5%8A%9B%E8%88%9E%E5%8F%B0/release.json) | 未上架 |
+| 关岛 | 女忍者的危险综艺秀 | 118022 | `guandao_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E5%A5%B3%E5%BF%8D%E8%80%85%E7%9A%84%E5%8D%B1%E9%99%A9%E7%BB%BC%E8%89%BA%E7%A7%80/release.json) | 未上架 |
+| 列克星敦II | 轻飘飘的拂拭时光 | 107161 | `liekexingdunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%88%97%E5%85%8B%E6%98%9F%E6%95%A6II/%E8%BD%BB%E9%A3%98%E9%A3%98%E7%9A%84%E6%8B%82%E6%8B%AD%E6%97%B6%E5%85%89/release.json) | 未上架 |
+| 北卡罗来纳 | 秘密的换装练习？ | 105121 | `beikaluolaina_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release.json) | 未上架 |
+| 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%AE%89%E6%99%AE%E6%95%A6II/%E7%AB%9E%E6%B3%B3%E4%B9%8B%E6%98%9F/release.json) | 未上架 |
+| 匹兹堡 | 斟酒女郎的赌局 | 103281 | `pizibao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%B9%E5%85%B9%E5%A0%A1/%E6%96%9F%E9%85%92%E5%A5%B3%E9%83%8E%E7%9A%84%E8%B5%8C%E5%B1%80/release.json) | 未上架 |
+| 博伊西 | 羞怯的蓝宝石 | 102291 | `boyixi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8D%9A%E4%BC%8A%E8%A5%BF/%E7%BE%9E%E6%80%AF%E7%9A%84%E8%93%9D%E5%AE%9D%E7%9F%B3/release.json) | 未上架 |
+| 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release.json) | 未上架 |
+| 圣路易斯 | 雪下之饮 | 102132 | `shengluyisi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%9B%AA%E4%B8%8B%E4%B9%8B%E9%A5%AE/release.json) | 未上架 |
+| 圣路易斯 | Luxury Handle | 102133 | `shengluyisi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/Luxury%20Handle/release.json) | 未上架 |
+| 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%82%AE%E8%BD%AE%E4%B8%8A%E7%9A%84%E8%AF%B1%E4%BA%BA%E5%8D%88%E5%90%8E/release.json) | 未上架 |
+| 埃塞克斯 | Craft Fairytail | 107092 | `aisaikesi_4` | 待制作 | 未上架 |
+| 埃尔德里奇 | 正月的牵手 | 101263 | `aierdeliqi_4` | 待制作 | 未上架 |
+| 埃尔德里奇 | 喵喵偶像团？ | 101264 | `aierdeliqi_5` | 待制作 | 未上架 |
+| 奇尔沙治 | Allnight Charge | 199041 | `qiershazhi_2` | 待制作 | 未上架 |
+| 安克雷奇 | 海豚、海洋、游泳课 | 199031 | `ankeleiqi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E6%B5%B7%E8%B1%9A%E3%80%81%E6%B5%B7%E6%B4%8B%E3%80%81%E6%B8%B8%E6%B3%B3%E8%AF%BE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846627745) |
+| 安克雷奇 | 舟畔共明月 | 199032 | `ankeleiqi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846618262) |
+| 安克雷奇 | 香甜牛奶味之夜 | 199033 | `ankeleiqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E9%A6%99%E7%94%9C%E7%89%9B%E5%A5%B6%E5%91%B3%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846661648) |
+| 巴尔的摩 | 夜风Minuet | 103163 | `baerdimo_5` | 待制作 | 未上架 |
+| 巴尔的摩 | 迅疾的蓝星 | 103165 | `baerdimo_6` | 待制作 | 未上架 |
+| 布莱默顿 | 功夫少女！ | 103242 | `bulaimodun_4` | 待制作 | 未上架 |
+| 布莱默顿 | Happy Dating！ | 103243 | `bulaimodun_2` | 待制作 | 未上架 |
+| 布莱默顿 | 悠然放松时光 | 103244 | `bulaimodun_5` | 待制作 | 未上架 |
+| 库珀 | 烈日的网球场 | 101441 | `kubo_2` | 待制作 | 未上架 |
+| 拉菲 | 白兔迎春 | 101173 | `lafei_4` | 待制作 | 未上架 |
+| 拉菲II | 睡意满满忙碌DAY | 101511 | `lafeiII_3` | 待制作 | 未上架 |
+| 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | 待制作 | 未上架 |
+| 新泽西 | 漆黑的超极速前奏 | 105174 | `xinzexi_5` | 待制作 | 未上架 |
+| 海伦娜 | 耀眼的波纹 | 102053 | `hailunna_4` | 待制作 | 未上架 |
+| 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | 待制作 | 未上架 |
+| 火奴鲁鲁 | 两人的夏日祭 | 102124 | `huonululu_5` | 待制作 | 未上架 |
+| 科本斯 | 心动营养灌输中 | 107251 | `kebensi_2` | 待制作 | 未上架 |
+| 约克城II | 交错的温柔时光 | 107102 | `yuekechengII_3` | 待制作 | 未上架 |
+| 艾伦·萨姆纳 | Charming Rabbit | 101451 | `ailunsamuna_2` | 待制作 | 未上架 |
+| 艾伦·萨姆纳 | 双面侠盗 | 101452 | `ailunsamuna_3` | 待制作 | 未上架 |
+| 里诺 | bunny·reno！ | 102263 | `linuo_3` | 待制作 | 未上架 |
 
 ## 皇家
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 伊丽莎白女王 | Maid·My·Highness | 205015 | `yilishabai_6` | 待制作 |
-| 光荣 | 凉夜香雪 | 207062 | `guangrong_3` | 待制作 |
-| 光辉 | 二人的学习时间 | 207037 | `guanghui_7` | 待制作 |
-| 前卫 | 摇摆不定的伪装 | 205131 | `qianwei_2` | 待制作 |
-| 半人马 | 沙滨的水之精灵 | 206041 | `banrenma_2` | 待制作 |
-| 卡律布狄斯 | 治愈的红闺 | 202301 | `kalvbudisi_2` | 待制作 |
-| 可畏 | 值日时的春心萌动 | 207053 | `kewei_4` | 待制作 |
-| 可畏 | 纪念印记 | 207055 | `kewei_6` | 待制作 |
-| 君主 | 海滩享受计划 | 299024 | `junzhu_5` | 待制作 |
-| 吸血鬼 | 夜姬的正装? | 201233 | `xixuegui_4` | 待制作 |
-| 天狼星 | 盛夏的Seirios  | 202202 | `tianlangxing_3` | 待制作 |
-| 天狼星 | 至高乐园的白兔 | 202204 | `tianlangxing_5` | 待制作 |
-| 德文郡 | 红月下的恶魔 | 203131 | `dewenjun_2` | 待制作 |
-| 怨仇 | 杯盏盈芳华 | 207072 | `yuanchou_3` | 待制作 |
-| 柴郡 | 音乐绚烂CaitSith | 299032 | `chaijun_3` | 待制作 |
-| 柴郡 | 冰雪公主 | 299033 | `chaijun_4` | 待制作 |
-| 柴郡 | 绚烂夜梦 | 299034 | `chaijun_5` | 待制作 |
-| 标枪 | 沙滩野餐会 | 201212 | `biaoqiang_3` | 待制作 |
-| 欧若拉 | 渝城秘技 | 202153 | `ouruola_4` | 待制作 |
-| 特拉法尔加 | 海风与夜语 | 201381 | `telafaerjia_2` | 待制作 |
-| 独角兽 | 憧憬的约会日 | 206033 | `dujiaoshou_4` | 待制作 |
-| 独角兽 | 天使的My Night | 206035 | `dujiaoshou_6` | 待制作 |
-| 狮 | 沙滩的慵懒主宰 | 205161 | `shi_2` | 待制作 |
-| 百眼巨人 | 特训中的威严之人 | 206023 | `baiyanjuren_4` | 待制作 |
-| 皇家方舟 | 晚会的守护者 | 207022 | `huangjiafangzhou_3` | 待制作 |
-| 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | 待制作 |
-| 贝尔法斯特 | 彩云之玫瑰 | 202121 | `beierfasite_2` | 待制作 |
-| 赫敏 | 温柔的纯白天使 | 202271 | `hemin_3` | 待制作 |
-| 赫敏 | 纯白的悠闲假日 | 202272 | `hemin_2` | 待制作 |
-| 阿尔比恩 | 香气来朱阁 | 206072 | `aerbien_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E5%B0%94%E6%AF%94%E6%81%A9/%E9%A6%99%E6%B0%94%E6%9D%A5%E6%9C%B1%E9%98%81/release.json) |
-| 阿贝克隆比 | 坏坏兔的恶作剧！ | 213042 | `abeikelongbi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json) |
-| 阿贝克隆比 | 坏坏兔的恶作剧！（HX版） | 213042 | `abeikelongbi_3_hx` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json) |
-| 雅努斯 | 万圣喵喵惊悚夜 | 201351 | `yanusi_3` | 待制作 |
-| 黑太子 | White Princess | 202241 | `heitaizi_2` | 待制作 |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 伊丽莎白女王 | Maid·My·Highness | 205015 | `yilishabai_6` | 待制作 | 未上架 |
+| 光荣 | 凉夜香雪 | 207062 | `guangrong_3` | 待制作 | 未上架 |
+| 光辉 | 二人的学习时间 | 207037 | `guanghui_7` | 待制作 | 未上架 |
+| 前卫 | 摇摆不定的伪装 | 205131 | `qianwei_2` | 待制作 | 未上架 |
+| 半人马 | 沙滨的水之精灵 | 206041 | `banrenma_2` | 待制作 | 未上架 |
+| 卡律布狄斯 | 治愈的红闺 | 202301 | `kalvbudisi_2` | 待制作 | 未上架 |
+| 可畏 | 值日时的春心萌动 | 207053 | `kewei_4` | 待制作 | 未上架 |
+| 可畏 | 纪念印记 | 207055 | `kewei_6` | 待制作 | 未上架 |
+| 君主 | 海滩享受计划 | 299024 | `junzhu_5` | 待制作 | 未上架 |
+| 吸血鬼 | 夜姬的正装? | 201233 | `xixuegui_4` | 待制作 | 未上架 |
+| 天狼星 | 盛夏的Seirios  | 202202 | `tianlangxing_3` | 待制作 | 未上架 |
+| 天狼星 | 至高乐园的白兔 | 202204 | `tianlangxing_5` | 待制作 | 未上架 |
+| 德文郡 | 红月下的恶魔 | 203131 | `dewenjun_2` | 待制作 | 未上架 |
+| 怨仇 | 杯盏盈芳华 | 207072 | `yuanchou_3` | 待制作 | 未上架 |
+| 柴郡 | 音乐绚烂CaitSith | 299032 | `chaijun_3` | 待制作 | 未上架 |
+| 柴郡 | 冰雪公主 | 299033 | `chaijun_4` | 待制作 | 未上架 |
+| 柴郡 | 绚烂夜梦 | 299034 | `chaijun_5` | 待制作 | 未上架 |
+| 标枪 | 沙滩野餐会 | 201212 | `biaoqiang_3` | 待制作 | 未上架 |
+| 欧若拉 | 渝城秘技 | 202153 | `ouruola_4` | 待制作 | 未上架 |
+| 特拉法尔加 | 海风与夜语 | 201381 | `telafaerjia_2` | 待制作 | 未上架 |
+| 独角兽 | 憧憬的约会日 | 206033 | `dujiaoshou_4` | 待制作 | 未上架 |
+| 独角兽 | 天使的My Night | 206035 | `dujiaoshou_6` | 待制作 | 未上架 |
+| 狮 | 沙滩的慵懒主宰 | 205161 | `shi_2` | 待制作 | 未上架 |
+| 百眼巨人 | 特训中的威严之人 | 206023 | `baiyanjuren_4` | 待制作 | 未上架 |
+| 皇家方舟 | 晚会的守护者 | 207022 | `huangjiafangzhou_3` | 待制作 | 未上架 |
+| 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | 待制作 | 未上架 |
+| 贝尔法斯特 | 彩云之玫瑰 | 202121 | `beierfasite_2` | 待制作 | 未上架 |
+| 赫敏 | 温柔的纯白天使 | 202271 | `hemin_3` | 待制作 | 未上架 |
+| 赫敏 | 纯白的悠闲假日 | 202272 | `hemin_2` | 待制作 | 未上架 |
+| 阿尔比恩 | 香气来朱阁 | 206072 | `aerbien_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E5%B0%94%E6%AF%94%E6%81%A9/%E9%A6%99%E6%B0%94%E6%9D%A5%E6%9C%B1%E9%98%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846602977) |
+| 阿贝克隆比 | 坏坏兔的恶作剧！ | 213042 | `abeikelongbi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846609459) |
+| 阿贝克隆比 | 坏坏兔的恶作剧！（HX版） | 213042 | `abeikelongbi_3_hx` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846608397) |
+| 雅努斯 | 万圣喵喵惊悚夜 | 201351 | `yanusi_3` | 待制作 | 未上架 |
+| 黑太子 | White Princess | 202241 | `heitaizi_2` | 待制作 | 未上架 |
 
 ## 维希教廷
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 克莱蒙梭 | 金日煦风 | 905021 | `kelaimengsuo_2` | 待制作 |
-| 恶毒 | 秘密基地的Mercredi | 901112 | `edu_3` | 待制作 |
-| 恶毒 | 懒懒的白兔 | 901113 | `edu_4` | 待制作 |
-| 拉·加利索尼埃 | 春晓醉梦 | 902012 | `jialisuoniye_4` | 待制作 |
-| 拉·加利索尼埃 | 黑猫与南瓜之夜 | 902013 | `jialisuoniye_3` | 待制作 |
-| 敦刻尔克 | “甜蜜”夏日 | 904011 | `dunkeerke_2` | 待制作 |
-| 斯特拉斯堡 | 赛场上的电子妖精 | 904021 | `sitelasibao_2` | 待制作 |
-| 莫加多尔 | 静谧一隅的燥热 | 901071 | `mojiaduoer_2` | 待制作 |
-| 莫加多尔 | 嗅诊的护理天使 | 901072 | `mojiaduoer_3` | 待制作 |
-| 让·巴尔 | 秘密的Après midi | 905012 | `rangbaer_3` | 待制作 |
-| 让·巴尔 | 舶刀Première neige | 905013 | `rangbaer_4` | 待制作 |
-| 让·巴尔 | 灯映星展 | 905014 | `rangbaer_5` | 待制作 |
-| 霞飞 | 祝福的起步冲刺 | 907013 | `xiafei_4` | 待制作 |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 克莱蒙梭 | 金日煦风 | 905021 | `kelaimengsuo_2` | 待制作 | 未上架 |
+| 恶毒 | 秘密基地的Mercredi | 901112 | `edu_3` | 待制作 | 未上架 |
+| 恶毒 | 懒懒的白兔 | 901113 | `edu_4` | 待制作 | 未上架 |
+| 拉·加利索尼埃 | 春晓醉梦 | 902012 | `jialisuoniye_4` | 待制作 | 未上架 |
+| 拉·加利索尼埃 | 黑猫与南瓜之夜 | 902013 | `jialisuoniye_3` | 待制作 | 未上架 |
+| 敦刻尔克 | “甜蜜”夏日 | 904011 | `dunkeerke_2` | 待制作 | 未上架 |
+| 斯特拉斯堡 | 赛场上的电子妖精 | 904021 | `sitelasibao_2` | 待制作 | 未上架 |
+| 莫加多尔 | 静谧一隅的燥热 | 901071 | `mojiaduoer_2` | 待制作 | 未上架 |
+| 莫加多尔 | 嗅诊的护理天使 | 901072 | `mojiaduoer_3` | 待制作 | 未上架 |
+| 让·巴尔 | 秘密的Après midi | 905012 | `rangbaer_3` | 待制作 | 未上架 |
+| 让·巴尔 | 舶刀Première neige | 905013 | `rangbaer_4` | 待制作 | 未上架 |
+| 让·巴尔 | 灯映星展 | 905014 | `rangbaer_5` | 待制作 | 未上架 |
+| 霞飞 | 祝福的起步冲刺 | 907013 | `xiafei_4` | 待制作 | 未上架 |
 
 ## 自由鸢尾
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 伴尔维 | 清凉的甜蜜滋味 | 807022 | `banerwei_3` | 待制作 |
-| 埃米尔·贝尔汀 | 蓝色海岸 | 802011 | `aimierbeierding_2` | 待制作 |
-| 埃米尔·贝尔汀 | 「女仆」浪漫 | 802012 | `aimierbeierding_3` | 待制作 |
-| 布雷斯特 | 苍海织歌 | 899031 | `buleisite_2` | 待制作 |
-| 布雷斯特 | 良夜春景 | 899032 | `buleisite_3` | 待制作 |
-| 絮库夫 | 购物时光！ | 808011 | `xukufu_2` | 待制作 |
-| 絮库夫 | Loisirs balnéaires | 808012 | `xukufu_3` | 待制作 |
-| 贝劳森林 | 水色疗愈 | 806011 | `beilaosenlin_2` | 待制作 |
-| 路易九世 | 华服的圣骑士 | 899011 | `luyijiushi_2` | 待制作 |
-| 阿尔萨斯 | 盛夏的圣迹 | 805031 | `aersasi_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/release.json) |
-| 阿尔萨斯 | 圣宵之鬼的微醺 | 805032 | `aersasi_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E5%9C%A3%E5%AE%B5%E4%B9%8B%E9%AC%BC%E7%9A%84%E5%BE%AE%E9%86%BA/release.json) |
-| 马塞纳 | 醉甜之泉 | 804011 | `masaina_2` | 待制作 |
-| 黎塞留 | 潮风的Fleuron | 805011 | `lisailiu_2` | 待制作 |
-| 黎塞留 | 常緑Rêve prophétique | 805012 | `lisailiu_3` | 待制作 |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 伴尔维 | 清凉的甜蜜滋味 | 807022 | `banerwei_3` | 待制作 | 未上架 |
+| 埃米尔·贝尔汀 | 蓝色海岸 | 802011 | `aimierbeierding_2` | 待制作 | 未上架 |
+| 埃米尔·贝尔汀 | 「女仆」浪漫 | 802012 | `aimierbeierding_3` | 待制作 | 未上架 |
+| 布雷斯特 | 苍海织歌 | 899031 | `buleisite_2` | 待制作 | 未上架 |
+| 布雷斯特 | 良夜春景 | 899032 | `buleisite_3` | 待制作 | 未上架 |
+| 絮库夫 | 购物时光！ | 808011 | `xukufu_2` | 待制作 | 未上架 |
+| 絮库夫 | Loisirs balnéaires | 808012 | `xukufu_3` | 待制作 | 未上架 |
+| 贝劳森林 | 水色疗愈 | 806011 | `beilaosenlin_2` | 待制作 | 未上架 |
+| 路易九世 | 华服的圣骑士 | 899011 | `luyijiushi_2` | 待制作 | 未上架 |
+| 阿尔萨斯 | 盛夏的圣迹 | 805031 | `aersasi_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603192) |
+| 阿尔萨斯 | 圣宵之鬼的微醺 | 805032 | `aersasi_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E5%9C%A3%E5%AE%B5%E4%B9%8B%E9%AC%BC%E7%9A%84%E5%BE%AE%E9%86%BA/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603247) |
+| 马塞纳 | 醉甜之泉 | 804011 | `masaina_2` | 待制作 | 未上架 |
+| 黎塞留 | 潮风的Fleuron | 805011 | `lisailiu_2` | 待制作 | 未上架 |
+| 黎塞留 | 常緑Rêve prophétique | 805012 | `lisailiu_3` | 待制作 | 未上架 |
 
 ## 重樱
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 云仙 | 嬉水碧海 | 303191 | `yunxian_2` | 待制作 |
-| 云仙 | 万船集怀 | 303192 | `yunxian_3` | 待制作 |
-| 伊吹 | 永梦的青女 | 399011 | `yichui_2` | 待制作 |
-| 信浓 | 轰鸣的银轮 | 307082 | `xinnong_3` | 待制作 |
-| 信浓 | 白沙幽梦 | 307083 | `xinnong_4` | 待制作 |
-| 信浓 | 幻梦奇术 | 307084 | `xinnong_5` | 待制作 |
-| 信浓 | 相融一梦 | 307085 | `xinnong_6` | 待制作 |
-| 初月 | 八月恋夏 | 301891 | `chuyue_2` | 待制作 |
-| 名寄 | Electric Affection | 302291 | `mingji_2` | 待制作 |
-| 吹雪 | Music Pixy | 301013 | `chuixue_3` | 待制作 |
-| 吾妻 | 细语春霞 | 399041 | `wuqi_2` | 待制作 |
-| 吾妻 | 心向何方的指导课 | 399042 | `wuqi_3` | 待制作 |
-| 四万十 | 优哉游哉的龙神大人 | 399062 | `siwanshi_3` | 待制作 |
-| 大凤 | 毒苹果 | 307071 | `dafeng_2` | 待制作 |
-| 大凤 | 凤鸣春晓 | 307072 | `dafeng_4` | 待制作 |
-| 大凤 | 放学后的甜蜜时光 | 307074 | `dafeng_3` | 待制作 |
-| 大凤 | 海滨的白日美梦 | 307075 | `dafeng_6` | 待制作 |
-| 大凤 | 绮愿良宵 | 307076 | `dafeng_7` | 待制作 |
-| 天城 | 红鸢的闲暇片刻 | 304052 | `tiancheng_3` | 待制作 |
-| 天城 | 落于王座之花 | 307151 | `tiancheng_cv_2` | 待制作 |
-| 尾张 | 愿望为“爱” | 305132 | `weizhang_3` | 待制作 |
-| 岛风 | 最速兔兔的邀请函(?) | 301291 | `daofeng_4` | 待制作 |
-| 岛风 | 不思议国度的白兔 | 301292 | `daofeng_5` | 待制作 |
-| 明石 | 默认衣装 | 312010 | `mingshi` | 待制作 |
-| 樫野 | 温泉放松时间 | 319011 | `jianye_2` | 待制作 |
-| 樫野 | 绊倒的迷糊女仆 | 319012 | `jianye_3` | 待制作 |
-| 樫野 | 花绽之乐章 | 319013 | `jianye_4` | 待制作 |
-| 浅间 | 绽放于至深之夜 | 303201 | `qianjian_2` | 待制作 |
-| 渡良濑 | 不会消失的换装魔法 | 302251 | `dulianglai_2` | 待制作 |
-| 爱宕 | 盛夏进行曲 | 303121 | `aidang_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/release.json) |
-| 白凤 | 缭乱之花的忍者游戏 | 307161 | `baifeng_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/release.json) |
-| 白龙 | 丝竹喧阗 | 399052 | `bailong_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E9%BE%99/%E4%B8%9D%E7%AB%B9%E5%96%A7%E9%98%97/release.json) |
-| 绫波 | 黯然礼装 | 331051 | `lingbo_10` | 待制作 |
-| 翔鹤 | 散花舞鹤 | 307051 | `xianghe_2` | 待制作 |
-| 能代 | 祭典的秘境? | 302211 | `nengdai_2` | 待制作 |
-| 能代 | 阳光·沙滩·假日 | 302216 | `nengdai_3` | 待制作 |
-| 赤城 | 朝凰来仪 | 307014 | `chicheng_5` | 待制作 |
-| 近江 | 逃脱失败……？ | 305161 | `jinjiang_2` | 待制作 |
-| 酒匂 | 团子的诱惑 | 302231 | `jiuyun_2` | 待制作 |
-| 雪风 | 默认衣装 | 301160 | `xuefeng` | 待制作 |
-| 雪风 | 冬之雪风 | 301162 | `xuefeng_3` | 待制作 |
-| 风云 | 热茶与女仆修行 | 301863 | `fengyun_4` | 待制作 |
-| 骏河 | 百花庆云 | 305141 | `junhe_5` | 待制作 |
-| 骏河 | “不情愿”的圣夜祭 | 305143 | `junhe_4` | 待制作 |
-| 高雄 | 武者的“内在”修养 | 303117 | `gaoxiong_7` | 待制作 |
-| 龙凤 | 凤舞新年 | 306071 | `longfeng_2` | 待制作 |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 云仙 | 嬉水碧海 | 303191 | `yunxian_2` | 待制作 | 未上架 |
+| 云仙 | 万船集怀 | 303192 | `yunxian_3` | 待制作 | 未上架 |
+| 伊吹 | 永梦的青女 | 399011 | `yichui_2` | 待制作 | 未上架 |
+| 信浓 | 轰鸣的银轮 | 307082 | `xinnong_3` | 待制作 | 未上架 |
+| 信浓 | 白沙幽梦 | 307083 | `xinnong_4` | 待制作 | 未上架 |
+| 信浓 | 幻梦奇术 | 307084 | `xinnong_5` | 待制作 | 未上架 |
+| 信浓 | 相融一梦 | 307085 | `xinnong_6` | 待制作 | 未上架 |
+| 初月 | 八月恋夏 | 301891 | `chuyue_2` | 待制作 | 未上架 |
+| 名寄 | Electric Affection | 302291 | `mingji_2` | 待制作 | 未上架 |
+| 吹雪 | Music Pixy | 301013 | `chuixue_3` | 待制作 | 未上架 |
+| 吾妻 | 细语春霞 | 399041 | `wuqi_2` | 待制作 | 未上架 |
+| 吾妻 | 心向何方的指导课 | 399042 | `wuqi_3` | 待制作 | 未上架 |
+| 四万十 | 优哉游哉的龙神大人 | 399062 | `siwanshi_3` | 待制作 | 未上架 |
+| 大凤 | 毒苹果 | 307071 | `dafeng_2` | 待制作 | 未上架 |
+| 大凤 | 凤鸣春晓 | 307072 | `dafeng_4` | 待制作 | 未上架 |
+| 大凤 | 放学后的甜蜜时光 | 307074 | `dafeng_3` | 待制作 | 未上架 |
+| 大凤 | 海滨的白日美梦 | 307075 | `dafeng_6` | 待制作 | 未上架 |
+| 大凤 | 绮愿良宵 | 307076 | `dafeng_7` | 待制作 | 未上架 |
+| 天城 | 红鸢的闲暇片刻 | 304052 | `tiancheng_3` | 待制作 | 未上架 |
+| 天城 | 落于王座之花 | 307151 | `tiancheng_cv_2` | 待制作 | 未上架 |
+| 尾张 | 愿望为“爱” | 305132 | `weizhang_3` | 待制作 | 未上架 |
+| 岛风 | 最速兔兔的邀请函(?) | 301291 | `daofeng_4` | 待制作 | 未上架 |
+| 岛风 | 不思议国度的白兔 | 301292 | `daofeng_5` | 待制作 | 未上架 |
+| 明石 | 默认衣装 | 312010 | `mingshi` | 待制作 | 未上架 |
+| 樫野 | 温泉放松时间 | 319011 | `jianye_2` | 待制作 | 未上架 |
+| 樫野 | 绊倒的迷糊女仆 | 319012 | `jianye_3` | 待制作 | 未上架 |
+| 樫野 | 花绽之乐章 | 319013 | `jianye_4` | 待制作 | 未上架 |
+| 浅间 | 绽放于至深之夜 | 303201 | `qianjian_2` | 待制作 | 未上架 |
+| 渡良濑 | 不会消失的换装魔法 | 302251 | `dulianglai_2` | 待制作 | 未上架 |
+| 爱宕 | 盛夏进行曲 | 303121 | `aidang_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603300) |
+| 白凤 | 缭乱之花的忍者游戏 | 307161 | `baifeng_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603338) |
+| 白龙 | 丝竹喧阗 | 399052 | `bailong_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E9%BE%99/%E4%B8%9D%E7%AB%B9%E5%96%A7%E9%98%97/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846622378) |
+| 绫波 | 黯然礼装 | 331051 | `lingbo_10` | 待制作 | 未上架 |
+| 翔鹤 | 散花舞鹤 | 307051 | `xianghe_2` | 待制作 | 未上架 |
+| 能代 | 祭典的秘境? | 302211 | `nengdai_2` | 待制作 | 未上架 |
+| 能代 | 阳光·沙滩·假日 | 302216 | `nengdai_3` | 待制作 | 未上架 |
+| 赤城 | 朝凰来仪 | 307014 | `chicheng_5` | 待制作 | 未上架 |
+| 近江 | 逃脱失败……？ | 305161 | `jinjiang_2` | 待制作 | 未上架 |
+| 酒匂 | 团子的诱惑 | 302231 | `jiuyun_2` | 待制作 | 未上架 |
+| 雪风 | 默认衣装 | 301160 | `xuefeng` | 待制作 | 未上架 |
+| 雪风 | 冬之雪风 | 301162 | `xuefeng_3` | 待制作 | 未上架 |
+| 风云 | 热茶与女仆修行 | 301863 | `fengyun_4` | 待制作 | 未上架 |
+| 骏河 | 百花庆云 | 305141 | `junhe_5` | 待制作 | 未上架 |
+| 骏河 | “不情愿”的圣夜祭 | 305143 | `junhe_4` | 待制作 | 未上架 |
+| 高雄 | 武者的“内在”修养 | 303117 | `gaoxiong_7` | 待制作 | 未上架 |
+| 龙凤 | 凤舞新年 | 306071 | `longfeng_2` | 待制作 | 未上架 |
 
 ## 铁血
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| Z13 | 战略性约会进行时  | 401131 | `z13_2` | 待制作 |
-| Z46 | 夏之初体验 | 401461 | `Z46_2` | 待制作 |
-| Z46 | 少女的借物竞赛 | 401462 | `Z46_3` | 待制作 |
-| Z46 | 未知的闪亮舞台 | 401463 | `z46_4` | 待制作 |
-| 乌尔里希·冯·胡滕 | Mädchen Trümmer | 405031 | `wuerlixi_2` | 待制作 |
-| 乌尔里希·冯·胡滕 | 一骑绝尘 | 405032 | `wuerlixi_3` | 待制作 |
-| 俾斯麦 | 铁血的辉光 | 405011 | `bisimai_2` | 待制作 |
-| 俾斯麦 | 未完成的圣诞惊喜 | 405013 | `bisimai_4` | 待制作 |
-| 兴登堡 | 微醺胜负 | 499091 | `xingdengbao_2` | 待制作 |
-| 兴登堡 | 深阁舞戏 | 499092 | `xingdengbao_3` | 待制作 |
-| 吕佐夫 | 永夜的赤之贵族 | 404041 | `lvzuofu_2` | 待制作 |
-| 埃吉尔 | 港区的龙女仆 | 499051 | `aijier_2` | 待制作 |
-| 埃吉尔 | 金龙腾祥云 | 499052 | `aijier_3` | 待制作 |
-| 埃吉尔 | 私密闲暇时 | 499053 | `aijier_4` | 待制作 |
-| 埃姆登 | 黑白的夜之主 | 402071 | `aimudeng_2` | 待制作 |
-| 威悉 | 黯调铅华 | 406012 | `weixi_2` | 待制作 |
-| 弗里茨·鲁梅 | Schwarzes Kaninchen | 407041 | `fulici_2` | 待制作 |
-| 彼得·史特拉塞 | 节庆的Chronos | 407031 | `shitelasai_2` | 待制作 |
-| 德意志 | 艳阳下的“福利”时间 | 403042 | `deyizhi_3` | 待制作 |
-| 提尔比茨 | 冰雪消融的夏日 | 405021 | `tierbici_2` | 待制作 |
-| 斯佩伯爵海军上将 | 铁血♥最可爱 | 403054 | `sipeibojue_5` | 待制作 |
-| 易北 | 清纯的“反派小姐”？ | 406022 | `yibei_3` | 待制作 |
-| 曾克海军上将 | 心动审讯练习中  | 404071 | `zengkehaijunshangjiang_2` | 待制作 |
-| 格奈森瑙 | 梦魇魅影 | 404021 | `genaisennao_2` | 待制作 |
-| 梅克伦堡 | 作茧自缚 | 499101 | `meikelunbao_2` | 待制作 |
-| 欧根亲王 | Final Lap | 403034 | `ougen_5` | 待制作 |
-| 欧根亲王 | 沉醉于夜 | 403035 | `ougen_6` | 待制作 |
-| 欧根亲王 | 微醺与试探的距离 | 403037 | `ougen_8` | 待制作 |
-| 海因里希亲王 | 泳池边的救生兔(?) | 403092 | `haiyinlixi_2` | 待制作 |
-| 罗恩 | 苍翠的安眠曲 | 499012 | `luoen_4` | 待制作 |
-| 美因茨 | 静雅之所的安逸 | 499033 | `meiyinci_3` | 待制作 |
-| 腓特烈·卡尔 | 夏日防晒计划 | 403142 | `feiteliekaer_3` | 待制作 |
-| 腓特烈大帝 | 相会于盛夏之夜 | 499022 | `feiteliedadi_3` | 待制作 |
-| 腓特烈大帝 | 红封之礼 | 499023 | `feiteliedadi_4` | 待制作 |
-| 阿达尔伯特亲王 | 闭店后的特别时光 | 403101 | `adaerbote_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json) |
-| 阿达尔伯特亲王 | 浴室中的小小意外 | 403102 | `adaerbote_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/release.json) |
-| 雷根斯堡 | 暗之龙，光之岸 | 402101 | `Leigensibao_2` | 待制作 |
-| 鲁普雷希特亲王 | 腾龙戏春？ | 499071 | `lupuleixite_2` | 待制作 |
-| 齐柏林伯爵 | 沙滩上的乌尔德 | 407011 | `qibolin_2` | 待制作 |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| Z13 | 战略性约会进行时  | 401131 | `z13_2` | 待制作 | 未上架 |
+| Z46 | 夏之初体验 | 401461 | `Z46_2` | 待制作 | 未上架 |
+| Z46 | 少女的借物竞赛 | 401462 | `Z46_3` | 待制作 | 未上架 |
+| Z46 | 未知的闪亮舞台 | 401463 | `z46_4` | 待制作 | 未上架 |
+| 乌尔里希·冯·胡滕 | Mädchen Trümmer | 405031 | `wuerlixi_2` | 待制作 | 未上架 |
+| 乌尔里希·冯·胡滕 | 一骑绝尘 | 405032 | `wuerlixi_3` | 待制作 | 未上架 |
+| 俾斯麦 | 铁血的辉光 | 405011 | `bisimai_2` | 待制作 | 未上架 |
+| 俾斯麦 | 未完成的圣诞惊喜 | 405013 | `bisimai_4` | 待制作 | 未上架 |
+| 兴登堡 | 微醺胜负 | 499091 | `xingdengbao_2` | 待制作 | 未上架 |
+| 兴登堡 | 深阁舞戏 | 499092 | `xingdengbao_3` | 待制作 | 未上架 |
+| 吕佐夫 | 永夜的赤之贵族 | 404041 | `lvzuofu_2` | 待制作 | 未上架 |
+| 埃吉尔 | 港区的龙女仆 | 499051 | `aijier_2` | 待制作 | 未上架 |
+| 埃吉尔 | 金龙腾祥云 | 499052 | `aijier_3` | 待制作 | 未上架 |
+| 埃吉尔 | 私密闲暇时 | 499053 | `aijier_4` | 待制作 | 未上架 |
+| 埃姆登 | 黑白的夜之主 | 402071 | `aimudeng_2` | 待制作 | 未上架 |
+| 威悉 | 黯调铅华 | 406012 | `weixi_2` | 待制作 | 未上架 |
+| 弗里茨·鲁梅 | Schwarzes Kaninchen | 407041 | `fulici_2` | 待制作 | 未上架 |
+| 彼得·史特拉塞 | 节庆的Chronos | 407031 | `shitelasai_2` | 待制作 | 未上架 |
+| 德意志 | 艳阳下的“福利”时间 | 403042 | `deyizhi_3` | 待制作 | 未上架 |
+| 提尔比茨 | 冰雪消融的夏日 | 405021 | `tierbici_2` | 待制作 | 未上架 |
+| 斯佩伯爵海军上将 | 铁血♥最可爱 | 403054 | `sipeibojue_5` | 待制作 | 未上架 |
+| 易北 | 清纯的“反派小姐”？ | 406022 | `yibei_3` | 待制作 | 未上架 |
+| 曾克海军上将 | 心动审讯练习中  | 404071 | `zengkehaijunshangjiang_2` | 待制作 | 未上架 |
+| 格奈森瑙 | 梦魇魅影 | 404021 | `genaisennao_2` | 待制作 | 未上架 |
+| 梅克伦堡 | 作茧自缚 | 499101 | `meikelunbao_2` | 待制作 | 未上架 |
+| 欧根亲王 | Final Lap | 403034 | `ougen_5` | 待制作 | 未上架 |
+| 欧根亲王 | 沉醉于夜 | 403035 | `ougen_6` | 待制作 | 未上架 |
+| 欧根亲王 | 微醺与试探的距离 | 403037 | `ougen_8` | 待制作 | 未上架 |
+| 海因里希亲王 | 泳池边的救生兔(?) | 403092 | `haiyinlixi_2` | 待制作 | 未上架 |
+| 罗恩 | 苍翠的安眠曲 | 499012 | `luoen_4` | 待制作 | 未上架 |
+| 美因茨 | 静雅之所的安逸 | 499033 | `meiyinci_3` | 待制作 | 未上架 |
+| 腓特烈·卡尔 | 夏日防晒计划 | 403142 | `feiteliekaer_3` | 待制作 | 未上架 |
+| 腓特烈大帝 | 相会于盛夏之夜 | 499022 | `feiteliedadi_3` | 待制作 | 未上架 |
+| 腓特烈大帝 | 红封之礼 | 499023 | `feiteliedadi_4` | 待制作 | 未上架 |
+| 阿达尔伯特亲王 | 闭店后的特别时光 | 403101 | `adaerbote_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846606870) |
+| 阿达尔伯特亲王 | 浴室中的小小意外 | 403102 | `adaerbote_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846613136) |
+| 雷根斯堡 | 暗之龙，光之岸 | 402101 | `Leigensibao_2` | 待制作 | 未上架 |
+| 鲁普雷希特亲王 | 腾龙戏春？ | 499071 | `lupuleixite_2` | 待制作 | 未上架 |
+| 齐柏林伯爵 | 沙滩上的乌尔德 | 407011 | `qibolin_2` | 待制作 | 未上架 |
 
 ## 风帆
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| 七省 | 相依偎的温度 | 1102011 | `qisheng_2` | 待制作 |
-| 金狮 | 朦胧的宠溺时刻 | 1199011 | `jinshi_2` | 待制作 |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| 七省 | 相依偎的温度 | 1102011 | `qisheng_2` | 待制作 | 未上架 |
+| 金狮 | 朦胧的宠溺时刻 | 1199011 | `jinshi_2` | 待制作 | 未上架 |
 
 ## 待核对阵营
 
-| 角色 | 皮肤 | 皮肤 ID | 模型 | 进度 |
-| --- | --- | --- | --- | --- |
-| — | — | — | `Z23` | 待核对皮肤 |
-| — | — | — | `aijier_3_hx` | 待核对皮肤 |
-| — | — | — | `ailunsamuna_2_hx` | 待核对皮肤 |
-| — | — | — | `aimierbeierding_3_hx` | 待核对皮肤 |
-| — | — | — | `aimudeng_2_hx` | 待核对皮肤 |
-| — | — | — | `ankeleiqi_2_hx` | 待核对皮肤 |
-| — | — | — | `antu_2` | 待核对皮肤 |
-| — | — | — | `aogusite_4` | 待核对皮肤 |
-| — | — | — | `baifeng_3` | 待核对皮肤 |
-| — | — | — | `beikaluolaina_2_hx` | 待核对皮肤 |
-| — | — | — | `benningdun_2` | 待核对皮肤 |
-| — | — | — | `biaoqiang` | 待核对皮肤 |
-| — | — | — | `bisimai_2_hx` | 待核对皮肤 |
-| — | — | — | `bulaimodun_4_hx` | 待核对皮肤 |
-| — | — | — | `bunao_3` | 待核对皮肤 |
-| — | — | — | `chaijun_4_hx` | 待核对皮肤 |
-| — | — | — | `chaijun_6` | 待核对皮肤 |
-| — | — | — | `dafeng_2_hx` | 待核对皮肤 |
-| — | — | — | `daofeng_5_hx` | 待核对皮肤 |
-| — | — | — | `edu_3_hx` | 待核对皮肤 |
-| — | — | — | `feiteliekaer_4` | 待核对皮肤 |
-| — | — | — | `gangyishawa_3` | 待核对皮肤 |
-| — | — | — | `gezi_2` | 待核对皮肤 |
-| — | — | — | `guanghui_9` | 待核对皮肤 |
-| — | — | — | `jialisuoniye_3_hx` | 待核对皮肤 |
-| — | — | — | `jianye_2_hx` | 待核对皮肤 |
-| — | — | — | `jinluhao_3` | 待核对皮肤 |
-| — | — | — | `lafei` | 待核对皮肤 |
-| — | — | — | `lingbo` | 待核对皮肤 |
-| — | — | — | `linuo_3_hx` | 待核对皮肤 |
-| — | — | — | `longfeng_2_hx` | 待核对皮肤 |
-| — | — | — | `luyijiushi_4` | 待核对皮肤 |
-| — | — | — | `mojiaduoer_4` | 待核对皮肤 |
-| — | — | — | `ougen_6_hx` | 待核对皮肤 |
-| — | — | — | `pulimaosi_3` | 待核对皮肤 |
-| — | — | — | `qiye_7_hx` | 待核对皮肤 |
-| — | — | — | `sailimiye_2` | 待核对皮肤 |
-| — | — | — | `sebao_2` | 待核对皮肤 |
-| — | — | — | `shengluyisi_2_hx` | 待核对皮肤 |
-| — | — | — | `shi_3` | 待核对皮肤 |
-| — | — | — | `shuixinghao_2` | 待核对皮肤 |
-| — | — | — | `sitelasibao_2_hx` | 待核对皮肤 |
-| — | — | — | `tiancheng_cv_3` | 待核对皮肤 |
-| — | — | — | `u2501_2` | 待核对皮肤 |
-| — | — | — | `weiyan_4_hx` | 待核对皮肤 |
-| — | — | — | `wuqi_3_hx` | 待核对皮肤 |
-| — | — | — | `wuzang_3` | 待核对皮肤 |
-| — | — | — | `wuzang_4` | 待核对皮肤 |
-| — | — | — | `xinnong_3_hx` | 待核对皮肤 |
-| — | — | — | `xukufu_3_hx` | 待核对皮肤 |
-| — | — | — | `yanusi_7` | 待核对皮肤 |
-| — | — | — | `z23_hx` | 待核对皮肤 |
+| 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
+| --- | --- | --- | --- | --- | --- |
+| — | — | — | `Z23` | 待核对皮肤 | 未上架 |
+| — | — | — | `aijier_3_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `ailunsamuna_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `aimierbeierding_3_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `aimudeng_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `ankeleiqi_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `antu_2` | 待核对皮肤 | 未上架 |
+| — | — | — | `aogusite_4` | 待核对皮肤 | 未上架 |
+| — | — | — | `baifeng_3` | 待核对皮肤 | 未上架 |
+| — | — | — | `beikaluolaina_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `benningdun_2` | 待核对皮肤 | 未上架 |
+| — | — | — | `biaoqiang` | 待核对皮肤 | 未上架 |
+| — | — | — | `bisimai_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `bulaimodun_4_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `bunao_3` | 待核对皮肤 | 未上架 |
+| — | — | — | `chaijun_4_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `chaijun_6` | 待核对皮肤 | 未上架 |
+| — | — | — | `dafeng_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `daofeng_5_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `edu_3_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `feiteliekaer_4` | 待核对皮肤 | 未上架 |
+| — | — | — | `gangyishawa_3` | 待核对皮肤 | 未上架 |
+| — | — | — | `gezi_2` | 待核对皮肤 | 未上架 |
+| — | — | — | `guanghui_9` | 待核对皮肤 | 未上架 |
+| — | — | — | `jialisuoniye_3_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `jianye_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `jinluhao_3` | 待核对皮肤 | 未上架 |
+| — | — | — | `lafei` | 待核对皮肤 | 未上架 |
+| — | — | — | `lingbo` | 待核对皮肤 | 未上架 |
+| — | — | — | `linuo_3_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `longfeng_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `luyijiushi_4` | 待核对皮肤 | 未上架 |
+| — | — | — | `mojiaduoer_4` | 待核对皮肤 | 未上架 |
+| — | — | — | `ougen_6_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `pulimaosi_3` | 待核对皮肤 | 未上架 |
+| — | — | — | `qiye_7_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `sailimiye_2` | 待核对皮肤 | 未上架 |
+| — | — | — | `sebao_2` | 待核对皮肤 | 未上架 |
+| — | — | — | `shengluyisi_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `shi_3` | 待核对皮肤 | 未上架 |
+| — | — | — | `shuixinghao_2` | 待核对皮肤 | 未上架 |
+| — | — | — | `sitelasibao_2_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `tiancheng_cv_3` | 待核对皮肤 | 未上架 |
+| — | — | — | `u2501_2` | 待核对皮肤 | 未上架 |
+| — | — | — | `weiyan_4_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `wuqi_3_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `wuzang_3` | 待核对皮肤 | 未上架 |
+| — | — | — | `wuzang_4` | 待核对皮肤 | 未上架 |
+| — | — | — | `xinnong_3_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `xukufu_3_hx` | 待核对皮肤 | 未上架 |
+| — | — | — | `yanusi_7` | 待核对皮肤 | 未上架 |
+| — | — | — | `z23_hx` | 待核对皮肤 | 未上架 |
