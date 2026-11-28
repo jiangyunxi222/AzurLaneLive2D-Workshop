@@ -1901,13 +1901,14 @@
     {
       "modelId": "qiershazhi_2",
       "source": "Live2D/qiershazhi_2/qiershazhi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 199041,
       "character": "奇尔沙治",
       "skin": "Allnight Charge",
       "name": "奇尔沙治（AzurLane） · Allnight Charge",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/奇尔沙治/Allnight Charge/release.json"
     },
     {
       "modelId": "qisheng_2",
