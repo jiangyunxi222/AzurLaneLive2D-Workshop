@@ -62,7 +62,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Bennington | Sunshine Chaser | 107201 | `benningdun_2` | 待制作 | 未上架 |
+| Bennington | 全速！盛夏逐光企划 | 107201 | `benningdun_2` | 待制作 | 未上架 |
 | 企业 | Wind Catcher | 107066 | `qiye_7` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/Wind%20Catcher/release.json) | 未上架 |
 | 企业 | Wind Catcher（HX版） | 107066 | `qiye_7_hx` | 待制作 | 未上架 |
 | 企业 | 天际的潜水者 | 137060 | `qiye_9` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85/release.json) | 未上架 |
@@ -117,11 +117,11 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| 不挠 | The Laid-Back Navigator | 207122 | `bunao_3` | 待制作 | 未上架 |
+| 不挠 | 慵懒的领航员小姐 | 207122 | `bunao_3` | 待制作 | 未上架 |
 | 伊丽莎白女王 | Maid·My·Highness | 205015 | `yilishabai_6` | 待制作 | 未上架 |
 | 光荣 | 凉夜香雪 | 207062 | `guangrong_3` | 待制作 | 未上架 |
 | 光辉 | 二人的学习时间 | 207037 | `guanghui_7` | 待制作 | 未上架 |
-| 光辉 | Wandering Glow of Midnight | 237031 | `guanghui_9` | 待制作 | 未上架 |
+| 光辉 | 幽影徘徊之夜 | 237031 | `guanghui_9` | 待制作 | 未上架 |
 | 前卫 | 摇摆不定的伪装 | 205131 | `qianwei_2` | 待制作 | 未上架 |
 | 半人马 | 沙滨的水之精灵 | 206041 | `banrenma_2` | 待制作 | 未上架 |
 | 卡律布狄斯 | 治愈的红闺 | 202301 | `kalvbudisi_2` | 待制作 | 未上架 |
@@ -133,12 +133,12 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 天狼星 | 至高乐园的白兔 | 202204 | `tianlangxing_5` | 待制作 | 未上架 |
 | 德文郡 | 红月下的恶魔 | 203131 | `dewenjun_2` | 待制作 | 未上架 |
 | 怨仇 | 杯盏盈芳华 | 207072 | `yuanchou_3` | 待制作 | 未上架 |
-| 普利茅斯 | An Angelic Physical | 299052 | `pulimaosi_3` | 待制作 | 未上架 |
+| 普利茅斯 | 纯白天使的全身检查 | 299052 | `pulimaosi_3` | 待制作 | 未上架 |
 | 柴郡 | 音乐绚烂CaitSith | 299032 | `chaijun_3` | 待制作 | 未上架 |
 | 柴郡 | 冰雪公主 | 299033 | `chaijun_4` | 待制作 | 未上架 |
 | 柴郡 | 冰雪公主（HX版） | 299033 | `chaijun_4_hx` | 待制作 | 未上架 |
 | 柴郡 | 绚烂夜梦 | 299034 | `chaijun_5` | 待制作 | 未上架 |
-| 柴郡 | Cheshire Cat's Fairytale Maze | 299035 | `chaijun_6` | 待制作 | 未上架 |
+| 柴郡 | 柴郡猫的童话书迷宫 | 299035 | `chaijun_6` | 待制作 | 未上架 |
 | 标枪 | 默认衣装 | 201210 | `biaoqiang` | 待制作 | 未上架 |
 | 标枪 | 沙滩野餐会 | 201212 | `biaoqiang_3` | 待制作 | 未上架 |
 | 欧若拉 | 渝城秘技 | 202153 | `ouruola_4` | 待制作 | 未上架 |
@@ -146,7 +146,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 独角兽 | 憧憬的约会日 | 206033 | `dujiaoshou_4` | 待制作 | 未上架 |
 | 独角兽 | 天使的My Night | 206035 | `dujiaoshou_6` | 待制作 | 未上架 |
 | 狮 | 沙滩的慵懒主宰 | 205161 | `shi_2` | 待制作 | 未上架 |
-| 狮 | Alleyway Temptress | 205162 | `shi_3` | 待制作 | 未上架 |
+| 狮 | 夜巷中的诱引者 | 205162 | `shi_3` | 待制作 | 未上架 |
 | 百眼巨人 | 特训中的威严之人 | 206023 | `baiyanjuren_4` | 待制作 | 未上架 |
 | 皇家方舟 | 晚会的守护者 | 207022 | `huangjiafangzhou_3` | 待制作 | 未上架 |
 | 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | 待制作 | 未上架 |
@@ -157,7 +157,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 阿贝克隆比 | 坏坏兔的恶作剧！ | 213042 | `abeikelongbi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846609459) |
 | 阿贝克隆比 | 坏坏兔的恶作剧！（HX版） | 213042 | `abeikelongbi_3_hx` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846608397) |
 | 雅努斯 | 万圣喵喵惊悚夜 | 201351 | `yanusi_3` | 待制作 | 未上架 |
-| 雅努斯 | Shimmering Splashes Above the Clouds | 201355 | `yanusi_7` | 待制作 | 未上架 |
+| 雅努斯 | 云端的水光 | 201355 | `yanusi_7` | 待制作 | 未上架 |
 | 黑太子 | White Princess | 202241 | `heitaizi_2` | 待制作 | 未上架 |
 
 ## 维希教廷
@@ -176,7 +176,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 斯特拉斯堡 | 赛场上的电子妖精（HX版） | 904021 | `sitelasibao_2_hx` | 待制作 | 未上架 |
 | 莫加多尔 | 静谧一隅的燥热 | 901071 | `mojiaduoer_2` | 待制作 | 未上架 |
 | 莫加多尔 | 嗅诊的护理天使 | 901072 | `mojiaduoer_3` | 待制作 | 未上架 |
-| 莫加多尔 | Diving for Desire | 901073 | `mojiaduoer_4` | 待制作 | 未上架 |
+| 莫加多尔 | 共坠的渴慕 | 901073 | `mojiaduoer_4` | 待制作 | 未上架 |
 | 让·巴尔 | 秘密的Après midi | 905012 | `rangbaer_3` | 待制作 | 未上架 |
 | 让·巴尔 | 舶刀Première neige | 905013 | `rangbaer_4` | 待制作 | 未上架 |
 | 让·巴尔 | 灯映星展 | 905014 | `rangbaer_5` | 待制作 | 未上架 |
@@ -186,7 +186,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Cherbourg | What's Inside the Bear | 818011 | `sebao_2` | 待制作 | 未上架 |
+| Cherbourg | 布偶熊里面的是……？ | 818011 | `sebao_2` | 待制作 | 未上架 |
 | 伴尔维 | 清凉的甜蜜滋味 | 807022 | `banerwei_3` | 待制作 | 未上架 |
 | 埃米尔·贝尔汀 | 蓝色海岸 | 802011 | `aimierbeierding_2` | 待制作 | 未上架 |
 | 埃米尔·贝尔汀 | 「女仆」浪漫 | 802012 | `aimierbeierding_3` | 待制作 | 未上架 |
@@ -198,7 +198,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 絮库夫 | Loisirs balnéaires（HX版） | 808012 | `xukufu_3_hx` | 待制作 | 未上架 |
 | 贝劳森林 | 水色疗愈 | 806011 | `beilaosenlin_2` | 待制作 | 未上架 |
 | 路易九世 | 华服的圣骑士 | 899011 | `luyijiushi_2` | 待制作 | 未上架 |
-| 路易九世 | Holiness to Haziness | 899013 | `luyijiushi_4` | 待制作 | 未上架 |
+| 路易九世 | 微醺的静谧时光 | 899013 | `luyijiushi_4` | 待制作 | 未上架 |
 | 阿尔萨斯 | 盛夏的圣迹 | 805031 | `aersasi_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603192) |
 | 阿尔萨斯 | 圣宵之鬼的微醺 | 805032 | `aersasi_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E5%9C%A3%E5%AE%B5%E4%B9%8B%E9%AC%BC%E7%9A%84%E5%BE%AE%E9%86%BA/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603247) |
 | 马塞纳 | 醉甜之泉 | 804011 | `masaina_2` | 待制作 | 未上架 |
@@ -209,7 +209,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Azuchi | Testing Courage in Crimson | 304091 | `antu_2` | 待制作 | 未上架 |
+| Azuchi | 午夜的瑰色电梯 | 304091 | `antu_2` | 待制作 | 未上架 |
 | 云仙 | 嬉水碧海 | 303191 | `yunxian_2` | 待制作 | 未上架 |
 | 云仙 | 万船集怀 | 303192 | `yunxian_3` | 待制作 | 未上架 |
 | 伊吹 | 永梦的青女 | 399011 | `yichui_2` | 待制作 | 未上架 |
@@ -233,7 +233,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 大凤 | 绮愿良宵 | 307076 | `dafeng_7` | 待制作 | 未上架 |
 | 天城 | 红鸢的闲暇片刻 | 304052 | `tiancheng_3` | 待制作 | 未上架 |
 | 天城 | 落于王座之花 | 307151 | `tiancheng_cv_2` | 待制作 | 未上架 |
-| 天城 | The Mermaid of the Emerald Sea | 307152 | `tiancheng_cv_3` | 待制作 | 未上架 |
+| 天城 | 碧波绮尾 | 307152 | `tiancheng_cv_3` | 待制作 | 未上架 |
 | 尾张 | 愿望为“爱” | 305132 | `weizhang_3` | 待制作 | 未上架 |
 | 岛风 | 最速兔兔的邀请函(?) | 301291 | `daofeng_4` | 待制作 | 未上架 |
 | 岛风 | 不思议国度的白兔 | 301292 | `daofeng_5` | 待制作 | 未上架 |
@@ -244,12 +244,12 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 樫野 | 绊倒的迷糊女仆 | 319012 | `jianye_3` | 待制作 | 未上架 |
 | 樫野 | 花绽之乐章 | 319013 | `jianye_4` | 待制作 | 未上架 |
 | 武藏 | 堇色兔的狙击游戏 | 305102 | `wuzang_3` | 待制作 | 未上架 |
-| 武藏 | Cheering For You Alone | 305103 | `wuzang_4` | 待制作 | 未上架 |
+| 武藏 | 只为你献上的应援 | 305103 | `wuzang_4` | 待制作 | 未上架 |
 | 浅间 | 绽放于至深之夜 | 303201 | `qianjian_2` | 待制作 | 未上架 |
 | 渡良濑 | 不会消失的换装魔法 | 302251 | `dulianglai_2` | 待制作 | 未上架 |
 | 爱宕 | 盛夏进行曲 | 303121 | `aidang_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603300) |
 | 白凤 | 缭乱之花的忍者游戏 | 307161 | `baifeng_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603338) |
-| 白凤 | Sunshower Fox Bride | 307162 | `baifeng_3` | 待制作 | 未上架 |
+| 白凤 | 晴雨狐嫁 | 307162 | `baifeng_3` | 待制作 | 未上架 |
 | 白龙 | 丝竹喧阗 | 399052 | `bailong_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E9%BE%99/%E4%B8%9D%E7%AB%B9%E5%96%A7%E9%98%97/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846622378) |
 | 绫波 | 默认衣装 | 301050 | `lingbo` | 待制作 | 未上架 |
 | 绫波 | 黯然礼装 | 331051 | `lingbo_10` | 待制作 | 未上架 |
@@ -272,8 +272,8 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Götz von Berlichingen | Rapture Beneath the Blood Moon | 405071 | `gezi_2` | 待制作 | 未上架 |
-| U-2501 | Treasure Behind the Water Curtain | 408151 | `u2501_2` | 待制作 | 未上架 |
+| Götz von Berlichingen | 赤红之月的幻想 | 405071 | `gezi_2` | 待制作 | 未上架 |
+| U-2501 | 水幕后的珍宝 | 408151 | `u2501_2` | 待制作 | 未上架 |
 | Z13 | 战略性约会进行时  | 401131 | `z13_2` | 待制作 | 未上架 |
 | Z23 | 默认衣装 | 401230 | `Z23` | 待制作 | 未上架 |
 | Z23 | 默认衣装（HX版） | 401230 | `z23_hx` | 待制作 | 未上架 |
@@ -294,7 +294,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 埃吉尔 | 私密闲暇时 | 499053 | `aijier_4` | 待制作 | 未上架 |
 | 埃姆登 | 黑白的夜之主 | 402071 | `aimudeng_2` | 待制作 | 未上架 |
 | 埃姆登 | 黑白的夜之主（HX版） | 402071 | `aimudeng_2_hx` | 待制作 | 未上架 |
-| 奥古斯特·冯·帕塞瓦尔 | Night Rendezvous with the Unhulde | 499063 | `aogusite_4` | 待制作 | 未上架 |
+| 奥古斯特·冯·帕塞瓦尔 | 与“魔女”的星夜之约 | 499063 | `aogusite_4` | 待制作 | 未上架 |
 | 威悉 | 黯调铅华 | 406012 | `weixi_2` | 待制作 | 未上架 |
 | 弗里茨·鲁梅 | Schwarzes Kaninchen | 407041 | `fulici_2` | 待制作 | 未上架 |
 | 彼得·史特拉塞 | 节庆的Chronos | 407031 | `shitelasai_2` | 待制作 | 未上架 |
@@ -313,7 +313,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 罗恩 | 苍翠的安眠曲 | 499012 | `luoen_4` | 待制作 | 未上架 |
 | 美因茨 | 静雅之所的安逸 | 499033 | `meiyinci_3` | 待制作 | 未上架 |
 | 腓特烈·卡尔 | 夏日防晒计划 | 403142 | `feiteliekaer_3` | 待制作 | 未上架 |
-| 腓特烈·卡尔 | The Midnight Channel | 403143 | `feiteliekaer_4` | 待制作 | 未上架 |
+| 腓特烈·卡尔 | 午夜频道 | 403143 | `feiteliekaer_4` | 待制作 | 未上架 |
 | 腓特烈大帝 | 相会于盛夏之夜 | 499022 | `feiteliedadi_3` | 待制作 | 未上架 |
 | 腓特烈大帝 | 红封之礼 | 499023 | `feiteliedadi_4` | 待制作 | 未上架 |
 | 阿达尔伯特亲王 | 闭店后的特别时光 | 403101 | `adaerbote_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846606870) |
@@ -326,9 +326,9 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Merkuriy | Envoy Angel of Love | 9600171 | `shuixinghao_2` | 待制作 | 未上架 |
-| Selimiye | Seer in a Bind | 9600191 | `sailimiye_2` | 待制作 | 未上架 |
+| Merkuriy | 天使降临之日 | 9600171 | `shuixinghao_2` | 待制作 | 未上架 |
+| Selimiye | 自投罗网的预言家？ | 9600191 | `sailimiye_2` | 待制作 | 未上架 |
 | 七省 | 相依偎的温度 | 1102011 | `qisheng_2` | 待制作 | 未上架 |
-| 冈依沙瓦号 | My Innermost Self | 9600072 | `gangyishawa_3` | 待制作 | 未上架 |
+| 冈依沙瓦号 | 真我的显影 | 9600072 | `gangyishawa_3` | 待制作 | 未上架 |
 | 金狮 | 朦胧的宠溺时刻 | 1199011 | `jinshi_2` | 待制作 | 未上架 |
-| 金鹿号 | The Pale Phantom's Smile | 9600032 | `jinluhao_3` | 待制作 | 未上架 |
+| 金鹿号 | 微笑的白色魅影 | 9600032 | `jinluhao_3` | 待制作 | 未上架 |

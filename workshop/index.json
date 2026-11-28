@@ -341,11 +341,12 @@
       "status": "pending",
       "skinId": 304091,
       "character": "Azuchi",
-      "skin": "Testing Courage in Crimson",
-      "name": "Azuchi（AzurLane） · Testing Courage in Crimson",
+      "skin": "午夜的瑰色电梯",
+      "name": "Azuchi（AzurLane） · 午夜的瑰色电梯",
       "affiliation": "重樱",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "aogusite_4",
@@ -353,11 +354,12 @@
       "status": "pending",
       "skinId": 499063,
       "character": "奥古斯特·冯·帕塞瓦尔",
-      "skin": "Night Rendezvous with the Unhulde",
-      "name": "奥古斯特·冯·帕塞瓦尔（AzurLane） · Night Rendezvous with the Unhulde",
+      "skin": "与“魔女”的星夜之约",
+      "name": "奥古斯特·冯·帕塞瓦尔（AzurLane） · 与“魔女”的星夜之约",
       "affiliation": "铁血",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "baerdimo_5",
@@ -401,11 +403,12 @@
       "status": "pending",
       "skinId": 307162,
       "character": "白凤",
-      "skin": "Sunshower Fox Bride",
-      "name": "白凤（AzurLane） · Sunshower Fox Bride",
+      "skin": "晴雨狐嫁",
+      "name": "白凤（AzurLane） · 晴雨狐嫁",
       "affiliation": "重樱",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "bailong_3",
@@ -517,11 +520,12 @@
       "status": "pending",
       "skinId": 107201,
       "character": "Bennington",
-      "skin": "Sunshine Chaser",
-      "name": "Bennington（AzurLane） · Sunshine Chaser",
+      "skin": "全速！盛夏逐光企划",
+      "name": "Bennington（AzurLane） · 全速！盛夏逐光企划",
       "affiliation": "白鹰",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "biaoqiang",
@@ -681,11 +685,12 @@
       "status": "pending",
       "skinId": 207122,
       "character": "不挠",
-      "skin": "The Laid-Back Navigator",
-      "name": "不挠（AzurLane） · The Laid-Back Navigator",
+      "skin": "慵懒的领航员小姐",
+      "name": "不挠（AzurLane） · 慵懒的领航员小姐",
       "affiliation": "皇家",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "chaijun_3",
@@ -739,11 +744,12 @@
       "status": "pending",
       "skinId": 299035,
       "character": "柴郡",
-      "skin": "Cheshire Cat's Fairytale Maze",
-      "name": "柴郡（AzurLane） · Cheshire Cat's Fairytale Maze",
+      "skin": "柴郡猫的童话书迷宫",
+      "name": "柴郡（AzurLane） · 柴郡猫的童话书迷宫",
       "affiliation": "皇家",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "chicheng_5",
@@ -1021,11 +1027,12 @@
       "status": "pending",
       "skinId": 403143,
       "character": "腓特烈·卡尔",
-      "skin": "The Midnight Channel",
-      "name": "腓特烈·卡尔（AzurLane） · The Midnight Channel",
+      "skin": "午夜频道",
+      "name": "腓特烈·卡尔（AzurLane） · 午夜频道",
       "affiliation": "铁血",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "fengyun_4",
@@ -1055,11 +1062,12 @@
       "status": "pending",
       "skinId": 9600072,
       "character": "冈依沙瓦号",
-      "skin": "My Innermost Self",
-      "name": "冈依沙瓦号（AzurLane） · My Innermost Self",
+      "skin": "真我的显影",
+      "name": "冈依沙瓦号（AzurLane） · 真我的显影",
       "affiliation": "风帆",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "gaoxiong_7",
@@ -1101,11 +1109,12 @@
       "status": "pending",
       "skinId": 405071,
       "character": "Götz von Berlichingen",
-      "skin": "Rapture Beneath the Blood Moon",
-      "name": "Götz von Berlichingen（AzurLane） · Rapture Beneath the Blood Moon",
+      "skin": "赤红之月的幻想",
+      "name": "Götz von Berlichingen（AzurLane） · 赤红之月的幻想",
       "affiliation": "铁血",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "guandao_2",
@@ -1148,11 +1157,12 @@
       "status": "pending",
       "skinId": 237031,
       "character": "光辉",
-      "skin": "Wandering Glow of Midnight",
-      "name": "光辉（AzurLane） · Wandering Glow of Midnight",
+      "skin": "幽影徘徊之夜",
+      "name": "光辉（AzurLane） · 幽影徘徊之夜",
       "affiliation": "皇家",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "guangrong_3",
@@ -1399,11 +1409,12 @@
       "status": "pending",
       "skinId": 9600032,
       "character": "金鹿号",
-      "skin": "The Pale Phantom's Smile",
-      "name": "金鹿号（AzurLane） · The Pale Phantom's Smile",
+      "skin": "微笑的白色魅影",
+      "name": "金鹿号（AzurLane） · 微笑的白色魅影",
       "affiliation": "风帆",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "jinshi_2",
@@ -1797,11 +1808,12 @@
       "status": "pending",
       "skinId": 899013,
       "character": "路易九世",
-      "skin": "Holiness to Haziness",
-      "name": "路易九世（AzurLane） · Holiness to Haziness",
+      "skin": "微醺的静谧时光",
+      "name": "路易九世（AzurLane） · 微醺的静谧时光",
       "affiliation": "自由鸢尾",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "lvzuofu_2",
@@ -1909,11 +1921,12 @@
       "status": "pending",
       "skinId": 901073,
       "character": "莫加多尔",
-      "skin": "Diving for Desire",
-      "name": "莫加多尔（AzurLane） · Diving for Desire",
+      "skin": "共坠的渴慕",
+      "name": "莫加多尔（AzurLane） · 共坠的渴慕",
       "affiliation": "维希教廷",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "nabulesi_2",
@@ -2072,11 +2085,12 @@
       "status": "pending",
       "skinId": 299052,
       "character": "普利茅斯",
-      "skin": "An Angelic Physical",
-      "name": "普利茅斯（AzurLane） · An Angelic Physical",
+      "skin": "纯白天使的全身检查",
+      "name": "普利茅斯（AzurLane） · 纯白天使的全身检查",
       "affiliation": "皇家",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "qianjian_2",
@@ -2222,11 +2236,12 @@
       "status": "pending",
       "skinId": 9600191,
       "character": "Selimiye",
-      "skin": "Seer in a Bind",
-      "name": "Selimiye（AzurLane） · Seer in a Bind",
+      "skin": "自投罗网的预言家？",
+      "name": "Selimiye（AzurLane） · 自投罗网的预言家？",
       "affiliation": "风帆",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "sebao_2",
@@ -2234,11 +2249,12 @@
       "status": "pending",
       "skinId": 818011,
       "character": "Cherbourg",
-      "skin": "What's Inside the Bear",
-      "name": "Cherbourg（AzurLane） · What's Inside the Bear",
+      "skin": "布偶熊里面的是……？",
+      "name": "Cherbourg（AzurLane） · 布偶熊里面的是……？",
       "affiliation": "自由鸢尾",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "shengluyisi_2",
@@ -2318,11 +2334,12 @@
       "status": "pending",
       "skinId": 205162,
       "character": "狮",
-      "skin": "Alleyway Temptress",
-      "name": "狮（AzurLane） · Alleyway Temptress",
+      "skin": "夜巷中的诱引者",
+      "name": "狮（AzurLane） · 夜巷中的诱引者",
       "affiliation": "皇家",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "shitelasai_2",
@@ -2341,11 +2358,12 @@
       "status": "pending",
       "skinId": 9600171,
       "character": "Merkuriy",
-      "skin": "Envoy Angel of Love",
-      "name": "Merkuriy（AzurLane） · Envoy Angel of Love",
+      "skin": "天使降临之日",
+      "name": "Merkuriy（AzurLane） · 天使降临之日",
       "affiliation": "风帆",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "sipeibojue_5",
@@ -2468,11 +2486,12 @@
       "status": "pending",
       "skinId": 307152,
       "character": "天城",
-      "skin": "The Mermaid of the Emerald Sea",
-      "name": "天城（AzurLane） · The Mermaid of the Emerald Sea",
+      "skin": "碧波绮尾",
+      "name": "天城（AzurLane） · 碧波绮尾",
       "affiliation": "重樱",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "tianlangxing_3",
@@ -2513,11 +2532,12 @@
       "status": "pending",
       "skinId": 408151,
       "character": "U-2501",
-      "skin": "Treasure Behind the Water Curtain",
-      "name": "U-2501（AzurLane） · Treasure Behind the Water Curtain",
+      "skin": "水幕后的珍宝",
+      "name": "U-2501（AzurLane） · 水幕后的珍宝",
       "affiliation": "铁血",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "weineituo_2",
@@ -2676,11 +2696,12 @@
       "status": "pending",
       "skinId": 305103,
       "character": "武藏",
-      "skin": "Cheering For You Alone",
-      "name": "武藏（AzurLane） · Cheering For You Alone",
+      "skin": "只为你献上的应援",
+      "name": "武藏（AzurLane） · 只为你献上的应援",
       "affiliation": "重樱",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "xiafei_4",
@@ -2890,11 +2911,12 @@
       "status": "pending",
       "skinId": 201355,
       "character": "雅努斯",
-      "skin": "Shimmering Splashes Above the Clouds",
-      "name": "雅努斯（AzurLane） · Shimmering Splashes Above the Clouds",
+      "skin": "云端的水光",
+      "name": "雅努斯（AzurLane） · 云端的水光",
       "affiliation": "皇家",
       "voiceListed": true,
-      "skinMapping": "upstream-asset-list"
+      "skinMapping": "upstream-asset-list",
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
     },
     {
       "modelId": "yibei_3",
