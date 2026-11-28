@@ -607,13 +607,14 @@
     {
       "modelId": "bulaimodun_2",
       "source": "Live2D/bulaimodun_2/bulaimodun_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 103243,
       "character": "布莱默顿",
       "skin": "Happy Dating！",
       "name": "布莱默顿（AzurLane） · Happy Dating！",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/布莱默顿/Happy Dating！/release.json"
     },
     {
       "modelId": "bulaimodun_4",

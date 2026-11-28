@@ -1,0 +1,20 @@
+{
+  "modelId": "bulaimodun_2",
+  "skinId": 103243,
+  "name": "布莱默顿（AzurLane） · Happy Dating！",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-103243-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103243-workshop/azurlane_103243_Workshop.wpk",
+    "sha256": "5246b27a54a993719aafad27eb42c541a566c3c23a35304046449ec6cc4ca21b",
+    "bytes": 9749454
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103243-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103243-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
