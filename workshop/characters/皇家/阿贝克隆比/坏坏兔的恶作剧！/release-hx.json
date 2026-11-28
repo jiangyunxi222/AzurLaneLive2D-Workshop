@@ -8,19 +8,20 @@
   "variantOf": "abeikelongbi_3",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/azurlane_213042_HX_Workshop.wpk",
-    "sha256": "ce4c231784a75f466a44ee147278b666cb00c4f9d6c8caeadcd338ef57c8e928",
-    "bytes": 10777516
+    "sha256": "52e8ce8c331f0a900e339bdf93f11af9780ecf3fd887f460cbedac5f03ea5347",
+    "bytes": 10777632
   },
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-213042-hx-workshop",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/authoring.json",
   "verified": [
+    "LuvPet Windows",
     "LuvPet Android 模拟器",
     "Live2DViewerEX Android 模拟器"
   ],
   "steam": {
     "id": "3846608397",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846608397",
-    "sourceWpkSha256": "ce4c231784a75f466a44ee147278b666cb00c4f9d6c8caeadcd338ef57c8e928"
+    "sourceWpkSha256": "52e8ce8c331f0a900e339bdf93f11af9780ecf3fd887f460cbedac5f03ea5347"
   }
 }
