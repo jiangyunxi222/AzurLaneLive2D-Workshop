@@ -1,0 +1,20 @@
+{
+  "modelId": "guandao_2",
+  "skinId": 118021,
+  "name": "关岛（AzurLane） · 魅力舞台",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-118021-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-118021-workshop/azurlane_118021_Workshop.wpk",
+    "sha256": "74afafc069570794e0c4d9240405d59c8a6813edb14da76e98dc4a61c78d909b",
+    "bytes": 21253946
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-118021-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-118021-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 2,
+  "skinId": 118021,
+  "modelId": "guandao_2",
+  "initialScene": 0,
+  "initialScale": 0.061,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle",
+      "fixedHitParameters": {
+        "cshouchu": 0.82,
+        "dj1tdj": 0,
+        "dj2tdj": 0
+      }
+    },
+    {
+      "id": 1,
+      "motion": "idle1",
+      "fixedHitParameters": {
+        "cshouchu": 0.82,
+        "dj1tdj": 1,
+        "dj2tdj": 0
+      }
+    },
+    {
+      "id": 2,
+      "motion": "idle2",
+      "fixedHitParameters": {
+        "cshouchu": 0.82,
+        "dj1tdj": 0,
+        "dj2tdj": 1
+      }
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 11802106,
+      "mesh": "TouchIdle1",
+      "from": [
+        0,
+        2
+      ],
+      "id": "left-pose",
+      "gesture": "click",
+      "tapRelease": true,
+      "motion": "touch_idle1",
+      "to": 1,
+      "guards": [
+        [
+          "touch_drag3",
+          "equal",
+          1
+        ],
+        [
+          "touch_drag4",
+          "equal",
+          0
+        ]
+      ],
+      "priority": 11
+    },
+    {
+      "sourceRule": 11802107,
+      "mesh": "TouchIdle2",
+      "from": [
+        0,
+        1
+      ],
+      "id": "right-pose",
+      "gesture": "click",
+      "tapRelease": true,
+      "motion": "touch_idle2",
+      "to": 2,
+      "guards": [
+        [
+          "touch_drag3",
+          "equal",
+          0
+        ],
+        [
+          "touch_drag4",
+          "equal",
+          1
+        ]
+      ]
+    },
+    {
+      "sourceRule": 11802108,
+      "mesh": "TouchIdle",
+      "from": [
+        1
+      ],
+      "id": "leave-left",
+      "gesture": "click",
+      "tapRelease": true,
+      "motion": "touch_idle",
+      "to": 0,
+      "guards": [
+        [
+          "touch_drag3",
+          "equal",
+          1
+        ],
+        [
+          "touch_drag4",
+          "equal",
+          0
+        ]
+      ],
+      "sourceAction": "touch_idle4"
+    },
+    {
+      "sourceRule": 11802109,
+      "mesh": "TouchIdle4",
+      "from": [
+        0,
+        1,
+        2
+      ],
+      "id": "dual-light-finish",
+      "gesture": "click",
+      "tapRelease": true,
+      "motion": "touch_idle4",
+      "to": 0,
+      "guards": [
+        [
+          "touch_drag3",
+          "equal",
+          1
+        ],
+        [
+          "touch_drag4",
+          "equal",
+          1
+        ]
+      ]
+    },
+    {
+      "sourceRule": 11802110,
+      "mesh": "TouchIdle3",
+      "from": [
+        2
+      ],
+      "id": "leave-right",
+      "gesture": "click",
+      "tapRelease": true,
+      "motion": "touch_idle3",
+      "to": 0
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 11802105,
+      "mesh": "TouchDrag5",
+      "from": [
+        0,
+        1,
+        2
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag5",
+          "axis": 1,
+          "mode": 1,
+          "distance": 300,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "releaseMs": 200,
+      "lingerMs": 200,
+      "resetOnRelease": true,
+      "hiddenInitially": true
+    }
+  ],
+  "toggles": [
+    {
+      "sourceRule": 11802102,
+      "mesh": "TouchDrag2",
+      "from": [
+        0,
+        1,
+        2
+      ],
+      "parameter": "touch_drag2",
+      "values": [
+        0,
+        1
+      ],
+      "easingMs": 150,
+      "cooldownMs": 0,
+      "persist": true,
+      "alternateHitMesh": "ArtMesh315"
+    },
+    {
+      "sourceRule": 11802103,
+      "mesh": "TouchDrag3",
+      "from": [
+        0,
+        1,
+        2
+      ],
+      "parameter": "touch_drag3",
+      "values": [
+        0,
+        1
+      ],
+      "easingMs": 200,
+      "cooldownMs": 0,
+      "persist": true
+    },
+    {
+      "sourceRule": 11802104,
+      "mesh": "TouchDrag4",
+      "from": [
+        0,
+        1,
+        2
+      ],
+      "parameter": "touch_drag4",
+      "values": [
+        0,
+        1
+      ],
+      "easingMs": 200,
+      "cooldownMs": 0,
+      "persist": true
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "independentPropChecks": true,
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchDrag2",
+    "TouchDrag3",
+    "TouchDrag4",
+    "TouchDrag5",
+    "TouchHead",
+    "TouchIdle",
+    "TouchIdle1",
+    "TouchIdle2",
+    "TouchIdle3",
+    "TouchIdle4",
+    "TouchSpecial"
+  ],
+  "clientRulesWithoutPointer": [
+    11802101
+  ],
+  "derivedRules": [],
+  "bakeRepeatParameters": [
+    "MB_wutixialuoxunhuan",
+    "xingshan"
+  ],
+  "extraActions": [
+    "effect"
+  ],
+  "initialFramingMeshes": [
+    "TouchDrag2",
+    "TouchDrag3",
+    "TouchDrag4",
+    "ArtMesh315"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh317",
+    "object": "最右侧的小屏幕",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "首次登录 · 左右灯效 · 分支姿势 · 10 项语音菜单",
+  "releaseSummary": "点舞台左右灯效，再点角色可进入对应姿势。两边同时开启时可触发合灯动作。最右侧的小屏幕打开语音菜单。"
+}

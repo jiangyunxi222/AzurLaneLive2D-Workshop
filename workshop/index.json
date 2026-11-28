@@ -959,13 +959,14 @@
     {
       "modelId": "guandao_2",
       "source": "Live2D/guandao_2/guandao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 118021,
       "character": "关岛",
       "skin": "魅力舞台",
       "name": "关岛（AzurLane） · 魅力舞台",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/关岛/魅力舞台/release.json"
     },
     {
       "modelId": "guandao_3",
