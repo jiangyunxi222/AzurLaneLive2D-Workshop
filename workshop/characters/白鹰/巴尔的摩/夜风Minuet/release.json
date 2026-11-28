@@ -1,0 +1,20 @@
+{
+  "modelId": "baerdimo_5",
+  "skinId": 103163,
+  "name": "巴尔的摩（AzurLane） · 夜风Minuet",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-103163-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103163-workshop/azurlane_103163_Workshop.wpk",
+    "sha256": "fb31f4e7686de49a08aab2b3cc6f788e184ce8b057cad74df3e9d3d667733ea1",
+    "bytes": 8890130
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103163-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103163-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

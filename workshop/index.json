@@ -350,13 +350,14 @@
     {
       "modelId": "baerdimo_5",
       "source": "Live2D/baerdimo_5/baerdimo_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 103163,
       "character": "巴尔的摩",
       "skin": "夜风Minuet",
       "name": "巴尔的摩（AzurLane） · 夜风Minuet",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/巴尔的摩/夜风Minuet/release.json"
     },
     {
       "modelId": "baerdimo_6",
