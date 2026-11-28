@@ -1,0 +1,20 @@
+{
+  "modelId": "pizibao_2",
+  "skinId": 103281,
+  "name": "匹兹堡（AzurLane） · 斟酒女郎的赌局",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-103281-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103281-workshop/azurlane_103281_Workshop.wpk",
+    "sha256": "52cbd401b5ae0ad2a1a12d8faa5a54aa4c198803264b3c28ae80d036d773fe08",
+    "bytes": 28416938
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103281-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103281-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

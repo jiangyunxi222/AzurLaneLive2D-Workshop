@@ -1846,13 +1846,14 @@
     {
       "modelId": "pizibao_2",
       "source": "Live2D/pizibao_2/pizibao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 103281,
       "character": "匹兹堡",
       "skin": "斟酒女郎的赌局",
       "name": "匹兹堡（AzurLane） · 斟酒女郎的赌局",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/匹兹堡/斟酒女郎的赌局/release.json"
     },
     {
       "modelId": "pulimaosi_3",
