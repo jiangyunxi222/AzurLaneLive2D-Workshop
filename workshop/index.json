@@ -630,7 +630,7 @@
     {
       "modelId": "bulaimodun_4_hx",
       "source": "Live2D/bulaimodun_4_hx/bulaimodun_4_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 103242,
       "character": "布莱默顿",
       "skin": "功夫少女！",
@@ -638,7 +638,8 @@
       "voiceListed": true,
       "name": "布莱默顿（AzurLane） · 功夫少女！（HX版）",
       "variant": "hx",
-      "variantOf": "bulaimodun_4"
+      "variantOf": "bulaimodun_4",
+      "entry": "characters/白鹰/布莱默顿/功夫少女！/release-hx.json"
     },
     {
       "modelId": "bulaimodun_5",

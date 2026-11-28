@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "skinId": 103242,
+  "modelId": "bulaimodun_4_hx",
+  "initialScene": 0,
+  "initialScale": 0.043,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "variant": {
+    "type": "hx",
+    "variantOf": "bulaimodun_4",
+    "specialTouch": "standard-body-only",
+    "sourceRule": "AssistantInfo.getAssistantTouchEvents and isDisableSpecialClick"
+  },
+  "bakeRepeatParameters": [
+    "Param51",
+    "ParamHHFW",
+    "ParamStarkira2"
+  ],
+  "extraActions": [
+    "effect"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh244",
+    "object": "左侧鼓架的金色饰牌",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "HX 服装 · 头部与身体触控 · 鼓架语音菜单",
+  "releaseSummary": "HX 版使用自己的服装贴图与动作。可触控头部和身体，点击左侧鼓架的金色饰牌打开语音菜单。登录动作带相机取景效果。"
+}
