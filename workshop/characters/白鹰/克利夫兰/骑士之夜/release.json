@@ -1,0 +1,20 @@
+{
+  "modelId": "kelifulan_3",
+  "skinId": 102092,
+  "name": "克利夫兰（AzurLane） · 骑士之夜",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102092-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102092-workshop/azurlane_102092_Workshop.wpk",
+    "sha256": "49e53ee9627b29e462c1c7eda37da73518568776e8fa233b3369800ff6a3cad7",
+    "bytes": 8911427
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102092-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102092-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -1329,13 +1329,14 @@
     {
       "modelId": "kelifulan_3",
       "source": "Live2D/kelifulan_3/kelifulan_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102092,
       "character": "克利夫兰",
       "skin": "骑士之夜",
       "name": "克利夫兰（AzurLane） · 骑士之夜",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/克利夫兰/骑士之夜/release.json"
     },
     {
       "modelId": "kelifulan_8",
