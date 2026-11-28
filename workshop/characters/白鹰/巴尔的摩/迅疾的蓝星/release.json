@@ -1,0 +1,20 @@
+{
+  "modelId": "baerdimo_6",
+  "skinId": 103165,
+  "name": "巴尔的摩（AzurLane） · 迅疾的蓝星",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-103165-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103165-workshop/azurlane_103165_Workshop.wpk",
+    "sha256": "3bd783454bef5d1a9bf8164abaf6782e10bdb67551e25424ec64eea67da3d0f4",
+    "bytes": 19535251
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103165-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103165-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

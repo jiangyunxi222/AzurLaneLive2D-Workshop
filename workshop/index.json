@@ -374,13 +374,14 @@
     {
       "modelId": "baerdimo_6",
       "source": "Live2D/baerdimo_6/baerdimo_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 103165,
       "character": "巴尔的摩",
       "skin": "迅疾的蓝星",
       "name": "巴尔的摩（AzurLane） · 迅疾的蓝星",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/巴尔的摩/迅疾的蓝星/release.json"
     },
     {
       "modelId": "baifeng_2",
