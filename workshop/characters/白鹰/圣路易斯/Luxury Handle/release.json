@@ -1,0 +1,20 @@
+{
+  "modelId": "shengluyisi_4",
+  "skinId": 102133,
+  "name": "圣路易斯（AzurLane） · Luxury Handle",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102133-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102133-workshop/azurlane_102133_Workshop.wpk",
+    "sha256": "90a3caaccc1b6b701ce4f3f60aaa8a0641e69ee316c58a6cee2a05db6a41349f",
+    "bytes": 7612447
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102133-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102133-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

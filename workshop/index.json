@@ -2037,13 +2037,14 @@
     {
       "modelId": "shengluyisi_4",
       "source": "Live2D/shengluyisi_4/shengluyisi_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102133,
       "character": "圣路易斯",
       "skin": "Luxury Handle",
       "name": "圣路易斯（AzurLane） · Luxury Handle",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/圣路易斯/Luxury Handle/release.json"
     },
     {
       "modelId": "shengluyisi_5",

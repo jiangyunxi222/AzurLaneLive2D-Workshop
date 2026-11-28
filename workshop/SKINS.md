@@ -2,7 +2,7 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 57 · 测试包 0 · 待制作 162 · 待核对皮肤 52
+已发布 58 · 测试包 0 · 待制作 161 · 待核对皮肤 52
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -74,7 +74,7 @@
 | 博伊西 | 羞怯的蓝宝石 | 102291 | `boyixi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8D%9A%E4%BC%8A%E8%A5%BF/%E7%BE%9E%E6%80%AF%E7%9A%84%E8%93%9D%E5%AE%9D%E7%9F%B3/release.json) |
 | 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release.json) |
 | 圣路易斯 | 雪下之饮 | 102132 | `shengluyisi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%9B%AA%E4%B8%8B%E4%B9%8B%E9%A5%AE/release.json) |
-| 圣路易斯 | Luxury Handle | 102133 | `shengluyisi_4` | 待制作 |
+| 圣路易斯 | Luxury Handle | 102133 | `shengluyisi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/Luxury%20Handle/release.json) |
 | 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | 待制作 |
 | 埃塞克斯 | Craft Fairytail | 107092 | `aisaikesi_4` | 待制作 |
 | 埃尔德里奇 | 正月的牵手 | 101263 | `aierdeliqi_4` | 待制作 |
