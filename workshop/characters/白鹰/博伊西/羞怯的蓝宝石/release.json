@@ -1,0 +1,20 @@
+{
+  "modelId": "boyixi_2",
+  "skinId": 102291,
+  "name": "博伊西（AzurLane） · 羞怯的蓝宝石",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102291-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102291-workshop/azurlane_102291_Workshop.wpk",
+    "sha256": "8994e2b4cf33ba2f128f9ef54d39c3f559f95c7f3c521cbbfedfa02469e241d3",
+    "bytes": 18161675
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102291-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102291-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

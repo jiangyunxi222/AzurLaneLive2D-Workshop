@@ -515,13 +515,14 @@
     {
       "modelId": "boyixi_2",
       "source": "Live2D/boyixi_2/boyixi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102291,
       "character": "博伊西",
       "skin": "羞怯的蓝宝石",
       "name": "博伊西（AzurLane） · 羞怯的蓝宝石",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/博伊西/羞怯的蓝宝石/release.json"
     },
     {
       "modelId": "bulaimodun_2",
