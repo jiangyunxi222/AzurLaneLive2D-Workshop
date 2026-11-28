@@ -1922,13 +1922,14 @@
     {
       "modelId": "qiye_7",
       "source": "Live2D/qiye_7/qiye_7.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 107066,
       "character": "企业",
       "skin": "Wind Catcher",
       "name": "企业（AzurLane） · Wind Catcher",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/企业/Wind Catcher/release.json"
     },
     {
       "modelId": "qiye_7_hx",

@@ -1,0 +1,20 @@
+{
+  "modelId": "qiye_7",
+  "skinId": 107066,
+  "name": "企业（AzurLane） · Wind Catcher",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-107066-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107066-workshop/azurlane_107066_Workshop.wpk",
+    "sha256": "d7c7f0aad86d5e4a188c43e6ac6ed818c80a73578a39f90cd98fb1227690713c",
+    "bytes": 11093098
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107066-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107066-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
