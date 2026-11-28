@@ -1,0 +1,20 @@
+{
+  "modelId": "qiye_10",
+  "skinId": 137061,
+  "name": "企业（AzurLane） · 雨霁于心晴之时",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-137061-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-137061-workshop/azurlane_137061_Workshop.wpk",
+    "sha256": "1f6321668da41c485e5ca0b29d508908458d2d0cb63226c88828ad564cd3f5fc",
+    "bytes": 41720523
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-137061-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-137061-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

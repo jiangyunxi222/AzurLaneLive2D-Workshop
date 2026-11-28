@@ -1911,13 +1911,14 @@
     {
       "modelId": "qiye_10",
       "source": "Live2D/qiye_10/qiye_10.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 137061,
       "character": "企业",
       "skin": "雨霁于心晴之时",
       "name": "企业（AzurLane） · 雨霁于心晴之时",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/企业/雨霁于心晴之时/release.json"
     },
     {
       "modelId": "qiye_7",
