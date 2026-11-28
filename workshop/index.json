@@ -397,13 +397,14 @@
     {
       "modelId": "beianpudunII_2",
       "source": "Live2D/beianpudunII_2/beianpudunII_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 103261,
       "character": "北安普敦II",
       "skin": "竞泳之星",
       "name": "北安普敦II（AzurLane） · 竞泳之星",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/北安普敦II/竞泳之星/release.json"
     },
     {
       "modelId": "beierfasite_2",

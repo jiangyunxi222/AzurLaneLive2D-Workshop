@@ -2,7 +2,7 @@
 
 上游共有 271 个模型入口。已确认 218 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-已发布 52 · 测试包 0 · 待制作 167 · 待核对皮肤 52
+已发布 53 · 测试包 0 · 待制作 166 · 待核对皮肤 52
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -69,7 +69,7 @@
 | 关岛 | 女忍者的危险综艺秀 | 118022 | `guandao_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E5%A5%B3%E5%BF%8D%E8%80%85%E7%9A%84%E5%8D%B1%E9%99%A9%E7%BB%BC%E8%89%BA%E7%A7%80/release.json) |
 | 列克星敦II | 轻飘飘的拂拭时光 | 107161 | `liekexingdunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%88%97%E5%85%8B%E6%98%9F%E6%95%A6II/%E8%BD%BB%E9%A3%98%E9%A3%98%E7%9A%84%E6%8B%82%E6%8B%AD%E6%97%B6%E5%85%89/release.json) |
 | 北卡罗来纳 | 秘密的换装练习？ | 105121 | `beikaluolaina_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release.json) |
-| 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | 待制作 |
+| 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%AE%89%E6%99%AE%E6%95%A6II/%E7%AB%9E%E6%B3%B3%E4%B9%8B%E6%98%9F/release.json) |
 | 匹兹堡 | 斟酒女郎的赌局 | 103281 | `pizibao_2` | 待制作 |
 | 博伊西 | 羞怯的蓝宝石 | 102291 | `boyixi_2` | 待制作 |
 | 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | 待制作 |
