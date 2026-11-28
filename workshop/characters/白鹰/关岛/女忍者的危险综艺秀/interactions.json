@@ -1,0 +1,1000 @@
+{
+  "schemaVersion": 2,
+  "skinId": 118022,
+  "modelId": "guandao_3",
+  "initialScene": 0,
+  "initialScale": 0.092,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle",
+      "fixedHitParameters": {
+        "Param101": 0.0,
+        "Param92": 0.0,
+        "Param97": 0.0,
+        "Param98": 0.0,
+        "Param99": 0.0,
+        "Paramdaijikuangweizhi0": 10,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 1,
+      "motion": "idle1",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi1": 10,
+        "Param101": 0,
+        "Param92": 0,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 2,
+      "motion": "idle2",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi2": 10,
+        "Param101": 0,
+        "Param92": 0,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 3,
+      "motion": "idle3",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi3": 10,
+        "Param101": 0,
+        "Param92": 0,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 4,
+      "motion": "idle4",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi4": 10,
+        "Param171": 10,
+        "Param101": 0,
+        "Param92": 0,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 5,
+      "motion": "idle5",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi5": 10,
+        "ParamzhengtiX": 1.25,
+        "ParamzhengtiY": -0.54,
+        "Param106": -1.02,
+        "Param101": 2.762,
+        "Param92": 10,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 6,
+      "motion": "idle6",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi6": 10,
+        "ParamzhengtiX": 1.25,
+        "Param101": 0,
+        "Param92": 10,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 7,
+      "motion": "idle7",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi7": 10,
+        "ParamzhengtiX": 1.25,
+        "Param101": 0,
+        "Param92": 10,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 8,
+      "motion": "idle8",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi8": 10,
+        "ParamzhengtiX": 1.25,
+        "ParamzhengtiY": -0.54,
+        "Param106": -1.02,
+        "Param101": 0,
+        "Param92": 10,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 9,
+      "motion": "idle9",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi9": 10,
+        "ParamzhengtiX": 1.25,
+        "Param101": 0,
+        "Param92": 10,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 10,
+      "motion": "idle10",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi10": 10,
+        "Param212": 10,
+        "Param101": 0.0,
+        "Param92": 0.0,
+        "Param97": 0.0,
+        "Param98": 0.0,
+        "Param99": 0.0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 11,
+      "motion": "idle11",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi11": 10,
+        "Param212": 10,
+        "Param101": 0.0,
+        "Param92": 0.0,
+        "Param97": 0.0,
+        "Param98": 0.0,
+        "Param99": 0.0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 12,
+      "motion": "idle12",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi12": 10,
+        "Param212": 10,
+        "Param101": 0.0,
+        "Param92": 0.0,
+        "Param97": 0.0,
+        "Param98": 0.0,
+        "Param99": 0.0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 13,
+      "motion": "idle13",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi13": 10,
+        "Param212": 10,
+        "Param101": 0.0,
+        "Param92": 0.0,
+        "Param97": 0.0,
+        "Param98": 0.0,
+        "Param99": 0.0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 14,
+      "motion": "idle14",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi14": 10,
+        "ParamzhengtiS1": 19.5,
+        "Param101": 0.0,
+        "Param92": 0.0,
+        "Param97": 0.0,
+        "Param98": 0.0,
+        "Param99": 0.0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi15": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 15,
+      "motion": "idle15",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi15": 10,
+        "Param212": 10,
+        "Param101": 0,
+        "Param92": 0,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi16": 0
+      }
+    },
+    {
+      "id": 16,
+      "motion": "idle16",
+      "fixedHitParameters": {
+        "Paramdaijikuangweizhi16": 10,
+        "Param212": 10,
+        "Param101": 0,
+        "Param92": 0,
+        "Param97": 0,
+        "Param98": 0,
+        "Param99": 0,
+        "Paramdaijikuangweizhi0": 0,
+        "Paramdaijikuangweizhi1": 0,
+        "Paramdaijikuangweizhi2": 0,
+        "Paramdaijikuangweizhi3": 0,
+        "Paramdaijikuangweizhi4": 0,
+        "Paramdaijikuangweizhi5": 0,
+        "Paramdaijikuangweizhi6": 0,
+        "Paramdaijikuangweizhi7": 0,
+        "Paramdaijikuangweizhi8": 0,
+        "Paramdaijikuangweizhi9": 0,
+        "Paramdaijikuangweizhi10": 0,
+        "Paramdaijikuangweizhi11": 0,
+        "Paramdaijikuangweizhi12": 0,
+        "Paramdaijikuangweizhi13": 0,
+        "Paramdaijikuangweizhi14": 0,
+        "Paramdaijikuangweizhi15": 0
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-01",
+      "sourceRule": 11802201,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "motion": "idle1",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-02",
+      "sourceRule": 11802202,
+      "mesh": "TouchIdle2",
+      "from": [
+        1
+      ],
+      "to": 2,
+      "motion": "idle2",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-03",
+      "sourceRule": 11802203,
+      "mesh": "TouchIdle3",
+      "from": [
+        2
+      ],
+      "to": 3,
+      "motion": "idle3",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-04",
+      "sourceRule": 11802204,
+      "mesh": "TouchIdle18",
+      "from": [
+        3
+      ],
+      "to": 0,
+      "motion": "idle",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-05",
+      "sourceRule": 11802205,
+      "mesh": "TouchIdle4",
+      "from": [
+        0
+      ],
+      "to": 4,
+      "motion": "touch_idle4",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-06",
+      "sourceRule": 11802206,
+      "mesh": "TouchIdle5",
+      "from": [
+        4
+      ],
+      "to": 5,
+      "motion": "touch_idle5",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-07",
+      "sourceRule": 11802207,
+      "mesh": "TouchIdle6",
+      "from": [
+        5
+      ],
+      "to": 6,
+      "motion": "idle6",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-08",
+      "sourceRule": 11802208,
+      "mesh": "TouchDrag7",
+      "from": [
+        6
+      ],
+      "to": 7,
+      "motion": "idle7",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-09",
+      "sourceRule": 11802209,
+      "mesh": "TouchIdle19",
+      "from": [
+        5
+      ],
+      "to": 4,
+      "motion": "touch_idle19",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-10",
+      "sourceRule": 11802210,
+      "mesh": "TouchIdle20",
+      "from": [
+        7
+      ],
+      "to": 5,
+      "motion": "idle5",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-11",
+      "sourceRule": 11802211,
+      "mesh": "TouchIdle8",
+      "from": [
+        4
+      ],
+      "to": 8,
+      "motion": "touch_idle8",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-12",
+      "sourceRule": 11802212,
+      "mesh": "TouchIdle9",
+      "from": [
+        8
+      ],
+      "to": 9,
+      "motion": "idle9",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-13",
+      "sourceRule": 11802213,
+      "mesh": "TouchIdle21",
+      "from": [
+        9
+      ],
+      "to": 8,
+      "motion": "idle8",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-14",
+      "sourceRule": 11802214,
+      "mesh": "TouchIdle10",
+      "from": [
+        4
+      ],
+      "to": 10,
+      "motion": "touch_idle10",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1,
+      "additionalSourceRules": [
+        11802224
+      ],
+      "onEnter": [
+        {
+          "parameter": "touch_drag1",
+          "value": 0,
+          "easingMs": 100
+        }
+      ]
+    },
+    {
+      "id": "client-15",
+      "sourceRule": 11802215,
+      "mesh": "TouchIdle11",
+      "from": [
+        10
+      ],
+      "to": 11,
+      "motion": "touch_idle11",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-16",
+      "sourceRule": 11802216,
+      "mesh": "TouchIdle12",
+      "from": [
+        11
+      ],
+      "to": 12,
+      "motion": "touch_idle12",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-17",
+      "sourceRule": 11802217,
+      "mesh": "TouchIdle13",
+      "from": [
+        12
+      ],
+      "to": 13,
+      "motion": "touch_idle13",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-18",
+      "sourceRule": 11802218,
+      "mesh": "TouchIdle14",
+      "from": [
+        13
+      ],
+      "to": 14,
+      "motion": "touch_idle14",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-19",
+      "sourceRule": 11802219,
+      "mesh": "TouchIdle15",
+      "from": [
+        14
+      ],
+      "to": 15,
+      "motion": "touch_idle15",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-20",
+      "sourceRule": 11802220,
+      "mesh": "TouchIdle16",
+      "from": [
+        15
+      ],
+      "to": 16,
+      "motion": "touch_idle16",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-21",
+      "sourceRule": 11802221,
+      "mesh": "TouchIdle17",
+      "from": [
+        16
+      ],
+      "to": 4,
+      "motion": "touch_idle17",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-22",
+      "sourceRule": 11802222,
+      "mesh": "TouchIdle22",
+      "from": [
+        8
+      ],
+      "to": 4,
+      "motion": "touch_idle22",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    },
+    {
+      "id": "client-23",
+      "sourceRule": 11802223,
+      "mesh": "TouchIdle23",
+      "from": [
+        4
+      ],
+      "to": 0,
+      "motion": "touch_idle23",
+      "gesture": "click",
+      "tapRelease": true,
+      "sourceCooldownSeconds": 1
+    }
+  ],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchDrag7",
+    "TouchHead",
+    "TouchIdle1",
+    "TouchIdle10",
+    "TouchIdle11",
+    "TouchIdle12",
+    "TouchIdle13",
+    "TouchIdle14",
+    "TouchIdle15",
+    "TouchIdle16",
+    "TouchIdle17",
+    "TouchIdle18",
+    "TouchIdle19",
+    "TouchIdle2",
+    "TouchIdle20",
+    "TouchIdle21",
+    "TouchIdle22",
+    "TouchIdle23",
+    "TouchIdle3",
+    "TouchIdle4",
+    "TouchIdle5",
+    "TouchIdle6",
+    "TouchIdle8",
+    "TouchIdle9",
+    "TouchSpecial"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "bakeRepeatParameters": [
+    "MB_suduxianxunhuan",
+    "MB_wutixialuoxunhuan",
+    "Param153",
+    "Param160",
+    "Param161",
+    "Param169",
+    "Param202",
+    "Param207",
+    "Param235",
+    "Param240",
+    "ParamQuMianXuanZhuan"
+  ],
+  "extraActions": [
+    "effect",
+    "idle17",
+    "main_4",
+    "main_5"
+  ],
+  "initialFramingMeshes": [
+    "TouchIdle1",
+    "TouchIdle4"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh676",
+    "object": "右上方的窗格",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "left-mascot",
+      "routes": [
+        "client-01",
+        "client-02",
+        "client-03",
+        "client-04"
+      ]
+    },
+    {
+      "id": "first-right-branch",
+      "routes": [
+        "client-05",
+        "client-06",
+        "client-07",
+        "client-08",
+        "client-10",
+        "client-09",
+        "client-23"
+      ]
+    },
+    {
+      "id": "second-right-branch",
+      "routes": [
+        "client-05",
+        "client-11",
+        "client-12",
+        "client-13",
+        "client-22",
+        "client-23"
+      ]
+    },
+    {
+      "id": "long-right-branch",
+      "routes": [
+        "client-05",
+        "client-14",
+        "client-15",
+        "client-16",
+        "client-17",
+        "client-18",
+        "client-19",
+        "client-20",
+        "client-21",
+        "client-23"
+      ]
+    }
+  ],
+  "showcaseSummary": "首次登录 · 啾啾入口 · 四条场景往返 · 10 项语音菜单",
+  "releaseSummary": "点击左右两只啾啾进入不同互动。各条路径可回到主场景，右上方窗格打开语音菜单。"
+}

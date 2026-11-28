@@ -1,0 +1,20 @@
+{
+  "modelId": "guandao_3",
+  "skinId": 118022,
+  "name": "关岛（AzurLane） · 女忍者的危险综艺秀",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-118022-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-118022-workshop/azurlane_118022_Workshop.wpk",
+    "sha256": "65dc3ffdb50db119d76f97f08cf2857d7aa6ac61b0426fae8153b73eff9d7f4d",
+    "bytes": 46541722
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-118022-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-118022-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

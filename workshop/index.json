@@ -971,13 +971,14 @@
     {
       "modelId": "guandao_3",
       "source": "Live2D/guandao_3/guandao_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 118022,
       "character": "关岛",
       "skin": "女忍者的危险综艺秀",
       "name": "关岛（AzurLane） · 女忍者的危险综艺秀",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/关岛/女忍者的危险综艺秀/release.json"
     },
     {
       "modelId": "guanghui_7",
