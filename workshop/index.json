@@ -1601,13 +1601,14 @@
     {
       "modelId": "lafei_4",
       "source": "Live2D/lafei_4/lafei_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101173,
       "character": "拉菲",
       "skin": "白兔迎春",
       "name": "拉菲（AzurLane） · 白兔迎春",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/拉菲/白兔迎春/release.json"
     },
     {
       "modelId": "lafeier_2",

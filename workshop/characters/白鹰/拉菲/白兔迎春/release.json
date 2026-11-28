@@ -1,0 +1,20 @@
+{
+  "modelId": "lafei_4",
+  "skinId": 101173,
+  "name": "拉菲（AzurLane） · 白兔迎春",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101173-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101173-workshop/azurlane_101173_Workshop.wpk",
+    "sha256": "1b79f9f4c539a7441bc132ca86ebb1d0aa79508d6a4af7720b914d50fba081e9",
+    "bytes": 9628260
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101173-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101173-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
