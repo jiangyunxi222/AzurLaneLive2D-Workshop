@@ -517,15 +517,19 @@
     {
       "modelId": "benningdun_2",
       "source": "Live2D/benningdun_2/benningdun_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 107201,
-      "character": "Bennington",
+      "character": "本宁顿",
       "skin": "全速！盛夏逐光企划",
-      "name": "Bennington（AzurLane） · 全速！盛夏逐光企划",
+      "name": "本宁顿（AzurLane） · 全速！盛夏逐光企划",
       "affiliation": "白鹰",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "aliases": [
+        "Bennington"
+      ],
+      "entry": "characters/白鹰/本宁顿/全速！盛夏逐光企划/release.json"
     },
     {
       "modelId": "biaoqiang",

@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 73 · 测试包 0 · 待制作 198 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 57
+GitHub WPK · 已发布 74 · 测试包 0 · 待制作 197 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 58
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -62,7 +62,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 57
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Bennington | 全速！盛夏逐光企划 | 107201 | `benningdun_2` | 待制作 | 未上架 |
+| 本宁顿 | 全速！盛夏逐光企划 | 107201 | `benningdun_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%9C%AC%E5%AE%81%E9%A1%BF/%E5%85%A8%E9%80%9F%EF%BC%81%E7%9B%9B%E5%A4%8F%E9%80%90%E5%85%89%E4%BC%81%E5%88%92/release.json) | 未上架 |
 | 企业 | Wind Catcher | 107066 | `qiye_7` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/Wind%20Catcher/release.json) | 未上架 |
 | 企业 | Wind Catcher（HX版） | 107066 | `qiye_7_hx` | 待制作 | 未上架 |
 | 企业 | 天际的潜水者 | 137060 | `qiye_9` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85/release.json) | 未上架 |
