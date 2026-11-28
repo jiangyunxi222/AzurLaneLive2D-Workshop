@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 68 · 测试包 0 · 待制作 203 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
+GitHub WPK · 已发布 69 · 测试包 0 · 待制作 202 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 53
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -95,7 +95,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 52
 | 布莱默顿 | 功夫少女！ | 103242 | `bulaimodun_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release.json) | 未上架 |
 | 布莱默顿 | 功夫少女！（HX版） | 103242 | `bulaimodun_4_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release-hx.json) | 未上架 |
 | 布莱默顿 | Happy Dating！ | 103243 | `bulaimodun_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/Happy%20Dating%EF%BC%81/release.json) | 未上架 |
-| 布莱默顿 | 悠然放松时光 | 103244 | `bulaimodun_5` | 待制作 | 未上架 |
+| 布莱默顿 | 悠然放松时光 | 103244 | `bulaimodun_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E6%82%A0%E7%84%B6%E6%94%BE%E6%9D%BE%E6%97%B6%E5%85%89/release.json) | 未上架 |
 | 库珀 | 烈日的网球场 | 101441 | `kubo_2` | 待制作 | 未上架 |
 | 拉菲 | 默认衣装 | 101170 | `lafei` | 待制作 | 未上架 |
 | 拉菲 | 白兔迎春 | 101173 | `lafei_4` | 待制作 | 未上架 |

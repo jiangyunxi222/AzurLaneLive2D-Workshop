@@ -649,13 +649,14 @@
     {
       "modelId": "bulaimodun_5",
       "source": "Live2D/bulaimodun_5/bulaimodun_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 103244,
       "character": "布莱默顿",
       "skin": "悠然放松时光",
       "name": "布莱默顿（AzurLane） · 悠然放松时光",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/布莱默顿/悠然放松时光/release.json"
     },
     {
       "modelId": "buleisite_2",
