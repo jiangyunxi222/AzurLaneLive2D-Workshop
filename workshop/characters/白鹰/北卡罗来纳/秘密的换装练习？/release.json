@@ -1,0 +1,20 @@
+{
+  "modelId": "beikaluolaina_2",
+  "skinId": 105121,
+  "name": "北卡罗来纳（AzurLane） · 秘密的换装练习？",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-105121-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-105121-workshop/azurlane_105121_Workshop.wpk",
+    "sha256": "5a0ba90617f0b3697e55a11925655b7bd515899ef082aee9d08667d892e59960",
+    "bytes": 11344572
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-105121-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-105121-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
