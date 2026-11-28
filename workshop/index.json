@@ -2816,13 +2816,14 @@
     {
       "modelId": "xinzexi_3",
       "source": "Live2D/xinzexi_3/xinzexi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 105172,
       "character": "新泽西",
       "skin": "盛夏的闲暇",
       "name": "新泽西（AzurLane） · 盛夏的闲暇",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/新泽西/盛夏的闲暇/release.json"
     },
     {
       "modelId": "xinzexi_5",

@@ -1,0 +1,20 @@
+{
+  "modelId": "xinzexi_3",
+  "skinId": 105172,
+  "name": "新泽西（AzurLane） · 盛夏的闲暇",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-105172-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-105172-workshop/azurlane_105172_Workshop.wpk",
+    "sha256": "93bd7891a6f890ca47fc67886145749bb50d808fded1daee48256527f99e4114",
+    "bytes": 26017920
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-105172-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-105172-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

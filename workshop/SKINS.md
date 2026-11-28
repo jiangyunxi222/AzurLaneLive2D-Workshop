@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 74 · 测试包 0 · 待制作 197 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 58
+GitHub WPK · 已发布 75 · 测试包 0 · 待制作 196 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 59
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -100,7 +100,7 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 58
 | 拉菲 | 默认衣装 | 101170 | `lafei` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | 未上架 |
 | 拉菲 | 白兔迎春 | 101173 | `lafei_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2/%E7%99%BD%E5%85%94%E8%BF%8E%E6%98%A5/release.json) | 未上架 |
 | 拉菲II | 睡意满满忙碌DAY | 101511 | `lafeiII_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2II/%E7%9D%A1%E6%84%8F%E6%BB%A1%E6%BB%A1%E5%BF%99%E7%A2%8CDAY/release.json) | 未上架 |
-| 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | 待制作 | 未上架 |
+| 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%96%B0%E6%B3%BD%E8%A5%BF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E9%97%B2%E6%9A%87/release.json) | 未上架 |
 | 新泽西 | 漆黑的超极速前奏 | 105174 | `xinzexi_5` | 待制作 | 未上架 |
 | 海伦娜 | 耀眼的波纹 | 102053 | `hailunna_4` | 待制作 | 未上架 |
 | 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | 待制作 | 未上架 |

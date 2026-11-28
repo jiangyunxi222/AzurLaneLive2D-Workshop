@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "skinId": 105172,
+  "modelId": "xinzexi_3",
+  "initialScene": 0,
+  "initialScale": 0.045,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 36000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [
+    {
+      "id": "client-01",
+      "sourceRule": 1051721,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag1",
+      "dragWindow": {
+        "contact": "azurlane_new_jersey_held_1",
+        "holdMs": 300,
+        "axes": [
+          [
+            "touch_drag1",
+            0.7501,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "client-02",
+      "sourceRule": 1051722,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag2",
+      "dragWindow": {
+        "contact": "azurlane_new_jersey_held_2",
+        "holdMs": 500,
+        "axes": [
+          [
+            "touch_drag2",
+            0.7501,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "client-03",
+      "sourceRule": 1051723,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "hold",
+      "motion": "touch_idle1",
+      "secondsAtThreshold": 1,
+      "holdCarrier": "touch_drag3"
+    },
+    {
+      "id": "client-06",
+      "sourceRule": 1051726,
+      "mesh": "TouchDrag6",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "click",
+      "motion": "touch_drag5",
+      "nativeShortTap": {
+        "carrier": "touch_drag6",
+        "maxSeconds": 0.5,
+        "settleMs": 100,
+        "maxAxisPixels": 30
+      },
+      "motionChoices": [
+        "touch_drag5",
+        "touch_drag6",
+        "touch_drag7"
+      ]
+    },
+    {
+      "id": "client-07",
+      "sourceRule": 1051727,
+      "mesh": "TouchDrag7",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "click",
+      "motion": "touch_drag4",
+      "nativeShortTap": {
+        "carrier": "touch_drag7",
+        "maxSeconds": 0.5,
+        "settleMs": 100,
+        "maxAxisPixels": 30
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 1051721,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 0,
+          "distance": 125,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 50,
+      "lingerMs": 20,
+      "contact": "azurlane_new_jersey_held_1",
+      "clearContactOnRelease": true
+    },
+    {
+      "sourceRule": 1051722,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "distance": 300,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 200,
+      "lingerMs": 200,
+      "contact": "azurlane_new_jersey_held_2",
+      "clearContactOnRelease": true
+    },
+    {
+      "sourceRule": 1051724,
+      "mesh": "TouchDrag4",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag4",
+          "axis": 1,
+          "distance": -100,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 150
+    },
+    {
+      "sourceRule": 1051725,
+      "mesh": "TouchDrag5",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag5",
+          "axis": 0,
+          "distance": 150,
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 0,
+      "lingerMs": 0,
+      "persist": true
+    },
+    {
+      "sourceRule": 1051728,
+      "mesh": "TouchDrag8",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag8",
+          "axis": 0,
+          "distance": 10,
+          "range": [
+            -10,
+            10
+          ],
+          "luvPetFactor": 0.012
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 150,
+      "lingerMs": 150
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchDrag1",
+    "TouchDrag2",
+    "TouchDrag3",
+    "TouchDrag4",
+    "TouchDrag5",
+    "TouchDrag6",
+    "TouchDrag7",
+    "TouchDrag8",
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [
+    "effect"
+  ],
+  "bakeRepeatParameters": [
+    "FENG1",
+    "FENG2",
+    "FENG3",
+    "MB_suduxianxunhuan",
+    "MB_xiantiaobianhuaA",
+    "MB_xiantiaobianhuaB",
+    "MB_xiantiaobianhuaC",
+    "Param3",
+    "Param4",
+    "ZZZ",
+    "zhujiemian2yidong"
+  ],
+  "independentPropChecks": true,
+  "menu": {
+    "from": 0,
+    "mesh": "pingzi",
+    "object": "右边托盘上的柠檬水壶",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "海边互动 · 连续拖动与按住触发 · 柠檬水壶语音菜单",
+  "releaseSummary": "点击右侧托盘上的柠檬水壶可打开语音菜单。沙滩上的道具支持拖动、按住与点按。"
+}
