@@ -6,14 +6,14 @@
   "status": "released",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/azurlane_199032_Workshop.wpk",
-    "sha256": "b807cbb5c611016ef9c27655e48002f41da8ca6279e62b428db9de216a8281b8",
-    "bytes": 37907105
+    "sha256": "1f0d6bb546cc386f09811d7a075527939d16fc44243419cb08185fced77d2803",
+    "bytes": 37907653
   },
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-199032-workshop",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/authoring.json",
   "verified": [
-    "LuvPet Android 模拟器拖动、场景往返与水灯语音"
+    "LuvPet Android 模拟器换位连线方向与进场复位"
   ],
   "steam": {
     "id": "3846618262",
