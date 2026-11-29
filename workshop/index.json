@@ -540,13 +540,14 @@
     {
       "modelId": "biaoqiang",
       "source": "Live2D/biaoqiang/biaoqiang.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 201210,
       "character": "标枪",
       "skin": "默认衣装",
       "name": "标枪（AzurLane） · 默认衣装",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/标枪/默认衣装/release.json"
     },
     {
       "modelId": "biaoqiang_3",

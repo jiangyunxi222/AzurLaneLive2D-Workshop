@@ -1,0 +1,20 @@
+{
+  "modelId": "biaoqiang",
+  "skinId": 201210,
+  "name": "标枪（AzurLane） · 默认衣装",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-201210-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201210-workshop/azurlane_201210_Workshop.wpk",
+    "sha256": "c3e070d2907111431c7e14476b2a172e220bd9f79f05c77024bbce636a454a82",
+    "bytes": 5372535
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201210-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201210-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
