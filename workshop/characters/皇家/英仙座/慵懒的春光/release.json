@@ -1,0 +1,20 @@
+{
+  "modelId": "yingxianzuo_3",
+  "skinId": 206062,
+  "name": "英仙座（AzurLane） · 慵懒的春光",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-206062-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206062-workshop/azurlane_206062_Workshop.wpk",
+    "sha256": "0db90fe9c077dfec66f16f2b9fd8b9add95f3973870c412128fba48499dfa53e",
+    "bytes": 23846833
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206062-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206062-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

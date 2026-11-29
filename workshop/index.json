@@ -2999,13 +2999,14 @@
     {
       "modelId": "yingxianzuo_3",
       "source": "Live2D/yingxianzuo_3/yingxianzuo_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 206062,
       "character": "英仙座",
       "skin": "慵懒的春光",
       "name": "英仙座（AzurLane） · 慵懒的春光",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/英仙座/慵懒的春光/release.json"
     },
     {
       "modelId": "yuanchou_3",

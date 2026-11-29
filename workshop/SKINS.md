@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 99 · 测试包 0 · 待制作 172 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 73
+GitHub WPK · 已发布 100 · 测试包 0 · 待制作 171 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 74
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -149,7 +149,7 @@ Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 73
 | 狮 | 夜巷中的诱引者 | 205162 | `shi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E5%A4%9C%E5%B7%B7%E4%B8%AD%E7%9A%84%E8%AF%B1%E5%BC%95%E8%80%85/release.json) | 未上架 |
 | 百眼巨人 | 特训中的威严之人 | 206023 | `baiyanjuren_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%99%BE%E7%9C%BC%E5%B7%A8%E4%BA%BA/%E7%89%B9%E8%AE%AD%E4%B8%AD%E7%9A%84%E5%A8%81%E4%B8%A5%E4%B9%8B%E4%BA%BA/release.json) | 未上架 |
 | 皇家方舟 | 晚会的守护者 | 207022 | `huangjiafangzhou_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%9A%87%E5%AE%B6%E6%96%B9%E8%88%9F/%E6%99%9A%E4%BC%9A%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85/release.json) | 未上架 |
-| 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | 待制作 | 未上架 |
+| 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%8B%B1%E4%BB%99%E5%BA%A7/%E6%85%B5%E6%87%92%E7%9A%84%E6%98%A5%E5%85%89/release.json) | 未上架 |
 | 贝尔法斯特 | 彩云之玫瑰 | 202121 | `beierfasite_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B4%9D%E5%B0%94%E6%B3%95%E6%96%AF%E7%89%B9/%E5%BD%A9%E4%BA%91%E4%B9%8B%E7%8E%AB%E7%91%B0/release.json) | 未上架 |
 | 赫敏 | 温柔的纯白天使 | 202271 | `hemin_3` | 待制作 | 未上架 |
 | 赫敏 | 纯白的悠闲假日 | 202272 | `hemin_2` | 待制作 | 未上架 |
