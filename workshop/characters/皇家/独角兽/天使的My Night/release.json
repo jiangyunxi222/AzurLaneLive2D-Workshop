@@ -1,0 +1,20 @@
+{
+  "modelId": "dujiaoshou_6",
+  "skinId": 206035,
+  "name": "独角兽（AzurLane） · 天使的My Night",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-206035-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206035-workshop/azurlane_206035_Workshop.wpk",
+    "sha256": "7dd16080efd4a8afa9508415ef95631e4b8273241e29f1a361ba294886d06463",
+    "bytes": 10413333
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206035-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206035-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

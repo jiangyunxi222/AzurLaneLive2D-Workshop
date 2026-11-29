@@ -938,13 +938,14 @@
     {
       "modelId": "dujiaoshou_6",
       "source": "Live2D/dujiaoshou_6/dujiaoshou_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 206035,
       "character": "独角兽",
       "skin": "天使的My Night",
       "name": "独角兽（AzurLane） · 天使的My Night",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/独角兽/天使的My Night/release.json"
     },
     {
       "modelId": "dulianglai_2",
