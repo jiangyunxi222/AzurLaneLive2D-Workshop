@@ -1,0 +1,20 @@
+{
+  "modelId": "huangjiafangzhou_3",
+  "skinId": 207022,
+  "name": "皇家方舟（AzurLane） · 晚会的守护者",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-207022-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207022-workshop/azurlane_207022_Workshop.wpk",
+    "sha256": "5113d9813cff7dda6f3f5c91179d0a96cf65b74368ecd191345ad350f3b4eac9",
+    "bytes": 9240316
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207022-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207022-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

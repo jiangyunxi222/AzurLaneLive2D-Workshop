@@ -1250,13 +1250,14 @@
     {
       "modelId": "huangjiafangzhou_3",
       "source": "Live2D/huangjiafangzhou_3/huangjiafangzhou_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 207022,
       "character": "皇家方舟",
       "skin": "晚会的守护者",
       "name": "皇家方舟（AzurLane） · 晚会的守护者",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/皇家方舟/晚会的守护者/release.json"
     },
     {
       "modelId": "huonululu_3",

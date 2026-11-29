@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 2,
+  "skinId": 207022,
+  "modelId": "huangjiafangzhou_3",
+  "initialScene": 0,
+  "initialScale": 0.062,
+  "sourceInitialScale": 0.031,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.062,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 20000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 4
+    },
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 2
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchHead",
+    "TouchSpecial",
+    "TouchBody"
+  ],
+  "voiceCalibrationKeys": {
+    "touch_body": "touch_1",
+    "touch_special": "touch_2",
+    "mission": "task",
+    "mission_complete": "mission_complte"
+  },
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "bakeRepeatParameters": [
+    "ParamCamera2AngelX",
+    "ParamCameraAngelX",
+    "ParamMailStarRotate"
+  ],
+  "normalizeViewerExCurveOrder": true,
+  "menu": {
+    "from": 0,
+    "mesh": "cameraface_15",
+    "object": "角色手中的相机",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "skill",
+        "label": "技能语音"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "三处原触控 · 手持相机语音菜单",
+  "releaseSummary": "点按角色手中的相机打开 AzurLane 菜单。",
+  "standbyReset": {
+    "motion": "idle",
+    "parameters": {
+      "ParamCameraAngelX": -3.7,
+      "ParamCameraPositionX": 0,
+      "ParamCameraPositionY": 0,
+      "ParamCamera1Alpha": 1,
+      "ParamAngelZOffset": 30,
+      "ParamBrowLY": 0,
+      "ParamBrowRY": 0,
+      "ParamMouthFormKF": 1,
+      "ParamZBBYBKF": 0,
+      "ParamChestX": 0,
+      "ParamChestY": 0,
+      "ParamArmForeRCoverAlpha": 0,
+      "ParamHandRDefaultAlpha": 1,
+      "ParamZoulrAlpha": 0,
+      "ParamArmForeLLayer": 0,
+      "ParamArmUpperLLength": 0,
+      "ParamArmForeLCoverAlpha": 0,
+      "ParamHandLDefaultAlpha": 1,
+      "ParamZoullAlpha": 0,
+      "ParamCoatOverTurnR": 0,
+      "ParamCoatOverTurnR1": 0,
+      "ParamCoatOverTurnR2": 0,
+      "ParamCoatOverTurnR3": 0,
+      "ParamCoatOverTurnR4": 0,
+      "ParamCoatOverTurnL1": 0,
+      "ParamCoatOverTurnL2": 0,
+      "ParamCoatOverTurnL3": 0,
+      "ParamCoatOverTurnL4": 0,
+      "ParamLBeltFT": 0,
+      "ParamInnerUp": 0,
+      "ParamTrigerWalkLR": 0,
+      "ParamTrigerWalkUD": 0,
+      "ParamBGAlpha": 1
+    }
+  }
+}
