@@ -16,5 +16,10 @@
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600141-workshop/authoring.json",
   "verified": [
     "LuvPet Android 模拟器拖动与待机后复点"
-  ]
+  ],
+  "steam": {
+    "id": "3847839388",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847839388",
+    "sourceWpkSha256": "35b7245af3d84f7704b13ad9db0d464c1cc8736eaee18423b212ed3e404acc84"
+  }
 }
