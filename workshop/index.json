@@ -2359,7 +2359,7 @@
     {
       "modelId": "shi_3",
       "source": "Live2D/shi_3/shi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 205162,
       "character": "狮",
       "skin": "夜巷中的诱引者",
@@ -2367,7 +2367,8 @@
       "affiliation": "皇家",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/皇家/狮/夜巷中的诱引者/release.json"
     },
     {
       "modelId": "shitelasai_2",

@@ -1,0 +1,20 @@
+{
+  "modelId": "shi_3",
+  "skinId": 205162,
+  "name": "狮（AzurLane） · 夜巷中的诱引者",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-205162-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205162-workshop/azurlane_205162_Workshop.wpk",
+    "sha256": "a09aa530a2be99a6a660c144e7c33de0e85b2a3255c0a88d8acb2ac3e7f412fc",
+    "bytes": 55994633
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205162-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205162-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 97 · 测试包 0 · 待制作 174 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 71
+GitHub WPK · 已发布 98 · 测试包 0 · 待制作 173 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 72
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -146,7 +146,7 @@ Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 71
 | 独角兽 | 憧憬的约会日 | 206033 | `dujiaoshou_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AC%E8%A7%92%E5%85%BD/%E6%86%A7%E6%86%AC%E7%9A%84%E7%BA%A6%E4%BC%9A%E6%97%A5/release.json) | 未上架 |
 | 独角兽 | 天使的My Night | 206035 | `dujiaoshou_6` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AC%E8%A7%92%E5%85%BD/%E5%A4%A9%E4%BD%BF%E7%9A%84My%20Night/release.json) | 未上架 |
 | 狮 | 沙滩的慵懒主宰 | 205161 | `shi_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E6%B2%99%E6%BB%A9%E7%9A%84%E6%85%B5%E6%87%92%E4%B8%BB%E5%AE%B0/release.json) | 未上架 |
-| 狮 | 夜巷中的诱引者 | 205162 | `shi_3` | 待制作 | 未上架 |
+| 狮 | 夜巷中的诱引者 | 205162 | `shi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E5%A4%9C%E5%B7%B7%E4%B8%AD%E7%9A%84%E8%AF%B1%E5%BC%95%E8%80%85/release.json) | 未上架 |
 | 百眼巨人 | 特训中的威严之人 | 206023 | `baiyanjuren_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%99%BE%E7%9C%BC%E5%B7%A8%E4%BA%BA/%E7%89%B9%E8%AE%AD%E4%B8%AD%E7%9A%84%E5%A8%81%E4%B8%A5%E4%B9%8B%E4%BA%BA/release.json) | 未上架 |
 | 皇家方舟 | 晚会的守护者 | 207022 | `huangjiafangzhou_3` | 待制作 | 未上架 |
 | 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | 待制作 | 未上架 |
