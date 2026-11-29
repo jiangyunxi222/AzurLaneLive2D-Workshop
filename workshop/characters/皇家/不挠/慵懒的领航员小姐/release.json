@@ -1,0 +1,20 @@
+{
+  "modelId": "bunao_3",
+  "skinId": 207122,
+  "name": "不挠（AzurLane） · 慵懒的领航员小姐",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-207122-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207122-workshop/azurlane_207122_Workshop.wpk",
+    "sha256": "0edeb9ca596f5777f47c223df283f0e1d4f91022b4f7c27cc3fde551f411fe94",
+    "bytes": 60916133
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207122-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207122-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

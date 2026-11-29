@@ -690,7 +690,7 @@
     {
       "modelId": "bunao_3",
       "source": "Live2D/bunao_3/bunao_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 207122,
       "character": "不挠",
       "skin": "慵懒的领航员小姐",
@@ -698,7 +698,8 @@
       "affiliation": "皇家",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/皇家/不挠/慵懒的领航员小姐/release.json"
     },
     {
       "modelId": "chaijun_3",

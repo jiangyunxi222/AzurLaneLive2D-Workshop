@@ -1,0 +1,2270 @@
+{
+  "schemaVersion": 2,
+  "modelId": "bunao_3",
+  "skinId": 207122,
+  "initialScene": 0,
+  "initialScale": 0.04,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 46000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    },
+    {
+      "id": 2,
+      "motion": "idle2"
+    },
+    {
+      "id": 3,
+      "motion": "idle3"
+    },
+    {
+      "id": 4,
+      "motion": "idle4"
+    },
+    {
+      "id": 5,
+      "motion": "idle5"
+    },
+    {
+      "id": 7,
+      "motion": "idle7"
+    },
+    {
+      "id": 8,
+      "motion": "idle8"
+    },
+    {
+      "id": 9,
+      "motion": "idle9"
+    },
+    {
+      "id": 10,
+      "motion": "idle10"
+    },
+    {
+      "id": 11,
+      "motion": "idle11"
+    },
+    {
+      "id": 12,
+      "motion": "idle12"
+    },
+    {
+      "id": 20,
+      "motion": "idle20"
+    },
+    {
+      "id": 23,
+      "motion": "idle23"
+    },
+    {
+      "id": 24,
+      "motion": "idle24"
+    },
+    {
+      "id": 25,
+      "motion": "idle25"
+    },
+    {
+      "id": 27,
+      "motion": "idle27"
+    },
+    {
+      "id": 28,
+      "motion": "idle28"
+    },
+    {
+      "id": 29,
+      "motion": "idle29"
+    },
+    {
+      "id": 30,
+      "motion": "idle30"
+    },
+    {
+      "id": 31,
+      "motion": "idle31"
+    },
+    {
+      "id": 33,
+      "motion": "idle33"
+    },
+    {
+      "id": 34,
+      "motion": "idle34"
+    },
+    {
+      "id": 35,
+      "motion": "idle35"
+    },
+    {
+      "id": 36,
+      "motion": "idle36"
+    },
+    {
+      "id": 37,
+      "motion": "idle37"
+    },
+    {
+      "id": 39,
+      "motion": "idle39"
+    },
+    {
+      "id": 40,
+      "motion": "idle40"
+    },
+    {
+      "id": 41,
+      "motion": "idle41"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [
+    {
+      "id": "client-01",
+      "sourceRule": 20712201,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "to": null,
+      "motion": "touch_drag1",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "CD_fu",
+          "greater_equal",
+          9.5
+        ]
+      ],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-03",
+      "sourceRule": 20712203,
+      "mesh": "TouchDrag3",
+      "from": [
+        10
+      ],
+      "to": null,
+      "motion": "touch_drag3",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-04",
+      "sourceRule": 20712204,
+      "mesh": "TouchDrag4",
+      "from": [
+        30
+      ],
+      "to": null,
+      "motion": "touch_drag4",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-05",
+      "sourceRule": 20712205,
+      "mesh": "TouchDrag5",
+      "from": [
+        30
+      ],
+      "to": null,
+      "motion": "touch_drag5",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-06",
+      "sourceRule": 20712206,
+      "mesh": "TouchDrag6",
+      "from": [
+        20
+      ],
+      "to": null,
+      "motion": "touch_drag6",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_D",
+          "lower_equal",
+          -9.5
+        ]
+      ],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-07",
+      "sourceRule": 20712207,
+      "mesh": "TouchDrag7",
+      "from": [
+        20
+      ],
+      "to": null,
+      "motion": "touch_drag7",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_D",
+          "lower_equal",
+          -9.5
+        ]
+      ],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-08",
+      "sourceRule": 20712208,
+      "mesh": "TouchDrag8",
+      "from": [
+        37
+      ],
+      "to": null,
+      "motion": "touch_drag8",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-09",
+      "sourceRule": 20712209,
+      "mesh": "TouchDrag9",
+      "from": [
+        39
+      ],
+      "to": null,
+      "motion": "touch_drag9",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-10",
+      "sourceRule": 20712210,
+      "mesh": "TouchDrag10",
+      "from": [
+        40
+      ],
+      "to": null,
+      "motion": "touch_drag10",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": []
+    },
+    {
+      "id": "client-23",
+      "sourceRule": 20712223,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "motion": "touch_idle1",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-24",
+      "sourceRule": 20712224,
+      "mesh": "TouchIdle2",
+      "from": [
+        1
+      ],
+      "to": 2,
+      "motion": "touch_idle2",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-25",
+      "sourceRule": 20712225,
+      "mesh": "TouchIdle3",
+      "from": [
+        1
+      ],
+      "to": 3,
+      "motion": "touch_idle3",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-26",
+      "sourceRule": 20712226,
+      "mesh": "TouchIdle4",
+      "from": [
+        1
+      ],
+      "to": 4,
+      "motion": "touch_idle4",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-27",
+      "sourceRule": 20712227,
+      "mesh": "TouchIdle5",
+      "from": [
+        4
+      ],
+      "to": 5,
+      "motion": "touch_idle5",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-29",
+      "sourceRule": 20712229,
+      "mesh": "TouchIdle7",
+      "from": [
+        5
+      ],
+      "to": 7,
+      "motion": "touch_idle7",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-30",
+      "sourceRule": 20712230,
+      "mesh": "TouchIdle8",
+      "from": [
+        1
+      ],
+      "to": 8,
+      "motion": "touch_idle8",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-31",
+      "sourceRule": 20712231,
+      "mesh": "TouchIdle9",
+      "from": [
+        8
+      ],
+      "to": 9,
+      "motion": "touch_idle9",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-32",
+      "sourceRule": 20712232,
+      "mesh": "TouchIdle10",
+      "from": [
+        1
+      ],
+      "to": 10,
+      "motion": "touch_idle10",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-33",
+      "sourceRule": 20712233,
+      "mesh": "TouchIdle11",
+      "from": [
+        10
+      ],
+      "to": 11,
+      "motion": "touch_idle11",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-34",
+      "sourceRule": 20712234,
+      "mesh": "TouchIdle12",
+      "from": [
+        11
+      ],
+      "to": 12,
+      "motion": "touch_idle12",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-35",
+      "sourceRule": 20712235,
+      "mesh": "TouchIdle13",
+      "from": [
+        1
+      ],
+      "to": 0,
+      "motion": "touch_idle13",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-36",
+      "sourceRule": 20712236,
+      "mesh": "TouchIdle14",
+      "from": [
+        2
+      ],
+      "to": 0,
+      "motion": "touch_idle14",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-37",
+      "sourceRule": 20712237,
+      "mesh": "TouchIdle15",
+      "from": [
+        3
+      ],
+      "to": 0,
+      "motion": "touch_idle15",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-38",
+      "sourceRule": 20712238,
+      "mesh": "TouchIdle16",
+      "from": [
+        7
+      ],
+      "to": 0,
+      "motion": "touch_idle16",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-39",
+      "sourceRule": 20712239,
+      "mesh": "TouchIdle17",
+      "from": [
+        9
+      ],
+      "to": 0,
+      "motion": "touch_idle17",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-40",
+      "sourceRule": 20712240,
+      "mesh": "TouchIdle18",
+      "from": [
+        12
+      ],
+      "to": 0,
+      "motion": "touch_idle18",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-41",
+      "sourceRule": 20712241,
+      "mesh": "TouchIdle20",
+      "from": [
+        0
+      ],
+      "to": 20,
+      "motion": "touch_idle20",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "CD_UI",
+          "greater_equal",
+          9.5
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-42",
+      "sourceRule": 20712242,
+      "mesh": "TouchIdle23",
+      "from": [
+        20
+      ],
+      "to": 23,
+      "motion": "touch_idle23",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-43",
+      "sourceRule": 20712243,
+      "mesh": "TouchIdle24",
+      "from": [
+        23
+      ],
+      "to": 24,
+      "motion": "touch_idle24",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-44",
+      "sourceRule": 20712244,
+      "mesh": "TouchIdle25",
+      "from": [
+        23
+      ],
+      "to": 25,
+      "motion": "touch_idle25",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-45",
+      "sourceRule": 20712245,
+      "mesh": "TouchIdle26",
+      "from": [
+        24
+      ],
+      "to": 23,
+      "motion": "touch_idle26",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_T",
+          "lower_equal",
+          0.5
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-46",
+      "sourceRule": 20712246,
+      "mesh": "TouchIdle27",
+      "from": [
+        20
+      ],
+      "to": 27,
+      "motion": "touch_idle27",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_UI",
+          "greater_equal",
+          9.5
+        ],
+        [
+          "L2D_D",
+          "greater_equal",
+          -0.5
+        ],
+        [
+          "L2D_D3",
+          "greater_equal",
+          8
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_D",
+          "value": 0,
+          "easingMs": 0
+        },
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-47",
+      "sourceRule": 20712247,
+      "mesh": "TouchIdle28",
+      "from": [
+        27
+      ],
+      "to": 28,
+      "motion": "touch_idle28",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-48",
+      "sourceRule": 20712248,
+      "mesh": "TouchIdle29",
+      "from": [
+        28
+      ],
+      "to": 29,
+      "motion": "touch_idle29",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_T",
+          "lower_equal",
+          0.5
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-49",
+      "sourceRule": 20712249,
+      "mesh": "TouchIdle30",
+      "from": [
+        20
+      ],
+      "to": 30,
+      "motion": "touch_idle30",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_D",
+          "greater_equal",
+          -5.5
+        ],
+        [
+          "L2D_D",
+          "lower_equal",
+          -4.5
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-50",
+      "sourceRule": 20712250,
+      "mesh": "TouchIdle31",
+      "from": [
+        30
+      ],
+      "to": 31,
+      "motion": "touch_idle31",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-51",
+      "sourceRule": 20712251,
+      "mesh": "TouchIdle32",
+      "from": [
+        31
+      ],
+      "to": 30,
+      "motion": "touch_idle32",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_T",
+          "lower_equal",
+          0.5
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-52",
+      "sourceRule": 20712252,
+      "mesh": "TouchIdle33",
+      "from": [
+        20
+      ],
+      "to": 33,
+      "motion": "touch_idle33",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_UI",
+          "greater_equal",
+          9.5
+        ],
+        [
+          "L2D_D",
+          "lower_equal",
+          -9.5
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-53",
+      "sourceRule": 20712253,
+      "mesh": "TouchIdle34",
+      "from": [
+        33
+      ],
+      "to": 34,
+      "motion": "touch_idle34",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-54",
+      "sourceRule": 20712254,
+      "mesh": "TouchIdle35",
+      "from": [
+        34
+      ],
+      "to": 35,
+      "motion": "touch_idle35",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-55",
+      "sourceRule": 20712255,
+      "mesh": "TouchIdle36",
+      "from": [
+        35
+      ],
+      "to": 36,
+      "motion": "touch_idle36",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-56",
+      "sourceRule": 20712256,
+      "mesh": "TouchIdle37",
+      "from": [
+        20
+      ],
+      "to": 37,
+      "motion": "touch_idle37",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_UI",
+          "greater_equal",
+          9.5
+        ],
+        [
+          "L2D_D",
+          "lower_equal",
+          -9.5
+        ],
+        [
+          "L2D_D3",
+          "greater_equal",
+          20
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_D",
+          "value": -10,
+          "easingMs": 0
+        },
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-57",
+      "sourceRule": 20712257,
+      "mesh": "TouchIdle39",
+      "from": [
+        37
+      ],
+      "to": 39,
+      "motion": "touch_idle39",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-58",
+      "sourceRule": 20712258,
+      "mesh": "TouchIdle40",
+      "from": [
+        39
+      ],
+      "to": 40,
+      "motion": "touch_idle40",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-59",
+      "sourceRule": 20712259,
+      "mesh": "TouchIdle41",
+      "from": [
+        40
+      ],
+      "to": 41,
+      "motion": "touch_idle41",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-60",
+      "sourceRule": 20712260,
+      "mesh": "TouchIdle42",
+      "from": [
+        23
+      ],
+      "to": 20,
+      "motion": "touch_idle42",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-61",
+      "sourceRule": 20712261,
+      "mesh": "TouchIdle43",
+      "from": [
+        29
+      ],
+      "to": 20,
+      "motion": "touch_idle43",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_T",
+          "lower_equal",
+          0.5
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-62",
+      "sourceRule": 20712262,
+      "mesh": "TouchIdle45",
+      "from": [
+        30
+      ],
+      "to": 20,
+      "motion": "touch_idle45",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-63",
+      "sourceRule": 20712263,
+      "mesh": "TouchIdle46",
+      "from": [
+        36
+      ],
+      "to": 20,
+      "motion": "touch_idle46",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-64",
+      "sourceRule": 20712264,
+      "mesh": "TouchIdle47",
+      "from": [
+        41
+      ],
+      "to": 20,
+      "motion": "touch_idle47",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-65",
+      "sourceRule": 20712265,
+      "mesh": "TouchIdle48",
+      "from": [
+        25
+      ],
+      "to": 23,
+      "motion": "touch_idle48",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_T",
+          "lower_equal",
+          0.5
+        ]
+      ],
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    },
+    {
+      "id": "client-66",
+      "sourceRule": 20712266,
+      "mesh": "TouchIdle49",
+      "from": [
+        20
+      ],
+      "to": 0,
+      "motion": "touch_idle49",
+      "gesture": "click",
+      "shortTap": true,
+      "guards": [
+        [
+          "L2D_UI",
+          "greater_equal",
+          9.5
+        ]
+      ],
+      "ignoredVanillaActions": [],
+      "onEnter": [
+        {
+          "parameter": "L2D_UI",
+          "value": 0,
+          "easingMs": 0
+        }
+      ]
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 20712212,
+      "mesh": "TouchDrag21",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "CD_fa",
+          "axis": 0,
+          "distance": 100,
+          "range": [
+            0,
+            2
+          ]
+        }
+      ],
+      "releaseMs": 100,
+      "resetOnRelease": false,
+      "detents": [
+        0,
+        1,
+        2
+      ],
+      "sourceDirection": 1
+    },
+    {
+      "sourceRule": 20712213,
+      "mesh": "TouchDrag22",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "CD_wa",
+          "axis": 0,
+          "distance": 100,
+          "range": [
+            0,
+            2
+          ]
+        }
+      ],
+      "releaseMs": 100,
+      "resetOnRelease": false,
+      "detents": [
+        0,
+        1,
+        2
+      ],
+      "sourceDirection": 1
+    },
+    {
+      "sourceRule": 20712217,
+      "mesh": "TouchDrag26",
+      "from": [
+        20
+      ],
+      "axes": [
+        {
+          "parameter": "L2D_D",
+          "axis": 1,
+          "distance": -100,
+          "range": [
+            -10,
+            0
+          ]
+        }
+      ],
+      "releaseMs": 100,
+      "resetOnRelease": false,
+      "detents": [
+        -10,
+        -5,
+        0
+      ],
+      "sourceDirection": 2
+    },
+    {
+      "sourceRule": 20712218,
+      "mesh": "TouchDrag27",
+      "from": [
+        24,
+        25,
+        28,
+        29,
+        31
+      ],
+      "axes": [
+        {
+          "parameter": "L2D_T2",
+          "axis": 0,
+          "distance": 75,
+          "range": [
+            -10,
+            10
+          ]
+        }
+      ],
+      "releaseMs": 100,
+      "resetOnRelease": false,
+      "detents": [
+        -10,
+        0,
+        10
+      ],
+      "sourceDirection": 0
+    },
+    {
+      "sourceRule": 20712222,
+      "mesh": "TouchDrag32",
+      "from": [
+        1
+      ],
+      "axes": [
+        {
+          "parameter": "CD_zhaopian",
+          "axis": 1,
+          "distance": -100,
+          "range": [
+            -2,
+            2
+          ]
+        }
+      ],
+      "releaseMs": 100,
+      "resetOnRelease": false,
+      "detents": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "sourceDirection": 0
+    }
+  ],
+  "toggles": [
+    {
+      "sourceRule": 20712211,
+      "mesh": "TouchDrag20",
+      "from": [
+        0
+      ],
+      "parameter": "CD_UI",
+      "values": [
+        0,
+        10
+      ],
+      "initialValue": 0,
+      "shortTap": true,
+      "cooldownMs": 300,
+      "easingMs": 100
+    },
+    {
+      "sourceRule": 20712214,
+      "mesh": "TouchDrag23",
+      "from": [
+        0
+      ],
+      "parameter": "CD_fu",
+      "values": [
+        0,
+        10
+      ],
+      "initialValue": 0,
+      "shortTap": true,
+      "cooldownMs": 300,
+      "easingMs": 100
+    },
+    {
+      "sourceRule": 20712215,
+      "mesh": "TouchDrag24",
+      "from": [
+        0
+      ],
+      "parameter": "CD_fu2",
+      "values": [
+        0,
+        10
+      ],
+      "initialValue": 0,
+      "shortTap": true,
+      "cooldownMs": 300,
+      "easingMs": 100
+    },
+    {
+      "sourceRule": 20712216,
+      "mesh": "TouchDrag25",
+      "from": [
+        20,
+        24,
+        25,
+        28,
+        29,
+        31
+      ],
+      "parameter": "L2D_UI",
+      "values": [
+        0,
+        10
+      ],
+      "initialValue": 0,
+      "shortTap": true,
+      "cooldownMs": 300,
+      "easingMs": 100
+    },
+    {
+      "sourceRule": 20712219,
+      "mesh": "TouchDrag28",
+      "from": [
+        24,
+        25,
+        28,
+        29,
+        31
+      ],
+      "parameter": "L2D_T",
+      "values": [
+        0,
+        10
+      ],
+      "initialValue": 0,
+      "shortTap": true,
+      "cooldownMs": 300,
+      "easingMs": 100
+    },
+    {
+      "sourceRule": 20712220,
+      "mesh": "TouchDrag30",
+      "from": [
+        0
+      ],
+      "parameter": "CD_fu3",
+      "values": [
+        0,
+        10
+      ],
+      "initialValue": 0,
+      "shortTap": true,
+      "cooldownMs": 300,
+      "easingMs": 100
+    },
+    {
+      "sourceRule": 20712221,
+      "mesh": "TouchDrag31",
+      "from": [
+        20
+      ],
+      "parameter": "L2D_D2",
+      "values": [
+        0,
+        10
+      ],
+      "initialValue": 10,
+      "shortTap": true,
+      "cooldownMs": 300,
+      "easingMs": 100
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 4
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 2
+    }
+  ],
+  "backgroundLoop": "effect",
+  "suspendAmbientForTouches": true,
+  "suspendOverlappingAmbient": true,
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchDrag1",
+    "TouchDrag10",
+    "TouchDrag20",
+    "TouchDrag21",
+    "TouchDrag22",
+    "TouchDrag23",
+    "TouchDrag24",
+    "TouchDrag25",
+    "TouchDrag26",
+    "TouchDrag27",
+    "TouchDrag28",
+    "TouchDrag3",
+    "TouchDrag30",
+    "TouchDrag31",
+    "TouchDrag32",
+    "TouchDrag4",
+    "TouchDrag5",
+    "TouchDrag6",
+    "TouchDrag7",
+    "TouchDrag8",
+    "TouchDrag9",
+    "TouchHead",
+    "TouchIdle1",
+    "TouchIdle10",
+    "TouchIdle11",
+    "TouchIdle12",
+    "TouchIdle13",
+    "TouchIdle14",
+    "TouchIdle15",
+    "TouchIdle16",
+    "TouchIdle17",
+    "TouchIdle18",
+    "TouchIdle2",
+    "TouchIdle20",
+    "TouchIdle23",
+    "TouchIdle24",
+    "TouchIdle25",
+    "TouchIdle26",
+    "TouchIdle27",
+    "TouchIdle28",
+    "TouchIdle29",
+    "TouchIdle3",
+    "TouchIdle30",
+    "TouchIdle31",
+    "TouchIdle32",
+    "TouchIdle33",
+    "TouchIdle34",
+    "TouchIdle35",
+    "TouchIdle36",
+    "TouchIdle37",
+    "TouchIdle39",
+    "TouchIdle4",
+    "TouchIdle40",
+    "TouchIdle41",
+    "TouchIdle42",
+    "TouchIdle43",
+    "TouchIdle45",
+    "TouchIdle46",
+    "TouchIdle47",
+    "TouchIdle48",
+    "TouchIdle49",
+    "TouchIdle5",
+    "TouchIdle7",
+    "TouchIdle8",
+    "TouchIdle9",
+    "TouchSpecial"
+  ],
+  "bakeRepeatParameters": [
+    "GL1",
+    "GL10",
+    "GL11",
+    "GL12",
+    "GL13",
+    "GL14",
+    "GL2",
+    "GL3",
+    "GL4",
+    "GL5",
+    "GL6",
+    "GL7",
+    "GL8",
+    "GL9",
+    "L2D_80",
+    "ParamForearmLAngle",
+    "ParamForearmRAngle"
+  ],
+  "extraActions": [
+    "idle6",
+    "touch_idle6",
+    "touch_drag2"
+  ],
+  "missingClientRules": [
+    20712269,
+    20712270
+  ],
+  "clientRulesWithoutPointer": [
+    20712202,
+    20712228,
+    20712267,
+    20712268
+  ],
+  "unavailablePointerEvidence": {
+    "20712202": "the source MOC exposes no TouchDrag2 drawable",
+    "20712228": "source TouchIdle6 has no in-canvas witness across original poses or prior-action tails"
+  },
+  "derivedRules": [],
+  "actionProgression": {
+    "parameter": "L2D_D3",
+    "variable": "azurlane_bunao_progress",
+    "range": [
+      0,
+      20
+    ],
+    "easingMs": 100,
+    "deltas": {
+      "touch_drag4": 4,
+      "touch_drag5": 4,
+      "touch_drag6": 4,
+      "touch_drag7": 4,
+      "touch_idle24": 4,
+      "touch_idle25": 4,
+      "touch_idle31": 4,
+      "touch_idle33": 4
+    }
+  },
+  "variantToggleIdleReset": "L2D_UI",
+  "actionExtensionGate": [
+    "main_1",
+    "main_2",
+    "main_3",
+    "main_4",
+    "main_5",
+    "mission",
+    "mission_complete",
+    "complete",
+    "login",
+    "home",
+    "mail",
+    "touch_body",
+    "touch_head",
+    "touch_special",
+    "wedding"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh113",
+    "object": "蓝色车旁的冰桶",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "independentPropChecks": true,
+  "showcaseSummary": "原赛车场景与多段分支 · 冰桶语音菜单",
+  "releaseSummary": "点按蓝车旁的冰桶打开语音菜单。车后侧和车窗区域可进入原场景互动。"
+}
