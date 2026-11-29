@@ -451,13 +451,14 @@
     {
       "modelId": "banrenma_2",
       "source": "Live2D/banrenma_2/banrenma_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 206041,
       "character": "半人马",
       "skin": "沙滨的水之精灵",
       "name": "半人马（AzurLane） · 沙滨的水之精灵",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/半人马/沙滨的水之精灵/release.json"
     },
     {
       "modelId": "beianpudunII_2",

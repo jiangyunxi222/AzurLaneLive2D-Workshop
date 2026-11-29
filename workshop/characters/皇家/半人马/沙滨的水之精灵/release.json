@@ -1,0 +1,20 @@
+{
+  "modelId": "banrenma_2",
+  "skinId": 206041,
+  "name": "半人马（AzurLane） · 沙滨的水之精灵",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-206041-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206041-workshop/azurlane_206041_Workshop.wpk",
+    "sha256": "994e09154bcd4535ccfa415dc5ae1cd4e6e10aaea0aa33037997f7947b28f431",
+    "bytes": 8844454
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206041-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206041-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
