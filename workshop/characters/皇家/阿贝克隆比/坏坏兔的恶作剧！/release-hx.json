@@ -9,8 +9,8 @@
   "variantOf": "abeikelongbi_3",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/azurlane_213042_HX_Workshop.wpk",
-    "sha256": "52e8ce8c331f0a900e339bdf93f11af9780ecf3fd887f460cbedac5f03ea5347",
-    "bytes": 10777632
+    "sha256": "cebf3de40c0af4a8af5738fefbc6cd5d4e0acfe59840a16f6d9684872e524d41",
+    "bytes": 10777628
   },
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-213042-hx-workshop",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-hx-workshop/sources.md",
