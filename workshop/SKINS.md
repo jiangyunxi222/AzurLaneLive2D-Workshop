@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 94 · 测试包 0 · 待制作 177 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 68
+GitHub WPK · 已发布 95 · 测试包 0 · 待制作 176 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 69
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -143,7 +143,7 @@ Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 68
 | 标枪 | 沙滩野餐会 | 201212 | `biaoqiang_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%A0%87%E6%9E%AA/%E6%B2%99%E6%BB%A9%E9%87%8E%E9%A4%90%E4%BC%9A/release.json) | 未上架 |
 | 欧若拉 | 渝城秘技 | 202153 | `ouruola_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%AC%A7%E8%8B%A5%E6%8B%89/%E6%B8%9D%E5%9F%8E%E7%A7%98%E6%8A%80/release.json) | 未上架 |
 | 特拉法尔加 | 海风与夜语 | 201381 | `telafaerjia_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%89%B9%E6%8B%89%E6%B3%95%E5%B0%94%E5%8A%A0/%E6%B5%B7%E9%A3%8E%E4%B8%8E%E5%A4%9C%E8%AF%AD/release.json) | 未上架 |
-| 独角兽 | 憧憬的约会日 | 206033 | `dujiaoshou_4` | 待制作 | 未上架 |
+| 独角兽 | 憧憬的约会日 | 206033 | `dujiaoshou_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AC%E8%A7%92%E5%85%BD/%E6%86%A7%E6%86%AC%E7%9A%84%E7%BA%A6%E4%BC%9A%E6%97%A5/release.json) | 未上架 |
 | 独角兽 | 天使的My Night | 206035 | `dujiaoshou_6` | 待制作 | 未上架 |
 | 狮 | 沙滩的慵懒主宰 | 205161 | `shi_2` | 待制作 | 未上架 |
 | 狮 | 夜巷中的诱引者 | 205162 | `shi_3` | 待制作 | 未上架 |

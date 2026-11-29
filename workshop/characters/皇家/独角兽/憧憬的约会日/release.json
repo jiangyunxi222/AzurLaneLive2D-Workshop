@@ -1,0 +1,20 @@
+{
+  "modelId": "dujiaoshou_4",
+  "skinId": 206033,
+  "name": "独角兽（AzurLane） · 憧憬的约会日",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-206033-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206033-workshop/azurlane_206033_Workshop.wpk",
+    "sha256": "a3940dddecdb7e5de0c324ca57600eb99ed2f78e2cb7cc5aa7697846bcc5decb",
+    "bytes": 8678549
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206033-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206033-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

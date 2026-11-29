@@ -926,13 +926,14 @@
     {
       "modelId": "dujiaoshou_4",
       "source": "Live2D/dujiaoshou_4/dujiaoshou_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 206033,
       "character": "独角兽",
       "skin": "憧憬的约会日",
       "name": "独角兽（AzurLane） · 憧憬的约会日",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/独角兽/憧憬的约会日/release.json"
     },
     {
       "modelId": "dujiaoshou_6",
