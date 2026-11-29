@@ -1,0 +1,20 @@
+{
+  "modelId": "yuekechengII_3",
+  "skinId": 107102,
+  "name": "约克城II（AzurLane） · 交错的温柔时光",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-107102-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107102-workshop/azurlane_107102_Workshop.wpk",
+    "sha256": "6d6f95aef3aef9a0e7270488969a85f673e7ff4ad6083393402b2268b633cf40",
+    "bytes": 43838886
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107102-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107102-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

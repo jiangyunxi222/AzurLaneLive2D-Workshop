@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 76 · 测试包 0 · 待制作 195 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 60
+GitHub WPK · 已发布 86 · 测试包 0 · 待制作 185 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 70
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -102,16 +102,16 @@ Steam 创意工坊 · 已上架 16 · WPK 已发布但未上架 60
 | 拉菲II | 睡意满满忙碌DAY | 101511 | `lafeiII_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2II/%E7%9D%A1%E6%84%8F%E6%BB%A1%E6%BB%A1%E5%BF%99%E7%A2%8CDAY/release.json) | 未上架 |
 | 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%96%B0%E6%B3%BD%E8%A5%BF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E9%97%B2%E6%9A%87/release.json) | 未上架 |
 | 新泽西 | 漆黑的超极速前奏 | 105174 | `xinzexi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%96%B0%E6%B3%BD%E8%A5%BF/%E6%BC%86%E9%BB%91%E7%9A%84%E8%B6%85%E6%9E%81%E9%80%9F%E5%89%8D%E5%A5%8F/release.json) | 未上架 |
-| 海伦娜 | 耀眼的波纹 | 102053 | `hailunna_4` | 待制作 | 未上架 |
-| 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | 待制作 | 未上架 |
-| 火奴鲁鲁 | 两人的夏日祭 | 102124 | `huonululu_5` | 待制作 | 未上架 |
-| 科本斯 | 心动营养灌输中 | 107251 | `kebensi_2` | 待制作 | 未上架 |
-| 约克城II | 交错的温柔时光 | 107102 | `yuekechengII_3` | 待制作 | 未上架 |
-| 艾伦·萨姆纳 | Charming Rabbit | 101451 | `ailunsamuna_2` | 待制作 | 未上架 |
-| 艾伦·萨姆纳 | Charming Rabbit（HX版） | 101451 | `ailunsamuna_2_hx` | 待制作 | 未上架 |
-| 艾伦·萨姆纳 | 双面侠盗 | 101452 | `ailunsamuna_3` | 待制作 | 未上架 |
-| 里诺 | bunny·reno！ | 102263 | `linuo_3` | 待制作 | 未上架 |
-| 里诺 | bunny·reno！（HX版） | 102263 | `linuo_3_hx` | 待制作 | 未上架 |
+| 海伦娜 | 耀眼的波纹 | 102053 | `hailunna_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%B5%B7%E4%BC%A6%E5%A8%9C/%E8%80%80%E7%9C%BC%E7%9A%84%E6%B3%A2%E7%BA%B9/release.json) | 未上架 |
+| 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E7%9B%9B%E5%A4%8F%E7%9A%84%E3%80%8C%E7%81%BE%E9%9A%BE%E3%80%8D/release.json) | 未上架 |
+| 火奴鲁鲁 | 两人的夏日祭 | 102124 | `huonululu_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E4%B8%A4%E4%BA%BA%E7%9A%84%E5%A4%8F%E6%97%A5%E7%A5%AD/release.json) | 未上架 |
+| 科本斯 | 心动营养灌输中 | 107251 | `kebensi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%A7%91%E6%9C%AC%E6%96%AF/%E5%BF%83%E5%8A%A8%E8%90%A5%E5%85%BB%E7%81%8C%E8%BE%93%E4%B8%AD/release.json) | 未上架 |
+| 约克城II | 交错的温柔时光 | 107102 | `yuekechengII_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%BA%A6%E5%85%8B%E5%9F%8EII/%E4%BA%A4%E9%94%99%E7%9A%84%E6%B8%A9%E6%9F%94%E6%97%B6%E5%85%89/release.json) | 未上架 |
+| 艾伦·萨姆纳 | Charming Rabbit | 101451 | `ailunsamuna_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/Charming%20Rabbit/release.json) | 未上架 |
+| 艾伦·萨姆纳 | Charming Rabbit（HX版） | 101451 | `ailunsamuna_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/Charming%20Rabbit/release-hx.json) | 未上架 |
+| 艾伦·萨姆纳 | 双面侠盗 | 101452 | `ailunsamuna_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/%E5%8F%8C%E9%9D%A2%E4%BE%A0%E7%9B%97/release.json) | 未上架 |
+| 里诺 | bunny·reno！ | 102263 | `linuo_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E9%87%8C%E8%AF%BA/bunny%C2%B7reno%EF%BC%81/release.json) | 未上架 |
+| 里诺 | bunny·reno！（HX版） | 102263 | `linuo_3_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E9%87%8C%E8%AF%BA/bunny%C2%B7reno%EF%BC%81/release-hx.json) | 未上架 |
 
 ## 皇家
 

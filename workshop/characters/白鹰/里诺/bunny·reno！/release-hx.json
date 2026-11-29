@@ -1,0 +1,22 @@
+{
+  "modelId": "linuo_3_hx",
+  "skinId": 102263,
+  "name": "里诺（AzurLane） · bunny·reno！（HX版）",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102263-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-hx-workshop/azurlane_102263_hx_Workshop.wpk",
+    "sha256": "fac2814b83a87444378f5e72ebc490285554bb641104dc8b050e6514a1aa593d",
+    "bytes": 9153839
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-hx-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-hx-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ],
+  "variant": "hx",
+  "variantOf": "linuo_3"
+}

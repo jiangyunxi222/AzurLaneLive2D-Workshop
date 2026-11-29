@@ -1,0 +1,20 @@
+{
+  "modelId": "ailunsamuna_3",
+  "skinId": 101452,
+  "name": "艾伦·萨姆纳（AzurLane） · 双面侠盗",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101452-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101452-workshop/azurlane_101452_Workshop.wpk",
+    "sha256": "a23149868317572a984225980ff8a185630b57d207fc32a395fbc36d5c2eb5fa",
+    "bytes": 12512340
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101452-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101452-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "modelId": "ailunsamuna_2",
+  "skinId": 101451,
+  "name": "艾伦·萨姆纳（AzurLane） · Charming Rabbit",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101451-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101451-workshop/azurlane_101451_Workshop.wpk",
+    "sha256": "509de8569a7bb09de83997231d0a88145488fbc16608521049e4bc69efd3438b",
+    "bytes": 11032440
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101451-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101451-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

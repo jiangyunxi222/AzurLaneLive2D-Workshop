@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 2,
+  "skinId": 102053,
+  "modelId": "hailunna_4",
+  "initialScene": 0,
+  "initialScale": 0.043,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 44000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [
+    {
+      "id": "client-01",
+      "sourceRule": 1020531,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag1",
+      "dragWindow": {
+        "contact": "azurlane_helena_held_1",
+        "holdMs": 300,
+        "axes": [
+          [
+            "touch_drag1",
+            22.5001,
+            30
+          ]
+        ]
+      }
+    },
+    {
+      "id": "client-03",
+      "sourceRule": 1020533,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag3",
+      "dragWindow": {
+        "contact": "azurlane_helena_held_3",
+        "holdMs": 300,
+        "axes": [
+          [
+            "touch_drag3",
+            -30,
+            -22.5001
+          ]
+        ]
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 1020531,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 1,
+          "distance": 5,
+          "range": [
+            0,
+            30
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 30,
+      "lingerMs": 30,
+      "contact": "azurlane_helena_held_1",
+      "clearContactOnRelease": true
+    },
+    {
+      "sourceRule": 1020532,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "distance": 5,
+          "range": [
+            0,
+            30
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 30,
+      "lingerMs": 30
+    },
+    {
+      "sourceRule": 1020533,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 1,
+          "distance": 3,
+          "range": [
+            -30,
+            10
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 30,
+      "lingerMs": 30,
+      "contact": "azurlane_helena_held_3",
+      "clearContactOnRelease": true
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 1
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchDrag1",
+    "TouchDrag2",
+    "TouchDrag3",
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "independentPropChecks": true,
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.05,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Factor": 0.5,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamAngleY",
+        "Axis": 1,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Factor": 0.5,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamBodyAngleX",
+        "Axis": 0,
+        "Min": -8,
+        "Max": 8,
+        "DefaultValue": 0,
+        "Factor": 0.5,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamBodyAngleY",
+        "Axis": 1,
+        "Min": -8,
+        "Max": 8,
+        "DefaultValue": 0,
+        "Factor": 0.5,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallX",
+        "Axis": 0,
+        "Min": -0.4,
+        "Max": 0.2,
+        "DefaultValue": 0,
+        "Factor": 0.5,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallY",
+        "Axis": 1,
+        "Min": -0.4,
+        "Max": 0.4,
+        "DefaultValue": 0,
+        "Factor": 0.5,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "bakeRepeatParameters": [
+    "Param",
+    "Param3",
+    "ParamForearmLAngle",
+    "ParamForearmRAngle",
+    "ParamRun_Z",
+    "Paramsea2",
+    "Paramsea3"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "Cup1",
+    "object": "栏杆上的橙色饮料",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "海边互动 · 三处拖动 · 饮料语音菜单",
+  "releaseSummary": "点按栏杆上的橙色饮料打开语音菜单。模型保留三处原始拖动，松手回弹。"
+}

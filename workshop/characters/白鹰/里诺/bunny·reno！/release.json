@@ -1,0 +1,20 @@
+{
+  "modelId": "linuo_3",
+  "skinId": 102263,
+  "name": "里诺（AzurLane） · bunny·reno！",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102263-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-workshop/azurlane_102263_Workshop.wpk",
+    "sha256": "d2b947b22e7f097db4f1349dd55f9143d67f6b866ebafd31185c56a802a84947",
+    "bytes": 9147256
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

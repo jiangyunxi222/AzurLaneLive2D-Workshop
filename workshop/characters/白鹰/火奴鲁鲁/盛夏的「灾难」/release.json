@@ -1,0 +1,20 @@
+{
+  "modelId": "huonululu_3",
+  "skinId": 102122,
+  "name": "火奴鲁鲁（AzurLane） · 盛夏的「灾难」",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102122-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102122-workshop/azurlane_102122_Workshop.wpk",
+    "sha256": "79adfea4148b9856fc41d3fb6a0800b49be21bf7aa3d3f794d198142e02c698a",
+    "bytes": 9442790
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102122-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102122-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

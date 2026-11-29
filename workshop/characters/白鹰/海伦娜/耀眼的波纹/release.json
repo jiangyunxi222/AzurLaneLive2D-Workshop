@@ -1,0 +1,20 @@
+{
+  "modelId": "hailunna_4",
+  "skinId": 102053,
+  "name": "海伦娜（AzurLane） · 耀眼的波纹",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102053-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102053-workshop/azurlane_102053_Workshop.wpk",
+    "sha256": "430c554512bf5d133e60edd3f948598d47cb5bad0dd9a49778f352a6be0cc2d2",
+    "bytes": 24029451
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102053-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102053-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

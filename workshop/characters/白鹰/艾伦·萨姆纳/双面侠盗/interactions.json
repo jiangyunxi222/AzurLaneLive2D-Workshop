@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 2,
+  "modelId": "ailunsamuna_3",
+  "skinId": 101452,
+  "initialScene": 0,
+  "initialScale": 0.036,
+  "continuousStandby": true,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 44000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-01",
+      "sourceRule": 10145201,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "motion": "touch_idle1",
+      "gesture": "click"
+    },
+    {
+      "id": "client-02",
+      "sourceRule": 10145202,
+      "mesh": "TouchDrag2",
+      "from": [
+        1
+      ],
+      "to": 0,
+      "motion": "touch_idle2",
+      "gesture": "click"
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 5,
+      "from": [
+        0,
+        1
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 5,
+      "from": [
+        0,
+        1
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 4,
+      "from": [
+        0,
+        1
+      ]
+    }
+  ],
+  "drags": [],
+  "toggles": [],
+  "extraActions": [],
+  "transparentHitMeshes": [],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [
+    {
+      "sourceRule": 10145203,
+      "kind": "idle-parameter-override",
+      "parameter": "Param90",
+      "values": [
+        {
+          "idle": 0,
+          "target": 0
+        },
+        {
+          "idle": 1,
+          "target": 1
+        }
+      ],
+      "releaseForActions": [
+        "touch_idle1",
+        "touch_idle2"
+      ]
+    }
+  ],
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "bakeRepeatParameters": [
+    "GL1",
+    "GL10",
+    "GL11",
+    "GL12",
+    "GL13",
+    "GL14",
+    "GL15",
+    "GL16",
+    "GL17",
+    "GL18",
+    "GL19",
+    "GL2",
+    "GL20",
+    "GL21",
+    "GL22",
+    "GL23",
+    "GL24",
+    "GL25",
+    "GL26",
+    "GL27",
+    "GL28",
+    "GL3",
+    "GL4",
+    "GL5",
+    "GL6",
+    "GL7",
+    "GL8",
+    "GL9",
+    "HDX",
+    "Param79",
+    "ParamHHFW"
+  ],
+  "transitionTapLockMs": 180,
+  "menu": {
+    "from": 0,
+    "alsoFrom": [
+      1
+    ],
+    "mesh": "ArtMesh685",
+    "object": "左下方红色兔牌",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "main_4",
+        "cue": "main4",
+        "label": "闲聊四"
+      },
+      {
+        "motion": "main_5",
+        "cue": "main5",
+        "label": "闲聊五"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "detail",
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "motion": "unlock",
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "motion": "battle",
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "motion": "win_mvp",
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "motion": "lose",
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "motion": "hp_warning",
+        "cue": "hp_warning",
+        "label": "低血提醒"
+      },
+      {
+        "motion": "skill",
+        "cue": "skill",
+        "label": "释放技能"
+      },
+      {
+        "motion": "upgrade",
+        "cue": "upgrade",
+        "label": "升级"
+      },
+      {
+        "motion": "feeling1",
+        "cue": "feeling1",
+        "label": "好感一"
+      },
+      {
+        "motion": "feeling2",
+        "cue": "feeling2",
+        "label": "好感二"
+      },
+      {
+        "motion": "feeling3",
+        "cue": "feeling3",
+        "label": "好感三"
+      },
+      {
+        "motion": "feeling4",
+        "cue": "feeling4",
+        "label": "好感四"
+      },
+      {
+        "motion": "feeling5",
+        "cue": "feeling5",
+        "label": "好感五"
+      }
+    ],
+    "standalone": []
+  },
+  "independentPropChecks": true,
+  "acceptancePaths": [
+    {
+      "id": "mirror-repeat",
+      "routes": [
+        "client-01",
+        "client-02",
+        "client-01",
+        "client-02",
+        "client-01",
+        "client-02"
+      ]
+    }
+  ],
+  "releaseSummary": "点按右侧镜面切换侠盗与警装。点按左下方红色兔牌打开语音菜单。",
+  "showcaseSummary": "镜面切换两套衣装 · 红色兔牌语音菜单"
+}

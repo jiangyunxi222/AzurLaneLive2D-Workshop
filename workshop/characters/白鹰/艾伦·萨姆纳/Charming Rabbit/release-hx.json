@@ -1,0 +1,22 @@
+{
+  "modelId": "ailunsamuna_2_hx",
+  "skinId": 101451,
+  "name": "艾伦·萨姆纳（AzurLane） · Charming Rabbit（HX版）",
+  "affiliation": "白鹰",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101451-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101451-hx-workshop/azurlane_101451_HX_Workshop.wpk",
+    "sha256": "6e572348e141c97f4ba7e85ebdf0b1361d799a9c11e3b1ac51d27f621419f462",
+    "bytes": 11058695
+  },
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101451-hx-workshop/sources.md",
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101451-hx-workshop/authoring.json",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ],
+  "variant": "hx",
+  "variantOf": "ailunsamuna_2"
+}

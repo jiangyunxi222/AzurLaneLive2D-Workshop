@@ -171,18 +171,19 @@
     {
       "modelId": "ailunsamuna_2",
       "source": "Live2D/ailunsamuna_2/ailunsamuna_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101451,
       "character": "艾伦·萨姆纳",
       "skin": "Charming Rabbit",
       "name": "艾伦·萨姆纳（AzurLane） · Charming Rabbit",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/艾伦·萨姆纳/Charming Rabbit/release.json"
     },
     {
       "modelId": "ailunsamuna_2_hx",
       "source": "Live2D/ailunsamuna_2_hx/ailunsamuna_2_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101451,
       "character": "艾伦·萨姆纳",
       "skin": "Charming Rabbit",
@@ -190,18 +191,20 @@
       "voiceListed": true,
       "name": "艾伦·萨姆纳（AzurLane） · Charming Rabbit（HX版）",
       "variant": "hx",
-      "variantOf": "ailunsamuna_2"
+      "variantOf": "ailunsamuna_2",
+      "entry": "characters/白鹰/艾伦·萨姆纳/Charming Rabbit/release-hx.json"
     },
     {
       "modelId": "ailunsamuna_3",
       "source": "Live2D/ailunsamuna_3/ailunsamuna_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 101452,
       "character": "艾伦·萨姆纳",
       "skin": "双面侠盗",
       "name": "艾伦·萨姆纳（AzurLane） · 双面侠盗",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/艾伦·萨姆纳/双面侠盗/release.json"
     },
     {
       "modelId": "aimierbeierding_2",
@@ -1183,13 +1186,14 @@
     {
       "modelId": "hailunna_4",
       "source": "Live2D/hailunna_4/hailunna_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102053,
       "character": "海伦娜",
       "skin": "耀眼的波纹",
       "name": "海伦娜（AzurLane） · 耀眼的波纹",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/海伦娜/耀眼的波纹/release.json"
     },
     {
       "modelId": "haiyinlixi_2",
@@ -1249,24 +1253,26 @@
     {
       "modelId": "huonululu_3",
       "source": "Live2D/huonululu_3/huonululu_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102122,
       "character": "火奴鲁鲁",
       "skin": "盛夏的「灾难」",
       "name": "火奴鲁鲁（AzurLane） · 盛夏的「灾难」",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/火奴鲁鲁/盛夏的「灾难」/release.json"
     },
     {
       "modelId": "huonululu_5",
       "source": "Live2D/huonululu_5/huonululu_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102124,
       "character": "火奴鲁鲁",
       "skin": "两人的夏日祭",
       "name": "火奴鲁鲁（AzurLane） · 两人的夏日祭",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/火奴鲁鲁/两人的夏日祭/release.json"
     },
     {
       "modelId": "jialisuoniye_3",
@@ -1502,13 +1508,14 @@
     {
       "modelId": "kebensi_2",
       "source": "Live2D/kebensi_2/kebensi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 107251,
       "character": "科本斯",
       "skin": "心动营养灌输中",
       "name": "科本斯（AzurLane） · 心动营养灌输中",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/科本斯/心动营养灌输中/release.json"
     },
     {
       "modelId": "kelaimengsuo_2",
@@ -1687,18 +1694,19 @@
     {
       "modelId": "linuo_3",
       "source": "Live2D/linuo_3/linuo_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102263,
       "character": "里诺",
       "skin": "bunny·reno！",
       "name": "里诺（AzurLane） · bunny·reno！",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/里诺/bunny·reno！/release.json"
     },
     {
       "modelId": "linuo_3_hx",
       "source": "Live2D/linuo_3_hx/linuo_3_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102263,
       "character": "里诺",
       "skin": "bunny·reno！",
@@ -1706,7 +1714,8 @@
       "voiceListed": true,
       "name": "里诺（AzurLane） · bunny·reno！（HX版）",
       "variant": "hx",
-      "variantOf": "linuo_3"
+      "variantOf": "linuo_3",
+      "entry": "characters/白鹰/里诺/bunny·reno！/release-hx.json"
     },
     {
       "modelId": "lisailiu_2",
@@ -2999,13 +3008,14 @@
     {
       "modelId": "yuekechengII_3",
       "source": "Live2D/yuekechengII_3/yuekechengII_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 107102,
       "character": "约克城II",
       "skin": "交错的温柔时光",
       "name": "约克城II（AzurLane） · 交错的温柔时光",
       "affiliation": "白鹰",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/白鹰/约克城II/交错的温柔时光/release.json"
     },
     {
       "modelId": "yunxian_2",
