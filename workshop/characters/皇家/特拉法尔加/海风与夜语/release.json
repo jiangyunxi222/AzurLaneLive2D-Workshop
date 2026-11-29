@@ -1,0 +1,20 @@
+{
+  "modelId": "telafaerjia_2",
+  "skinId": 201381,
+  "name": "特拉法尔加（AzurLane） · 海风与夜语",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-201381-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201381-workshop/azurlane_201381_Workshop.wpk",
+    "sha256": "10415ebe774add687712315f501766327da8d778c1e7f0e3c8d3dbec8eeedc0b",
+    "bytes": 25569114
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201381-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201381-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

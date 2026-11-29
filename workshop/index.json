@@ -2475,13 +2475,14 @@
     {
       "modelId": "telafaerjia_2",
       "source": "Live2D/telafaerjia_2/telafaerjia_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 201381,
       "character": "特拉法尔加",
       "skin": "海风与夜语",
       "name": "特拉法尔加（AzurLane） · 海风与夜语",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/特拉法尔加/海风与夜语/release.json"
     },
     {
       "modelId": "tiancheng_3",
