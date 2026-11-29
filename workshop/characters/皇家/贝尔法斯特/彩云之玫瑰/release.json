@@ -1,0 +1,20 @@
+{
+  "modelId": "beierfasite_2",
+  "skinId": 202121,
+  "name": "贝尔法斯特（AzurLane） · 彩云之玫瑰",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-202121-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202121-workshop/azurlane_202121_Workshop.wpk",
+    "sha256": "7a31b68aa8c26ec84c5f49787041a818b56b04f0e75c4f0a3fce4168a4976f58",
+    "bytes": 10374458
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202121-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202121-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
