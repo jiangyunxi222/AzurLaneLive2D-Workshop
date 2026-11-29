@@ -2059,13 +2059,14 @@
     {
       "modelId": "ouruola_4",
       "source": "Live2D/ouruola_4/ouruola_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 202153,
       "character": "欧若拉",
       "skin": "渝城秘技",
       "name": "欧若拉（AzurLane） · 渝城秘技",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/欧若拉/渝城秘技/release.json"
     },
     {
       "modelId": "pinghai_4",

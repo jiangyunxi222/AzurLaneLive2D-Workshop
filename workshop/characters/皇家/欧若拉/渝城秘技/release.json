@@ -1,0 +1,20 @@
+{
+  "modelId": "ouruola_4",
+  "skinId": 202153,
+  "name": "欧若拉（AzurLane） · 渝城秘技",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-202153-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202153-workshop/azurlane_202153_Workshop.wpk",
+    "sha256": "c081c00ae38ca0ffafd1a92a498d0573d8e2d592238a7eece3f96d750a5af511",
+    "bytes": 10485878
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202153-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202153-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
