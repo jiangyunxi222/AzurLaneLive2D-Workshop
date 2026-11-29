@@ -9,12 +9,13 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-9600121-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/azurlane_9600121_Workshop.wpk",
-    "sha256": "8816a2d54f48ec6284ac5cb92f8441eec10ce68bac5778c8ce6182cd0b91a954",
-    "bytes": 43955121
+    "sha256": "94d4d275a97aff8a384a051e8fea4509227f86b8c103a3eecac23c75fb9b7368",
+    "bytes": 43956062
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/authoring.json",
   "verified": [
-    "LuvPet Android 模拟器拖动与松手行为"
+    "安卓 Live2DViewerEX 实测左下与右侧分支往返、血条出口、再次进入及语音菜单",
+    "WPK 解包核对画盘两轴系数"
   ]
 }
