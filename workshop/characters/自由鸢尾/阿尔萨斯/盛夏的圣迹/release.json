@@ -8,13 +8,13 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-805031-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/azurlane_805031_Workshop.wpk",
-    "sha256": "0e406377feb14774e98099ec8e00c0e7a50a75a0b3e2eb4ce678b962481f12a7",
-    "bytes": 39087155
+    "sha256": "b259025c3db88cbad54a8048c98f6da913bef35f1f0178b61faba06ae3c73982",
+    "bytes": 39001882
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805031-workshop/authoring.json",
   "verified": [
-    "安卓 Live2DViewerEX 泳池触控同点三轮往返"
+    "Live2DViewerEX Android 模拟器"
   ],
   "steam": {
     "id": "3846603192",
