@@ -11,8 +11,8 @@
   "variantOf": "bulaimodun_4",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103242-hx-workshop/azurlane_103242_HX_Workshop.wpk",
-    "sha256": "507ae6ab6b19a3b428e5d4e9be355c9742c1eb8d588eae90a316e448c5feae16",
-    "bytes": 11497156
+    "sha256": "36ea626eabf366147b4bc6dadb386cdf1ab83a4dad9ac0908aac24fb8023ce47",
+    "bytes": 11497152
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103242-hx-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103242-hx-workshop/authoring.json",

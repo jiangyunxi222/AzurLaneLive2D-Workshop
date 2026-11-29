@@ -9,8 +9,8 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-705021-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705021-workshop/azurlane_705021_Workshop.wpk",
-    "sha256": "ef2b7618d8df0fa87cc55cfeab7aa930ed7a7c960107dbca8581de6d710ddd7f",
-    "bytes": 23930983
+    "sha256": "e1ba33d5d592ddb526812963c3519a35527ec70b327e5ef6340ce824ec925a4d",
+    "bytes": 23930979
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705021-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-705021-workshop/authoring.json",
