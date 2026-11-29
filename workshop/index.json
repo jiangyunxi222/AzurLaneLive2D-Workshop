@@ -2347,13 +2347,14 @@
     {
       "modelId": "shi_2",
       "source": "Live2D/shi_2/shi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 205161,
       "character": "狮",
       "skin": "沙滩的慵懒主宰",
       "name": "狮（AzurLane） · 沙滩的慵懒主宰",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/狮/沙滩的慵懒主宰/release.json"
     },
     {
       "modelId": "shi_3",

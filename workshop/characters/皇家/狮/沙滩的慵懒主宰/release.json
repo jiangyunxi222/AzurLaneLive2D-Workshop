@@ -1,0 +1,20 @@
+{
+  "modelId": "shi_2",
+  "skinId": 205161,
+  "name": "狮（AzurLane） · 沙滩的慵懒主宰",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-205161-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205161-workshop/azurlane_205161_Workshop.wpk",
+    "sha256": "6970400b7edb97630396b32e49e220ceb735e1cdd538185a4039a8f2214a0693",
+    "bytes": 30998024
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205161-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205161-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
