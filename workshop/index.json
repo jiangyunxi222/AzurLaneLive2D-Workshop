@@ -552,13 +552,14 @@
     {
       "modelId": "biaoqiang_3",
       "source": "Live2D/biaoqiang_3/biaoqiang_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 201212,
       "character": "标枪",
       "skin": "沙滩野餐会",
       "name": "标枪（AzurLane） · 沙滩野餐会",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/标枪/沙滩野餐会/release.json"
     },
     {
       "modelId": "bisimai_2",

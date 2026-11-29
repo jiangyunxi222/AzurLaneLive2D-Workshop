@@ -1,0 +1,20 @@
+{
+  "modelId": "biaoqiang_3",
+  "skinId": 201212,
+  "name": "标枪（AzurLane） · 沙滩野餐会",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-201212-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201212-workshop/azurlane_201212_Workshop.wpk",
+    "sha256": "d69f5ec991298922887468a7e4aa05e34de11bf1bd43c5acd08effbe79f45828",
+    "bytes": 7938607
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201212-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201212-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
