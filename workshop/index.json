@@ -428,13 +428,14 @@
     {
       "modelId": "baiyanjuren_4",
       "source": "Live2D/baiyanjuren_4/baiyanjuren_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 206023,
       "character": "百眼巨人",
       "skin": "特训中的威严之人",
       "name": "百眼巨人（AzurLane） · 特训中的威严之人",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/百眼巨人/特训中的威严之人/release.json"
     },
     {
       "modelId": "banerwei_3",
