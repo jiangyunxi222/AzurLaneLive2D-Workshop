@@ -1217,13 +1217,14 @@
     {
       "modelId": "heitaizi_2",
       "source": "Live2D/heitaizi_2/heitaizi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 202241,
       "character": "黑太子",
       "skin": "White Princess",
       "name": "黑太子（AzurLane） · White Princess",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/黑太子/White Princess/release.json"
     },
     {
       "modelId": "hemin_2",
