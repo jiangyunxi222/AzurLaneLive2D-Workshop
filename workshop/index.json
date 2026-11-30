@@ -3055,13 +3055,14 @@
     {
       "modelId": "yunxian_3",
       "source": "Live2D/yunxian_3/yunxian_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 303192,
       "character": "云仙",
       "skin": "万船集怀",
       "name": "云仙（AzurLane） · 万船集怀",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/云仙/万船集怀/release.json"
     },
     {
       "modelId": "z13_2",
