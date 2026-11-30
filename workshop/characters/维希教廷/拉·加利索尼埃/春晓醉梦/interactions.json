@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 2,
+  "skinId": 902012,
+  "modelId": "jialisuoniye_4",
+  "initialScene": 0,
+  "initialScale": 0.016,
+  "sourceInitialScale": 0.016,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.032,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 45000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 4
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 2
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param102",
+    "Param129",
+    "Param137",
+    "Param138",
+    "Param82"
+  ],
+  "extraActions": [],
+  "standbyVerification": {
+    "effectParameters": {
+      "Param56": 0,
+      "Param57": 0,
+      "Param147": 0,
+      "Param151": 0,
+      "Param61": 0
+    },
+    "persistentDrawables": [
+      "ArtMesh172",
+      "ArtMesh171",
+      "ArtMesh163"
+    ],
+    "transitionDrawables": [
+      "ArtMesh211",
+      "ArtMesh236"
+    ]
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh172",
+    "object": "床上靠右前方的红包",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "skill",
+        "label": "技能语音"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "啾啾聚光开场 · 前侧红包语音菜单",
+  "releaseSummary": "点按床上靠右前方的红包打开 AzurLane 语音菜单。"
+}

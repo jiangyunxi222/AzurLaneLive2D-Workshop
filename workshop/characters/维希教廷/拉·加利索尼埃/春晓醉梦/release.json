@@ -1,0 +1,20 @@
+{
+  "modelId": "jialisuoniye_4",
+  "skinId": 902012,
+  "name": "拉·加利索尼埃（AzurLane） · 春晓醉梦",
+  "affiliation": "维希教廷",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-902012-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-902012-workshop/azurlane_902012_Workshop.wpk",
+    "sha256": "288c1099ccb19b1f11cd496fcdf132980a1f4322f6f31d82ced7944bbe8f4e65",
+    "bytes": 7079445
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-902012-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-902012-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

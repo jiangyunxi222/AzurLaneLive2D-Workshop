@@ -1316,13 +1316,14 @@
     {
       "modelId": "jialisuoniye_4",
       "source": "Live2D/jialisuoniye_4/jialisuoniye_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 902012,
       "character": "拉·加利索尼埃",
       "skin": "春晓醉梦",
       "name": "拉·加利索尼埃（AzurLane） · 春晓醉梦",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/拉·加利索尼埃/春晓醉梦/release.json"
     },
     {
       "modelId": "jian_3",
