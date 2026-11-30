@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "skinId": 902013,
+  "modelId": "jialisuoniye_3_hx",
+  "initialScene": 0,
+  "initialScale": 0.0145,
+  "sourceInitialScale": 0.0145,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.029,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 45000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "hx_body_touch",
+      "priority": 4,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "hx_body_touch",
+      "priority": 2,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param119",
+    "Param154",
+    "Param161",
+    "Param47",
+    "ParamyanleiB"
+  ],
+  "extraActions": [
+    "touch_special"
+  ],
+  "standbyVerification": {
+    "effectParameters": {
+      "Param125": 0,
+      "Param126": 0,
+      "Param135": 0,
+      "Param136": 0
+    },
+    "persistentDrawables": [
+      "ArtMesh46",
+      "ArtMesh355",
+      "ArtMesh372",
+      "ArtMesh367"
+    ],
+    "transitionDrawables": [
+      "ArtMesh393",
+      "ArtMesh394"
+    ]
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh46",
+    "object": "右侧南瓜旁的小烛台",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "skill",
+        "label": "技能语音"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "HX 模型 · 两处身体点击使用同一原动作池 · 南瓜旁烛台菜单",
+  "releaseSummary": "点按右侧南瓜旁的小烛台打开 AzurLane 语音菜单。原特殊区域与身体区域均执行 HX 版的普通身体互动。",
+  "variantSource": {
+    "standardModel": "jialisuoniye_3",
+    "variantModel": "jialisuoniye_3_hx",
+    "standardMocSha256": "21bb5474f4f6854bb17d55dc710621b722a4df77671fac55c7413f06e70a795e",
+    "variantMocSha256": "914fa67dc2837a395a0fbb241d740ec51f7c2b0cc2c45976e2273eb293684fe2",
+    "identicalMotionFiles": 14,
+    "variantDrawable": "ArtMesh367",
+    "substitution": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/support/utils/hxset.lua#L343-L369",
+    "table": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/sharecfg/l2dhx.lua#L21",
+    "touchSubstitution": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L375-L407",
+    "touchEvents": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainbasepainting.lua#L462-L472",
+    "randomChoice": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainlive2dpainting.lua#L225-L245",
+    "ordinaryTouchPool": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "specialCueDisabled": "touch2"
+  }
+}

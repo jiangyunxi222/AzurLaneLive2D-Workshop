@@ -1304,7 +1304,7 @@
     {
       "modelId": "jialisuoniye_3_hx",
       "source": "Live2D/jialisuoniye_3_hx/jialisuoniye_3_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 902013,
       "character": "拉·加利索尼埃",
       "skin": "黑猫与南瓜之夜",
@@ -1312,7 +1312,8 @@
       "voiceListed": true,
       "name": "拉·加利索尼埃（AzurLane） · 黑猫与南瓜之夜（HX版）",
       "variant": "hx",
-      "variantOf": "jialisuoniye_3"
+      "variantOf": "jialisuoniye_3",
+      "entry": "characters/维希教廷/拉·加利索尼埃/黑猫与南瓜之夜/release-hx.json"
     },
     {
       "modelId": "jialisuoniye_4",

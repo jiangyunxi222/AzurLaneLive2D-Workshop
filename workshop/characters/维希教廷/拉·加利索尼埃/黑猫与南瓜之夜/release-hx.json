@@ -1,0 +1,22 @@
+{
+  "modelId": "jialisuoniye_3_hx",
+  "skinId": 902013,
+  "name": "拉·加利索尼埃（AzurLane） · 黑猫与南瓜之夜（HX版）",
+  "affiliation": "维希教廷",
+  "variant": "hx",
+  "variantOf": "jialisuoniye_3",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-902013-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-902013-hx-workshop/azurlane_902013_HX_Workshop.wpk",
+    "sha256": "d2bd9b09d1be68a5ad0903bf07ff5a3cc92150bcd62a7251ef74bcae95813fab",
+    "bytes": 12224038
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-902013-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-902013-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
