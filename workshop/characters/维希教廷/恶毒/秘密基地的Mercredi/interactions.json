@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 2,
+  "skinId": 901112,
+  "modelId": "edu_3",
+  "initialScene": 0,
+  "initialScale": 0.03,
+  "sourceInitialScale": 0.015,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.03,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 45000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 4
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 2
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Paramhan1",
+    "Paramhan2",
+    "Paramhua1",
+    "Paramhua2",
+    "Paramhua3",
+    "Paramqi1",
+    "Paramqi2",
+    "Paramqi3",
+    "Paramqi4"
+  ],
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "extraActions": [],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh10",
+    "object": "吊床右侧系绳",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "skill",
+        "label": "技能语音"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "吊床待机 · 原花瓣循环 · 右侧系绳语音菜单",
+  "releaseSummary": "点按吊床右侧系绳打开 AzurLane 菜单。",
+  "standbyReset": {
+    "motion": "idle",
+    "parameters": {
+      "Paramalldx": 0.0,
+      "Paramallx": 0.0,
+      "Paramally": 0.0,
+      "Paramheibg": 0.0,
+      "Paramheikuang": 1.0,
+      "Parammhtm": 0.0,
+      "Paramqiuqiantm": 0.0,
+      "Paramcefalachang": 0.0,
+      "Paramxxtm": 0.0,
+      "Paramxxtm2": 0.0,
+      "liandutishen": 0.0,
+      "nuanseqiu1": 0.0,
+      "nuanseqiu2": 0.0,
+      "shuijiaozzztmd": 0.0
+    }
+  },
+  "ambient": {
+    "motion": "motions/effect-ambient.motion3.json",
+    "original": "motions/effect.motion3.json",
+    "seconds": 10,
+    "activeParameters": [
+      "Paramhua1",
+      "Paramhua2",
+      "Paramhua3",
+      "Paramhuafanzhuan",
+      "Paramhuafz2"
+    ],
+    "originalSha256": "f7aa4dbccd9561b38ca95bb879d4f39a2daeebe315577731d21b5c7b18ff1f51",
+    "packedSha256": "108e87629df0258ec1ce58a94153a2bd6b3efa1cacf9ddf3e1deedd10b59724c"
+  }
+}

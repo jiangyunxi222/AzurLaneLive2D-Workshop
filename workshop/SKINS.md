@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 106 · 测试包 0 · 待制作 165 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 80
+GitHub WPK · 已发布 107 · 测试包 0 · 待制作 164 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 81
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -165,7 +165,7 @@ Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 80
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
 | 克莱蒙梭 | 金日煦风 | 905021 | `kelaimengsuo_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E5%85%8B%E8%8E%B1%E8%92%99%E6%A2%AD/%E9%87%91%E6%97%A5%E7%85%A6%E9%A3%8E/release.json) | 未上架 |
-| 恶毒 | 秘密基地的Mercredi | 901112 | `edu_3` | 待制作 | 未上架 |
+| 恶毒 | 秘密基地的Mercredi | 901112 | `edu_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E7%A7%98%E5%AF%86%E5%9F%BA%E5%9C%B0%E7%9A%84Mercredi/release.json) | 未上架 |
 | 恶毒 | 秘密基地的Mercredi（HX版） | 901112 | `edu_3_hx` | 待制作 | 未上架 |
 | 恶毒 | 懒懒的白兔 | 901113 | `edu_4` | 待制作 | 未上架 |
 | 拉·加利索尼埃 | 春晓醉梦 | 902012 | `jialisuoniye_4` | 待制作 | 未上架 |

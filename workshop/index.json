@@ -972,13 +972,14 @@
     {
       "modelId": "edu_3",
       "source": "Live2D/edu_3/edu_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 901112,
       "character": "恶毒",
       "skin": "秘密基地的Mercredi",
       "name": "恶毒（AzurLane） · 秘密基地的Mercredi",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/恶毒/秘密基地的Mercredi/release.json"
     },
     {
       "modelId": "edu_3_hx",
