@@ -1,0 +1,20 @@
+{
+  "modelId": "edu_4",
+  "skinId": 901113,
+  "name": "恶毒（AzurLane） · 懒懒的白兔",
+  "affiliation": "维希教廷",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-901113-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901113-workshop/azurlane_901113_Workshop.wpk",
+    "sha256": "bfa587e582bf127c99688d9917c576e2ef9638b8f78541b6bee7ee24da3ba16d",
+    "bytes": 9109581
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901113-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901113-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

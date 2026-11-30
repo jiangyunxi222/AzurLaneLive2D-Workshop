@@ -998,13 +998,14 @@
     {
       "modelId": "edu_4",
       "source": "Live2D/edu_4/edu_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 901113,
       "character": "恶毒",
       "skin": "懒懒的白兔",
       "name": "恶毒（AzurLane） · 懒懒的白兔",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/恶毒/懒懒的白兔/release.json"
     },
     {
       "modelId": "feiteliedadi_3",
