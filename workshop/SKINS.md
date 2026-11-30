@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 101 · 测试包 0 · 待制作 170 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 75
+GitHub WPK · 已发布 102 · 测试包 0 · 待制作 169 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 76
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -152,7 +152,7 @@ Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 75
 | 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%8B%B1%E4%BB%99%E5%BA%A7/%E6%85%B5%E6%87%92%E7%9A%84%E6%98%A5%E5%85%89/release.json) | 未上架 |
 | 贝尔法斯特 | 彩云之玫瑰 | 202121 | `beierfasite_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B4%9D%E5%B0%94%E6%B3%95%E6%96%AF%E7%89%B9/%E5%BD%A9%E4%BA%91%E4%B9%8B%E7%8E%AB%E7%91%B0/release.json) | 未上架 |
 | 赫敏 | 温柔的纯白天使 | 202271 | `hemin_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B5%AB%E6%95%8F/%E6%B8%A9%E6%9F%94%E7%9A%84%E7%BA%AF%E7%99%BD%E5%A4%A9%E4%BD%BF/release.json) | 未上架 |
-| 赫敏 | 纯白的悠闲假日 | 202272 | `hemin_2` | 待制作 | 未上架 |
+| 赫敏 | 纯白的悠闲假日 | 202272 | `hemin_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B5%AB%E6%95%8F/%E7%BA%AF%E7%99%BD%E7%9A%84%E6%82%A0%E9%97%B2%E5%81%87%E6%97%A5/release.json) | 未上架 |
 | 阿尔比恩 | 香气来朱阁 | 206072 | `aerbien_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E5%B0%94%E6%AF%94%E6%81%A9/%E9%A6%99%E6%B0%94%E6%9D%A5%E6%9C%B1%E9%98%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846602977) |
 | 阿贝克隆比 | 坏坏兔的恶作剧！ | 213042 | `abeikelongbi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846609459) |
 | 阿贝克隆比 | 坏坏兔的恶作剧！（HX版） | 213042 | `abeikelongbi_3_hx` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846608397) |

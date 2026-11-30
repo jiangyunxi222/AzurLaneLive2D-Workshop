@@ -1228,13 +1228,14 @@
     {
       "modelId": "hemin_2",
       "source": "Live2D/hemin_2/hemin_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 202272,
       "character": "赫敏",
       "skin": "纯白的悠闲假日",
       "name": "赫敏（AzurLane） · 纯白的悠闲假日",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/赫敏/纯白的悠闲假日/release.json"
     },
     {
       "modelId": "hemin_3",

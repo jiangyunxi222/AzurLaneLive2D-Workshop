@@ -1,0 +1,20 @@
+{
+  "modelId": "hemin_2",
+  "skinId": 202272,
+  "name": "赫敏（AzurLane） · 纯白的悠闲假日",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-202272-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202272-workshop/azurlane_202272_Workshop.wpk",
+    "sha256": "12061de8ef0eb46d9bf8fb50a943afb142c9893802217c72732897abd30233b5",
+    "bytes": 9748229
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202272-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202272-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
