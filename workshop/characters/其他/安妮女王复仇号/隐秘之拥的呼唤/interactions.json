@@ -662,5 +662,34 @@
     }
   ],
   "showcaseSummary": "首次登录 · 多场景探索 · 道具交互 · 10 项语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。点击主画面左侧可进入场景选择，分支中保留按下触发、道具控制和返回互动。"
+  "releaseSummary": "首次导入会播放登录动作。点击主画面左侧可进入场景选择，分支中保留按下触发、道具控制和返回互动。",
+  "workshopRevision": {
+    "wpkSha256": "d1f113c1d7313da6cb2ae577694a9f40c61cb27a9feb47a0624300f2ebca2638",
+    "initialScaleFactor": 0.054,
+    "mainStandbyReset": {
+      "route": "client-30",
+      "motion": "idle",
+      "parameter": "hb",
+      "value": 0,
+      "restoreMainHitAreas": true
+    },
+    "paletteDrag": {
+      "mesh": "TouchDrag4",
+      "toggleMesh": "TouchDrag6",
+      "blocksOtherHitAreasWhileOpen": true,
+      "scalingRelativeToPreviousRelease": 0.04,
+      "axes": [
+        {
+          "parameter": "touchdrag4",
+          "Factor": 0.02857142857142857,
+          "LuvPetFactor": 0.002857142857142857
+        },
+        {
+          "parameter": "touchdrag5",
+          "Factor": -0.06666666666666667,
+          "LuvPetFactor": -0.006666666666666666
+        }
+      ]
+    }
+  }
 }

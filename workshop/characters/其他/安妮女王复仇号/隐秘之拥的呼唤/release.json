@@ -9,17 +9,19 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-9600121-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/azurlane_9600121_Workshop.wpk",
-    "sha256": "8816a2d54f48ec6284ac5cb92f8441eec10ce68bac5778c8ce6182cd0b91a954",
-    "bytes": 43955121
+    "sha256": "d1f113c1d7313da6cb2ae577694a9f40c61cb27a9feb47a0624300f2ebca2638",
+    "bytes": 43963679
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/authoring.json",
   "verified": [
-    "LuvPet Android 模拟器拖动与松手行为"
+    "安卓原生 Live2DViewerEX 实测血条退出、恢复主场触框和色盘互斥",
+    "成品 WPK 解包核对主场恢复、色盘触框与两轴系数",
+    "冰棒动作资源与正式旧版逐字节相同"
   ],
   "steam": {
     "id": "3847839265",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847839265",
-    "sourceWpkSha256": "8816a2d54f48ec6284ac5cb92f8441eec10ce68bac5778c8ce6182cd0b91a954"
+    "sourceWpkSha256": "d1f113c1d7313da6cb2ae577694a9f40c61cb27a9feb47a0624300f2ebca2638"
   }
 }
