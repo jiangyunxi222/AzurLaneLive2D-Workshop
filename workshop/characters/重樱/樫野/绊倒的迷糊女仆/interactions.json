@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 2,
+  "skinId": 319012,
+  "modelId": "jianye_3",
+  "initialScene": 0,
+  "initialScale": 0.0175,
+  "sourceInitialScale": 0.0175,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.035,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 45000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 4
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "body_touch",
+      "priority": 2,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_suduxianxunhuan",
+    "Param121",
+    "wndkl2"
+  ],
+  "extraActions": [],
+  "standbyVerification": {
+    "effectParameters": {
+      "Param168": 0.0,
+      "Param165": 0.0,
+      "Param167": 0.0,
+      "Param166": 0.0,
+      "Param164": 0.0,
+      "Param163": 0.0
+    },
+    "persistentDrawables": [
+      "ArtMesh248",
+      "ArtMesh258",
+      "ArtMesh19"
+    ],
+    "transitionDrawables": [
+      "ArtMesh240",
+      "ArtMesh244"
+    ]
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh248",
+    "object": "画面左侧老式电话的听筒",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "skill",
+        "label": "技能语音"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "窗边女仆登场 · 左侧老式电话听筒语音菜单",
+  "releaseSummary": "点按画面左侧老式电话的听筒打开 AzurLane 语音菜单。保留三处原触框和环境动作。",
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "environmentTracks": {
+    "drivenByEffect": [
+      "Param32",
+      "Param33",
+      "Param45",
+      "Param46",
+      "Param47",
+      "Param48",
+      "Param65",
+      "ParamMouthOpenY"
+    ],
+    "sharedWithIdle": [
+      "Param32",
+      "Param33",
+      "Param45",
+      "Param46",
+      "Param47",
+      "Param48",
+      "Param65",
+      "ParamMouthOpenY"
+    ],
+    "seconds": 10
+  },
+  "standbyReset": {
+    "motion": "idle",
+    "parameters": {
+      "Param168": 0.0,
+      "Param165": 0.0,
+      "Param167": 0.0,
+      "Param166": 0.0,
+      "Param164": 0.0,
+      "Param163": 0.0
+    },
+    "observed": [
+      "ArtMesh240",
+      "ArtMesh244"
+    ]
+  },
+  "bodyEventSource": {
+    "pool": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L379-L392",
+    "selection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainlive2dpainting.lua#L225-L245"
+  }
+}

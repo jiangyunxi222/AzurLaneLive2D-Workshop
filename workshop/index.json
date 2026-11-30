@@ -1380,13 +1380,14 @@
     {
       "modelId": "jianye_3",
       "source": "Live2D/jianye_3/jianye_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 319012,
       "character": "樫野",
       "skin": "绊倒的迷糊女仆",
       "name": "樫野（AzurLane） · 绊倒的迷糊女仆",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/樫野/绊倒的迷糊女仆/release.json"
     },
     {
       "modelId": "jianye_4",

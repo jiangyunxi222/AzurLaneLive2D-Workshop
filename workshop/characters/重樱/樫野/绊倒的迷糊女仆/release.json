@@ -1,0 +1,20 @@
+{
+  "modelId": "jianye_3",
+  "skinId": 319012,
+  "name": "樫野（AzurLane） · 绊倒的迷糊女仆",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-319012-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-319012-workshop/azurlane_319012_Workshop.wpk",
+    "sha256": "db3e030e32264b890c3164c1cd6c3f5b233eb1a60f5e23e39cada1243c15eb0b",
+    "bytes": 24858489
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-319012-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-319012-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
