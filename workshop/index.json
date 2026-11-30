@@ -1392,13 +1392,14 @@
     {
       "modelId": "jianye_4",
       "source": "Live2D/jianye_4/jianye_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 319013,
       "character": "樫野",
       "skin": "花绽之乐章",
       "name": "樫野（AzurLane） · 花绽之乐章",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/樫野/花绽之乐章/release.json"
     },
     {
       "modelId": "jiluofu_3",
