@@ -1532,13 +1532,14 @@
     {
       "modelId": "kelaimengsuo_2",
       "source": "Live2D/kelaimengsuo_2/kelaimengsuo_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 905021,
       "character": "克莱蒙梭",
       "skin": "金日煦风",
       "name": "克莱蒙梭（AzurLane） · 金日煦风",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/克莱蒙梭/金日煦风/release.json"
     },
     {
       "modelId": "kelifulan_3",

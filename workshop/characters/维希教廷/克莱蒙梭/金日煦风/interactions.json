@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 2,
+  "skinId": 905021,
+  "modelId": "kelaimengsuo_2",
+  "initialScene": 0,
+  "initialScale": 0.036,
+  "sourceInitialScale": 0.018,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.036,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 40000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [
+    {
+      "id": "prop-1",
+      "sourceRule": 9050211,
+      "mesh": "TouchDrag1",
+      "gesture": "click",
+      "from": [
+        0
+      ],
+      "to": null,
+      "motion": "touch_drag1"
+    },
+    {
+      "id": "prop-2",
+      "sourceRule": 9050212,
+      "mesh": "TouchDrag2",
+      "gesture": "click",
+      "from": [
+        0
+      ],
+      "to": null,
+      "motion": "touch_drag2"
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 9050213,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 1,
+          "distance": -540,
+          "range": [
+            0,
+            10
+          ]
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 30,
+      "lingerMs": 30
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 4
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 2
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody",
+    "TouchDrag1",
+    "TouchDrag2",
+    "TouchDrag3"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param27",
+    "Param43",
+    "ParamSSluoye1",
+    "ParamSSluoye2",
+    "ParamXiaBiR",
+    "ParamYYD1",
+    "ParamYYD2",
+    "ParamYYD3",
+    "Paramybfz"
+  ],
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.3,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamAngleY",
+        "Axis": 1,
+        "Min": -30,
+        "Max": 30,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallX",
+        "Axis": 0,
+        "Min": -1,
+        "Max": 1,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallY",
+        "Axis": 1,
+        "Min": -1,
+        "Max": 1,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "suspendTrackingForActions": true,
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh314",
+    "object": "右侧红色球车的圆形车灯",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "skill",
+        "label": "技能语音"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "球场环境循环 · 原道具点按和竖拖 · 车灯语音菜单",
+  "releaseSummary": "点按主待机右侧红色球车的圆形车灯打开 AzurLane 菜单。",
+  "standbyReset": {
+    "motion": "idle",
+    "parameters": {
+      "Param139": 0.0,
+      "ParamJiaoL3": 0.0,
+      "ParamTLYbeijingY": 0.0,
+      "ParamZhiYing2": 0.0
+    }
+  },
+  "ambient": {
+    "motion": "motions/effect.motion3.json",
+    "seconds": 96.0,
+    "activeParameters": [
+      "Param60",
+      "ParamSSHD1_1",
+      "ParamSSHD1_2",
+      "ParamSSHD2_1",
+      "ParamSSHD2_2",
+      "ParamSSluoye1",
+      "ParamSSluoye2",
+      "ParamYYD1",
+      "ParamYYD2",
+      "ParamYYD3"
+    ]
+  },
+  "verticalDrag": {
+    "direction": "up",
+    "sourceUnityOffsetY": 15,
+    "sourceRevertMs": 30,
+    "sourceRevertSmoothMs": 30,
+    "factorMultiplier": 10,
+    "calibratedBaseFactor": -0.0018518518518518517
+  }
+}
