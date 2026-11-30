@@ -1,0 +1,22 @@
+{
+  "modelId": "jianye_2_hx",
+  "skinId": 319011,
+  "name": "樫野（AzurLane） · 温泉放松时间（HX版）",
+  "affiliation": "重樱",
+  "variant": "hx",
+  "variantOf": "jianye_2",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-319011-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-319011-hx-workshop/azurlane_319011_HX_Workshop.wpk",
+    "sha256": "cf66a95b8e6edefcef5f70377c0fed8db8ea9847a2d0a24ae54eabb148352d84",
+    "bytes": 9281616
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-319011-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-319011-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
