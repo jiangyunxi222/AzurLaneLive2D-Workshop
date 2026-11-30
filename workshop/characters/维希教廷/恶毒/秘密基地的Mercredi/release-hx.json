@@ -1,0 +1,22 @@
+{
+  "modelId": "edu_3_hx",
+  "skinId": 901112,
+  "name": "恶毒（AzurLane） · 秘密基地的Mercredi（HX版）",
+  "affiliation": "维希教廷",
+  "variant": "hx",
+  "variantOf": "edu_3",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-901112-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901112-hx-workshop/azurlane_901112_HX_Workshop.wpk",
+    "sha256": "aa83107db4cf7b16766dd7e5ad1921a3c25ea5df1ca1e1b4d00f35a592c3d9f5",
+    "bytes": 8565693
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901112-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901112-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
