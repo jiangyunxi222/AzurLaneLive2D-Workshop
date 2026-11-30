@@ -2932,13 +2932,14 @@
     {
       "modelId": "yanusi_3",
       "source": "Live2D/yanusi_3/yanusi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 201351,
       "character": "雅努斯",
       "skin": "万圣喵喵惊悚夜",
       "name": "雅努斯（AzurLane） · 万圣喵喵惊悚夜",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/雅努斯/万圣喵喵惊悚夜/release.json"
     },
     {
       "modelId": "yanusi_7",

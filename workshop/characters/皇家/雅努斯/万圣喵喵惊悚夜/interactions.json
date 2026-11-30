@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 2,
+  "skinId": 201351,
+  "modelId": "yanusi_3",
+  "initialScene": 0,
+  "initialScale": 0.042,
+  "sourceInitialScale": 0.021,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.042,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 4
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 2
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [],
+  "backgroundLoop": "effect",
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh16",
+    "object": "右下角提灯",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "skill",
+        "label": "技能语音"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "万圣节街景 · 三处原始触控 · 提灯语音菜单",
+  "releaseSummary": "点按右下角提灯打开 AzurLane 菜单。",
+  "standbyReset": {
+    "motion": "idle",
+    "parameters": {
+      "Param47": 0.0,
+      "Param48": 0.0,
+      "Param49": 0.0,
+      "Param50": 0.0,
+      "Param51": 0.0,
+      "Param52": 0.0,
+      "Param56": 0.0,
+      "Param57": 0.0,
+      "Param58": 0.0,
+      "Param59": 0.0,
+      "Param60": 0.0,
+      "Param61": 0.0
+    }
+  },
+  "ambient": {
+    "motion": "motions/effect-ambient.motion3.json",
+    "derivedFrom": "motions/effect.motion3.json",
+    "activeParameters": [
+      "MB_Awutidaxiao",
+      "MB_Awutifanzhuan",
+      "MB_Awutijiaodu",
+      "MB_Bwutidaxiao",
+      "MB_Bwutifanzhuan",
+      "MB_Bwutijiaodu",
+      "MB_Cwutidaxiao",
+      "MB_Cwutifanzhuan",
+      "MB_Cwutijiaodu",
+      "MB_wutixialuojiaodu",
+      "MB_wutixialuoxunhuan"
+    ],
+    "retainedInStandby": [
+      "Param198mao2",
+      "Param2",
+      "Param212mao2",
+      "Param213mao2",
+      "Param214mao2",
+      "Param215mao2",
+      "Param83",
+      "Param84",
+      "Param85",
+      "Param86",
+      "Param87",
+      "Param88",
+      "Param89",
+      "Param90",
+      "Param91",
+      "Param92",
+      "Param93",
+      "Param94",
+      "Param95",
+      "Param96",
+      "Param97",
+      "Param98",
+      "Param99",
+      "Param_Angle_Rotation143mao2",
+      "Param_Angle_Rotation144mao2",
+      "Param_Angle_Rotation145mao2",
+      "Param_Angle_Rotation146mao2",
+      "Param_Angle_Rotation56",
+      "Param_Angle_Rotation63",
+      "Param_Angle_Rotation67"
+    ],
+    "durationSeconds": 5.333,
+    "sourceSha256": "4ebc4abbfea2fd298baea71d4e317c7e085650c4dc1f3815c47a1c4c07cfd4df",
+    "packedSha256": "0eb5da63bdb2d91e529ed1b7a052ff476e0f796e32c65696bcf670f39b3878e9"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "modelId": "yanusi_3",
+  "skinId": 201351,
+  "name": "雅努斯（AzurLane） · 万圣喵喵惊悚夜",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-201351-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201351-workshop/azurlane_201351_Workshop.wpk",
+    "sha256": "92555a8bb373764f62507984ea50b32b2017a7820d0b08abf26457c3423977ca",
+    "bytes": 25639880
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201351-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201351-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
