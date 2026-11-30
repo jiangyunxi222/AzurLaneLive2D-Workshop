@@ -1,0 +1,20 @@
+{
+  "modelId": "jinjiang_2",
+  "skinId": 305161,
+  "name": "近江（AzurLane） · 逃脱失败……？",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-305161-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305161-workshop/azurlane_305161_Workshop.wpk",
+    "sha256": "932440a6dbc37ed6a3dc581143942ab16d35c3b51e4da30b80004885290313e9",
+    "bytes": 41507393
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305161-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305161-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -1416,13 +1416,14 @@
     {
       "modelId": "jinjiang_2",
       "source": "Live2D/jinjiang_2/jinjiang_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 305161,
       "character": "近江",
       "skin": "逃脱失败……？",
       "name": "近江（AzurLane） · 逃脱失败……？",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/近江/逃脱失败……？/release.json"
     },
     {
       "modelId": "jinluhao_2",
