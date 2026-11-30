@@ -2944,7 +2944,7 @@
     {
       "modelId": "yanusi_7",
       "source": "Live2D/yanusi_7/yanusi_7.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 201355,
       "character": "雅努斯",
       "skin": "云端的水光",
@@ -2952,7 +2952,8 @@
       "affiliation": "皇家",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/皇家/雅努斯/云端的水光/release.json"
     },
     {
       "modelId": "yibei_3",

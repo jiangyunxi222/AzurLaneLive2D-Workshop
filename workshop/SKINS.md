@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 103 · 测试包 0 · 待制作 168 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 77
+GitHub WPK · 已发布 104 · 测试包 0 · 待制作 167 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 78
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -157,7 +157,7 @@ Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 77
 | 阿贝克隆比 | 坏坏兔的恶作剧！ | 213042 | `abeikelongbi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846609459) |
 | 阿贝克隆比 | 坏坏兔的恶作剧！（HX版） | 213042 | `abeikelongbi_3_hx` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846608397) |
 | 雅努斯 | 万圣喵喵惊悚夜 | 201351 | `yanusi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%9B%85%E5%8A%AA%E6%96%AF/%E4%B8%87%E5%9C%A3%E5%96%B5%E5%96%B5%E6%83%8A%E6%82%9A%E5%A4%9C/release.json) | 未上架 |
-| 雅努斯 | 云端的水光 | 201355 | `yanusi_7` | 待制作 | 未上架 |
+| 雅努斯 | 云端的水光 | 201355 | `yanusi_7` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%9B%85%E5%8A%AA%E6%96%AF/%E4%BA%91%E7%AB%AF%E7%9A%84%E6%B0%B4%E5%85%89/release.json) | 未上架 |
 | 黑太子 | White Princess | 202241 | `heitaizi_2` | 待制作 | 未上架 |
 
 ## 维希教廷

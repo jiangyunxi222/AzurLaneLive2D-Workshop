@@ -1,0 +1,20 @@
+{
+  "modelId": "yanusi_7",
+  "skinId": 201355,
+  "name": "雅努斯（AzurLane） · 云端的水光",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-201355-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201355-workshop/azurlane_201355_Workshop.wpk",
+    "sha256": "2d4988d7a840d350e8e0fd3fc66fbf904a760b9f15daa9965af0a8cd0cf2a2d0",
+    "bytes": 47925192
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201355-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-201355-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
