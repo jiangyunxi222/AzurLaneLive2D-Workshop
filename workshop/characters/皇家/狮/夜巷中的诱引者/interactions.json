@@ -1351,7 +1351,8 @@
         }
       ],
       "resetOnRelease": false,
-      "releaseMs": 100
+      "releaseMs": 100,
+      "persist": true
     },
     {
       "sourceRule": 20516221,
@@ -1931,8 +1932,8 @@
   ],
   "menu": {
     "from": 0,
-    "mesh": "ArtMesh175",
-    "object": "巷道右上方的圆灯",
+    "mesh": "ArtMesh192",
+    "object": "巷道左下方的水槽",
     "choices": [
       {
         "motion": "login",
@@ -2116,12 +2117,22 @@
       ]
     }
   ],
-  "showcaseSummary": "夜巷场景分支 · 道具和档位交互 · 圆灯语音菜单",
-  "releaseSummary": "点按夜巷主场景右上方的圆灯打开 AzurLane 菜单。",
+  "showcaseSummary": "夜巷场景分支 · 道具和档位交互 · 水槽语音菜单",
+  "releaseSummary": "点按夜巷主场景左下方的水槽打开 AzurLane 菜单。",
   "standbyReset": {
     "motion": "idle",
     "parameters": {
       "Param261": 0.0
+    }
+  },
+  "costumeSettings": {
+    "scene": 33,
+    "defaults": {
+      "touch_drag10": 0.0,
+      "touch_drag15": 0.0,
+      "touch_drag16": 0.0,
+      "touch_drag17": 0.0,
+      "touch_drag18": 0.0
     }
   }
 }
