@@ -1354,13 +1354,14 @@
     {
       "modelId": "jianye_2",
       "source": "Live2D/jianye_2/jianye_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 319011,
       "character": "樫野",
       "skin": "温泉放松时间",
       "name": "樫野（AzurLane） · 温泉放松时间",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/樫野/温泉放松时间/release.json"
     },
     {
       "modelId": "jianye_2_hx",

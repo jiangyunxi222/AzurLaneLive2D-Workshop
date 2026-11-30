@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 2,
+  "skinId": 319011,
+  "modelId": "jianye_2",
+  "initialScene": 0,
+  "initialScale": 0.014,
+  "sourceInitialScale": 0.014,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.028,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 45000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 4
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "body_touch",
+      "priority": 2,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param12",
+    "Param13",
+    "Param139",
+    "Param14",
+    "Param141",
+    "Param143",
+    "Param146",
+    "Param164",
+    "Param165",
+    "Param71",
+    "shuiwendonghua1"
+  ],
+  "extraActions": [],
+  "standbyVerification": {
+    "effectParameters": {
+      "Param68": 0.0,
+      "Param78": 0.0,
+      "ParamCharaMainPositionY": 0.0,
+      "Param64": 0.0
+    },
+    "persistentDrawables": [
+      "ArtMesh227",
+      "ArtMesh112"
+    ],
+    "transitionDrawables": [
+      "ArtMesh220",
+      "ArtMesh218"
+    ]
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh227",
+    "object": "前景右侧横放的饮料瓶",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得角色"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "特殊好感"
+      },
+      {
+        "cue": "skill",
+        "label": "技能语音"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "战斗胜利"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "30 秒独立温泉环境动作 · 前景饮料瓶语音菜单",
+  "releaseSummary": "点按前景右侧横放的饮料瓶打开 AzurLane 语音菜单。保留温泉环境和原始角色触控。",
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "environmentTracks": {
+    "drivenByEffect": [
+      "Param165",
+      "Param164",
+      "Param96",
+      "Param97",
+      "Param98",
+      "Param107",
+      "Param108",
+      "Param139",
+      "Param141",
+      "Param143",
+      "Param140",
+      "Param101",
+      "Param163",
+      "Param166",
+      "Param148",
+      "Param135",
+      "Param26",
+      "Param31",
+      "Param25"
+    ],
+    "sharedWithIdle": [
+      "Param26",
+      "Param31"
+    ],
+    "seconds": 30.0
+  },
+  "bodyEventSource": {
+    "pool": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L379-L392",
+    "selection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainlive2dpainting.lua#L225-L245"
+  },
+  "standbyReset": {
+    "motion": "idle",
+    "parameters": {
+      "Param28": 0.0,
+      "Param29": 1.0,
+      "Param62": 0.0,
+      "Param63": 0.0,
+      "Param64": 0.0,
+      "Param65": 0.0,
+      "Param66": 0.0,
+      "Param67": 1.0,
+      "Param68": 0.0,
+      "Param78": 0.0,
+      "Param79": 0.0,
+      "Param80": 1.0,
+      "Param81": 0.0,
+      "Param83": 0.0,
+      "Param84": 1.0,
+      "Param85": 0.0,
+      "Param95": 0.0,
+      "ParamCharaMainPositionY": 0.0,
+      "shuiwendonghua": 0.0,
+      "shuiwendonghua1": 0.0,
+      "shuiwenweizhishangxia": 0.0,
+      "shuiwenweizhizuoyou1": 0.0,
+      "Param92": 0.0
+    },
+    "observed": [
+      "ArtMesh220",
+      "ArtMesh218"
+    ]
+  }
+}
