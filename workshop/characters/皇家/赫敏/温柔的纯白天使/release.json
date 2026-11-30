@@ -1,0 +1,20 @@
+{
+  "modelId": "hemin_3",
+  "skinId": 202271,
+  "name": "赫敏（AzurLane） · 温柔的纯白天使",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-202271-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202271-workshop/azurlane_202271_Workshop.wpk",
+    "sha256": "5d2cda64988e72303fb9f8c3dc5a21d67d210facee62d865f030c65107d65746",
+    "bytes": 9236964
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202271-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202271-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

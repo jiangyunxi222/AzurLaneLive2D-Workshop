@@ -1239,13 +1239,14 @@
     {
       "modelId": "hemin_3",
       "source": "Live2D/hemin_3/hemin_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 202271,
       "character": "赫敏",
       "skin": "温柔的纯白天使",
       "name": "赫敏（AzurLane） · 温柔的纯白天使",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/赫敏/温柔的纯白天使/release.json"
     },
     {
       "modelId": "huangjiafangzhou_3",
