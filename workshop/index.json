@@ -904,13 +904,14 @@
     {
       "modelId": "daofeng_4",
       "source": "Live2D/daofeng_4/daofeng_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 301291,
       "character": "岛风",
       "skin": "最速兔兔的邀请函(?)",
       "name": "岛风（AzurLane） · 最速兔兔的邀请函(?)",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/岛风/最速兔兔的邀请函(？)/release.json"
     },
     {
       "modelId": "daofeng_5",

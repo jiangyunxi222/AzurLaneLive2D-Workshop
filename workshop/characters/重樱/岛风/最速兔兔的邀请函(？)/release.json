@@ -1,0 +1,20 @@
+{
+  "modelId": "daofeng_4",
+  "skinId": 301291,
+  "name": "岛风（AzurLane） · 最速兔兔的邀请函(?)",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-301291-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301291-workshop/azurlane_301291_Workshop.wpk",
+    "sha256": "ceb2ebe3e0b5f19345053a1c0a1c1627663a45cff842948805a6195ac929b6d0",
+    "bytes": 13011325
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301291-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301291-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
