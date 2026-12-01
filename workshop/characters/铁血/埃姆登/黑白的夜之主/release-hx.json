@@ -1,0 +1,22 @@
+{
+  "modelId": "aimudeng_2_hx",
+  "skinId": 402071,
+  "name": "埃姆登（AzurLane） · 黑白的夜之主（HX版）",
+  "affiliation": "铁血",
+  "variant": "hx",
+  "variantOf": "aimudeng_2",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-402071-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-402071-hx-workshop/azurlane_402071_HX_Workshop.wpk",
+    "sha256": "bb3a7df9ffdc27bdf044a2aa9daf45c032f192243af8ecac91f4cc0924447f3a",
+    "bytes": 27647473
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-402071-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-402071-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
