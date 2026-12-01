@@ -415,7 +415,7 @@
     {
       "modelId": "baifeng_3",
       "source": "Live2D/baifeng_3/baifeng_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307162,
       "character": "白凤",
       "skin": "晴雨狐嫁",
@@ -423,7 +423,8 @@
       "affiliation": "重樱",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/重樱/白凤/晴雨狐嫁/release.json"
     },
     {
       "modelId": "bailong_3",

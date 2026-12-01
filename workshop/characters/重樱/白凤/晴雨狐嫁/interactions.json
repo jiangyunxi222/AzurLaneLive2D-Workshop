@@ -1,0 +1,1396 @@
+{
+  "schemaVersion": 2,
+  "skinId": 307162,
+  "modelId": "baifeng_3",
+  "initialScene": 0,
+  "initialScale": 0.021,
+  "sourceInitialScale": 0.021,
+  "appliedScaleFactor": 0.042,
+  "scaleMultiplier": 2,
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      4574.0
+    ],
+    "cubismPixelsPerUnit": 280
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "postLogin": {
+    "transparentDrawables": [
+      "ArtMesh280",
+      "ArtMesh281",
+      "ArtMesh282",
+      "ArtMesh283",
+      "ArtMesh822"
+    ],
+    "visibleMenuDrawable": "ArtMesh825",
+    "keepsOpeningBackdrop": true
+  },
+  "mainReturnParameters": {
+    "Param395": 0
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 2,
+      "motion": "idle2"
+    },
+    {
+      "id": 3,
+      "motion": "idle3"
+    },
+    {
+      "id": 4,
+      "motion": "idle4"
+    },
+    {
+      "id": 5,
+      "motion": "idle5"
+    },
+    {
+      "id": 6,
+      "motion": "idle6"
+    },
+    {
+      "id": 7,
+      "motion": "idle7"
+    },
+    {
+      "id": 8,
+      "motion": "idle8"
+    },
+    {
+      "id": 9,
+      "motion": "idle9"
+    },
+    {
+      "id": 10,
+      "motion": "idle10"
+    },
+    {
+      "id": 11,
+      "motion": "idle11"
+    },
+    {
+      "id": 12,
+      "motion": "idle12"
+    },
+    {
+      "id": 13,
+      "motion": "idle13"
+    },
+    {
+      "id": 14,
+      "motion": "idle14"
+    },
+    {
+      "id": 15,
+      "motion": "idle15"
+    },
+    {
+      "id": 16,
+      "motion": "idle16"
+    },
+    {
+      "id": 17,
+      "motion": "idle17"
+    },
+    {
+      "id": 18,
+      "motion": "idle18"
+    },
+    {
+      "id": 19,
+      "motion": "idle19"
+    },
+    {
+      "id": 20,
+      "motion": "idle20"
+    },
+    {
+      "id": 21,
+      "motion": "idle21"
+    },
+    {
+      "id": 23,
+      "motion": "idle23"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 30716203,
+      "mesh": "TouchDrag3",
+      "from": [
+        3
+      ],
+      "id": "client-03",
+      "to": null,
+      "motion": "touch_drag1",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "onEnter": [
+        {
+          "parameter": "Param378",
+          "value": 1,
+          "easingMs": 500
+        }
+      ]
+    },
+    {
+      "sourceRule": 30716204,
+      "mesh": "TouchDrag4",
+      "from": [
+        4
+      ],
+      "guards": [
+        [
+          "LD_Xiang",
+          "lower",
+          0.5
+        ]
+      ],
+      "id": "client-04",
+      "to": null,
+      "motion": "touch_drag2",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716207,
+      "mesh": "TouchDrag7",
+      "from": [
+        10
+      ],
+      "id": "client-07",
+      "to": null,
+      "motion": "touch_drag3",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716208,
+      "mesh": "TouchDrag8",
+      "from": [
+        11
+      ],
+      "id": "client-08",
+      "to": null,
+      "motion": "touch_drag4",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716209,
+      "mesh": "TouchDrag9",
+      "from": [
+        12
+      ],
+      "id": "client-09",
+      "to": null,
+      "motion": "touch_drag5",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716214,
+      "mesh": "TouchDrag14",
+      "from": [
+        15
+      ],
+      "id": "client-14",
+      "to": null,
+      "motion": "touch_drag6",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716215,
+      "mesh": "TouchDrag15",
+      "from": [
+        15
+      ],
+      "id": "client-15",
+      "to": null,
+      "motion": "touch_drag7",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716216,
+      "mesh": "TouchDrag16",
+      "from": [
+        16
+      ],
+      "id": "client-16",
+      "to": null,
+      "motion": "touch_drag8",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716217,
+      "mesh": "TouchDrag17",
+      "from": [
+        16
+      ],
+      "id": "client-17",
+      "to": null,
+      "motion": "touch_drag9",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716218,
+      "mesh": "TouchDrag18",
+      "from": [
+        16
+      ],
+      "id": "client-18",
+      "to": null,
+      "motion": "touch_drag10",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716219,
+      "mesh": "TouchDrag19",
+      "from": [
+        17
+      ],
+      "id": "client-19",
+      "to": 18,
+      "motion": "touch_drag11",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716220,
+      "mesh": "TouchDrag20",
+      "from": [
+        18
+      ],
+      "id": "client-20",
+      "to": 19,
+      "motion": "touch_drag12",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716221,
+      "mesh": "TouchDrag21",
+      "from": [
+        19
+      ],
+      "id": "client-21",
+      "to": 20,
+      "motion": "touch_drag13",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716222,
+      "mesh": "TouchDrag22",
+      "from": [
+        20
+      ],
+      "id": "client-22",
+      "to": 21,
+      "motion": "touch_drag14",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716223,
+      "mesh": "TouchDrag23",
+      "from": [
+        21
+      ],
+      "id": "client-23",
+      "to": null,
+      "motion": "touch_drag15",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716224,
+      "mesh": "TouchDrag24",
+      "from": [
+        3
+      ],
+      "id": "client-24",
+      "to": null,
+      "motion": "touch_drag16",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716225,
+      "mesh": "TouchDrag25",
+      "from": [
+        11
+      ],
+      "id": "client-25",
+      "to": null,
+      "motion": "touch_drag17",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716226,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "guards": [
+        [
+          "Rain",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "id": "client-26",
+      "to": 2,
+      "motion": "touch_idle1",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716227,
+      "mesh": "TouchIdle2",
+      "from": [
+        2
+      ],
+      "id": "client-27",
+      "to": 3,
+      "motion": "touch_idle2",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716228,
+      "mesh": "TouchIdle3",
+      "from": [
+        3
+      ],
+      "id": "client-28",
+      "to": 4,
+      "motion": "touch_idle3",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716229,
+      "mesh": "TouchIdle4",
+      "from": [
+        4
+      ],
+      "id": "client-29",
+      "to": 5,
+      "motion": "touch_idle4",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716230,
+      "mesh": "TouchIdle5",
+      "from": [
+        5
+      ],
+      "id": "client-30",
+      "to": 6,
+      "motion": "touch_idle5",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716231,
+      "mesh": "TouchIdle6",
+      "from": [
+        6
+      ],
+      "id": "client-31",
+      "to": 3,
+      "motion": "touch_idle6",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716232,
+      "mesh": "TouchIdle7",
+      "from": [
+        3
+      ],
+      "guards": [
+        [
+          "LD_Xiang",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "id": "client-32",
+      "to": 7,
+      "motion": "touch_idle7",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716233,
+      "mesh": "TouchIdle8",
+      "from": [
+        7
+      ],
+      "id": "client-33",
+      "to": 8,
+      "motion": "touch_idle8",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716234,
+      "mesh": "TouchIdle9",
+      "from": [
+        8
+      ],
+      "id": "client-34",
+      "to": 9,
+      "motion": "touch_idle9",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "onEnter": [
+        {
+          "parameter": "Param378",
+          "value": 0,
+          "easingMs": 500
+        }
+      ]
+    },
+    {
+      "sourceRule": 30716235,
+      "mesh": "TouchIdle10",
+      "from": [
+        9
+      ],
+      "id": "client-35",
+      "to": 10,
+      "motion": "touch_idle10",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716236,
+      "mesh": "TouchIdle11",
+      "from": [
+        10
+      ],
+      "id": "client-36",
+      "to": 3,
+      "motion": "touch_idle11",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716237,
+      "mesh": "TouchIdle12",
+      "from": [
+        23
+      ],
+      "id": "client-37",
+      "to": 11,
+      "motion": "touch_idle12",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716238,
+      "mesh": "TouchIdle13",
+      "from": [
+        23
+      ],
+      "id": "client-38",
+      "to": 12,
+      "motion": "touch_idle13",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716239,
+      "mesh": "TouchIdle14",
+      "from": [
+        11
+      ],
+      "id": "client-39",
+      "to": 23,
+      "motion": "touch_idle14",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716240,
+      "mesh": "TouchIdle15",
+      "from": [
+        12
+      ],
+      "id": "client-40",
+      "to": 23,
+      "motion": "touch_idle15",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716241,
+      "mesh": "TouchIdle16",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23
+      ],
+      "guards": [
+        [
+          "UI_2",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "id": "client-41",
+      "to": 13,
+      "motion": "touch_idle16",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716242,
+      "mesh": "TouchIdle17",
+      "from": [
+        13
+      ],
+      "id": "client-42",
+      "to": 0,
+      "motion": "touch_idle17",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716243,
+      "mesh": "TouchIdle18",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23
+      ],
+      "guards": [
+        [
+          "UI_2",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "id": "client-43",
+      "to": 14,
+      "motion": "touch_idle18",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716244,
+      "mesh": "TouchIdle19",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23
+      ],
+      "guards": [
+        [
+          "UI_2",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "id": "client-44",
+      "to": 15,
+      "motion": "touch_idle19",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716245,
+      "mesh": "TouchIdle20",
+      "from": [
+        15
+      ],
+      "id": "client-45",
+      "to": 0,
+      "motion": "touch_idle20",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716246,
+      "mesh": "TouchIdle21",
+      "from": [
+        14
+      ],
+      "id": "client-46",
+      "to": 0,
+      "motion": "touch_idle21",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716247,
+      "mesh": "TouchIdle22",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23
+      ],
+      "guards": [
+        [
+          "UI_2",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "id": "client-47",
+      "to": 16,
+      "motion": "touch_idle22",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716248,
+      "mesh": "TouchIdle23",
+      "from": [
+        16
+      ],
+      "id": "client-48",
+      "to": 0,
+      "motion": "touch_idle23",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716249,
+      "mesh": "TouchIdle24",
+      "from": [
+        0
+      ],
+      "id": "client-49",
+      "to": 17,
+      "motion": "touch_idle24",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716250,
+      "mesh": "TouchIdle25",
+      "from": [
+        21
+      ],
+      "id": "client-50",
+      "to": 0,
+      "motion": "touch_idle25",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716251,
+      "mesh": "TouchIdle26",
+      "from": [
+        3
+      ],
+      "id": "client-51",
+      "to": 0,
+      "motion": "touch_idle26",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716252,
+      "mesh": "TouchIdle27",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "guards": [
+        [
+          "UI_1",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "id": "client-52",
+      "to": 23,
+      "motion": "touch_idle27",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716253,
+      "mesh": "TouchIdle28",
+      "from": [
+        23
+      ],
+      "id": "client-53",
+      "to": 0,
+      "motion": "touch_idle28",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30716254,
+      "mesh": "TouchIdle29",
+      "from": [
+        4
+      ],
+      "id": "client-54",
+      "to": 3,
+      "motion": "touch_idle29",
+      "gesture": "click",
+      "priority": 12,
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 30716201,
+      "mesh": "TouchDrag1",
+      "from": [
+        3
+      ],
+      "axes": [
+        {
+          "parameter": "LD_Right",
+          "axis": 1,
+          "distance": -50,
+          "range": [
+            0,
+            10
+          ],
+          "luvPetFactor": -0.002952
+        }
+      ],
+      "mode": "drag",
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "sourceReactCondition": {
+        "idle_on": [
+          0
+        ]
+      }
+    },
+    {
+      "sourceRule": 30716202,
+      "mesh": "TouchDrag2",
+      "from": [
+        3
+      ],
+      "axes": [
+        {
+          "parameter": "LD_Left",
+          "axis": 1,
+          "distance": -50,
+          "range": [
+            0,
+            10
+          ],
+          "luvPetFactor": -0.002952
+        }
+      ],
+      "mode": "drag",
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "sourceReactCondition": ""
+    }
+  ],
+  "toggles": [
+    {
+      "sourceRule": 30716205,
+      "mesh": "TouchDrag5",
+      "from": [
+        4
+      ],
+      "parameter": "LD_Xiang",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 280,
+      "easingMs": 100,
+      "persist": false
+    },
+    {
+      "sourceRule": 30716206,
+      "mesh": "TouchDrag6",
+      "from": [
+        5,
+        6
+      ],
+      "parameter": "LD_Xiang_off",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 280,
+      "easingMs": 100,
+      "persist": false
+    },
+    {
+      "sourceRule": 30716210,
+      "mesh": "TouchDrag10",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "guards": [
+        [
+          "UI_1",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "parameter": "XianXiang",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 280,
+      "easingMs": 100,
+      "persist": false
+    },
+    {
+      "sourceRule": 30716211,
+      "mesh": "TouchDrag11",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "guards": [
+        [
+          "UI_1",
+          "greater_equal",
+          0.5
+        ]
+      ],
+      "parameter": "Rain",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 280,
+      "easingMs": 100,
+      "persist": false
+    },
+    {
+      "sourceRule": 30716212,
+      "mesh": "TouchDrag12",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "parameter": "UI_1",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 280,
+      "easingMs": 100,
+      "persist": false
+    },
+    {
+      "sourceRule": 30716213,
+      "mesh": "TouchDrag13",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23
+      ],
+      "parameter": "UI_2",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 280,
+      "easingMs": 100,
+      "persist": false
+    }
+  ],
+  "transparentHitMeshes": [],
+  "missingClientRules": [],
+  "clientRulesWithoutPointer": [
+    30716255
+  ],
+  "derivedRules": [
+    {
+      "sourceRule": 30716255,
+      "type": "parameter-change-listener",
+      "parameter": "Param378",
+      "assignments": {
+        "TouchDrag3": 1,
+        "TouchIdle9": 0
+      }
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh825",
+    "object": "庭院右上方的一簇红枫叶",
+    "priority": 10,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "main_4",
+        "cue": "main4",
+        "label": "闲聊四"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "main_4",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "main_4"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "acceptancePaths": [
+    {
+      "id": "rain-to-incense",
+      "routes": [
+        "client-26",
+        "client-27",
+        "client-28",
+        "client-04",
+        "client-29",
+        "client-30",
+        "client-31",
+        "client-51"
+      ]
+    },
+    {
+      "id": "incense-short-return",
+      "routes": [
+        "client-26",
+        "client-27",
+        "client-28",
+        "client-54",
+        "client-51"
+      ]
+    },
+    {
+      "id": "incense-continuation",
+      "routes": [
+        "client-26",
+        "client-27",
+        "client-32",
+        "client-33",
+        "client-34",
+        "client-35",
+        "client-36",
+        "client-51"
+      ]
+    },
+    {
+      "id": "first-panel-flows",
+      "routes": [
+        "client-52",
+        "client-37",
+        "client-39",
+        "client-38",
+        "client-40",
+        "client-53"
+      ]
+    },
+    {
+      "id": "panel-view-13",
+      "routes": [
+        "client-41",
+        "client-42"
+      ]
+    },
+    {
+      "id": "panel-view-14",
+      "routes": [
+        "client-43",
+        "client-46"
+      ]
+    },
+    {
+      "id": "panel-view-15",
+      "routes": [
+        "client-44",
+        "client-14",
+        "client-15",
+        "client-45"
+      ]
+    },
+    {
+      "id": "panel-view-16",
+      "routes": [
+        "client-47",
+        "client-16",
+        "client-17",
+        "client-18",
+        "client-48"
+      ]
+    },
+    {
+      "id": "left-garden",
+      "routes": [
+        "client-49",
+        "client-19",
+        "client-20",
+        "client-21",
+        "client-22",
+        "client-23",
+        "client-50"
+      ]
+    }
+  ],
+  "continuousStandby": true,
+  "transitionTapLockMs": 200,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_wutixialuoxunhuan1",
+    "Param269",
+    "Param27",
+    "Param270",
+    "Param30",
+    "Param318",
+    "Param409",
+    "ParamCubeX",
+    "ParamCubeY",
+    "Parama2"
+  ],
+  "extraActions": [
+    "effect"
+  ],
+  "showcaseSummary": "晴雨庭院 · 两组原生面板 · 香炉与衣襟拖动 · 原声菜单",
+  "releaseSummary": "点按原道具打开晴雨庭院、香炉和场景分支。两侧衣襟保留原拖动方向和松手回位。点按庭院右上方的一簇红枫叶打开 AzurLane 原声菜单。"
+}
