@@ -1,0 +1,22 @@
+{
+  "modelId": "aijier_3_hx",
+  "skinId": 499052,
+  "name": "埃吉尔（AzurLane） · 金龙腾祥云（HX版）",
+  "affiliation": "铁血",
+  "variant": "hx",
+  "variantOf": "aijier_3",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-499052-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499052-hx-workshop/azurlane_499052_HX_Workshop.wpk",
+    "sha256": "59ac4a13b3e63540f2d3c01052f5495c3e91124b1a30e58b70add6ca696381ee",
+    "bytes": 31830446
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499052-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499052-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

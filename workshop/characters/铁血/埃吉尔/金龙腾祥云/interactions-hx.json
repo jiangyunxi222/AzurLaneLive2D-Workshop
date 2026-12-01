@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 2,
+  "modelId": "aijier_3_hx",
+  "skinId": 499052,
+  "initialScene": 0,
+  "initialScale": 0.02,
+  "sourceInitialScale": 0.02,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.04,
+  "initialScaleEvidence": {
+    "modelCanvas": [
+      8554.0,
+      9000.0
+    ],
+    "cubismPixelsPerUnit": 400.0
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [
+    {
+      "id": "client-04",
+      "sourceRule": 4990524,
+      "mesh": "TouchIdle",
+      "from": [
+        0,
+        1
+      ],
+      "to": 0,
+      "motion": "touch_idle",
+      "gesture": "drag-duration",
+      "priority": 12
+    },
+    {
+      "id": "client-05",
+      "sourceRule": 4990525,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "motion": "touch_idle1",
+      "gesture": "drag-duration",
+      "priority": 12
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 4990521,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "range": [
+            0,
+            8
+          ],
+          "axis": 0,
+          "distance": 40.0,
+          "luvPetFactor": 0.0043
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lowPriority": true
+    },
+    {
+      "sourceRule": 4990522,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "range": [
+            0,
+            8
+          ],
+          "axis": 1,
+          "distance": 40.0,
+          "luvPetFactor": 0.00345
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lowPriority": true
+    },
+    {
+      "sourceRule": 4990523,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "range": [
+            0,
+            1
+          ],
+          "axis": 1,
+          "distance": 125.0,
+          "luvPetFactor": 0.00145
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "lowPriority": true
+    }
+  ],
+  "timeHeldDrags": [
+    {
+      "id": "client-04",
+      "sourceRule": 4990524,
+      "mesh": "TouchIdle",
+      "from": [
+        0,
+        1
+      ],
+      "to": 0,
+      "axis": 1,
+      "parameter": "Paramtouch_idle",
+      "range": [
+        0,
+        10
+      ],
+      "absNetDisplacement": true,
+      "greaterThan": 7.5,
+      "holdMs": 100,
+      "nativeBaseFactor": 0.04,
+      "androidFactor": 0.00545,
+      "followMs": 100,
+      "resetDelayMs": 100,
+      "resetMs": 100
+    },
+    {
+      "id": "client-05",
+      "sourceRule": 4990525,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "axis": 0,
+      "parameter": "Paramtouch_idle1",
+      "range": [
+        0,
+        10
+      ],
+      "absNetDisplacement": true,
+      "greaterThan": 7.5,
+      "holdMs": 100,
+      "nativeBaseFactor": 0.03333333333333333,
+      "androidFactor": 0.00545,
+      "followMs": 100,
+      "resetDelayMs": 100,
+      "resetMs": 100
+    }
+  ],
+  "toggles": [
+    {
+      "sourceRule": 4990528,
+      "mesh": "TouchDrag4",
+      "from": [
+        0,
+        1
+      ],
+      "parameter": "touch_drag4",
+      "values": [
+        0,
+        1
+      ],
+      "cooldownMs": 100,
+      "easingMs": 30,
+      "tapRelease": true
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "body_touch",
+      "priority": 5,
+      "from": [
+        0
+      ],
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 4,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "body_touch",
+      "priority": 3,
+      "from": [
+        0
+      ],
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    }
+  ],
+  "timingController": {
+    "displacementCarrier": "Param101",
+    "clock": "Param144",
+    "periodMs": 2000
+  },
+  "deviceMotion": {
+    "axes": [
+      {
+        "sourceRule": 4990526,
+        "parameter": "touchX",
+        "axis": 0,
+        "range": [
+          -10,
+          10
+        ],
+        "neutral": 0,
+        "smoothMs": 200,
+        "unityQuaternionAxis": "y"
+      },
+      {
+        "sourceRule": 4990527,
+        "parameter": "touchY",
+        "axis": 1,
+        "range": [
+          -10,
+          10
+        ],
+        "neutral": 0,
+        "smoothMs": 200,
+        "unityQuaternionAxis": "x"
+      }
+    ],
+    "nativeController": "Accelerometer"
+  },
+  "clientRulesWithoutPointer": [
+    4990526,
+    4990527
+  ],
+  "derivedRules": [],
+  "transparentHitMeshes": [],
+  "extraActions": [
+    "effect"
+  ],
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.15,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -20,
+        "Max": 20,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamAngleY",
+        "Axis": 1,
+        "Min": -20,
+        "Max": 20,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "suspendTrackingForActions": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_shoumianzhuanhuan_",
+    "Param115",
+    "Param29",
+    "Param44"
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh203",
+    "object": "柜顶青瓷花瓶",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "HX 原模型与动作 · 青瓷花瓶语音菜单 · 两套待机",
+  "releaseSummary": "柜顶青瓷花瓶打开 AzurLane 菜单。按原 HX 规则，原特殊触框与身体触框共用闲聊和普通触摸，保留原道具拖动与两套待机。",
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ]
+  },
+  "variantRules": {
+    "specialMesh": "TouchSpecial",
+    "mappedPool": "body_touch",
+    "disabledReplayCue": "touch2",
+    "substitution": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/support/utils/hxset.lua#L343-L369",
+    "clientTouch": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L375-L409",
+    "changedMotions": [
+      "complete",
+      "login",
+      "mission_complete"
+    ]
+  }
+}

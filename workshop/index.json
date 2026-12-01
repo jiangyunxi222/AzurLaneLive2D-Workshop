@@ -149,7 +149,7 @@
     {
       "modelId": "aijier_3_hx",
       "source": "Live2D/aijier_3_hx/aijier_3_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499052,
       "character": "埃吉尔",
       "skin": "金龙腾祥云",
@@ -157,7 +157,8 @@
       "voiceListed": true,
       "name": "埃吉尔（AzurLane） · 金龙腾祥云（HX版）",
       "variant": "hx",
-      "variantOf": "aijier_3"
+      "variantOf": "aijier_3",
+      "entry": "characters/铁血/埃吉尔/金龙腾祥云/release-hx.json"
     },
     {
       "modelId": "aijier_4",
