@@ -453,13 +453,14 @@
     {
       "modelId": "banerwei_3",
       "source": "Live2D/banerwei_3/banerwei_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 807022,
       "character": "伴尔维",
       "skin": "清凉的甜蜜滋味",
       "name": "伴尔维（AzurLane） · 清凉的甜蜜滋味",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/伴尔维/清凉的甜蜜滋味/release.json"
     },
     {
       "modelId": "banrenma_2",

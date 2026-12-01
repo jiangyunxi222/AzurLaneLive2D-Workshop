@@ -1,0 +1,20 @@
+{
+  "modelId": "banerwei_3",
+  "skinId": 807022,
+  "name": "伴尔维（AzurLane） · 清凉的甜蜜滋味",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-807022-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-807022-workshop/azurlane_807022_Workshop.wpk",
+    "sha256": "81872028fa6b0f3dc45103d2eb4d307e0325f73f5a4185070d9b7af08032520c",
+    "bytes": 24809274
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-807022-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-807022-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
