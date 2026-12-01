@@ -1,0 +1,20 @@
+{
+  "modelId": "antu_2",
+  "skinId": 304091,
+  "name": "Azuchi（AzurLane） · 午夜的瑰色电梯",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-304091-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-304091-workshop/azurlane_304091_Workshop.wpk",
+    "sha256": "3418fc52bc0436ee1c0fd3ec1f68f30a2bd179148a5fd50d34b457d15dae4f47",
+    "bytes": 51849688
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-304091-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-304091-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

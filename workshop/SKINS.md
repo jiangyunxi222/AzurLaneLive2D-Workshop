@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 130 · 测试包 0 · 待制作 141 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 93
+GitHub WPK · 已发布 131 · 测试包 0 · 待制作 140 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 94
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -209,7 +209,7 @@ Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 93
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Azuchi | 午夜的瑰色电梯 | 304091 | `antu_2` | 待制作 | 未上架 |
+| Azuchi | 午夜的瑰色电梯 | 304091 | `antu_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/Azuchi/%E5%8D%88%E5%A4%9C%E7%9A%84%E7%91%B0%E8%89%B2%E7%94%B5%E6%A2%AF/release.json) | 未上架 |
 | 云仙 | 嬉水碧海 | 303191 | `yunxian_2` | 待制作 | 未上架 |
 | 云仙 | 万船集怀 | 303192 | `yunxian_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E4%BA%91%E4%BB%99/%E4%B8%87%E8%88%B9%E9%9B%86%E6%80%80/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971635) |
 | 伊吹 | 永梦的青女 | 399011 | `yichui_2` | 待制作 | 未上架 |

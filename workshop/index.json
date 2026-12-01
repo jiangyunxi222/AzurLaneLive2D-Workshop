@@ -351,7 +351,7 @@
     {
       "modelId": "antu_2",
       "source": "Live2D/antu_2/antu_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 304091,
       "character": "Azuchi",
       "skin": "午夜的瑰色电梯",
@@ -359,7 +359,8 @@
       "affiliation": "重樱",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/重樱/Azuchi/午夜的瑰色电梯/release.json"
     },
     {
       "modelId": "aogusite_4",
