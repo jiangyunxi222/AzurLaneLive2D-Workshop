@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 2,
+  "skinId": 307074,
+  "modelId": "dafeng_3",
+  "initialScene": 0,
+  "initialScale": 0.026,
+  "sourceInitialScale": 0.026,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.052,
+  "initialScaleEvidence": {
+    "canvas": [
+      6000.0,
+      6000.0
+    ],
+    "cubismPixelsPerUnit": 352.941162109375,
+    "clientOffset": [
+      88.7,
+      0,
+      0,
+      57.2
+    ],
+    "clientScale": 57.2
+  },
+  "initialPlacement": {
+    "x": 0.72572727,
+    "y": 0
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "postLogin": {
+    "transparentDrawables": [
+      "ArtMesh520",
+      "ArtMesh519",
+      "guangxian",
+      "ArtMesh518",
+      "sjBG",
+      "ArtMesh452",
+      "ArtMesh470",
+      "ArtMesh469"
+    ],
+    "visibleClassroom": "ArtMesh201",
+    "visibleMenuDrawable": "ArtMesh3",
+    "standbyClearParameters": [
+      "Param16",
+      "dengrutmd",
+      "xianzhikuan"
+    ]
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [
+    {
+      "sourceRule": 3070741,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 1,
+          "distance": 80,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.0007
+        }
+      ],
+      "sourceDirection": 2,
+      "sourceRangeAbs": true,
+      "resetOnRelease": false,
+      "persist": true,
+      "smoothMs": 200,
+      "releaseMs": 200
+    },
+    {
+      "sourceRule": 3070742,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 1,
+          "distance": 80,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.0007
+        }
+      ],
+      "sourceDirection": 2,
+      "sourceRangeAbs": true,
+      "resetOnRelease": false,
+      "persist": true,
+      "smoothMs": 200,
+      "releaseMs": 200
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "acceptancePaths": [],
+  "missingClientRules": [],
+  "clientRulesWithoutPointer": [],
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody",
+    "TouchDrag1",
+    "TouchDrag2"
+  ],
+  "unvoicedSourceTouches": {
+    "TouchHead": "touch_head"
+  },
+  "controllerSceneWitnesses": {
+    "TouchDrag1": [
+      "ArtMesh46"
+    ],
+    "TouchDrag2": [
+      "ArtMesh2",
+      "ArtMesh48",
+      "ArtMesh31"
+    ]
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh3",
+    "object": "右侧书包垂下的提带",
+    "priority": 10,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_xiantiaobianhuaA",
+    "MB_xiantiaobianhuaB",
+    "MB_xiantiaobianhuaC"
+  ],
+  "showcaseSummary": "教室原待机 · 两处纵拖 · 书包提带原声菜单",
+  "releaseSummary": "保留原登录、教室待机与两处纵向互动。点右侧书包提带打开 AzurLane 原声菜单。"
+}

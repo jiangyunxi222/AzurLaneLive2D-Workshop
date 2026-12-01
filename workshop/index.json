@@ -856,13 +856,14 @@
     {
       "modelId": "dafeng_3",
       "source": "Live2D/dafeng_3/dafeng_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307074,
       "character": "大凤",
       "skin": "放学后的甜蜜时光",
       "name": "大凤（AzurLane） · 放学后的甜蜜时光",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/大凤/放学后的甜蜜时光/release.json"
     },
     {
       "modelId": "dafeng_4",

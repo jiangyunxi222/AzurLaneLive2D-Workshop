@@ -1,0 +1,20 @@
+{
+  "modelId": "dafeng_3",
+  "skinId": 307074,
+  "name": "大凤（AzurLane） · 放学后的甜蜜时光",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307074-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307074-workshop/azurlane_307074_Workshop.wpk",
+    "sha256": "ad1a16a4df14b7b1464e6c1296c9aa0be5998561e92d567e7afcdefc91ac9a7d",
+    "bytes": 28069071
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307074-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307074-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
