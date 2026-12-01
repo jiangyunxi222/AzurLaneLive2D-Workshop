@@ -892,13 +892,14 @@
     {
       "modelId": "dafeng_7",
       "source": "Live2D/dafeng_7/dafeng_7.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307076,
       "character": "大凤",
       "skin": "绮愿良宵",
       "name": "大凤（AzurLane） · 绮愿良宵",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/大凤/绮愿良宵/release.json"
     },
     {
       "modelId": "daofeng_4",
