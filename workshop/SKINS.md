@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 135 · 测试包 0 · 待制作 136 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 98
+GitHub WPK · 已发布 136 · 测试包 0 · 待制作 135 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 99
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -196,7 +196,7 @@ Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 98
 | 絮库夫 | 购物时光！ | 808011 | `xukufu_2` | 待制作 | 未上架 |
 | 絮库夫 | Loisirs balnéaires | 808012 | `xukufu_3` | 待制作 | 未上架 |
 | 絮库夫 | Loisirs balnéaires（HX版） | 808012 | `xukufu_3_hx` | 待制作 | 未上架 |
-| 贝劳森林 | 水色疗愈 | 806011 | `beilaosenlin_2` | 待制作 | 未上架 |
+| 贝劳森林 | 水色疗愈 | 806011 | `beilaosenlin_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E8%B4%9D%E5%8A%B3%E6%A3%AE%E6%9E%97/%E6%B0%B4%E8%89%B2%E7%96%97%E6%84%88/release.json) | 未上架 |
 | 路易九世 | 华服的圣骑士 | 899011 | `luyijiushi_2` | 待制作 | 未上架 |
 | 路易九世 | 微醺的静谧时光 | 899013 | `luyijiushi_4` | 待制作 | 未上架 |
 | 阿尔萨斯 | 盛夏的圣迹 | 805031 | `aersasi_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603192) |

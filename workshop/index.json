@@ -527,13 +527,14 @@
     {
       "modelId": "beilaosenlin_2",
       "source": "Live2D/beilaosenlin_2/beilaosenlin_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 806011,
       "character": "贝劳森林",
       "skin": "水色疗愈",
       "name": "贝劳森林（AzurLane） · 水色疗愈",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/贝劳森林/水色疗愈/release.json"
     },
     {
       "modelId": "benningdun_2",
