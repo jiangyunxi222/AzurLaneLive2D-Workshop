@@ -251,13 +251,14 @@
     {
       "modelId": "aimudeng_2",
       "source": "Live2D/aimudeng_2/aimudeng_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 402071,
       "character": "埃姆登",
       "skin": "黑白的夜之主",
       "name": "埃姆登（AzurLane） · 黑白的夜之主",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/埃姆登/黑白的夜之主/release.json"
     },
     {
       "modelId": "aimudeng_2_hx",
