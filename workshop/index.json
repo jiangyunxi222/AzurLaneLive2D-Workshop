@@ -842,7 +842,7 @@
     {
       "modelId": "dafeng_2_hx",
       "source": "Live2D/dafeng_2_hx/dafeng_2_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307071,
       "character": "大凤",
       "skin": "毒苹果",
@@ -850,7 +850,8 @@
       "voiceListed": true,
       "name": "大凤（AzurLane） · 毒苹果（HX版）",
       "variant": "hx",
-      "variantOf": "dafeng_2"
+      "variantOf": "dafeng_2",
+      "entry": "characters/重樱/大凤/毒苹果/release-hx.json"
     },
     {
       "modelId": "dafeng_3",

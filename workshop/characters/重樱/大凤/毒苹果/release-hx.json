@@ -1,0 +1,22 @@
+{
+  "modelId": "dafeng_2_hx",
+  "skinId": 307071,
+  "name": "大凤（AzurLane） · 毒苹果（HX版）",
+  "affiliation": "重樱",
+  "variant": "hx",
+  "variantOf": "dafeng_2",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307071-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307071-hx-workshop/azurlane_307071_HX_Workshop.wpk",
+    "sha256": "6fba82ae7b309182da693a2769532541d03335e0c43a089d4cc172fbc8d63af9",
+    "bytes": 8069843
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307071-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307071-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
