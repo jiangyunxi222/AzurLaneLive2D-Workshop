@@ -125,13 +125,14 @@
     {
       "modelId": "aijier_2",
       "source": "Live2D/aijier_2/aijier_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499051,
       "character": "埃吉尔",
       "skin": "港区的龙女仆",
       "name": "埃吉尔（AzurLane） · 港区的龙女仆",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/埃吉尔/港区的龙女仆/release.json"
     },
     {
       "modelId": "aijier_3",

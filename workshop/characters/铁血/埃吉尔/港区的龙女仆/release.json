@@ -1,0 +1,20 @@
+{
+  "modelId": "aijier_2",
+  "skinId": 499051,
+  "name": "埃吉尔（AzurLane） · 港区的龙女仆",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-499051-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499051-workshop/azurlane_499051_Workshop.wpk",
+    "sha256": "d08588888e7197317b35fb4a53d9e946bed050e366897aabb4339729b2d0ac28",
+    "bytes": 25494825
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499051-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499051-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
