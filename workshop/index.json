@@ -163,13 +163,14 @@
     {
       "modelId": "aijier_4",
       "source": "Live2D/aijier_4/aijier_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499053,
       "character": "埃吉尔",
       "skin": "私密闲暇时",
       "name": "埃吉尔（AzurLane） · 私密闲暇时",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/埃吉尔/私密闲暇时/release.json"
     },
     {
       "modelId": "ailunsamuna_2",
