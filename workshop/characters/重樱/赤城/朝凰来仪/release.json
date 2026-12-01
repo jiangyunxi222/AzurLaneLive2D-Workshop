@@ -1,0 +1,20 @@
+{
+  "modelId": "chicheng_5",
+  "skinId": 307014,
+  "name": "赤城（AzurLane） · 朝凰来仪",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307014-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307014-workshop/azurlane_307014_Workshop.wpk",
+    "sha256": "d5a98406b15eae2d0ee909fb8aea84c6f962d1b604229a7d02fd05828f53a4f9",
+    "bytes": 16689075
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307014-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307014-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

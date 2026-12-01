@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 2,
+  "skinId": 307014,
+  "modelId": "chicheng_5",
+  "initialScene": 0,
+  "initialScale": 0.026,
+  "sourceInitialScale": 0.026,
+  "appliedScaleFactor": 0.052,
+  "scaleMultiplier": 2,
+  "initialScaleEvidence": {
+    "canvas": [
+      9000,
+      9000
+    ],
+    "cubismPixelsPerUnit": 450,
+    "clientOffset": [
+      40,
+      70,
+      0
+    ],
+    "clientScale": 52
+  },
+  "initialPlacement": {
+    "x": 0.36,
+    "y": 0.63
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "postLogin": {
+    "transparentDrawables": [
+      "ArtMesh49",
+      "ArtMesh33",
+      "ArtMesh32",
+      "heikuang",
+      "tiankong"
+    ],
+    "visibleMenuDrawable": "deng",
+    "standbyClearParameters": [
+      "Param456",
+      "Param457",
+      "Param458",
+      "Param459"
+    ],
+    "originalOpeningSky": "tiankong"
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "acceptancePaths": [],
+  "transparentHitMeshes": [],
+  "missingClientRules": [],
+  "clientRulesWithoutPointer": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "unvoicedSourceTouches": {
+    "TouchHead": "touch_head"
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "deng",
+    "object": "左上挂灯",
+    "priority": 10,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "Param177",
+      "Param178",
+      "Param224",
+      "Param219"
+    ]
+  },
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForActions": [
+    "login",
+    "home"
+  ],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param154",
+    "Param354"
+  ],
+  "showcaseSummary": "夜宴原登场 · 三处原触框 · 左上挂灯原声菜单",
+  "releaseSummary": "点左上挂灯打开 AzurLane 原声菜单。保留首登演出、三处原角色触控与待机效果。"
+}

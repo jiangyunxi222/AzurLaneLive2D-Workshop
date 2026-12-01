@@ -794,13 +794,14 @@
     {
       "modelId": "chicheng_5",
       "source": "Live2D/chicheng_5/chicheng_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307014,
       "character": "赤城",
       "skin": "朝凰来仪",
       "name": "赤城（AzurLane） · 朝凰来仪",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/赤城/朝凰来仪/release.json"
     },
     {
       "modelId": "chuixue_3",
