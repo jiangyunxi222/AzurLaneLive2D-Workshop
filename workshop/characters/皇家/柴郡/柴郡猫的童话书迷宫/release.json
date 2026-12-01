@@ -1,0 +1,20 @@
+{
+  "modelId": "chaijun_6",
+  "skinId": 299035,
+  "name": "柴郡（AzurLane） · 柴郡猫的童话书迷宫",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-299035-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299035-workshop/azurlane_299035_Workshop.wpk",
+    "sha256": "1189057e97a536367f2b5b6aa6cc3beb5a57eef6009ff5659dd0f0db8e954c6a",
+    "bytes": 65978634
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299035-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299035-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

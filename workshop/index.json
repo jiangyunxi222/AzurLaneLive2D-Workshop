@@ -780,7 +780,7 @@
     {
       "modelId": "chaijun_6",
       "source": "Live2D/chaijun_6/chaijun_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 299035,
       "character": "柴郡",
       "skin": "柴郡猫的童话书迷宫",
@@ -788,7 +788,8 @@
       "affiliation": "皇家",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/皇家/柴郡/柴郡猫的童话书迷宫/release.json"
     },
     {
       "modelId": "chicheng_5",

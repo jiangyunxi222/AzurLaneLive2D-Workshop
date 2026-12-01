@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 145 · 测试包 0 · 待制作 126 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 108
+GitHub WPK · 已发布 146 · 测试包 0 · 待制作 125 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 109
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -138,7 +138,7 @@ Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 108
 | 柴郡 | 冰雪公主 | 299033 | `chaijun_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E5%86%B0%E9%9B%AA%E5%85%AC%E4%B8%BB/release.json) | 未上架 |
 | 柴郡 | 冰雪公主（HX版） | 299033 | `chaijun_4_hx` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E5%86%B0%E9%9B%AA%E5%85%AC%E4%B8%BB/release-hx.json) | 未上架 |
 | 柴郡 | 绚烂夜梦 | 299034 | `chaijun_5` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E7%BB%9A%E7%83%82%E5%A4%9C%E6%A2%A6/release.json) | 未上架 |
-| 柴郡 | 柴郡猫的童话书迷宫 | 299035 | `chaijun_6` | 待制作 | 未上架 |
+| 柴郡 | 柴郡猫的童话书迷宫 | 299035 | `chaijun_6` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E6%9F%B4%E9%83%A1%E7%8C%AB%E7%9A%84%E7%AB%A5%E8%AF%9D%E4%B9%A6%E8%BF%B7%E5%AE%AB/release.json) | 未上架 |
 | 标枪 | 默认衣装 | 201210 | `biaoqiang` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%A0%87%E6%9E%AA/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | 未上架 |
 | 标枪 | 沙滩野餐会 | 201212 | `biaoqiang_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%A0%87%E6%9E%AA/%E6%B2%99%E6%BB%A9%E9%87%8E%E9%A4%90%E4%BC%9A/release.json) | 未上架 |
 | 欧若拉 | 渝城秘技 | 202153 | `ouruola_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%AC%A7%E8%8B%A5%E6%8B%89/%E6%B8%9D%E5%9F%8E%E7%A7%98%E6%8A%80/release.json) | 未上架 |
