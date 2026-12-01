@@ -768,13 +768,14 @@
     {
       "modelId": "chaijun_5",
       "source": "Live2D/chaijun_5/chaijun_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 299034,
       "character": "柴郡",
       "skin": "绚烂夜梦",
       "name": "柴郡（AzurLane） · 绚烂夜梦",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/柴郡/绚烂夜梦/release.json"
     },
     {
       "modelId": "chaijun_6",
