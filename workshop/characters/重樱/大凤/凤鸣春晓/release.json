@@ -1,0 +1,20 @@
+{
+  "modelId": "dafeng_4",
+  "skinId": 307072,
+  "name": "大凤（AzurLane） · 凤鸣春晓",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307072-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307072-workshop/azurlane_307072_Workshop.wpk",
+    "sha256": "e0d0ae18f526672bf23be83c4d282ae0338b474a2ebe5e4880b796d70748079c",
+    "bytes": 8204937
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307072-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307072-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

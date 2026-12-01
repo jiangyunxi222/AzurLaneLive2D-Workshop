@@ -868,13 +868,14 @@
     {
       "modelId": "dafeng_4",
       "source": "Live2D/dafeng_4/dafeng_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307072,
       "character": "大凤",
       "skin": "凤鸣春晓",
       "name": "大凤（AzurLane） · 凤鸣春晓",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/大凤/凤鸣春晓/release.json"
     },
     {
       "modelId": "dafeng_6",
