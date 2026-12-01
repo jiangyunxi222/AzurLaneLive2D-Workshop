@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 2,
+  "modelId": "aimierbeierding_3_hx",
+  "skinId": 802012,
+  "initialScene": 0,
+  "initialScale": 0.0215,
+  "sourceInitialScale": 0.0215,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.043,
+  "initialScaleEvidence": {
+    "modelCanvas": [
+      6200.0,
+      5600.0
+    ],
+    "origin": [
+      3100.0,
+      2800.0
+    ],
+    "cubismPixelsPerUnit": 311.1111145019531
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle",
+      "fixedHitParameters": {
+        "ParamHandRChuiZhang": 0.0,
+        "ParamArmUPPerLStandLength": 0.0,
+        "ParamHandLStandChuiZhiWan": 10.0,
+        "ParamHandRLongWan": 1.0,
+        "ParamSleeveRPerspective": 0.0,
+        "ParamHandRDefaultYa": 0.0,
+        "Param_Angle_Rotation_2_hairback_c_c3_3": 0.0,
+        "Param_Angle_Rotation_3_hairback_c_c3_3": 0.0,
+        "Param_Angle_Rotation_4_hairback_c_c3_3": 0.0,
+        "Param_Angle_Rotation_5_hairback_c_c3_3": 0.0,
+        "Param_Angle_Rotation_6_hairback_c_c3_3": 0.0,
+        "Param_Angle_Rotation_7_hairback_c_c3_3": 0.0,
+        "Param_Angle_Rotation_8_hairback_c_c3_3": 0.0,
+        "Param_Angle_Rotation_9_hairback_c_c3_3": 0.0,
+        "Param_Angle_Rotation_2_hairback_c_c3_14": 0.0,
+        "Param_Angle_Rotation_3_hairback_c_c3_14": 0.0,
+        "Param_Angle_Rotation_4_hairback_c_c3_14": 0.0,
+        "Param_Angle_Rotation_5_hairback_c_c3_14": 0.0,
+        "Param_Angle_Rotation_6_hairback_c_c3_14": 0.0,
+        "Param_Angle_Rotation_7_hairback_c_c3_14": 0.0,
+        "Param_Angle_Rotation_8_hairback_c_c3_14": 0.0,
+        "Param_Angle_Rotation_9_hairback_c_c3_14": 0.0,
+        "ParamArmUpperLStandAngel": 0.0,
+        "ParamSTKouLPerspective": 0.0,
+        "ParamHandLMoTorpedoAlpha": 1.0,
+        "ParamTorpedoSingleSofaAlpha": 1.0,
+        "ParamTorpedoShadowAlpha": 1.0
+      }
+    }
+  ],
+  "continuousStandby": true,
+  "lateVoiceCalibration": {
+    "login": 4000,
+    "home": 4000
+  },
+  "lateVoiceActionDurationMs": {
+    "login": 3970,
+    "home": 3970
+  },
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "acceptancePaths": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "body_touch",
+      "from": [
+        0
+      ],
+      "priority": 4,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "from": [
+        0
+      ],
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "body_touch",
+      "from": [
+        0
+      ],
+      "priority": 2,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    }
+  ],
+  "transparentHitMeshes": [],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "ParamTorpedoWater"
+  ],
+  "standbyVerification": {
+    "persistentDrawables": [
+      "rabbit_2_head",
+      "torpedo_1_sofa",
+      "torpedo_shadow"
+    ],
+    "transitionDrawables": [],
+    "effectParameters": {
+      "ParamTorpedoSingleSofaAlpha": 1.0,
+      "ParamTorpedoShadowAlpha": 1.0
+    }
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "rabbit_2_head",
+    "object": "左侧沙发上的内侧兔子玩偶头部",
+    "takesPriorityOver": [
+      "TouchBody"
+    ],
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua",
+    "idleEvents": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainbasepainting.lua#L468-L478",
+    "selection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainlive2dpainting.lua#L225-L246"
+  },
+  "silentSourceEvents": {
+    "touch_head": {
+      "cue": "headtouch",
+      "blankCNSubtitles": [
+        802012,
+        802010
+      ],
+      "clientDisplayGate": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainbasepainting.lua#L309-L329"
+    }
+  },
+  "showcaseSummary": "沙发兔子语音菜单 · HX 身体触控和摸头道具动作",
+  "releaseSummary": "点按沙发左侧内侧兔子头部打开 AzurLane 语音菜单。按 HX 规则，身体框和特殊框使用同一随机池。摸头保留独立 HX 动作。",
+  "variantSource": {
+    "standardModel": "aimierbeierding_3",
+    "variantModel": "aimierbeierding_3_hx",
+    "motionDifferences": [
+      "home",
+      "login",
+      "main_3",
+      "touch_body",
+      "touch_head",
+      "wedding"
+    ],
+    "substitution": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/support/utils/hxset.lua#L343-L369",
+    "table": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/sharecfg/l2dhx.lua#L8-L9",
+    "touchSubstitution": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L375-L409",
+    "ordinaryTouchPool": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "specialCueDisabled": "touch2",
+    "sofaPropAction": "touch_head",
+    "archivedMotion": "touch_special"
+  }
+}

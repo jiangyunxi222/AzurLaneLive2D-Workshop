@@ -237,7 +237,7 @@
     {
       "modelId": "aimierbeierding_3_hx",
       "source": "Live2D/aimierbeierding_3_hx/aimierbeierding_3_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 802012,
       "character": "埃米尔·贝尔汀",
       "skin": "「女仆」浪漫",
@@ -245,7 +245,8 @@
       "voiceListed": true,
       "name": "埃米尔·贝尔汀（AzurLane） · 「女仆」浪漫（HX版）",
       "variant": "hx",
-      "variantOf": "aimierbeierding_3"
+      "variantOf": "aimierbeierding_3",
+      "entry": "characters/自由鸢尾/埃米尔·贝尔汀/「女仆」浪漫/release-hx.json"
     },
     {
       "modelId": "aimudeng_2",
