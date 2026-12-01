@@ -1454,13 +1454,14 @@
     {
       "modelId": "jinshi_2",
       "source": "Live2D/jinshi_2/jinshi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 1199011,
       "character": "金狮",
       "skin": "朦胧的宠溺时刻",
       "name": "金狮（AzurLane） · 朦胧的宠溺时刻",
       "affiliation": "风帆",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/风帆/金狮/朦胧的宠溺时刻/release.json"
     },
     {
       "modelId": "jiuyun_2",
