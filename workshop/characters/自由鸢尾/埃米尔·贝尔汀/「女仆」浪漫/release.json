@@ -1,0 +1,20 @@
+{
+  "modelId": "aimierbeierding_3",
+  "skinId": 802012,
+  "name": "埃米尔·贝尔汀（AzurLane） · 「女仆」浪漫",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-802012-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-802012-workshop/azurlane_802012_Workshop.wpk",
+    "sha256": "db2969b153454dd981dfef9adbd660b42b9e8b2388aac1aa276c971eb093d19a",
+    "bytes": 10636574
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-802012-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-802012-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
