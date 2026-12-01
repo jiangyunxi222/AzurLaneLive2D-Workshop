@@ -606,13 +606,14 @@
     {
       "modelId": "bisimai_4",
       "source": "Live2D/bisimai_4/bisimai_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 405013,
       "character": "俾斯麦",
       "skin": "未完成的圣诞惊喜",
       "name": "俾斯麦（AzurLane） · 未完成的圣诞惊喜",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/俾斯麦/未完成的圣诞惊喜/release.json"
     },
     {
       "modelId": "bola_2",
