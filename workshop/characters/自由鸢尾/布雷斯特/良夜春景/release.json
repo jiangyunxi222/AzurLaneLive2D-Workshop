@@ -1,0 +1,20 @@
+{
+  "modelId": "buleisite_3",
+  "skinId": 899032,
+  "name": "布雷斯特（AzurLane） · 良夜春景",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-899032-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899032-workshop/azurlane_899032_Workshop.wpk",
+    "sha256": "06d511876801a596b0848267a8e53180f5f281dea8d86d7886fe5f900c1fcafc",
+    "bytes": 28034999
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899032-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899032-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

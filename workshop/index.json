@@ -704,13 +704,14 @@
     {
       "modelId": "buleisite_3",
       "source": "Live2D/buleisite_3/buleisite_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 899032,
       "character": "布雷斯特",
       "skin": "良夜春景",
       "name": "布雷斯特（AzurLane） · 良夜春景",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/布雷斯特/良夜春景/release.json"
     },
     {
       "modelId": "bunao_3",
