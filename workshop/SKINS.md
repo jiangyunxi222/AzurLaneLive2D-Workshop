@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 124 · 测试包 0 · 待制作 147 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 98
+Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 87
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -146,26 +146,26 @@ Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 98
 | 独角兽 | 憧憬的约会日 | 206033 | `dujiaoshou_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AC%E8%A7%92%E5%85%BD/%E6%86%A7%E6%86%AC%E7%9A%84%E7%BA%A6%E4%BC%9A%E6%97%A5/release.json) | 未上架 |
 | 独角兽 | 天使的My Night | 206035 | `dujiaoshou_6` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AC%E8%A7%92%E5%85%BD/%E5%A4%A9%E4%BD%BF%E7%9A%84My%20Night/release.json) | 未上架 |
 | 狮 | 沙滩的慵懒主宰 | 205161 | `shi_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E6%B2%99%E6%BB%A9%E7%9A%84%E6%85%B5%E6%87%92%E4%B8%BB%E5%AE%B0/release.json) | 未上架 |
-| 狮 | 夜巷中的诱引者 | 205162 | `shi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E5%A4%9C%E5%B7%B7%E4%B8%AD%E7%9A%84%E8%AF%B1%E5%BC%95%E8%80%85/release.json) | 未上架 |
+| 狮 | 夜巷中的诱引者 | 205162 | `shi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E5%A4%9C%E5%B7%B7%E4%B8%AD%E7%9A%84%E8%AF%B1%E5%BC%95%E8%80%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848970947) |
 | 百眼巨人 | 特训中的威严之人 | 206023 | `baiyanjuren_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%99%BE%E7%9C%BC%E5%B7%A8%E4%BA%BA/%E7%89%B9%E8%AE%AD%E4%B8%AD%E7%9A%84%E5%A8%81%E4%B8%A5%E4%B9%8B%E4%BA%BA/release.json) | 未上架 |
-| 皇家方舟 | 晚会的守护者 | 207022 | `huangjiafangzhou_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%9A%87%E5%AE%B6%E6%96%B9%E8%88%9F/%E6%99%9A%E4%BC%9A%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85/release.json) | 未上架 |
-| 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%8B%B1%E4%BB%99%E5%BA%A7/%E6%85%B5%E6%87%92%E7%9A%84%E6%98%A5%E5%85%89/release.json) | 未上架 |
+| 皇家方舟 | 晚会的守护者 | 207022 | `huangjiafangzhou_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%9A%87%E5%AE%B6%E6%96%B9%E8%88%9F/%E6%99%9A%E4%BC%9A%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971486) |
+| 英仙座 | 慵懒的春光 | 206062 | `yingxianzuo_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%8B%B1%E4%BB%99%E5%BA%A7/%E6%85%B5%E6%87%92%E7%9A%84%E6%98%A5%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971072) |
 | 贝尔法斯特 | 彩云之玫瑰 | 202121 | `beierfasite_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B4%9D%E5%B0%94%E6%B3%95%E6%96%AF%E7%89%B9/%E5%BD%A9%E4%BA%91%E4%B9%8B%E7%8E%AB%E7%91%B0/release.json) | 未上架 |
-| 赫敏 | 温柔的纯白天使 | 202271 | `hemin_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B5%AB%E6%95%8F/%E6%B8%A9%E6%9F%94%E7%9A%84%E7%BA%AF%E7%99%BD%E5%A4%A9%E4%BD%BF/release.json) | 未上架 |
-| 赫敏 | 纯白的悠闲假日 | 202272 | `hemin_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B5%AB%E6%95%8F/%E7%BA%AF%E7%99%BD%E7%9A%84%E6%82%A0%E9%97%B2%E5%81%87%E6%97%A5/release.json) | 未上架 |
+| 赫敏 | 温柔的纯白天使 | 202271 | `hemin_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B5%AB%E6%95%8F/%E6%B8%A9%E6%9F%94%E7%9A%84%E7%BA%AF%E7%99%BD%E5%A4%A9%E4%BD%BF/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971436) |
+| 赫敏 | 纯白的悠闲假日 | 202272 | `hemin_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E8%B5%AB%E6%95%8F/%E7%BA%AF%E7%99%BD%E7%9A%84%E6%82%A0%E9%97%B2%E5%81%87%E6%97%A5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971396) |
 | 阿尔比恩 | 香气来朱阁 | 206072 | `aerbien_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E5%B0%94%E6%AF%94%E6%81%A9/%E9%A6%99%E6%B0%94%E6%9D%A5%E6%9C%B1%E9%98%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846602977) |
 | 阿贝克隆比 | 坏坏兔的恶作剧！ | 213042 | `abeikelongbi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846609459) |
 | 阿贝克隆比 | 坏坏兔的恶作剧！（HX版） | 213042 | `abeikelongbi_3_hx` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%98%BF%E8%B4%9D%E5%85%8B%E9%9A%86%E6%AF%94/%E5%9D%8F%E5%9D%8F%E5%85%94%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%EF%BC%81/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846608397) |
-| 雅努斯 | 万圣喵喵惊悚夜 | 201351 | `yanusi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%9B%85%E5%8A%AA%E6%96%AF/%E4%B8%87%E5%9C%A3%E5%96%B5%E5%96%B5%E6%83%8A%E6%82%9A%E5%A4%9C/release.json) | 未上架 |
-| 雅努斯 | 云端的水光 | 201355 | `yanusi_7` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%9B%85%E5%8A%AA%E6%96%AF/%E4%BA%91%E7%AB%AF%E7%9A%84%E6%B0%B4%E5%85%89/release.json) | 未上架 |
-| 黑太子 | White Princess | 202241 | `heitaizi_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%BB%91%E5%A4%AA%E5%AD%90/White%20Princess/release.json) | 未上架 |
+| 雅努斯 | 万圣喵喵惊悚夜 | 201351 | `yanusi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%9B%85%E5%8A%AA%E6%96%AF/%E4%B8%87%E5%9C%A3%E5%96%B5%E5%96%B5%E6%83%8A%E6%82%9A%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971291) |
+| 雅努斯 | 云端的水光 | 201355 | `yanusi_7` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%9B%85%E5%8A%AA%E6%96%AF/%E4%BA%91%E7%AB%AF%E7%9A%84%E6%B0%B4%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848970877) |
+| 黑太子 | White Princess | 202241 | `heitaizi_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E9%BB%91%E5%A4%AA%E5%AD%90/White%20Princess/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971230) |
 
 ## 维希教廷
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| 克莱蒙梭 | 金日煦风 | 905021 | `kelaimengsuo_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E5%85%8B%E8%8E%B1%E8%92%99%E6%A2%AD/%E9%87%91%E6%97%A5%E7%85%A6%E9%A3%8E/release.json) | 未上架 |
-| 恶毒 | 秘密基地的Mercredi | 901112 | `edu_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E7%A7%98%E5%AF%86%E5%9F%BA%E5%9C%B0%E7%9A%84Mercredi/release.json) | 未上架 |
+| 克莱蒙梭 | 金日煦风 | 905021 | `kelaimengsuo_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E5%85%8B%E8%8E%B1%E8%92%99%E6%A2%AD/%E9%87%91%E6%97%A5%E7%85%A6%E9%A3%8E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971163) |
+| 恶毒 | 秘密基地的Mercredi | 901112 | `edu_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E7%A7%98%E5%AF%86%E5%9F%BA%E5%9C%B0%E7%9A%84Mercredi/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971554) |
 | 恶毒 | 秘密基地的Mercredi（HX版） | 901112 | `edu_3_hx` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E7%A7%98%E5%AF%86%E5%9F%BA%E5%9C%B0%E7%9A%84Mercredi/release-hx.json) | 未上架 |
 | 恶毒 | 懒懒的白兔 | 901113 | `edu_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E6%87%92%E6%87%92%E7%9A%84%E7%99%BD%E5%85%94/release.json) | 未上架 |
 | 拉·加利索尼埃 | 春晓醉梦 | 902012 | `jialisuoniye_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%8B%89%C2%B7%E5%8A%A0%E5%88%A9%E7%B4%A2%E5%B0%BC%E5%9F%83/%E6%98%A5%E6%99%93%E9%86%89%E6%A2%A6/release.json) | 未上架 |
@@ -211,7 +211,7 @@ Steam 创意工坊 · 已上架 26 · WPK 已发布但未上架 98
 | --- | --- | --- | --- | --- | --- |
 | Azuchi | 午夜的瑰色电梯 | 304091 | `antu_2` | 待制作 | 未上架 |
 | 云仙 | 嬉水碧海 | 303191 | `yunxian_2` | 待制作 | 未上架 |
-| 云仙 | 万船集怀 | 303192 | `yunxian_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E4%BA%91%E4%BB%99/%E4%B8%87%E8%88%B9%E9%9B%86%E6%80%80/release.json) | 未上架 |
+| 云仙 | 万船集怀 | 303192 | `yunxian_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E4%BA%91%E4%BB%99/%E4%B8%87%E8%88%B9%E9%9B%86%E6%80%80/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971635) |
 | 伊吹 | 永梦的青女 | 399011 | `yichui_2` | 待制作 | 未上架 |
 | 信浓 | 轰鸣的银轮 | 307082 | `xinnong_3` | 待制作 | 未上架 |
 | 信浓 | 轰鸣的银轮（HX版） | 307082 | `xinnong_3_hx` | 待制作 | 未上架 |
