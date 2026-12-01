@@ -730,13 +730,14 @@
     {
       "modelId": "chaijun_3",
       "source": "Live2D/chaijun_3/chaijun_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 299032,
       "character": "柴郡",
       "skin": "音乐绚烂CaitSith",
       "name": "柴郡（AzurLane） · 音乐绚烂CaitSith",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/柴郡/音乐绚烂CaitSith/release.json"
     },
     {
       "modelId": "chaijun_4",

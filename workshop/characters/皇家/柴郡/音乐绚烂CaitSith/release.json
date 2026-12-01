@@ -1,0 +1,20 @@
+{
+  "modelId": "chaijun_3",
+  "skinId": 299032,
+  "name": "柴郡（AzurLane） · 音乐绚烂CaitSith",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-299032-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299032-workshop/azurlane_299032_Workshop.wpk",
+    "sha256": "c49225a98bb7cc440606f1271971cbfd83c3d43fb8c93dc118391f12327e5173",
+    "bytes": 12131956
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299032-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299032-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
