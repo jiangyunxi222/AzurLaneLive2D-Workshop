@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 2,
+  "modelId": "aimierbeierding_2",
+  "skinId": 802011,
+  "initialScene": 0,
+  "initialScale": 0.0345,
+  "sourceInitialScale": 0.0345,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.069,
+  "initialScaleEvidence": {
+    "modelCanvas": [
+      3000.0,
+      3000.0
+    ],
+    "origin": [
+      1500.0,
+      1500.0
+    ],
+    "cubismPixelsPerUnit": 166.6666717529297
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "acceptancePaths": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "from": [
+        0
+      ],
+      "priority": 4
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "from": [
+        0
+      ],
+      "priority": 3
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "body_touch",
+      "from": [
+        0
+      ],
+      "priority": 2,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    }
+  ],
+  "transparentHitMeshes": [],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param_EFFECT_ROT"
+  ],
+  "standbyVerification": {
+    "persistentDrawables": [
+      "MISSILE_LIGHT_03"
+    ],
+    "transitionDrawables": [],
+    "effectParameters": {}
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "MISSILE_LIGHT_03",
+    "object": "左下方蓝色道具的红色尖端",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua",
+    "idleEvents": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainbasepainting.lua#L468-L478",
+    "selection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainlive2dpainting.lua#L225-L246"
+  },
+  "silentSourceEvents": {
+    "touch_head": {
+      "cue": "headtouch",
+      "blankCNSubtitles": [
+        802011,
+        802010
+      ],
+      "clientDisplayGate": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainbasepainting.lua#L309-L329"
+    }
+  },
+  "showcaseSummary": "原角色触点和随机闲聊 · 左下红色道具语音菜单",
+  "releaseSummary": "点按左下方蓝色道具的红色尖端打开 AzurLane 语音菜单。首次导入播放登录，保留三个原角色触框和随机闲聊。"
+}

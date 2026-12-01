@@ -1,0 +1,20 @@
+{
+  "modelId": "aimierbeierding_2",
+  "skinId": 802011,
+  "name": "埃米尔·贝尔汀（AzurLane） · 蓝色海岸",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-802011-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-802011-workshop/azurlane_802011_Workshop.wpk",
+    "sha256": "e753b19e769da5db5751c6e996dbed3e26f66b02272d654c6a3e77bdf64f8c54",
+    "bytes": 6819220
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-802011-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-802011-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

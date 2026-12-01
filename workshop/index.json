@@ -213,13 +213,14 @@
     {
       "modelId": "aimierbeierding_2",
       "source": "Live2D/aimierbeierding_2/aimierbeierding_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 802011,
       "character": "埃米尔·贝尔汀",
       "skin": "蓝色海岸",
       "name": "埃米尔·贝尔汀（AzurLane） · 蓝色海岸",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/埃米尔·贝尔汀/蓝色海岸/release.json"
     },
     {
       "modelId": "aimierbeierding_3",
