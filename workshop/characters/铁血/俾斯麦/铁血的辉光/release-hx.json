@@ -11,8 +11,8 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-405011-hx-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405011-hx-workshop/azurlane_405011_HX_Workshop.wpk",
-    "sha256": "41444ef4dc01c4f442bc43c54dab02d88c73c5030bd2043e1085f65377dd2ba3",
-    "bytes": 9003945
+    "sha256": "ae8fd9453b7943fb32c5a58366f417197c16d45d4695c2042c158dc85b93090b",
+    "bytes": 8961561
   },
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405011-hx-workshop/authoring.json",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405011-hx-workshop/sources.md",

@@ -49,11 +49,17 @@
   "touches": [
     {
       "mesh": "TouchSpecial",
-      "motion": "touch_special",
-      "cue": "touch2",
+      "motion": "body_touch",
+      "cue": null,
       "priority": 8,
       "from": [
         0
+      ],
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
       ]
     },
     {
@@ -67,11 +73,17 @@
     },
     {
       "mesh": "TouchBody",
-      "motion": "touch_body",
-      "cue": "touch",
+      "motion": "body_touch",
+      "cue": null,
       "priority": 6,
       "from": [
         0
+      ],
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
       ]
     }
   ],
@@ -140,11 +152,6 @@
         "motion": "touch_head",
         "cue": "headtouch",
         "label": "摸头"
-      },
-      {
-        "motion": "touch_special",
-        "cue": "touch2",
-        "label": "特殊触摸"
       }
     ],
     "standalone": [
@@ -216,5 +223,11 @@
     "effect"
   ],
   "showcaseSummary": "原登场与待机 · 三处原触框 · 香槟冰桶原声菜单",
-  "releaseSummary": "独立 HX 版保留原登场、待机特效和三处角色触控。点击右侧桌上的香槟冰桶打开 AzurLane 原声菜单。"
+  "releaseSummary": "独立 HX 版保留原登场、待机特效和三处角色触控。点击右侧桌上的香槟冰桶打开 AzurLane 原声菜单。",
+  "hxTouchMode": {
+    "TouchSpecial": "ordinaryBody",
+    "disableVoiceCue": "touch2",
+    "eventsSource": "AssistantInfo.getAssistantTouchEvents",
+    "cueRuleSource": "AssistantInfo.isDisableSpecialClick"
+  }
 }

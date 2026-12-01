@@ -15,7 +15,7 @@
 
 看到 `_hx` 后缀时，先用客户端的 `HXSet.autoHxShiftPath` 核对替换规则，再对照原皮肤的模型引用和文件校验和。能确认同一皮肤的变体沿用其皮肤 ID，单列模型记录并在包名标出「HX版」。复用动作和语音前，另用变体 MOC3 核对关键姿态里的原触框及菜单网格。按变体画面制作封面，导出独立 WPK，并照常在模拟器验收。
 
-遇到 `ship_l2d_id` 为空的皮肤，仍需核对 `AssistantInfo.assistantEvents` 和 `assistantTouchParts` 里的全局入口。普通版按客户端顺序匹配重叠的触框，例如 `TouchSpecial` 放在 `TouchBody` 前面。HX 模式沿用客户端的替换规则，将第三个触框转入普通身体互动。用实际点击验证重叠区和身体其余区域各自的效果。
+遇到 `ship_l2d_id` 为空的皮肤，仍需核对 `AssistantInfo.assistantEvents` 和 `assistantTouchParts` 里的全局入口。普通版按客户端顺序匹配重叠的触框，例如 `TouchSpecial` 放在 `TouchBody` 前面。HX 模式保留 `TouchSpecial` 的原网格和触框优先级，将 `TouchSpecial` 和 `TouchBody` 都接入 `GetShipTouchEvents` 的普通身体互动。按 `isDisableSpecialClick` 屏蔽 `touch2`，语音菜单也移除对应入口。用实际点击验证两个原触区和同点复点。 [国服客户端规则](https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L379-L409)
 
 ## 按文件关联还原多场景交互
 
