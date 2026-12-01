@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 139 · 测试包 0 · 待制作 132 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 102
+GitHub WPK · 已发布 140 · 测试包 0 · 待制作 131 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 103
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -191,7 +191,7 @@ Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 102
 | 埃米尔·贝尔汀 | 蓝色海岸 | 802011 | `aimierbeierding_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E5%9F%83%E7%B1%B3%E5%B0%94%C2%B7%E8%B4%9D%E5%B0%94%E6%B1%80/%E8%93%9D%E8%89%B2%E6%B5%B7%E5%B2%B8/release.json) | 未上架 |
 | 埃米尔·贝尔汀 | 「女仆」浪漫 | 802012 | `aimierbeierding_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E5%9F%83%E7%B1%B3%E5%B0%94%C2%B7%E8%B4%9D%E5%B0%94%E6%B1%80/%E3%80%8C%E5%A5%B3%E4%BB%86%E3%80%8D%E6%B5%AA%E6%BC%AB/release.json) | 未上架 |
 | 埃米尔·贝尔汀 | 「女仆」浪漫（HX版） | 802012 | `aimierbeierding_3_hx` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E5%9F%83%E7%B1%B3%E5%B0%94%C2%B7%E8%B4%9D%E5%B0%94%E6%B1%80/%E3%80%8C%E5%A5%B3%E4%BB%86%E3%80%8D%E6%B5%AA%E6%BC%AB/release-hx.json) | 未上架 |
-| 布雷斯特 | 苍海织歌 | 899031 | `buleisite_2` | 待制作 | 未上架 |
+| 布雷斯特 | 苍海织歌 | 899031 | `buleisite_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E5%B8%83%E9%9B%B7%E6%96%AF%E7%89%B9/%E8%8B%8D%E6%B5%B7%E7%BB%87%E6%AD%8C/release.json) | 未上架 |
 | 布雷斯特 | 良夜春景 | 899032 | `buleisite_3` | 待制作 | 未上架 |
 | 絮库夫 | 购物时光！ | 808011 | `xukufu_2` | 待制作 | 未上架 |
 | 絮库夫 | Loisirs balnéaires | 808012 | `xukufu_3` | 待制作 | 未上架 |

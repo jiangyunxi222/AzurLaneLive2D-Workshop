@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 2,
+  "skinId": 899031,
+  "modelId": "buleisite_2",
+  "initialScene": 0,
+  "initialScale": 0.022,
+  "sourceInitialScale": 0.022,
+  "appliedScaleFactor": 0.044,
+  "scaleMultiplier": 2,
+  "initialScaleEvidence": {
+    "canvas": [
+      8000,
+      8000
+    ],
+    "cubismPixelsPerUnit": 320,
+    "menuBounds": [
+      9.323,
+      -0.243,
+      11.373,
+      1.628
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "postLogin": {
+    "transparentDrawables": [
+      "youyanzhu2",
+      "youyanzhu3",
+      "youyanzhu4",
+      "youyanzhu5",
+      "ArtMesh31",
+      "DBG6"
+    ],
+    "visibleMenuDrawable": "ArtMesh318"
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 8990311,
+      "from": [
+        0
+      ],
+      "mesh": "TouchDrag1",
+      "id": "client-01",
+      "to": null,
+      "motion": "touch_drag1",
+      "priority": 12,
+      "gesture": "held-drag",
+      "sourceGesture": "DRAG_TIME_ACTION",
+      "dragWindow": {
+        "contact": "brest_contact_1",
+        "axes": [
+          [
+            "touch_drag1",
+            0.7501,
+            1
+          ]
+        ],
+        "holdMs": 500
+      }
+    },
+    {
+      "sourceRule": 8990312,
+      "from": [
+        0
+      ],
+      "mesh": "TouchDrag2",
+      "id": "client-02",
+      "to": null,
+      "motion": "touch_drag2",
+      "priority": 12,
+      "gesture": "held-drag",
+      "sourceGesture": "DRAG_TIME_ACTION",
+      "dragWindow": {
+        "contact": "brest_contact_2",
+        "axes": [
+          [
+            "touch_drag2",
+            0.7501,
+            1
+          ]
+        ],
+        "holdMs": 500
+      }
+    },
+    {
+      "sourceRule": 8990313,
+      "from": [
+        0
+      ],
+      "mesh": "TouchDrag3",
+      "id": "client-03",
+      "to": null,
+      "motion": "touch_drag3",
+      "priority": 12,
+      "gesture": "held-drag",
+      "sourceGesture": "DRAG_TIME_ACTION",
+      "dragWindow": {
+        "contact": "brest_contact_3",
+        "axes": [
+          [
+            "touch_drag3",
+            0.7501,
+            1
+          ]
+        ],
+        "holdMs": 500
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 8990311,
+      "from": [
+        0
+      ],
+      "mesh": "TouchDrag1",
+      "mode": "drag",
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 30,
+      "contact": "brest_contact_1",
+      "clearContactOnRelease": true,
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 1,
+          "distance": -20,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.006764999999999999
+        }
+      ]
+    },
+    {
+      "sourceRule": 8990312,
+      "from": [
+        0
+      ],
+      "mesh": "TouchDrag2",
+      "mode": "drag",
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 30,
+      "contact": "brest_contact_2",
+      "clearContactOnRelease": true,
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 1,
+          "distance": -30,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.004509999999999999
+        }
+      ]
+    },
+    {
+      "sourceRule": 8990313,
+      "from": [
+        0
+      ],
+      "mesh": "TouchDrag3",
+      "mode": "drag",
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 30,
+      "contact": "brest_contact_3",
+      "clearContactOnRelease": true,
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 1,
+          "distance": -30,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.004509999999999999
+        }
+      ]
+    }
+  ],
+  "toggles": [],
+  "transparentHitMeshes": [],
+  "missingClientRules": [],
+  "clientRulesWithoutPointer": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh318",
+    "object": "右侧拱门底下的白色石块",
+    "priority": 10,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "continuousStandby": true,
+  "transitionTapLockMs": 200,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_suduxianxunhuan",
+    "MB_xiantiaobianhuaA",
+    "MB_xiantiaobianhuaB",
+    "MB_xiantiaobianhuaC",
+    "Param52",
+    "Param53",
+    "shuimian",
+    "shuixunhuan",
+    "yuqunxunhuan"
+  ],
+  "extraActions": [
+    "effect"
+  ],
+  "acceptancePaths": [
+    {
+      "id": "three-upward-swipes",
+      "routes": [
+        "client-01",
+        "client-02",
+        "client-03"
+      ]
+    }
+  ],
+  "controllerSceneWitnesses": {
+    "TouchDrag1": "bodai",
+    "TouchDrag2": "xiongdai4",
+    "TouchDrag3": "zuotuishi"
+  },
+  "showcaseSummary": "三处上拉停留 · 原登场与水下待机 · 原声菜单",
+  "releaseSummary": "沿三处原触框向上拖动并短暂停留，触发各自原动作。右侧拱门底下的白色石块打开 AzurLane 原声菜单。"
+}

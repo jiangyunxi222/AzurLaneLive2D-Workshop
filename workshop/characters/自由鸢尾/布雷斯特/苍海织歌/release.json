@@ -1,0 +1,20 @@
+{
+  "modelId": "buleisite_2",
+  "skinId": 899031,
+  "name": "布雷斯特（AzurLane） · 苍海织歌",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-899031-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899031-workshop/azurlane_899031_Workshop.wpk",
+    "sha256": "9018352fb9ed9805de61451df5a33066c2d6edca45141782baff32932d31e5b2",
+    "bytes": 26495864
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899031-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899031-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
