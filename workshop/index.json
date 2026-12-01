@@ -365,7 +365,7 @@
     {
       "modelId": "aogusite_4",
       "source": "Live2D/aogusite_4/aogusite_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499063,
       "character": "奥古斯特·冯·帕塞瓦尔",
       "skin": "与“魔女”的星夜之约",
@@ -373,7 +373,8 @@
       "affiliation": "铁血",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/铁血/奥古斯特·冯·帕塞瓦尔/与“魔女”的星夜之约/release.json"
     },
     {
       "modelId": "baerdimo_5",
