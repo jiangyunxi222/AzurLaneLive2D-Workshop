@@ -806,13 +806,14 @@
     {
       "modelId": "chuixue_3",
       "source": "Live2D/chuixue_3/chuixue_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 301013,
       "character": "吹雪",
       "skin": "Music Pixy",
       "name": "吹雪（AzurLane） · Music Pixy",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/吹雪/Music Pixy/release.json"
     },
     {
       "modelId": "chuyue_2",
