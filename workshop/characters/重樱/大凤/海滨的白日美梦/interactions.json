@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 2,
+  "skinId": 307075,
+  "modelId": "dafeng_6",
+  "initialScene": 0,
+  "initialScale": 0.026,
+  "sourceInitialScale": 0.026,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.052,
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      8000.0
+    ],
+    "cubismPixelsPerUnit": 350.0,
+    "clientOffset": [
+      130,
+      -25,
+      0
+    ],
+    "clientScale": 52
+  },
+  "initialPlacement": {
+    "x": 1.17,
+    "y": -0.225
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "postLogin": {
+    "transparentDrawables": [],
+    "originalPhotoBorder": [
+      "ArtMesh258",
+      "ArtMesh259"
+    ],
+    "visibleBeachArtwork": "ArtMesh21",
+    "visibleMenuDrawable": "ArtMesh287"
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-4",
+      "sourceRule": 3070754,
+      "mesh": "TouchDrag4",
+      "from": [
+        0,
+        1
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag4",
+      "thresholdExclusive": 0.75,
+      "holdMs": 100,
+      "requiresIdleAtStart": false
+    },
+    {
+      "id": "client-5",
+      "sourceRule": 3070755,
+      "mesh": "TouchDrag5",
+      "from": [
+        0,
+        1
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "motion": "touch_drag4",
+      "thresholdExclusive": 0.75,
+      "holdMs": 100,
+      "requiresIdleAtStart": false
+    },
+    {
+      "id": "client-6",
+      "sourceRule": 3070756,
+      "mesh": "TouchIdle",
+      "from": [
+        1
+      ],
+      "to": 0,
+      "gesture": "drag-duration",
+      "motion": "touch_idle4",
+      "thresholdExclusive": 0.75,
+      "holdMs": 100,
+      "requiresIdleAtStart": true
+    },
+    {
+      "id": "client-7",
+      "sourceRule": 3070757,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "gesture": "drag-duration",
+      "motion": "touch_idle3",
+      "thresholdExclusive": 0.75,
+      "holdMs": 100,
+      "requiresIdleAtStart": true
+    },
+    {
+      "id": "press-1",
+      "sourceRule": 3070752,
+      "mesh": "TouchDrag3",
+      "from": [
+        0,
+        1
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "sourceGesture": "DRAG_DOWN_ACTION",
+      "phase": 1,
+      "holdMs": 1000,
+      "motion": "touch_idle1"
+    },
+    {
+      "id": "press-2",
+      "sourceRule": 3070752,
+      "mesh": "TouchDrag3",
+      "from": [
+        0,
+        1
+      ],
+      "to": null,
+      "gesture": "drag-duration",
+      "sourceGesture": "DRAG_DOWN_ACTION",
+      "phase": 2,
+      "holdMs": 3000,
+      "motion": "touch_idle2"
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 3070751,
+      "mesh": "TouchDrag2",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "sourceParameter": "touch_drag2",
+      "sourceDirection": 1,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "distance": 200,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.00034341
+        }
+      ],
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "smoothMs": 100,
+      "lingerMs": 0,
+      "persist": true
+    },
+    {
+      "sourceRule": 3070752,
+      "mesh": "TouchDrag3",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "sourceParameter": "touch_drag3",
+      "sourceDirection": 1,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 1,
+          "distance": -100,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.00054945
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "smoothMs": 100,
+      "lingerMs": 100
+    },
+    {
+      "sourceRule": 3070753,
+      "mesh": "TouchDrag",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "sourceParameter": "touch_drag",
+      "sourceDirection": 0,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "Param10",
+          "axis": 0,
+          "distance": 200,
+          "range": [
+            -1,
+            1
+          ],
+          "luvPetFactor": 0.00034341
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "smoothMs": 100,
+      "lingerMs": 100,
+      "absoluteDisplacement": true
+    },
+    {
+      "sourceRule": 3070754,
+      "mesh": "TouchDrag4",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "sourceParameter": "touch_drag4",
+      "sourceDirection": 2,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "touch_drag4",
+          "axis": 0,
+          "distance": -150,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.0003663
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "smoothMs": 100,
+      "lingerMs": 100
+    },
+    {
+      "sourceRule": 3070755,
+      "mesh": "TouchDrag5",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "sourceParameter": "touch_drag5",
+      "sourceDirection": 1,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "touch_drag5",
+          "axis": 0,
+          "distance": 150,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.0003663
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "smoothMs": 100,
+      "lingerMs": 100
+    },
+    {
+      "sourceRule": 3070756,
+      "mesh": "TouchIdle",
+      "from": [
+        1
+      ],
+      "mode": "drag",
+      "sourceParameter": "Paramtouch_idle",
+      "sourceDirection": 2,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "Paramtouch_idle",
+          "axis": 0,
+          "distance": -40,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.00137363
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "smoothMs": 200,
+      "lingerMs": 200
+    },
+    {
+      "sourceRule": 3070757,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "sourceParameter": "Paramtouch_idle1",
+      "sourceDirection": 1,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "Paramtouch_idle1",
+          "axis": 0,
+          "distance": 140,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.00039246
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "smoothMs": 200,
+      "lingerMs": 200
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 8,
+      "from": [
+        0,
+        1
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 7,
+      "from": [
+        0,
+        1
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0,
+        1
+      ]
+    }
+  ],
+  "acceptancePaths": [
+    {
+      "id": "photo-in-out-repeat",
+      "routes": [
+        "client-7",
+        "client-6",
+        "client-7",
+        "client-6"
+      ]
+    },
+    {
+      "id": "long-press-in-order",
+      "routes": [
+        "press-1",
+        "press-2"
+      ]
+    }
+  ],
+  "transparentHitMeshes": [],
+  "missingClientRules": [],
+  "clientRulesWithoutPointer": [],
+  "unvoicedSourceTouches": {
+    "TouchHead": "touch_head"
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh287",
+    "object": "沙滩垫上的相机与饮料",
+    "priority": 5,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "startActionHold": {
+    "mesh": "TouchDrag3",
+    "cancelOnRelease": true,
+    "waitForIdleBetweenPhases": true,
+    "carrier": "Param70",
+    "sourcePhases": [
+      {
+        "action": "touch_idle1",
+        "time": 1
+      },
+      {
+        "action": "touch_idle2",
+        "time": 3
+      }
+    ]
+  },
+  "absoluteDragCarrier": "Param10",
+  "timingCarrier": "Param71",
+  "nativeDrags": true,
+  "backgroundLoop": "effect",
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "DAHI1",
+    "DAHI10",
+    "DAHI11",
+    "DAHI2",
+    "DAHI3",
+    "DAHI4",
+    "DAHI5",
+    "DAHI6",
+    "DAHI7",
+    "DAHI8",
+    "DAHI9",
+    "GL1",
+    "GL10",
+    "GL11",
+    "GL12",
+    "GL13",
+    "GL14",
+    "GL2",
+    "GL3",
+    "GL4",
+    "GL5",
+    "GL6",
+    "GL7",
+    "GL8",
+    "GL9",
+    "GX1",
+    "GX2",
+    "GX3",
+    "GX4",
+    "GX5",
+    "HL18",
+    "Param101",
+    "Param102",
+    "Param45",
+    "Param46",
+    "Param47",
+    "Param48",
+    "Param53",
+    "Param54",
+    "Param55",
+    "Param56",
+    "Param57",
+    "Param58",
+    "Param59",
+    "ParamForearmLAngle",
+    "ParamForearmRAngle"
+  ],
+  "showcaseSummary": "原沙滩与近景 · 七条原互动 · 相机与饮料原声菜单",
+  "releaseSummary": "保留原沙滩画面、两处取景和七条源互动。点击沙滩垫上的相机与饮料可打开 AzurLane 原声菜单。"
+}

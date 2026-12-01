@@ -880,13 +880,14 @@
     {
       "modelId": "dafeng_6",
       "source": "Live2D/dafeng_6/dafeng_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307075,
       "character": "大凤",
       "skin": "海滨的白日美梦",
       "name": "大凤（AzurLane） · 海滨的白日美梦",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/大凤/海滨的白日美梦/release.json"
     },
     {
       "modelId": "dafeng_7",
