@@ -830,13 +830,14 @@
     {
       "modelId": "dafeng_2",
       "source": "Live2D/dafeng_2/dafeng_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307071,
       "character": "大凤",
       "skin": "毒苹果",
       "name": "大凤（AzurLane） · 毒苹果",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/大凤/毒苹果/release.json"
     },
     {
       "modelId": "dafeng_2_hx",
