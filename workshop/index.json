@@ -916,13 +916,14 @@
     {
       "modelId": "daofeng_5",
       "source": "Live2D/daofeng_5/daofeng_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 301292,
       "character": "岛风",
       "skin": "不思议国度的白兔",
       "name": "岛风（AzurLane） · 不思议国度的白兔",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/岛风/不思议国度的白兔/release.json"
     },
     {
       "modelId": "daofeng_5_hx",
