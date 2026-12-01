@@ -742,13 +742,14 @@
     {
       "modelId": "chaijun_4",
       "source": "Live2D/chaijun_4/chaijun_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 299033,
       "character": "柴郡",
       "skin": "冰雪公主",
       "name": "柴郡（AzurLane） · 冰雪公主",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/柴郡/冰雪公主/release.json"
     },
     {
       "modelId": "chaijun_4_hx",

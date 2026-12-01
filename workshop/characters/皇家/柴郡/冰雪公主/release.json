@@ -1,0 +1,20 @@
+{
+  "modelId": "chaijun_4",
+  "skinId": 299033,
+  "name": "柴郡（AzurLane） · 冰雪公主",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-299033-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299033-workshop/azurlane_299033_Workshop.wpk",
+    "sha256": "6c90abf98b94714bc49272ec8384a2e57b35be9e4891fb2f50d90fe617427744",
+    "bytes": 13848922
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299033-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299033-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
