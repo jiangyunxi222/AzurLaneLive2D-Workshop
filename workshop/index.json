@@ -754,7 +754,7 @@
     {
       "modelId": "chaijun_4_hx",
       "source": "Live2D/chaijun_4_hx/chaijun_4_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 299033,
       "character": "柴郡",
       "skin": "冰雪公主",
@@ -762,7 +762,8 @@
       "voiceListed": true,
       "name": "柴郡（AzurLane） · 冰雪公主（HX版）",
       "variant": "hx",
-      "variantOf": "chaijun_4"
+      "variantOf": "chaijun_4",
+      "entry": "characters/皇家/柴郡/冰雪公主/release-hx.json"
     },
     {
       "modelId": "chaijun_5",
