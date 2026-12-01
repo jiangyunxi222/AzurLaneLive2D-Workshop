@@ -21,11 +21,17 @@
   "touches": [
     {
       "mesh": "TouchSpecial",
-      "motion": "touch_special",
-      "cue": "touch2",
+      "motion": "body_touch",
+      "cue": null,
       "priority": 8,
       "from": [
         0
+      ],
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
       ]
     },
     {
@@ -39,11 +45,17 @@
     },
     {
       "mesh": "TouchBody",
-      "motion": "touch_body",
-      "cue": "touch",
+      "motion": "body_touch",
+      "cue": null,
       "priority": 6,
       "from": [
         0
+      ],
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
       ]
     }
   ],
@@ -108,11 +120,6 @@
         "motion": "main_3",
         "cue": "main3",
         "label": "闲聊三"
-      },
-      {
-        "motion": "touch_special",
-        "cue": "touch2",
-        "label": "特殊触摸"
       },
       {
         "motion": "touch_head",
@@ -184,5 +191,25 @@
   "missingClientRules": [],
   "continuousStandby": true,
   "normalizeViewerExCurveOrder": true,
-  "useIntakeAudioFiles": true
+  "useIntakeAudioFiles": true,
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "hxTouchMode": {
+    "TouchSpecial": "ordinaryBody",
+    "disableVoiceCue": "touch2",
+    "eventsSource": "AssistantInfo.getAssistantTouchEvents",
+    "cueRuleSource": "AssistantInfo.isDisableSpecialClick"
+  }
 }
