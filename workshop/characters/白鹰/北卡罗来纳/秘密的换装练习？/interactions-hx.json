@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "skinId": 105121,
+  "modelId": "beikaluolaina_2_hx",
+  "initialScene": 0,
+  "initialScale": 0.0415,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "transparentHitMeshes": [],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [
+    "effect"
+  ],
+  "bakeRepeatParameters": [],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh135",
+    "object": "沙发右前方地板上的啾啾",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      }
+    ],
+    "priority": 10,
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "首次登录 · 三处原触控 · 啾啾原声菜单",
+  "releaseSummary": "独立 HX 版沿用原登录、待机和三处角色触控。点击沙发右前方地板上的啾啾打开 AzurLane 原声菜单。",
+  "initialScaleEvidence": {
+    "canvas": [
+      9600,
+      7660
+    ],
+    "cubismPixelsPerUnit": 290.9090881347656,
+    "sameCanvasAsNormal": true,
+    "normalVerifiedPortraitFactor": 0.083,
+    "rejectedScaleFactor": 0.166,
+    "reason": "Default Android HX landing points were outside the canvas."
+  },
+  "sourceInitialScale": 0.0415,
+  "appliedScaleFactor": 0.083,
+  "scaleMultiplier": 2,
+  "postLogin": {
+    "transparentDrawables": [
+      "MB_blackbgjuxing"
+    ],
+    "visibleMenuDrawable": "ArtMesh135",
+    "visibleBackgroundDrawable": "diban"
+  },
+  "missingClientRules": [],
+  "continuousStandby": true,
+  "normalizeViewerExCurveOrder": true,
+  "useIntakeAudioFiles": true
+}

@@ -513,7 +513,7 @@
     {
       "modelId": "beikaluolaina_2_hx",
       "source": "Live2D/beikaluolaina_2_hx/beikaluolaina_2_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 105121,
       "character": "北卡罗来纳",
       "skin": "秘密的换装练习？",
@@ -521,7 +521,8 @@
       "voiceListed": true,
       "name": "北卡罗来纳（AzurLane） · 秘密的换装练习？（HX版）",
       "variant": "hx",
-      "variantOf": "beikaluolaina_2"
+      "variantOf": "beikaluolaina_2",
+      "entry": "characters/白鹰/北卡罗来纳/秘密的换装练习？/release-hx.json"
     },
     {
       "modelId": "beilaosenlin_2",
