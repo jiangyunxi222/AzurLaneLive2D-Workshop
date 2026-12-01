@@ -580,13 +580,14 @@
     {
       "modelId": "bisimai_2",
       "source": "Live2D/bisimai_2/bisimai_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 405011,
       "character": "俾斯麦",
       "skin": "铁血的辉光",
       "name": "俾斯麦（AzurLane） · 铁血的辉光",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/俾斯麦/铁血的辉光/release.json"
     },
     {
       "modelId": "bisimai_2_hx",
