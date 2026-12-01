@@ -818,13 +818,14 @@
     {
       "modelId": "chuyue_2",
       "source": "Live2D/chuyue_2/chuyue_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 301891,
       "character": "初月",
       "skin": "八月恋夏",
       "name": "初月（AzurLane） · 八月恋夏",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/初月/八月恋夏/release.json"
     },
     {
       "modelId": "dafeng_2",
