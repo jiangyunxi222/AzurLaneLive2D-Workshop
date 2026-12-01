@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "modelId": "ankeleiqi_2_hx",
+  "skinId": 199031,
+  "initialScene": 0,
+  "initialScale": 0.037,
+  "sourceInitialScale": 0.037,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.074,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "continuousStandby": true,
+  "routes": [
+    {
+      "id": "tap-left-float",
+      "sourceRule": 1990313,
+      "from": [
+        0
+      ],
+      "to": null,
+      "mesh": "TouchDrag3",
+      "gesture": "click",
+      "motion": "touch_drag3",
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 1990311,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 1,
+          "distance": -15,
+          "range": [
+            -10,
+            0
+          ],
+          "luvPetFactor": -0.029970843513189283
+        }
+      ],
+      "releaseMs": 0,
+      "resetOnRelease": false,
+      "verifyOpposite": false
+    },
+    {
+      "sourceRule": 1990312,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "distance": 15,
+          "range": [
+            0,
+            10
+          ],
+          "luvPetFactor": 0.05753390504657818
+        }
+      ],
+      "releaseMs": 500,
+      "resetOnRelease": true,
+      "verifyOpposite": true
+    }
+  ],
+  "toggles": [],
+  "acceptancePaths": [
+    {
+      "id": "float-interaction-and-standby",
+      "routes": [
+        "tap-left-float"
+      ]
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "body_touch",
+      "from": [
+        0
+      ],
+      "priority": 3,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "from": [
+        0
+      ],
+      "priority": 2
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "body_touch",
+      "from": [
+        0
+      ],
+      "priority": 1,
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ]
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchDrag2",
+    "TouchDrag1",
+    "TouchHead",
+    "TouchSpecial",
+    "TouchBody",
+    "TouchDrag3"
+  ],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "extraActions": [],
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param108",
+    "Param67",
+    "Param92"
+  ],
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "standbyVerification": {
+    "persistentDrawables": [
+      "ArtMesh48"
+    ],
+    "transitionDrawables": [],
+    "effectParameters": {}
+  },
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh48",
+    "object": "右侧水面小鸭浮圈",
+    "priority": 6,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua",
+    "idleEvents": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainbasepainting.lua#L468-L478",
+    "selection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/newmain/view/painting/mainlive2dpainting.lua#L225-L246"
+  },
+  "variantSource": {
+    "standardModel": "ankeleiqi_2",
+    "variantModel": "ankeleiqi_2_hx",
+    "motionDifferences": [
+      "mail",
+      "touch_drag3"
+    ],
+    "substitution": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/support/utils/hxset.lua#L343-L369",
+    "table": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/sharecfg/l2dhx.lua",
+    "touchSubstitution": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L375-L409",
+    "clickRule": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L1400-L1439",
+    "ordinaryTouchPool": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "specialCueDisabled": "touch2",
+    "archivedMotion": "touch_special"
+  },
+  "dragGeometry": {
+    "touch_drag1": {
+      "mesh": "ArtMesh296",
+      "origin": [
+        2.5965,
+        -0.6128,
+        3.5067,
+        -0.3761
+      ],
+      "limit": [
+        2.4171,
+        0.3471,
+        3.1391,
+        0.4603
+      ],
+      "displacement": 0.89815
+    },
+    "touch_drag2": {
+      "mesh": "ArtMesh555",
+      "origin": [
+        2.7389,
+        -2.6879,
+        3.0761,
+        -1.0825
+      ],
+      "limit": [
+        3.272,
+        -2.7965,
+        3.5452,
+        -1.138
+      ],
+      "displacement": 0.5011
+    }
+  },
+  "dragCalibration": [
+    {
+      "controller": "touch_drag1",
+      "hitMesh": "TouchDrag1",
+      "visibleMesh": "ArtMesh296",
+      "oldFactor": -0.06666666666666667,
+      "oldPointerToLimitCssPx": 2.215595680464721,
+      "visibleFullTravelCssPx": 4.9283357217706225,
+      "luvpetFactor": -0.029970843513189283,
+      "viewerExFactor": -0.6666666666666666
+    },
+    {
+      "controller": "touch_drag2",
+      "hitMesh": "TouchDrag2",
+      "visibleMesh": "ArtMesh555",
+      "oldFactor": 0.06666666666666667,
+      "oldPointerToLimitCssPx": 2.215772273185386,
+      "visibleFullTravelCssPx": 2.5674973987269425,
+      "luvpetFactor": 0.05753390504657818,
+      "viewerExFactor": 0.6666666666666666
+    }
+  ],
+  "showcaseSummary": "HX 左侧浮圈动作 · 原双向拖动 · 小鸭浮圈语音菜单",
+  "releaseSummary": "点按右侧小鸭浮圈打开 AzurLane 语音菜单。保留左侧浮圈的 HX 动作、两处原拖动和 HX 身体随机互动。"
+}

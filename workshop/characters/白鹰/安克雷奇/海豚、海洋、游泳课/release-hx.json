@@ -1,0 +1,27 @@
+{
+  "modelId": "ankeleiqi_2_hx",
+  "skinId": 199031,
+  "name": "安克雷奇（AzurLane） · 海豚、海洋、游泳课（HX版）",
+  "affiliation": "白鹰",
+  "variant": "hx",
+  "variantOf": "ankeleiqi_2",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-199031-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-hx-workshop/azurlane_199031_HX_Workshop.wpk",
+    "sha256": "7bab0ccdb6a8e63ffab29997803b5fc6afd61aa950eed898ca828b858fe89a47",
+    "bytes": 24615186
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器（部分实测）"
+  ],
+  "androidVerification": {
+    "requestedByUser": true,
+    "scope": "按用户要求停止补测并直接发布。安卓同包已测首登、重启、两处拖动、左侧浮圈、摸头和特殊触点复点，以及语音菜单打开。",
+    "remaining": "身体专用触点复点、长待机复点、语音菜单逐项播放、独立录音驱动口型和 ViewerEX 实机。"
+  }
+}

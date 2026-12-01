@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 129 · 测试包 0 · 待制作 142 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 92
+GitHub WPK · 已发布 130 · 测试包 0 · 待制作 141 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 93
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -87,7 +87,7 @@ Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 92
 | 埃尔德里奇 | 喵喵偶像团？ | 101264 | `aierdeliqi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%B0%94%E5%BE%B7%E9%87%8C%E5%A5%87/%E5%96%B5%E5%96%B5%E5%81%B6%E5%83%8F%E5%9B%A2%EF%BC%9F/release.json) | 未上架 |
 | 奇尔沙治 | Allnight Charge | 199041 | `qiershazhi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%A5%87%E5%B0%94%E6%B2%99%E6%B2%BB/Allnight%20Charge/release.json) | 未上架 |
 | 安克雷奇 | 海豚、海洋、游泳课 | 199031 | `ankeleiqi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E6%B5%B7%E8%B1%9A%E3%80%81%E6%B5%B7%E6%B4%8B%E3%80%81%E6%B8%B8%E6%B3%B3%E8%AF%BE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846627745) |
-| 安克雷奇 | 海豚、海洋、游泳课（HX版） | 199031 | `ankeleiqi_2_hx` | 待制作 | 未上架 |
+| 安克雷奇 | 海豚、海洋、游泳课（HX版） | 199031 | `ankeleiqi_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E6%B5%B7%E8%B1%9A%E3%80%81%E6%B5%B7%E6%B4%8B%E3%80%81%E6%B8%B8%E6%B3%B3%E8%AF%BE/release-hx.json) | 未上架 |
 | 安克雷奇 | 舟畔共明月 | 199032 | `ankeleiqi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846618262) |
 | 安克雷奇 | 香甜牛奶味之夜 | 199033 | `ankeleiqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E9%A6%99%E7%94%9C%E7%89%9B%E5%A5%B6%E5%91%B3%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846661648) |
 | 巴尔的摩 | 夜风Minuet | 103163 | `baerdimo_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E5%A4%9C%E9%A3%8EMinuet/release.json) | 未上架 |
