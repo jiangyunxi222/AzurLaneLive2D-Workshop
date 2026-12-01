@@ -1440,7 +1440,7 @@
     {
       "modelId": "jinluhao_3",
       "source": "Live2D/jinluhao_3/jinluhao_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 9600032,
       "character": "金鹿号",
       "skin": "微笑的白色魅影",
@@ -1448,7 +1448,8 @@
       "affiliation": "风帆",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/风帆/金鹿号/微笑的白色魅影/release.json"
     },
     {
       "modelId": "jinshi_2",

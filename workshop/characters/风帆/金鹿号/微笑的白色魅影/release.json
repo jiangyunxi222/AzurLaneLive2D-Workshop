@@ -1,0 +1,20 @@
+{
+  "modelId": "jinluhao_3",
+  "skinId": 9600032,
+  "name": "金鹿号（AzurLane） · 微笑的白色魅影",
+  "affiliation": "风帆",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-9600032-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600032-workshop/azurlane_9600032_Workshop.wpk",
+    "sha256": "87c2b33e28f3644c356e87ff298314333063a06d3a13f7e681967e112abe52fe",
+    "bytes": 90074422
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600032-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600032-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
