@@ -1558,13 +1558,14 @@
     {
       "modelId": "junzhu_5",
       "source": "Live2D/junzhu_5/junzhu_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 299024,
       "character": "君主",
       "skin": "海滩享受计划",
       "name": "君主（AzurLane） · 海滩享受计划",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/君主/海滩享受计划/release.json"
     },
     {
       "modelId": "kalangshitade_2",
