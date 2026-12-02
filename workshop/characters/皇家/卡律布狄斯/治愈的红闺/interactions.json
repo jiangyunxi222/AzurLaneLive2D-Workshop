@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 2,
+  "modelId": "kalvbudisi_2",
+  "skinId": 202301,
+  "initialScene": 0,
+  "initialScale": 0.014,
+  "sourceInitialScale": 0.014,
+  "appliedScaleFactor": 0.028,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.11844,
+    "y": 0.0504
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      7000.0,
+      7000.0
+    ],
+    "clientOffset": [
+      47,
+      20,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "ArtMesh67",
+    "from": 0,
+    "object": "屏风右侧的红金鱼挂饰",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "transparentDrawables": [
+      "ArtMesh247",
+      "ArtMesh348",
+      "yuanhuan",
+      "ArtMesh245",
+      "fagaungdi",
+      "ArtMesh244",
+      "fagaungdi2",
+      "ArtMesh280",
+      "ArtMesh327",
+      "sijiaoxing2"
+    ],
+    "drivers": {
+      "ArtMesh247": {
+        "heiditmd": 0.0
+      },
+      "ArtMesh348": {
+        "heikuangxs": 0.0
+      },
+      "yuanhuan": {
+        "guangdiantmd": 0.0
+      },
+      "ArtMesh245": {
+        "guangdiantmd": 0.0
+      },
+      "fagaungdi": {
+        "guangdiantmd": 0.0
+      },
+      "ArtMesh244": {
+        "guangdiantmd": 0.0
+      },
+      "fagaungdi2": {
+        "guangdiantmd": 0.0
+      },
+      "ArtMesh280": {
+        "dengrurentmd": 0.0
+      },
+      "ArtMesh327": {
+        "Param156": 0.0,
+        "Param157": 0.0,
+        "Param159": 0.0
+      },
+      "sijiaoxing2": {
+        "baimu": 0.0
+      }
+    },
+    "visibleMenuDrawable": "ArtMesh67"
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "unvoicedSourceTouches": {
+    "TouchHead": "touch_head"
+  },
+  "transparentHitMeshes": [],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "standbyMotionProof": {
+    "sourceMotion": "idle",
+    "parameters": [
+      "ParamAngleY",
+      "ParamEyeLOpen",
+      "ParamBodyAngleY"
+    ]
+  },
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_xiantiaobianhuaA",
+    "MB_xiantiaobianhuaB",
+    "MB_xiantiaobianhuaC",
+    "WA",
+    "WB"
+  ],
+  "showcaseSummary": "原登录和主待机 · 三处角色触框 · 红金鱼挂饰原声菜单",
+  "releaseSummary": "首次导入自动播放原登录并回到主待机。保留三处角色触框，点按屏风右侧的红金鱼挂饰可打开 AzurLane 原声菜单。"
+}

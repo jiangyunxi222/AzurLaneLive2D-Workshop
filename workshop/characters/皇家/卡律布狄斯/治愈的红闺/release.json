@@ -1,0 +1,20 @@
+{
+  "modelId": "kalvbudisi_2",
+  "skinId": 202301,
+  "name": "卡律布狄斯（AzurLane） · 治愈的红闺",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-202301-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202301-workshop/azurlane_202301_Workshop.wpk",
+    "sha256": "6f29773f6d33db51705b390c6c04a3f33cb696189ff58c54f1664de98683f373",
+    "bytes": 10872945
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202301-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202301-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
