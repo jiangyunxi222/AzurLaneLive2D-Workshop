@@ -1,0 +1,20 @@
+{
+  "modelId": "dunkeerke_2",
+  "skinId": 904011,
+  "name": "敦刻尔克（AzurLane） · “甜蜜”夏日",
+  "affiliation": "维希教廷",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-904011-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-904011-workshop/azurlane_904011_Workshop.wpk",
+    "sha256": "ba80d6d5c70c8679c49e9a655105ba70d98aedf8108beb4b317a71b27d25fee8",
+    "bytes": 9365825
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-904011-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-904011-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

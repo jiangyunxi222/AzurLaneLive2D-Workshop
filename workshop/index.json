@@ -1002,13 +1002,14 @@
     {
       "modelId": "dunkeerke_2",
       "source": "Live2D/dunkeerke_2/dunkeerke_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 904011,
       "character": "敦刻尔克",
       "skin": "“甜蜜”夏日",
       "name": "敦刻尔克（AzurLane） · “甜蜜”夏日",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/敦刻尔克/“甜蜜”夏日/release.json"
     },
     {
       "modelId": "edu_3",
