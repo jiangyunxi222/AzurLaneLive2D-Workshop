@@ -1,0 +1,22 @@
+{
+  "modelId": "daofeng_5_hx",
+  "skinId": 301292,
+  "name": "岛风（AzurLane） · 不思议国度的白兔（HX版）",
+  "affiliation": "重樱",
+  "variant": "hx",
+  "variantOf": "daofeng_5",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-301292-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301292-hx-workshop/azurlane_301292_HX_Workshop.wpk",
+    "sha256": "29b6ccd94fcad89793b428e99d60c5f35932bf6093bd9c28503e9113b44b58f7",
+    "bytes": 27325371
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301292-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301292-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

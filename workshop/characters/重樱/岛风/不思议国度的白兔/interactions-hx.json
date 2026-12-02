@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "skinId": 301292,
+  "modelId": "daofeng_5_hx",
+  "initialScene": 0,
+  "initialScale": 0.024,
+  "sourceInitialScale": 0.024,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.048,
+  "initialScaleEvidence": {
+    "canvas": [
+      6000.0,
+      6000.0
+    ],
+    "cubismPixelsPerUnit": 300.0,
+    "clientOffset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "initialPlacement": {
+    "x": 0,
+    "y": 0
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "postLogin": {
+    "transparentDrawables": [
+      "MB_blackbgjuxing",
+      "heiseceng"
+    ],
+    "standbyClearParameters": [
+      "MB_DRFWXZKTMD",
+      "Param295"
+    ],
+    "visibleStageArtwork": "dizhuan1",
+    "visibleMenuDrawable": "Jzhongbiao1"
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "id": "white-rabbit-2",
+      "sourceRule": 3012922,
+      "from": [
+        0
+      ],
+      "to": null,
+      "mesh": "TouchDrag2",
+      "gesture": "drag-duration",
+      "motion": "touch_drag2",
+      "thresholdExclusive": 7.5,
+      "holdMs": 500,
+      "sourceReset": 1,
+      "fireWhenForegroundIdle": true
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 3012922,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "sourceParameter": "touch_drag2",
+      "sourceBlend": 1,
+      "sourceDirection": 1,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 1,
+          "distance": -30,
+          "range": [
+            0,
+            10
+          ],
+          "luvPetFactor": -0.00465116
+        }
+      ],
+      "mode": "drag",
+      "releaseMs": 200,
+      "smoothMs": 200,
+      "resetOnRelease": true,
+      "lingerMs": 200
+    },
+    {
+      "sourceRule": 3012923,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "sourceParameter": "touch_drag3",
+      "sourceBlend": 1,
+      "sourceDirection": 2,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 1,
+          "distance": 80,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.00174419
+        }
+      ],
+      "mode": "drag",
+      "releaseMs": 200,
+      "smoothMs": 200,
+      "resetOnRelease": false,
+      "persist": true,
+      "resetOnColdOpen": true
+    },
+    {
+      "sourceRule": 3012924,
+      "mesh": "TouchDrag4",
+      "from": [
+        0
+      ],
+      "sourceParameter": "touch_drag4",
+      "sourceBlend": 1,
+      "sourceDirection": 2,
+      "sourceRangeAbs": true,
+      "axes": [
+        {
+          "parameter": "touch_drag4",
+          "axis": 1,
+          "distance": 80,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.00174419
+        }
+      ],
+      "mode": "drag",
+      "releaseMs": 200,
+      "smoothMs": 200,
+      "resetOnRelease": false,
+      "persist": true,
+      "resetOnColdOpen": true
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "body_touch",
+      "cue": null,
+      "priority": 8,
+      "from": [
+        0
+      ],
+      "allowed": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "touch_body"
+      ],
+      "sourceAsset": "touch_special"
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "acceptancePaths": [
+    {
+      "id": "mirror-threshold-and-repeat",
+      "routes": [
+        "white-rabbit-2",
+        "white-rabbit-2"
+      ]
+    }
+  ],
+  "transparentHitMeshes": [],
+  "missingClientRules": [],
+  "clientRulesWithoutPointer": [
+    3012921
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "Jzhongbiao1",
+    "object": "左侧啾啾手里的怀表",
+    "priority": 5,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "backgroundLoop": "effect",
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "Param207",
+      "Param210",
+      "Param256",
+      "Param265",
+      "Param272"
+    ]
+  },
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForActions": [
+    "login",
+    "home"
+  ],
+  "nativeDrags": true,
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_suduxianxunhuan",
+    "MB_wutixialuoxunhuan1",
+    "MB_wutixialuoxunhuan4",
+    "Param207",
+    "Param208",
+    "Param209",
+    "Param210",
+    "Param211",
+    "Param212",
+    "Param222",
+    "Param223",
+    "Param224",
+    "Param239",
+    "Param264"
+  ],
+  "timingCarrier": "Param114",
+  "timingCarrierMaximumDifference": 0,
+  "showcaseSummary": "独立 HX 模型 · 原镜廊与三处可见纵拖 · 啾啾怀表原声菜单",
+  "releaseSummary": "使用原独立 HX 模型，保留镜廊、三处可见纵拖和 HX 身体触控规则。左侧啾啾的怀表可打开 AzurLane 原声菜单。",
+  "extraActions": [
+    "touch_drag1"
+  ],
+  "hxTouchMode": {
+    "TouchSpecial": "ordinaryBody",
+    "disableVoiceCue": "touch2",
+    "eventsSource": "AssistantInfo.getAssistantTouchEvents",
+    "cueRuleSource": "AssistantInfo.isDisableSpecialClick"
+  },
+  "unboundClientRules": [
+    {
+      "sourceRule": 3012921,
+      "mesh": "TouchDrag1",
+      "retainedMotion": "touch_drag1",
+      "hxStandbyBounds": [
+        -9.8606,
+        -9.8602,
+        -9.6303,
+        -9.7167
+      ],
+      "ordinaryStandbyBounds": [
+        -1.5908,
+        -0.4839,
+        2.1355,
+        0.8929
+      ],
+      "originalProjectionChecked": [
+        "idle",
+        "login",
+        "touch_drag1"
+      ],
+      "reason": "HX 源模型把触框缩到画面左上角外，原取景中没有可见落点。"
+    }
+  ]
+}

@@ -928,7 +928,7 @@
     {
       "modelId": "daofeng_5_hx",
       "source": "Live2D/daofeng_5_hx/daofeng_5_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 301292,
       "character": "岛风",
       "skin": "不思议国度的白兔",
@@ -936,7 +936,8 @@
       "voiceListed": true,
       "name": "岛风（AzurLane） · 不思议国度的白兔（HX版）",
       "variant": "hx",
-      "variantOf": "daofeng_5"
+      "variantOf": "daofeng_5",
+      "entry": "characters/重樱/岛风/不思议国度的白兔/release-hx.json"
     },
     {
       "modelId": "dewenjun_2",
