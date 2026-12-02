@@ -1164,13 +1164,14 @@
     {
       "modelId": "genaisennao_2",
       "source": "Live2D/genaisennao_2/genaisennao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 404021,
       "character": "格奈森瑙",
       "skin": "梦魇魅影",
       "name": "格奈森瑙（AzurLane） · 梦魇魅影",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/格奈森瑙/梦魇魅影/release.json"
     },
     {
       "modelId": "gezi_2",

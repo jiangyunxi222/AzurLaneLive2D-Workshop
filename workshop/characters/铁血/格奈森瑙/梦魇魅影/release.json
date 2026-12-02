@@ -1,0 +1,20 @@
+{
+  "modelId": "genaisennao_2",
+  "skinId": 404021,
+  "name": "格奈森瑙（AzurLane） · 梦魇魅影",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-404021-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404021-workshop/azurlane_404021_Workshop.wpk",
+    "sha256": "686a2943480b15f307507af929b79661710619d1825b048b185d9a582e352bc8",
+    "bytes": 7932040
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404021-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404021-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
