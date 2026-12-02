@@ -1,0 +1,20 @@
+{
+  "modelId": "deyizhi_3",
+  "skinId": 403042,
+  "name": "德意志（AzurLane） · 艳阳下的“福利”时间",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-403042-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403042-workshop/azurlane_403042_Workshop.wpk",
+    "sha256": "0670ba120ae700adb5bfafc3896498a222b15dcb675f443e4b9c00a1981e638a",
+    "bytes": 8100957
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403042-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403042-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -954,13 +954,14 @@
     {
       "modelId": "deyizhi_3",
       "source": "Live2D/deyizhi_3/deyizhi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403042,
       "character": "德意志",
       "skin": "艳阳下的“福利”时间",
       "name": "德意志（AzurLane） · 艳阳下的“福利”时间",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/德意志/艳阳下的“福利”时间/release.json"
     },
     {
       "modelId": "dujiaoshou_4",
