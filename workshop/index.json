@@ -1126,7 +1126,7 @@
     {
       "modelId": "gangyishawa_3",
       "source": "Live2D/gangyishawa_3/gangyishawa_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 9600072,
       "character": "冈依沙瓦号",
       "skin": "真我的显影",
@@ -1134,7 +1134,8 @@
       "affiliation": "风帆",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/风帆/冈依沙瓦号/真我的显影/release.json"
     },
     {
       "modelId": "gaoxiong_7",

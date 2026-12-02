@@ -1,0 +1,6485 @@
+{
+  "schemaVersion": 2,
+  "modelId": "gangyishawa_3",
+  "skinId": 9600072,
+  "initialScene": 0,
+  "initialScale": 0.016,
+  "sourceInitialScale": 0.016,
+  "appliedScaleFactor": 0.032,
+  "scaleMultiplier": 2,
+  "initialScaleEvidence": {
+    "canvas": [
+      10000.0,
+      8000.0
+    ],
+    "pixelsPerUnit": 500.0,
+    "clientOffset": [
+      -60,
+      -30,
+      0,
+      65
+    ]
+  },
+  "initialPlacement": {
+    "x": -0.26584615,
+    "y": -0.13292308
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 175000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    },
+    {
+      "id": 2,
+      "motion": "idle2"
+    },
+    {
+      "id": 3,
+      "motion": "idle3"
+    },
+    {
+      "id": 4,
+      "motion": "idle4"
+    },
+    {
+      "id": 5,
+      "motion": "idle5"
+    },
+    {
+      "id": 6,
+      "motion": "idle6"
+    },
+    {
+      "id": 7,
+      "motion": "idle7"
+    },
+    {
+      "id": 8,
+      "motion": "idle8"
+    },
+    {
+      "id": 9,
+      "motion": "idle9"
+    },
+    {
+      "id": 10,
+      "motion": "idle10"
+    },
+    {
+      "id": 12,
+      "motion": "idle12"
+    },
+    {
+      "id": 13,
+      "motion": "idle13"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 960007208,
+      "id": "client-08",
+      "mesh": "TouchDrag10",
+      "from": [
+        1
+      ],
+      "to": null,
+      "motion": "touch_drag10",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007209,
+      "id": "client-09",
+      "mesh": "TouchDrag11",
+      "from": [
+        1
+      ],
+      "to": null,
+      "motion": "touch_drag11",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007210,
+      "id": "client-10",
+      "mesh": "TouchDrag12",
+      "from": [
+        2
+      ],
+      "to": null,
+      "motion": "touch_drag12",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007211,
+      "id": "client-11",
+      "mesh": "TouchDrag13",
+      "from": [
+        2
+      ],
+      "to": null,
+      "motion": "touch_drag13",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007212,
+      "id": "client-12",
+      "mesh": "TouchDrag14",
+      "from": [
+        3
+      ],
+      "to": null,
+      "motion": "touch_drag14",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007213,
+      "id": "client-13",
+      "mesh": "TouchDrag15",
+      "from": [
+        7
+      ],
+      "to": null,
+      "motion": "touch_drag15",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007214,
+      "id": "client-14",
+      "mesh": "TouchDrag16",
+      "from": [
+        7
+      ],
+      "to": null,
+      "motion": "touch_drag16",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007215,
+      "id": "client-15",
+      "mesh": "TouchDrag17",
+      "from": [
+        7
+      ],
+      "to": null,
+      "motion": "touch_drag17",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007216,
+      "id": "client-16",
+      "mesh": "TouchDrag18",
+      "from": [
+        8
+      ],
+      "to": null,
+      "motion": "touch_drag18",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007217,
+      "id": "client-17",
+      "mesh": "TouchDrag19",
+      "from": [
+        8
+      ],
+      "to": null,
+      "motion": "touch_drag19",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007218,
+      "id": "client-18",
+      "mesh": "TouchDrag20",
+      "from": [
+        8
+      ],
+      "to": null,
+      "motion": "touch_drag20",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007219,
+      "id": "client-19",
+      "mesh": "TouchDrag21",
+      "from": [
+        9
+      ],
+      "to": null,
+      "motion": "touch_drag21",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007220,
+      "id": "client-20",
+      "mesh": "TouchDrag22",
+      "from": [
+        9
+      ],
+      "to": null,
+      "motion": "touch_drag22",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007221,
+      "id": "client-21",
+      "mesh": "TouchDrag23",
+      "from": [
+        10
+      ],
+      "to": null,
+      "motion": "touch_drag23",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007222,
+      "id": "client-22",
+      "mesh": "TouchDrag24",
+      "from": [
+        13
+      ],
+      "to": null,
+      "motion": "touch_drag24",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007223,
+      "id": "client-23",
+      "mesh": "TouchDrag25",
+      "from": [
+        13
+      ],
+      "to": null,
+      "motion": "touch_drag25",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007224,
+      "id": "client-24",
+      "mesh": "TouchDrag26",
+      "from": [
+        3
+      ],
+      "to": null,
+      "motion": "touch_drag26",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007225,
+      "id": "client-25",
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "motion": "idle",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13,
+      "directStandby": true
+    },
+    {
+      "sourceRule": 960007226,
+      "id": "client-26",
+      "mesh": "TouchIdle2",
+      "from": [
+        1
+      ],
+      "to": 2,
+      "motion": "touch_idle2",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007227,
+      "id": "client-27",
+      "mesh": "TouchIdle3",
+      "from": [
+        0
+      ],
+      "to": 3,
+      "motion": "touch_idle3",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007228,
+      "id": "client-28",
+      "mesh": "TouchIdle4",
+      "from": [
+        3
+      ],
+      "to": 4,
+      "motion": "touch_idle4",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007229,
+      "id": "client-29",
+      "mesh": "TouchIdle5",
+      "from": [
+        4
+      ],
+      "to": 5,
+      "motion": "touch_idle5",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007230,
+      "id": "client-30",
+      "mesh": "TouchIdle6",
+      "from": [
+        5
+      ],
+      "to": 6,
+      "motion": "touch_idle6",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007231,
+      "id": "client-31",
+      "mesh": "TouchIdle7",
+      "from": [
+        0
+      ],
+      "to": 7,
+      "motion": "touch_idle7",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007232,
+      "id": "client-32",
+      "mesh": "TouchIdle8",
+      "from": [
+        0
+      ],
+      "to": 8,
+      "motion": "touch_idle8",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13,
+      "additionalSourceRules": [
+        960007233
+      ]
+    },
+    {
+      "sourceRule": 960007234,
+      "id": "client-34",
+      "mesh": "TouchIdle9",
+      "from": [
+        8
+      ],
+      "to": 9,
+      "motion": "touch_idle9",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007235,
+      "id": "client-35",
+      "mesh": "TouchIdle10",
+      "from": [
+        7
+      ],
+      "to": 10,
+      "motion": "touch_idle10",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007236,
+      "id": "client-36",
+      "mesh": "TouchIdle11",
+      "from": [
+        6
+      ],
+      "to": 10,
+      "motion": "touch_idle11",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007237,
+      "id": "client-37",
+      "mesh": "TouchIdle12",
+      "from": [
+        10
+      ],
+      "to": 12,
+      "motion": "idle",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13,
+      "directStandby": true
+    },
+    {
+      "sourceRule": 960007238,
+      "id": "client-38",
+      "mesh": "TouchIdle13",
+      "from": [
+        10
+      ],
+      "to": 13,
+      "motion": "touch_idle13",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007239,
+      "id": "client-39",
+      "mesh": "TouchIdle14",
+      "from": [
+        13
+      ],
+      "to": 0,
+      "motion": "touch_idle14",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007240,
+      "id": "client-40",
+      "mesh": "TouchIdle15",
+      "from": [
+        2
+      ],
+      "to": 0,
+      "motion": "touch_idle15",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007241,
+      "id": "client-41",
+      "mesh": "TouchIdle16",
+      "from": [
+        9
+      ],
+      "to": 0,
+      "motion": "touch_idle16",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13
+    },
+    {
+      "sourceRule": 960007242,
+      "id": "client-42",
+      "mesh": "TouchIdle17",
+      "from": [
+        12
+      ],
+      "to": 10,
+      "motion": "idle",
+      "gesture": "click",
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "priority": 13,
+      "directStandby": true
+    }
+  ],
+  "drags": [],
+  "toggles": [
+    {
+      "sourceRule": 960007201,
+      "mesh": "TouchDrag1",
+      "parameter": "touch_drag1",
+      "from": [
+        0
+      ],
+      "values": [
+        0,
+        10
+      ],
+      "persist": true,
+      "easingMs": 100,
+      "cooldownMs": 220
+    },
+    {
+      "sourceRule": 960007202,
+      "mesh": "TouchDrag2",
+      "parameter": "touch_drag2",
+      "from": [
+        0
+      ],
+      "values": [
+        0,
+        10
+      ],
+      "persist": true,
+      "easingMs": 100,
+      "cooldownMs": 220,
+      "resetOnScenes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13
+      ]
+    },
+    {
+      "sourceRule": 960007203,
+      "mesh": "TouchDrag3",
+      "parameter": "touch_drag3",
+      "from": [
+        0
+      ],
+      "values": [
+        0,
+        10
+      ],
+      "persist": true,
+      "easingMs": 100,
+      "cooldownMs": 220
+    }
+  ],
+  "conditionalMainTouches": {
+    "TouchDrag3": [
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.67329,
+          -2.19457,
+          0.20275,
+          -1.16664,
+          1.0
+        ]
+      }
+    ],
+    "TouchDrag4": [
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.70922,
+          -1.92856,
+          -0.90103,
+          -1.17544,
+          1.0
+        ]
+      }
+    ],
+    "TouchDrag5": [
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.58118,
+          -1.03194,
+          -0.78634,
+          -0.22032,
+          1.0
+        ]
+      }
+    ],
+    "TouchDrag6": [
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -1.43333,
+          -0.1254,
+          -0.69258,
+          0.59663,
+          1.0
+        ]
+      }
+    ],
+    "TouchDrag8": [
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.50429,
+          -1.19357,
+          0.31554,
+          -0.30798,
+          1.0
+        ]
+      }
+    ],
+    "TouchIdle1": [
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 0,
+          "touch_drag3": 10,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          2.12153,
+          0.15534,
+          4.09976,
+          2.81598,
+          1.0
+        ]
+      }
+    ],
+    "TouchIdle3": [
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.32006,
+          0.65999,
+          0.71148,
+          1.64179,
+          1.0
+        ]
+      }
+    ],
+    "TouchIdle7": [
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.11856,
+          1.75664,
+          0.70656,
+          2.5967,
+          1.0
+        ]
+      }
+    ],
+    "TouchIdle8": [
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 0,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 0,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 5,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 0,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 5,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 0
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      },
+      {
+        "values": {
+          "touch_drag1": 10,
+          "touch_drag2": 10,
+          "touch_drag3": 0,
+          "touch_drag4": 10,
+          "touch_drag8": 10,
+          "Paramtouch_idle8": 10
+        },
+        "box": [
+          -0.37982,
+          -0.2734,
+          0.46614,
+          0.60852,
+          1.0
+        ]
+      }
+    ]
+  },
+  "derivedRules": [
+    {
+      "sourceRule": 960007204,
+      "mesh": "TouchDrag4",
+      "binding": "source-listener-selection"
+    },
+    {
+      "sourceRule": 960007205,
+      "mesh": "TouchDrag5",
+      "binding": "source-listener-selection"
+    },
+    {
+      "sourceRule": 960007206,
+      "mesh": "TouchDrag6",
+      "binding": "source-listener-selection"
+    },
+    {
+      "sourceRule": 960007207,
+      "mesh": "TouchDrag8",
+      "binding": "source-action-index"
+    }
+  ],
+  "photoSelectors": {
+    "sourceRule": 960007243,
+    "choices": [
+      {
+        "sourceRule": 960007204,
+        "mesh": "TouchDrag4",
+        "value": 0
+      },
+      {
+        "sourceRule": 960007205,
+        "mesh": "TouchDrag5",
+        "value": 5
+      },
+      {
+        "sourceRule": 960007206,
+        "mesh": "TouchDrag6",
+        "value": 10
+      }
+    ],
+    "target": "touch_drag4"
+  },
+  "photoCycle": {
+    "sourceRule": 960007207,
+    "mesh": "TouchDrag8",
+    "values": [
+      0,
+      5,
+      10,
+      5
+    ],
+    "target": "touch_drag8",
+    "persistActionIndex": true
+  },
+  "photoModeOnSceneEight": {
+    "sourceRules": [
+      960007232,
+      960007233
+    ],
+    "parameter": "Paramtouch_idle8",
+    "sameClick": true
+  },
+  "sourceActionRestriction": {
+    "sourceRule": 960007244,
+    "parameter": "touch_drag2",
+    "interval": [
+      0.01,
+      10
+    ],
+    "lowerExclusive": true,
+    "ignored": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "main_4",
+      "mission",
+      "mission_complete",
+      "complete",
+      "login",
+      "home",
+      "mail",
+      "touch_body",
+      "touch_head"
+    ]
+  },
+  "sourceReset": {
+    "emitter": 960007202,
+    "listener": 960007203,
+    "parameter": "touch_drag3",
+    "value": 0
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "transparentDrawables": [
+      "ArtMesh407",
+      "ArtMesh409",
+      "ArtMesh411",
+      "ArtMesh429",
+      "ArtMesh408"
+    ],
+    "drivers": {
+      "ArtMesh407": {
+        "Param88": 0.0
+      },
+      "ArtMesh409": {
+        "ParamHeise": 0.0
+      },
+      "ArtMesh429": {
+        "Param15": 0.0
+      },
+      "ArtMesh408": {
+        "Param14": 0.0
+      }
+    },
+    "visibleMenuDrawable": "ArtMesh119"
+  },
+  "transparentHitMeshes": [],
+  "missingClientRules": [
+    960007245,
+    960007246,
+    960007247,
+    960007248,
+    960007249,
+    960007250
+  ],
+  "clientRulesWithoutPointer": [
+    960007243,
+    960007244
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "ArtMesh119",
+    "from": 0,
+    "object": "右后方戴眼镜的啾啾",
+    "priority": 10,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "shortTap": {
+    "maxMs": 500,
+    "releaseTravelPxPerAxis": 30,
+    "refViewportWidthPx": 1080,
+    "delayMs": 100,
+    "neutralChannels": {
+      "touch_drag27": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "Param122": [
+        -10.0,
+        10.0,
+        0.0
+      ],
+      "Param171": [
+        -10.0,
+        10.0,
+        0.0
+      ]
+    }
+  },
+  "sourceSemantics": {
+    "tap": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/1de13f17662dc5a84c169a762fa37583f930100a/CN/view/ship/live2ddrag.lua#L1401-L1439",
+    "listener": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/1de13f17662dc5a84c169a762fa37583f930100a/CN/view/ship/live2ddrag.lua#L121-L170",
+    "activation": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/1de13f17662dc5a84c169a762fa37583f930100a/CN/view/ship/live2ddrag.lua#L1277-L1308",
+    "save": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/1de13f17662dc5a84c169a762fa37583f930100a/CN/view/ship/live2ddrag.lua#L1442-L1492"
+  },
+  "acceptancePaths": [],
+  "extraActions": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "transitionTapLockMs": 230,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param152",
+    "Param153",
+    "Param154",
+    "Param61",
+    "ParamxiabiR"
+  ],
+  "backgroundLoop": "effect",
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "Param177",
+      "Param178",
+      "Param179",
+      "Param152",
+      "Param153",
+      "Param154",
+      "Param155",
+      "Param156"
+    ]
+  },
+  "showcaseSummary": "拍摄室原场景 · 相机档位、开关、动作与原分支 · 眼镜啾啾原声菜单",
+  "releaseSummary": "首次导入自动登录并回到原拍摄室。保留原模式开关、档位循环和分支往返。点按右后方戴眼镜的啾啾可打开 AzurLane 原声菜单。",
+  "shortTapBindings": {
+    "TouchDrag10": {
+      "prefix": "photo_tap_08",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag11": {
+      "prefix": "photo_tap_09",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag12": {
+      "prefix": "photo_tap_10",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag13": {
+      "prefix": "photo_tap_11",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag14": {
+      "prefix": "photo_tap_12",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag15": {
+      "prefix": "photo_tap_13",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag16": {
+      "prefix": "photo_tap_14",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag17": {
+      "prefix": "photo_tap_15",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag18": {
+      "prefix": "photo_tap_16",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag19": {
+      "prefix": "photo_tap_17",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag20": {
+      "prefix": "photo_tap_18",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag21": {
+      "prefix": "photo_tap_19",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag22": {
+      "prefix": "photo_tap_20",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag23": {
+      "prefix": "photo_tap_21",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag24": {
+      "prefix": "photo_tap_22",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag25": {
+      "prefix": "photo_tap_23",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag26": {
+      "prefix": "photo_tap_24",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle1": {
+      "prefix": "photo_tap_25",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle2": {
+      "prefix": "photo_tap_26",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle3": {
+      "prefix": "photo_tap_27",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle4": {
+      "prefix": "photo_tap_28",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle5": {
+      "prefix": "photo_tap_29",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle6": {
+      "prefix": "photo_tap_30",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle7": {
+      "prefix": "photo_tap_31",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle8": {
+      "prefix": "photo_tap_32",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle9": {
+      "prefix": "photo_tap_34",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle10": {
+      "prefix": "photo_tap_35",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle11": {
+      "prefix": "photo_tap_36",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle12": {
+      "prefix": "photo_tap_37",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle13": {
+      "prefix": "photo_tap_38",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle14": {
+      "prefix": "photo_tap_39",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle15": {
+      "prefix": "photo_tap_40",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle16": {
+      "prefix": "photo_tap_41",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchIdle17": {
+      "prefix": "photo_tap_42",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag1": {
+      "prefix": "photo_tap_01",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag2": {
+      "prefix": "photo_tap_02",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag3": {
+      "prefix": "photo_tap_03",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag4": {
+      "prefix": "photo_tap_04",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag5": {
+      "prefix": "photo_tap_05",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag6": {
+      "prefix": "photo_tap_06",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    },
+    "TouchDrag8": {
+      "prefix": "photo_tap_07",
+      "timer": "touch_drag27",
+      "axes": [
+        "Param122",
+        "Param171"
+      ]
+    }
+  }
+}
