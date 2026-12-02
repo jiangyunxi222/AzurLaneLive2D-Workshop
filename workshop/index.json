@@ -1102,13 +1102,14 @@
     {
       "modelId": "fengyun_4",
       "source": "Live2D/fengyun_4/fengyun_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 301863,
       "character": "风云",
       "skin": "热茶与女仆修行",
       "name": "风云（AzurLane） · 热茶与女仆修行",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/风云/热茶与女仆修行/release.json"
     },
     {
       "modelId": "fulici_2",

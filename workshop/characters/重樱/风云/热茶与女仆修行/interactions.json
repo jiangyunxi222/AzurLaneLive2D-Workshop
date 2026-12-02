@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 2,
+  "modelId": "fengyun_4",
+  "skinId": 301863,
+  "initialScene": 0,
+  "initialScale": 0.018,
+  "sourceInitialScale": 0.018,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.036,
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      8000.0
+    ],
+    "pixelsPerUnit": 380.952392578125,
+    "clientOffset": [
+      -60,
+      70
+    ]
+  },
+  "initialPlacement": {
+    "x": -0.37384615,
+    "y": 0.43615385
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 180000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 30186301,
+      "id": "client-01",
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "to": null,
+      "priority": 13,
+      "gesture": "click",
+      "motion": "touch_drag1",
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30186302,
+      "id": "client-02",
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "to": null,
+      "priority": 13,
+      "gesture": "click",
+      "motion": "touch_drag2",
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "sourceRule": 30186303,
+      "id": "client-03",
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "to": null,
+      "priority": 13,
+      "gesture": "held-drag",
+      "motion": "touch_drag3",
+      "motionChoices": [
+        "touch_drag3",
+        "touch_drag4"
+      ],
+      "sourceGesture": "DRAG_RELATION_XY"
+    },
+    {
+      "sourceRule": 30186305,
+      "id": "client-05",
+      "mesh": "TouchDrag5",
+      "from": [
+        0
+      ],
+      "to": null,
+      "priority": 13,
+      "gesture": "click",
+      "motion": "touch_drag5",
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    }
+  ],
+  "toggles": [],
+  "drags": [
+    {
+      "sourceRule": 30186303,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 0,
+          "distance": 12,
+          "range": [
+            0,
+            30
+          ],
+          "luvPetFactor": 0.01125
+        },
+        {
+          "parameter": "touch_drag4",
+          "axis": 1,
+          "distance": -12,
+          "range": [
+            0,
+            30
+          ],
+          "luvPetFactor": -0.01125
+        }
+      ],
+      "resetOnRelease": true,
+      "persist": false,
+      "lingerMs": 100,
+      "releaseMs": 200,
+      "smoothingMs": 100
+    }
+  ],
+  "dragGate": {
+    "sourceRule": 30186303,
+    "x": [
+      15.75,
+      26.25
+    ],
+    "y": [
+      18.75,
+      30.0
+    ],
+    "seconds": 0.3,
+    "motionChoices": [
+      "touch_drag3",
+      "touch_drag4"
+    ],
+    "witnessArt": [
+      "Gouwei",
+      "Gouwei_S"
+    ]
+  },
+  "shortTap": {
+    "maxMs": 500,
+    "releaseTravelPxPerAxis": 30,
+    "refViewportWidthPx": 1080,
+    "delayMs": 100,
+    "neutralChannels": {
+      "NULL32": [
+        -30.0,
+        30.0,
+        0.0
+      ],
+      "NULL27": [
+        -30.0,
+        30.0,
+        0.0
+      ],
+      "Hair_physics": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "transparentDrawables": [
+      "MB_blackbgjuxing",
+      "ArtMesh15",
+      "MB_blackbgjuxing2",
+      "Qipao1"
+    ],
+    "drivers": {
+      "MB_blackbgjuxing": {
+        "MB_DRFWXZKTMD": 0.0
+      },
+      "ArtMesh15": {
+        "FG_White": 0.0
+      },
+      "MB_blackbgjuxing2": {
+        "FG_White2": 0.0
+      },
+      "Qipao1": {
+        "ParamQipao_TMD": 0.0
+      }
+    },
+    "visibleMenuDrawable": "Windbell_R1"
+  },
+  "transparentHitMeshes": [],
+  "missingClientRules": [
+    30186304
+  ],
+  "clientRulesWithoutPointer": [
+    30186306,
+    30186307
+  ],
+  "unimplementedModelInputs": [
+    {
+      "sourceRule": 30186306,
+      "id": "touchX",
+      "input": "client-device-gyroscope",
+      "reason": "parameter ID absent from source Cubism model"
+    },
+    {
+      "sourceRule": 30186307,
+      "id": "touchY",
+      "input": "client-device-gyroscope",
+      "reason": "parameter ID absent from source Cubism model"
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "Windbell_R1",
+    "from": 0,
+    "object": "左上方的玻璃风铃",
+    "priority": 10,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "acceptancePaths": [],
+  "extraActions": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "transitionTapLockMs": 230,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_wutixialuoxunhuan",
+    "ParamChashui",
+    "ParamForearmRAngle",
+    "ParamTuopanCha1",
+    "ParamTuopanCha2",
+    "ParamTuopanCha3"
+  ],
+  "backgroundLoop": "effect",
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "ParamHair_PHY_1",
+      "ParamHair_PHY_2",
+      "ParamHair_PHY_L1",
+      "ParamHair_PHY_L2",
+      "ParamHair_PHY_L3",
+      "ParamHair_PHY_R1",
+      "ParamHair_PHY_R2",
+      "ParamHair_PHY_R3"
+    ]
+  },
+  "sourceSemantics": {
+    "pointer": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L688-L710",
+    "shortTap": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L1401-L1439",
+    "xyDwell": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L1077-L1096",
+    "randomChoice": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L551-L557"
+  },
+  "showcaseSummary": "茶室原待机 · 茶具、啾啾与双轴互动 · 风铃原声菜单",
+  "releaseSummary": "首次导入自动登录，结束回到茶室待机。保留原来的点按和双轴互动。点按左上方的玻璃风铃可打开 AzurLane 原声菜单。",
+  "shortTapBindings": {
+    "TouchDrag1": {
+      "timer": "Hair_physics",
+      "axes": [
+        "NULL32",
+        "NULL27"
+      ],
+      "prefix": "tea_tap_01"
+    },
+    "TouchDrag2": {
+      "timer": "Hair_physics",
+      "axes": [
+        "NULL32",
+        "NULL27"
+      ],
+      "prefix": "tea_tap_02"
+    },
+    "TouchDrag5": {
+      "timer": "Hair_physics",
+      "axes": [
+        "NULL32",
+        "NULL27"
+      ],
+      "prefix": "tea_tap_05"
+    }
+  }
+}

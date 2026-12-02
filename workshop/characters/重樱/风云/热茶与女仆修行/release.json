@@ -1,0 +1,20 @@
+{
+  "modelId": "fengyun_4",
+  "skinId": 301863,
+  "name": "风云（AzurLane） · 热茶与女仆修行",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-301863-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301863-workshop/azurlane_301863_Workshop.wpk",
+    "sha256": "5bdb169c6b589cf5768dd8499945b66907352ed99d47d4856028f8756e3040f5",
+    "bytes": 13548191
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301863-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301863-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
