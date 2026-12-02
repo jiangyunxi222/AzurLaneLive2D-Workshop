@@ -1,0 +1,20 @@
+{
+  "modelId": "kewei_6",
+  "skinId": 207055,
+  "name": "可畏（AzurLane） · 纪念印记",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-207055-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207055-workshop/azurlane_207055_Workshop.wpk",
+    "sha256": "e00e5094715d2515d1aff800bba68de56823ea96a350e7de2a43d2ec30c73386",
+    "bytes": 42136467
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207055-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207055-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

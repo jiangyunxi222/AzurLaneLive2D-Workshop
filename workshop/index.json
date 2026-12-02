@@ -1654,13 +1654,14 @@
     {
       "modelId": "kewei_6",
       "source": "Live2D/kewei_6/kewei_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 207055,
       "character": "可畏",
       "skin": "纪念印记",
       "name": "可畏（AzurLane） · 纪念印记",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/可畏/纪念印记/release.json"
     },
     {
       "modelId": "kubo_2",
