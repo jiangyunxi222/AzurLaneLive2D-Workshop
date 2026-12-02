@@ -1,0 +1,20 @@
+{
+  "modelId": "feiteliedadi_3",
+  "skinId": 499022,
+  "name": "腓特烈大帝（AzurLane） · 相会于盛夏之夜",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-499022-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499022-workshop/azurlane_499022_Workshop.wpk",
+    "sha256": "61d4ed75ad1cf9b3d5f46f449ad4f34e844c41d70fcc49b2e07f8c89a443b96e",
+    "bytes": 23976432
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499022-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499022-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

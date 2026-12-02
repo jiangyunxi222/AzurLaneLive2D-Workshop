@@ -1052,13 +1052,14 @@
     {
       "modelId": "feiteliedadi_3",
       "source": "Live2D/feiteliedadi_3/feiteliedadi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499022,
       "character": "腓特烈大帝",
       "skin": "相会于盛夏之夜",
       "name": "腓特烈大帝（AzurLane） · 相会于盛夏之夜",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/腓特烈大帝/相会于盛夏之夜/release.json"
     },
     {
       "modelId": "feiteliedadi_4",
