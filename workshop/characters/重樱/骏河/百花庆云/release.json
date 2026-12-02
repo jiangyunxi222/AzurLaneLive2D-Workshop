@@ -1,0 +1,20 @@
+{
+  "modelId": "junhe_5",
+  "skinId": 305141,
+  "name": "骏河（AzurLane） · 百花庆云",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-305141-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305141-workshop/azurlane_305141_Workshop.wpk",
+    "sha256": "175cddea483041fae2c4f068766395f2bab1477159120fbea7ac7cc87d91bf0b",
+    "bytes": 9330826
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305141-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305141-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
