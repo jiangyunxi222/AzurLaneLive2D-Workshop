@@ -1642,13 +1642,14 @@
     {
       "modelId": "kewei_4",
       "source": "Live2D/kewei_4/kewei_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 207053,
       "character": "可畏",
       "skin": "值日时的春心萌动",
       "name": "可畏（AzurLane） · 值日时的春心萌动",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/可畏/值日时的春心萌动/release.json"
     },
     {
       "modelId": "kewei_6",

@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 181 · 测试包 0 · 待制作 90 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 42 · WPK 已发布但未上架 139
+GitHub WPK · 已发布 182 · 测试包 0 · 待制作 89 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 42 · WPK 已发布但未上架 140
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -125,7 +125,7 @@ Steam 创意工坊 · 已上架 42 · WPK 已发布但未上架 139
 | 前卫 | 摇摆不定的伪装 | 205131 | `qianwei_2` | 待制作 | 未上架 |
 | 半人马 | 沙滨的水之精灵 | 206041 | `banrenma_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8D%8A%E4%BA%BA%E9%A9%AC/%E6%B2%99%E6%BB%A8%E7%9A%84%E6%B0%B4%E4%B9%8B%E7%B2%BE%E7%81%B5/release.json) | 未上架 |
 | 卡律布狄斯 | 治愈的红闺 | 202301 | `kalvbudisi_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8D%A1%E5%BE%8B%E5%B8%83%E7%8B%84%E6%96%AF/%E6%B2%BB%E6%84%88%E7%9A%84%E7%BA%A2%E9%97%BA/release.json) | 未上架 |
-| 可畏 | 值日时的春心萌动 | 207053 | `kewei_4` | 待制作 | 未上架 |
+| 可畏 | 值日时的春心萌动 | 207053 | `kewei_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8F%AF%E7%95%8F/%E5%80%BC%E6%97%A5%E6%97%B6%E7%9A%84%E6%98%A5%E5%BF%83%E8%90%8C%E5%8A%A8/release.json) | 未上架 |
 | 可畏 | 纪念印记 | 207055 | `kewei_6` | 待制作 | 未上架 |
 | 君主 | 海滩享受计划 | 299024 | `junzhu_5` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%90%9B%E4%B8%BB/%E6%B5%B7%E6%BB%A9%E4%BA%AB%E5%8F%97%E8%AE%A1%E5%88%92/release.json) | 未上架 |
 | 吸血鬼 | 夜姬的正装? | 201233 | `xixuegui_4` | 待制作 | 未上架 |
