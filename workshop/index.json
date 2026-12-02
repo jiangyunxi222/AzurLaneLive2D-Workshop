@@ -1264,13 +1264,14 @@
     {
       "modelId": "haiyinlixi_2",
       "source": "Live2D/haiyinlixi_2/haiyinlixi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403092,
       "character": "海因里希亲王",
       "skin": "泳池边的救生兔(?)",
       "name": "海因里希亲王（AzurLane） · 泳池边的救生兔(?)",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/海因里希亲王/泳池边的救生兔(？)/release.json"
     },
     {
       "modelId": "heitaizi_2",
