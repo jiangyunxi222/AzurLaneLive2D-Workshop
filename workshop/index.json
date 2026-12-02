@@ -1076,13 +1076,14 @@
     {
       "modelId": "feiteliekaer_3",
       "source": "Live2D/feiteliekaer_3/feiteliekaer_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403142,
       "character": "腓特烈·卡尔",
       "skin": "夏日防晒计划",
       "name": "腓特烈·卡尔（AzurLane） · 夏日防晒计划",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/腓特烈·卡尔/夏日防晒计划/release.json"
     },
     {
       "modelId": "feiteliekaer_4",
