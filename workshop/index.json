@@ -1064,13 +1064,14 @@
     {
       "modelId": "feiteliedadi_4",
       "source": "Live2D/feiteliedadi_4/feiteliedadi_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499023,
       "character": "腓特烈大帝",
       "skin": "红封之礼",
       "name": "腓特烈大帝（AzurLane） · 红封之礼",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/腓特烈大帝/红封之礼/release.json"
     },
     {
       "modelId": "feiteliekaer_3",

@@ -1,0 +1,20 @@
+{
+  "modelId": "feiteliedadi_4",
+  "skinId": 499023,
+  "name": "腓特烈大帝（AzurLane） · 红封之礼",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-499023-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499023-workshop/azurlane_499023_Workshop.wpk",
+    "sha256": "392ba483cfd1a6e01de256bd7bfe8086be6ad764282edf2004a1b66b712038f5",
+    "bytes": 63461167
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499023-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499023-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
