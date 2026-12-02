@@ -1,0 +1,20 @@
+{
+  "modelId": "gezi_2",
+  "skinId": 405071,
+  "name": "Götz von Berlichingen（AzurLane） · 赤红之月的幻想",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-405071-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405071-workshop/azurlane_405071_Workshop.wpk",
+    "sha256": "599bedf9b325dcdd2d743e865c58b5a74aaaa67d30485a2255064a83a08ddee7",
+    "bytes": 42251047
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405071-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405071-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

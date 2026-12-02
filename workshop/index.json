@@ -1176,7 +1176,7 @@
     {
       "modelId": "gezi_2",
       "source": "Live2D/gezi_2/gezi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 405071,
       "character": "Götz von Berlichingen",
       "skin": "赤红之月的幻想",
@@ -1184,7 +1184,8 @@
       "affiliation": "铁血",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/铁血/Götz von Berlichingen/赤红之月的幻想/release.json"
     },
     {
       "modelId": "guandao_2",
