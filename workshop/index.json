@@ -1140,13 +1140,14 @@
     {
       "modelId": "gaoxiong_7",
       "source": "Live2D/gaoxiong_7/gaoxiong_7.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 303117,
       "character": "高雄",
       "skin": "武者的“内在”修养",
       "name": "高雄（AzurLane） · 武者的“内在”修养",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/高雄/武者的“内在”修养/release.json"
     },
     {
       "modelId": "geliqiya_2",
