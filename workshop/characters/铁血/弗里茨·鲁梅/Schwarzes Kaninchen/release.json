@@ -1,0 +1,20 @@
+{
+  "modelId": "fulici_2",
+  "skinId": 407041,
+  "name": "弗里茨·鲁梅（AzurLane） · Schwarzes Kaninchen",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-407041-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-407041-workshop/azurlane_407041_Workshop.wpk",
+    "sha256": "787bc9663d205ade3d477db24a1e8c9685328b7c6a0171b513e266f78a9594bd",
+    "bytes": 28735996
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-407041-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-407041-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

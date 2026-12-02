@@ -1114,13 +1114,14 @@
     {
       "modelId": "fulici_2",
       "source": "Live2D/fulici_2/fulici_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 407041,
       "character": "弗里茨·鲁梅",
       "skin": "Schwarzes Kaninchen",
       "name": "弗里茨·鲁梅（AzurLane） · Schwarzes Kaninchen",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/弗里茨·鲁梅/Schwarzes Kaninchen/release.json"
     },
     {
       "modelId": "gangyishawa_3",

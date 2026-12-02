@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 167 · 测试包 0 · 待制作 104 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 130
+GitHub WPK · 已发布 168 · 测试包 0 · 待制作 103 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 131
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -296,7 +296,7 @@ Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 130
 | 埃姆登 | 黑白的夜之主（HX版） | 402071 | `aimudeng_2_hx` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%A7%86%E7%99%BB/%E9%BB%91%E7%99%BD%E7%9A%84%E5%A4%9C%E4%B9%8B%E4%B8%BB/release-hx.json) | 未上架 |
 | 奥古斯特·冯·帕塞瓦尔 | 与“魔女”的星夜之约 | 499063 | `aogusite_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%A5%A5%E5%8F%A4%E6%96%AF%E7%89%B9%C2%B7%E5%86%AF%C2%B7%E5%B8%95%E5%A1%9E%E7%93%A6%E5%B0%94/%E4%B8%8E%E2%80%9C%E9%AD%94%E5%A5%B3%E2%80%9D%E7%9A%84%E6%98%9F%E5%A4%9C%E4%B9%8B%E7%BA%A6/release.json) | 未上架 |
 | 威悉 | 黯调铅华 | 406012 | `weixi_2` | 待制作 | 未上架 |
-| 弗里茨·鲁梅 | Schwarzes Kaninchen | 407041 | `fulici_2` | 待制作 | 未上架 |
+| 弗里茨·鲁梅 | Schwarzes Kaninchen | 407041 | `fulici_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%BC%97%E9%87%8C%E8%8C%A8%C2%B7%E9%B2%81%E6%A2%85/Schwarzes%20Kaninchen/release.json) | 未上架 |
 | 彼得·史特拉塞 | 节庆的Chronos | 407031 | `shitelasai_2` | 待制作 | 未上架 |
 | 德意志 | 艳阳下的“福利”时间 | 403042 | `deyizhi_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%BE%B7%E6%84%8F%E5%BF%97/%E8%89%B3%E9%98%B3%E4%B8%8B%E7%9A%84%E2%80%9C%E7%A6%8F%E5%88%A9%E2%80%9D%E6%97%B6%E9%97%B4/release.json) | 未上架 |
 | 提尔比茨 | 冰雪消融的夏日 | 405021 | `tierbici_2` | 待制作 | 未上架 |
