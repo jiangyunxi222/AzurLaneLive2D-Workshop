@@ -1,0 +1,20 @@
+{
+  "modelId": "junhe_4",
+  "skinId": 305143,
+  "name": "骏河（AzurLane） · “不情愿”的圣夜祭",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-305143-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305143-workshop/azurlane_305143_Workshop.wpk",
+    "sha256": "6ecec5af33181d10e1c5fd5e7ded0d5efc37174f39f2e9244fdb1538b29d22d3",
+    "bytes": 13092178
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305143-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305143-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

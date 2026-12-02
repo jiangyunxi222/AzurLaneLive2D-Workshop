@@ -1534,13 +1534,14 @@
     {
       "modelId": "junhe_4",
       "source": "Live2D/junhe_4/junhe_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 305143,
       "character": "骏河",
       "skin": "“不情愿”的圣夜祭",
       "name": "骏河（AzurLane） · “不情愿”的圣夜祭",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/骏河/“不情愿”的圣夜祭/release.json"
     },
     {
       "modelId": "junhe_5",
