@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 2,
+  "modelId": "guangrong_3",
+  "skinId": 207062,
+  "initialScene": 0,
+  "initialScale": 0.017,
+  "sourceInitialScale": 0.017,
+  "appliedScaleFactor": 0.034,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      8954.0,
+      7939.0
+    ],
+    "clientOffset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "ArtMesh266",
+    "from": 0,
+    "object": "左上方的月亮",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "transparentDrawables": [
+      "heikuang",
+      "ArtMesh137",
+      "ArtMesh105",
+      "ArtMesh368",
+      "ArtMesh369"
+    ],
+    "drivers": {
+      "heikuang": {
+        "Param103": 1.0
+      },
+      "ArtMesh137": {
+        "menghuan": 0.0
+      },
+      "ArtMesh105": {
+        "menghuan": 0.0
+      },
+      "ArtMesh368": {
+        "Param124": 0.0
+      },
+      "ArtMesh369": {
+        "Param124": 0.0
+      }
+    },
+    "visibleMenuDrawable": "ArtMesh266"
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "unvoicedSourceTouches": {
+    "TouchHead": "touch_head"
+  },
+  "transparentHitMeshes": [],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "Param129",
+      "Param128",
+      "water",
+      "yan"
+    ]
+  },
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param119",
+    "Param120",
+    "Param121",
+    "Param122",
+    "Param146",
+    "Param74",
+    "Paramhua1",
+    "Paramhua2",
+    "Paramhua3",
+    "Paramhuaxz1",
+    "Paramhuaxz2",
+    "expyun1",
+    "expyun2",
+    "expyun3",
+    "water",
+    "yan"
+  ],
+  "showcaseSummary": "原登录和主待机 · 三处角色触框 · 月亮原声菜单",
+  "releaseSummary": "首次导入自动播放原登录并回到主待机。保留三处角色触框，点按左上方的月亮可打开 AzurLane 原声菜单。"
+}

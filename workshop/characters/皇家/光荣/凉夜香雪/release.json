@@ -1,0 +1,20 @@
+{
+  "modelId": "guangrong_3",
+  "skinId": 207062,
+  "name": "光荣（AzurLane） · 凉夜香雪",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-207062-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207062-workshop/azurlane_207062_Workshop.wpk",
+    "sha256": "d05618477cdbe9578ebcf086021dbf405354d53b4fbc57cc036fe6a54688bcd9",
+    "bytes": 10137802
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207062-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207062-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

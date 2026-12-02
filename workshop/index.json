@@ -1240,13 +1240,14 @@
     {
       "modelId": "guangrong_3",
       "source": "Live2D/guangrong_3/guangrong_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 207062,
       "character": "光荣",
       "skin": "凉夜香雪",
       "name": "光荣（AzurLane） · 凉夜香雪",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/光荣/凉夜香雪/release.json"
     },
     {
       "modelId": "hailunna_4",
