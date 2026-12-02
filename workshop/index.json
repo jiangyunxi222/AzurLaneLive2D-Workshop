@@ -1088,7 +1088,7 @@
     {
       "modelId": "feiteliekaer_4",
       "source": "Live2D/feiteliekaer_4/feiteliekaer_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403143,
       "character": "腓特烈·卡尔",
       "skin": "午夜频道",
@@ -1096,7 +1096,8 @@
       "affiliation": "铁血",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/铁血/腓特烈·卡尔/午夜频道/release.json"
     },
     {
       "modelId": "fengyun_4",
