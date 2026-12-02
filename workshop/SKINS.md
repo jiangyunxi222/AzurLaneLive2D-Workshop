@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 172 · 测试包 0 · 待制作 99 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 135
+GitHub WPK · 已发布 173 · 测试包 0 · 待制作 98 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 136
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -120,7 +120,7 @@ Steam 创意工坊 · 已上架 37 · WPK 已发布但未上架 135
 | 不挠 | 慵懒的领航员小姐 | 207122 | `bunao_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E4%B8%8D%E6%8C%A0/%E6%85%B5%E6%87%92%E7%9A%84%E9%A2%86%E8%88%AA%E5%91%98%E5%B0%8F%E5%A7%90/release.json) | 未上架 |
 | 伊丽莎白女王 | Maid·My·Highness | 205015 | `yilishabai_6` | 待制作 | 未上架 |
 | 光荣 | 凉夜香雪 | 207062 | `guangrong_3` | 待制作 | 未上架 |
-| 光辉 | 二人的学习时间 | 207037 | `guanghui_7` | 待制作 | 未上架 |
+| 光辉 | 二人的学习时间 | 207037 | `guanghui_7` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%85%89%E8%BE%89/%E4%BA%8C%E4%BA%BA%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%97%B6%E9%97%B4/release.json) | 未上架 |
 | 光辉 | 幽影徘徊之夜 | 237031 | `guanghui_9` | 待制作 | 未上架 |
 | 前卫 | 摇摆不定的伪装 | 205131 | `qianwei_2` | 待制作 | 未上架 |
 | 半人马 | 沙滨的水之精灵 | 206041 | `banrenma_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8D%8A%E4%BA%BA%E9%A9%AC/%E6%B2%99%E6%BB%A8%E7%9A%84%E6%B0%B4%E4%B9%8B%E7%B2%BE%E7%81%B5/release.json) | 未上架 |

@@ -1214,13 +1214,14 @@
     {
       "modelId": "guanghui_7",
       "source": "Live2D/guanghui_7/guanghui_7.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 207037,
       "character": "光辉",
       "skin": "二人的学习时间",
       "name": "光辉（AzurLane） · 二人的学习时间",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/光辉/二人的学习时间/release.json"
     },
     {
       "modelId": "guanghui_9",
