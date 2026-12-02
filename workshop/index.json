@@ -1226,7 +1226,7 @@
     {
       "modelId": "guanghui_9",
       "source": "Live2D/guanghui_9/guanghui_9.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 237031,
       "character": "光辉",
       "skin": "幽影徘徊之夜",
@@ -1234,7 +1234,8 @@
       "affiliation": "皇家",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/皇家/光辉/幽影徘徊之夜/release.json"
     },
     {
       "modelId": "guangrong_3",

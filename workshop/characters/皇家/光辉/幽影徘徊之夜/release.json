@@ -1,0 +1,20 @@
+{
+  "modelId": "guanghui_9",
+  "skinId": 237031,
+  "name": "光辉（AzurLane） · 幽影徘徊之夜",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-237031-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-237031-workshop/azurlane_237031_Workshop.wpk",
+    "sha256": "72a72f9b8f319c29b8657c52ab131708ec8b870dfa1f693a7c7090efde994f19",
+    "bytes": 58521625
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-237031-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-237031-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
