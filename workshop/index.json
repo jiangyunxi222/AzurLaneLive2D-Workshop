@@ -990,13 +990,14 @@
     {
       "modelId": "dulianglai_2",
       "source": "Live2D/dulianglai_2/dulianglai_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 302251,
       "character": "渡良濑",
       "skin": "不会消失的换装魔法",
       "name": "渡良濑（AzurLane） · 不会消失的换装魔法",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/渡良濑/不会消失的换装魔法/release.json"
     },
     {
       "modelId": "dunkeerke_2",
