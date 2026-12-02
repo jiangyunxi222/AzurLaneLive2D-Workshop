@@ -1,0 +1,20 @@
+{
+  "modelId": "jiuyun_2",
+  "skinId": 302231,
+  "name": "酒匂（AzurLane） · 团子的诱惑",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-302231-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302231-workshop/azurlane_302231_Workshop.wpk",
+    "sha256": "6d131d68f7bca5b419bda5872237ec15e8e4cf46887ebde57f9a8c4bb090ff3f",
+    "bytes": 14001202
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302231-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302231-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

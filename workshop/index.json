@@ -1522,13 +1522,14 @@
     {
       "modelId": "jiuyun_2",
       "source": "Live2D/jiuyun_2/jiuyun_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 302231,
       "character": "酒匂",
       "skin": "团子的诱惑",
       "name": "酒匂（AzurLane） · 团子的诱惑",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/酒匂/团子的诱惑/release.json"
     },
     {
       "modelId": "junhe_4",

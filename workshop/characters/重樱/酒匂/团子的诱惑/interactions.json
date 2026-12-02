@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 2,
+  "modelId": "jiuyun_2",
+  "skinId": 302231,
+  "initialScene": 0,
+  "initialScale": 0.016,
+  "sourceInitialScale": 0.016,
+  "appliedScaleFactor": 0.032,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.2304,
+    "y": 0.2592
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      7499.0,
+      6285.0
+    ],
+    "clientOffset": [
+      80,
+      90,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "lingdang4",
+    "from": 0,
+    "object": "右上方的风铃",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "transparentDrawables": [
+      "ArtMesh425",
+      "ArtMesh428",
+      "ArtMesh429",
+      "ArtMesh",
+      "ArtMesh491"
+    ],
+    "drivers": {
+      "ArtMesh425": {
+        "Param134": 0.0
+      },
+      "ArtMesh428": {
+        "Param132": 0.0
+      },
+      "ArtMesh429": {
+        "Param133": 0.0
+      },
+      "ArtMesh": {
+        "Param211": 0.0
+      },
+      "ArtMesh491": {
+        "Param211": 0.0
+      }
+    },
+    "visibleMenuDrawable": "lingdang4"
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "transparentHitMeshes": [],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "sourceEffects": [
+    {
+      "trigger": "home",
+      "cue": "event:/ui/bell",
+      "delayMs": 300,
+      "channel": 1,
+      "source": "ship_skin_template:302231:l2d_se.home",
+      "asset": {
+        "cue": "bell",
+        "qualifiedCue": "event:/ui/bell",
+        "sourceStreamName": "ui-bell",
+        "sourceSubsong": 134,
+        "bank": {
+          "manifest": "https://line3-patch-blhx.bilibiligame.net/android/hash/$azhash$9$7$456$78ca5bbe7c74c402",
+          "manifestSha256": "cbd5b2049bb299f0d60dd842962ba95ef327b5a33c2979f29fcde96f13cd7bc5",
+          "asset": "cue/se-ui.b",
+          "url": "https://line3-patch-blhx.bilibiligame.net/android/resource/f7d426845b851a5c7f1dd5f16790dd07",
+          "md5": "f7d426845b851a5c7f1dd5f16790dd07",
+          "sha256": "6cc101239c0bfa5d894eb109f4a550fbbeaeec5db44c2d7373ddbcb08990f627",
+          "bytes": 4500704
+        },
+        "file": "home-bell.wav",
+        "sha256": "88f96081254620f8f7a2cca57d68be1f5603532ae48d1e4b7c81986b0b5dba34",
+        "bytes": 448044,
+        "pcm": {
+          "rateHz": 48000,
+          "channels": 2,
+          "frames": 112000,
+          "bits": 16
+        },
+        "decoder": {
+          "name": "vgmstream-cli",
+          "release": "r2168",
+          "installerSha256": "692d45070852a35c1fa42726aa3c9de528e44eec925d37d99b1074256b99a229",
+          "link": "https://github.com/vgmstream/vgmstream/releases/tag/r2168"
+        }
+      }
+    }
+  ],
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "Param121",
+      "Param116",
+      "Param126",
+      "Param117"
+    ]
+  },
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param144",
+    "Param145"
+  ],
+  "showcaseSummary": "原登录和主待机 · 三处角色触框 · 风铃原声菜单",
+  "releaseSummary": "首次导入自动播放原登录并回到主待机。保留三处角色触框，点按右上方的风铃可打开 AzurLane 原声菜单。"
+}
