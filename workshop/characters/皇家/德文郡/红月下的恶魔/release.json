@@ -1,0 +1,20 @@
+{
+  "modelId": "dewenjun_2",
+  "skinId": 203131,
+  "name": "德文郡（AzurLane） · 红月下的恶魔",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-203131-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-203131-workshop/azurlane_203131_Workshop.wpk",
+    "sha256": "293d370a3c63b475e710b3aa3a0c254ab219460838b5a524ffa5d06ea11dc549",
+    "bytes": 30188644
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-203131-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-203131-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

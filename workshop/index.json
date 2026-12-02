@@ -942,13 +942,14 @@
     {
       "modelId": "dewenjun_2",
       "source": "Live2D/dewenjun_2/dewenjun_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 203131,
       "character": "德文郡",
       "skin": "红月下的恶魔",
       "name": "德文郡（AzurLane） · 红月下的恶魔",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/德文郡/红月下的恶魔/release.json"
     },
     {
       "modelId": "deyizhi_3",
