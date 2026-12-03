@@ -1,0 +1,20 @@
+{
+  "modelId": "ougen_5",
+  "skinId": 403034,
+  "name": "欧根亲王（AzurLane） · Final Lap",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-403034-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403034-workshop/azurlane_403034_Workshop.wpk",
+    "sha256": "d3a14c288ec1eba1fcd7b17af447ecc26631c60e07eb85fbab2ca61eafde042b",
+    "bytes": 11394937
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403034-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403034-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

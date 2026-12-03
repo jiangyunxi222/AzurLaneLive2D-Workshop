@@ -2118,13 +2118,14 @@
     {
       "modelId": "ougen_5",
       "source": "Live2D/ougen_5/ougen_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403034,
       "character": "欧根亲王",
       "skin": "Final Lap",
       "name": "欧根亲王（AzurLane） · Final Lap",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/欧根亲王/Final Lap/release.json"
     },
     {
       "modelId": "ougen_6",
