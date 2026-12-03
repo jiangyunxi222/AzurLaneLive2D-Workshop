@@ -17,5 +17,10 @@
   "verified": [
     "LuvPet Android 模拟器拖动与松手行为",
     "Live2DViewerEX Android 三个左侧控件端点反拖、轻点保值与开关复测"
-  ]
+  ],
+  "steam": {
+    "id": "3849993906",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849993906",
+    "sourceWpkSha256": "5cf79c77e0716e992c6f61cc7e27078e505113fcb2b477189d1627ec5e56c393"
+  }
 }

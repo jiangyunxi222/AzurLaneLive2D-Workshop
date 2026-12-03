@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 192 · 测试包 0 · 待制作 79 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 145
+Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 144
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -81,7 +81,7 @@ Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 145
 | 圣路易斯 | 春之华（HX版） | 102131 | `shengluyisi_2_hx` | 待制作 | 未上架 |
 | 圣路易斯 | 雪下之饮 | 102132 | `shengluyisi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%9B%AA%E4%B8%8B%E4%B9%8B%E9%A5%AE/release.json) | 未上架 |
 | 圣路易斯 | Luxury Handle | 102133 | `shengluyisi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/Luxury%20Handle/release.json) | 未上架 |
-| 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%82%AE%E8%BD%AE%E4%B8%8A%E7%9A%84%E8%AF%B1%E4%BA%BA%E5%8D%88%E5%90%8E/release.json) | 未上架 |
+| 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%82%AE%E8%BD%AE%E4%B8%8A%E7%9A%84%E8%AF%B1%E4%BA%BA%E5%8D%88%E5%90%8E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849993906) |
 | 埃塞克斯 | Craft Fairytail | 107092 | `aisaikesi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%A1%9E%E5%85%8B%E6%96%AF/Craft%20Fairytail/release.json) | 未上架 |
 | 埃尔德里奇 | 正月的牵手 | 101263 | `aierdeliqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%B0%94%E5%BE%B7%E9%87%8C%E5%A5%87/%E6%AD%A3%E6%9C%88%E7%9A%84%E7%89%B5%E6%89%8B/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849527898) |
 | 埃尔德里奇 | 喵喵偶像团？ | 101264 | `aierdeliqi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%B0%94%E5%BE%B7%E9%87%8C%E5%A5%87/%E5%96%B5%E5%96%B5%E5%81%B6%E5%83%8F%E5%9B%A2%EF%BC%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849528098) |
