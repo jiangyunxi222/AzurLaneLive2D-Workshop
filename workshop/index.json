@@ -2032,13 +2032,14 @@
     {
       "modelId": "mojiaduoer_3",
       "source": "Live2D/mojiaduoer_3/mojiaduoer_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 901072,
       "character": "莫加多尔",
       "skin": "嗅诊的护理天使",
       "name": "莫加多尔（AzurLane） · 嗅诊的护理天使",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/莫加多尔/嗅诊的护理天使/release.json"
     },
     {
       "modelId": "mojiaduoer_4",
