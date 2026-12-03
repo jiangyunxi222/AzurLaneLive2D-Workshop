@@ -1972,13 +1972,14 @@
     {
       "modelId": "meikelunbao_2",
       "source": "Live2D/meikelunbao_2/meikelunbao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499101,
       "character": "梅克伦堡",
       "skin": "作茧自缚",
       "name": "梅克伦堡（AzurLane） · 作茧自缚",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/梅克伦堡/作茧自缚/release.json"
     },
     {
       "modelId": "meiyinci_3",
