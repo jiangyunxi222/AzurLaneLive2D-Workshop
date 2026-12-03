@@ -1910,13 +1910,14 @@
     {
       "modelId": "luyijiushi_2",
       "source": "Live2D/luyijiushi_2/luyijiushi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 899011,
       "character": "路易九世",
       "skin": "华服的圣骑士",
       "name": "路易九世（AzurLane） · 华服的圣骑士",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/路易九世/华服的圣骑士/release.json"
     },
     {
       "modelId": "luyijiushi_4",

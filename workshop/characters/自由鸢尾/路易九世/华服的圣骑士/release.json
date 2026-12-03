@@ -1,0 +1,20 @@
+{
+  "modelId": "luyijiushi_2",
+  "skinId": 899011,
+  "name": "路易九世（AzurLane） · 华服的圣骑士",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-899011-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899011-workshop/azurlane_899011_Workshop.wpk",
+    "sha256": "a48fcafa05c7d61607c82c61c1d0a6c1591c7d220dd1dca4bd117512b7ea9ab4",
+    "bytes": 10187177
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899011-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-899011-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
