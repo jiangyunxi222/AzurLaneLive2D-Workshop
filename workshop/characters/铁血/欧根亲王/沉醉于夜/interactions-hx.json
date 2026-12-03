@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 2,
+  "variant": "hx",
+  "modelId": "ougen_6_hx",
+  "skinId": 403035,
+  "initialScene": 0,
+  "initialScale": 0.017,
+  "sourceInitialScale": 0.017,
+  "appliedScaleFactor": 0.034,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": -0.20596154,
+    "y": 0.47076923
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      8000.0
+    ],
+    "cubismPixelsPerUnit": 388.9158935546875,
+    "clientOffset": [
+      -35,
+      80,
+      0
+    ],
+    "clientScale": 52
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 130000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-206",
+      "sourceRule": 206,
+      "gesture": "held-drag",
+      "sourceGesture": "DRAG_TIME_ACTION",
+      "mesh": "TouchDrag",
+      "from": [
+        0
+      ],
+      "motion": "touch_drag",
+      "to": null,
+      "priority": 12,
+      "thresholdExclusive": 0.75,
+      "holdMs": 500,
+      "accumulatesWithinContact": true
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 206,
+      "mesh": "TouchDrag",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag",
+          "axis": 1,
+          "distance": -130,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.0005192307692307692
+        }
+      ],
+      "smoothMs": 200,
+      "lingerMs": 200,
+      "releaseMs": 200,
+      "resetOnRelease": true,
+      "runtimeInputCarriers": [
+        "shoujbd"
+      ]
+    }
+  ],
+  "toggles": [],
+  "acceptancePaths": [
+    {
+      "id": "wine-glass",
+      "routes": [
+        "client-206"
+      ]
+    }
+  ],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "transparentHitMeshes": [],
+  "extraActions": [
+    "touch_special"
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "ArtMesh173",
+    "from": 0,
+    "object": "左侧吧台上的花饰",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "ArtMesh185",
+    "visibleMenuDrawable": "ArtMesh173",
+    "transparentDrawables": [
+      "ArtMesh108",
+      "ArtMesh114",
+      "ArtMesh136",
+      "ArtMesh363",
+      "ArtMesh132",
+      "ArtMesh336",
+      "ArtMesh366",
+      "ArtMesh414"
+    ],
+    "standbyClearParameters": [
+      "heikuang",
+      "FG_Black",
+      "FG_White",
+      "BG_Black",
+      "huangguang",
+      "BG_White",
+      "jbeiguang"
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "hxTouchPolicy": {
+    "bodyMeshes": [
+      "TouchSpecial",
+      "TouchBody"
+    ],
+    "suppressedCue": "touch2",
+    "source": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L379-L409"
+  },
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "sourceVoiceEventIndices": {
+    "login": [
+      1,
+      2
+    ],
+    "mission": [
+      1,
+      2
+    ],
+    "mission_complete": [
+      1,
+      2
+    ],
+    "mail": [
+      1,
+      2
+    ],
+    "home": [
+      0,
+      2
+    ],
+    "wedding": [
+      1,
+      2
+    ],
+    "complete": [
+      1,
+      2
+    ],
+    "main_1": [
+      1,
+      2
+    ],
+    "main_2": [
+      1,
+      2
+    ],
+    "main_3": [
+      1,
+      2
+    ],
+    "touch_body": [
+      1,
+      2
+    ]
+  },
+  "sourceVoiceTiming": {
+    "markersMs": {
+      "login": 2867,
+      "mission": 500,
+      "mission_complete": 467,
+      "mail": 500,
+      "home": 0,
+      "wedding": 500,
+      "complete": 500,
+      "main_1": 467,
+      "main_2": 167,
+      "main_3": 500,
+      "touch_body": 500
+    },
+    "source": "CN Unity OnAnimEvent"
+  },
+  "sourceSemantics": {
+    "thresholdHold": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L983-L1020",
+    "signedRange": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L907-L925"
+  },
+  "controllerSceneWitnesses": {
+    "TouchDrag": "ArtMesh419"
+  },
+  "showcaseSummary": "夜景吧台 · 酒杯上拉停留 · 花饰原声菜单",
+  "releaseSummary": "在原酒杯触框向上拖动，在原阈值内累计半秒以上触发原动作。点击左侧吧台的花饰打开 AzurLane 原声菜单。",
+  "timingCarrier": "lquncji",
+  "timingPeriodMs": 1500,
+  "timingVariables": {
+    "contact": "ougen_night_contact",
+    "dwell": "ougen_night_dwell",
+    "busy": "ougen_night_busy"
+  }
+}
