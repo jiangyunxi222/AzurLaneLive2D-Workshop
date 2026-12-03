@@ -2156,13 +2156,14 @@
     {
       "modelId": "ougen_8",
       "source": "Live2D/ougen_8/ougen_8.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403037,
       "character": "欧根亲王",
       "skin": "微醺与试探的距离",
       "name": "欧根亲王（AzurLane） · 微醺与试探的距离",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/欧根亲王/微醺与试探的距离/release.json"
     },
     {
       "modelId": "ouruola_4",

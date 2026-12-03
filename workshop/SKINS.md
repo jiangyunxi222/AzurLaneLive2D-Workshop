@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 208 · 测试包 0 · 待制作 63 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 151
+GitHub WPK · 已发布 209 · 测试包 0 · 待制作 62 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 152
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -308,7 +308,7 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 151
 | 欧根亲王 | Final Lap | 403034 | `ougen_5` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/Final%20Lap/release.json) | 未上架 |
 | 欧根亲王 | 沉醉于夜 | 403035 | `ougen_6` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/%E6%B2%89%E9%86%89%E4%BA%8E%E5%A4%9C/release.json) | 未上架 |
 | 欧根亲王 | 沉醉于夜（HX版） | 403035 | `ougen_6_hx` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/%E6%B2%89%E9%86%89%E4%BA%8E%E5%A4%9C/release-hx.json) | 未上架 |
-| 欧根亲王 | 微醺与试探的距离 | 403037 | `ougen_8` | 待制作 | 未上架 |
+| 欧根亲王 | 微醺与试探的距离 | 403037 | `ougen_8` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/%E5%BE%AE%E9%86%BA%E4%B8%8E%E8%AF%95%E6%8E%A2%E7%9A%84%E8%B7%9D%E7%A6%BB/release.json) | 未上架 |
 | 海因里希亲王 | 泳池边的救生兔(?) | 403092 | `haiyinlixi_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%B5%B7%E5%9B%A0%E9%87%8C%E5%B8%8C%E4%BA%B2%E7%8E%8B/%E6%B3%B3%E6%B1%A0%E8%BE%B9%E7%9A%84%E6%95%91%E7%94%9F%E5%85%94%28%EF%BC%9F%29/release.json) | 未上架 |
 | 罗恩 | 苍翠的安眠曲 | 499012 | `luoen_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E7%BD%97%E6%81%A9/%E8%8B%8D%E7%BF%A0%E7%9A%84%E5%AE%89%E7%9C%A0%E6%9B%B2/release.json) | 未上架 |
 | 美因茨 | 静雅之所的安逸 | 499033 | `meiyinci_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E7%BE%8E%E5%9B%A0%E8%8C%A8/%E9%9D%99%E9%9B%85%E4%B9%8B%E6%89%80%E7%9A%84%E5%AE%89%E9%80%B8/release.json) | 未上架 |

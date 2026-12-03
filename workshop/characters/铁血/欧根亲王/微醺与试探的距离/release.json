@@ -1,0 +1,20 @@
+{
+  "modelId": "ougen_8",
+  "skinId": 403037,
+  "name": "欧根亲王（AzurLane） · 微醺与试探的距离",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-403037-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403037-workshop/azurlane_403037_Workshop.wpk",
+    "sha256": "bcdfb8478edb76599e429576c25dcda0dc2b8aa7acf8167b107fbcde17d697e4",
+    "bytes": 66697493
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403037-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403037-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
