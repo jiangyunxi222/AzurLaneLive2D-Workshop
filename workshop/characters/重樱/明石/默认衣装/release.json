@@ -1,0 +1,20 @@
+{
+  "modelId": "mingshi",
+  "skinId": 312010,
+  "name": "明石（AzurLane） · 默认衣装",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-312010-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-312010-workshop/azurlane_312010_Workshop.wpk",
+    "sha256": "9ce87aac45c81c61953f7ebbfeb858503b5bcbe9e1df686628a15b28de62d560",
+    "bytes": 3958532
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-312010-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-312010-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

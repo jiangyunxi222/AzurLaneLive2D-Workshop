@@ -2008,13 +2008,14 @@
     {
       "modelId": "mingshi",
       "source": "Live2D/mingshi/mingshi.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 312010,
       "character": "明石",
       "skin": "默认衣装",
       "name": "明石（AzurLane） · 默认衣装",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/明石/默认衣装/release.json"
     },
     {
       "modelId": "mojiaduoer_2",

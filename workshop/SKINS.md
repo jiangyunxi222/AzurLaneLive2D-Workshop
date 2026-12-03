@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 199 · 测试包 0 · 待制作 72 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 151
+GitHub WPK · 已发布 200 · 测试包 0 · 待制作 71 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 152
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -238,7 +238,7 @@ Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 151
 | 岛风 | 最速兔兔的邀请函(?) | 301291 | `daofeng_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B2%9B%E9%A3%8E/%E6%9C%80%E9%80%9F%E5%85%94%E5%85%94%E7%9A%84%E9%82%80%E8%AF%B7%E5%87%BD%28%EF%BC%9F%29/release.json) | 未上架 |
 | 岛风 | 不思议国度的白兔 | 301292 | `daofeng_5` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B2%9B%E9%A3%8E/%E4%B8%8D%E6%80%9D%E8%AE%AE%E5%9B%BD%E5%BA%A6%E7%9A%84%E7%99%BD%E5%85%94/release.json) | 未上架 |
 | 岛风 | 不思议国度的白兔（HX版） | 301292 | `daofeng_5_hx` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B2%9B%E9%A3%8E/%E4%B8%8D%E6%80%9D%E8%AE%AE%E5%9B%BD%E5%BA%A6%E7%9A%84%E7%99%BD%E5%85%94/release-hx.json) | 未上架 |
-| 明石 | 默认衣装 | 312010 | `mingshi` | 待制作 | 未上架 |
+| 明石 | 默认衣装 | 312010 | `mingshi` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%98%8E%E7%9F%B3/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | 未上架 |
 | 樫野 | 温泉放松时间 | 319011 | `jianye_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%A8%AB%E9%87%8E/%E6%B8%A9%E6%B3%89%E6%94%BE%E6%9D%BE%E6%97%B6%E9%97%B4/release.json) | 未上架 |
 | 樫野 | 温泉放松时间（HX版） | 319011 | `jianye_2_hx` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%A8%AB%E9%87%8E/%E6%B8%A9%E6%B3%89%E6%94%BE%E6%9D%BE%E6%97%B6%E9%97%B4/release-hx.json) | 未上架 |
 | 樫野 | 绊倒的迷糊女仆 | 319012 | `jianye_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%A8%AB%E9%87%8E/%E7%BB%8A%E5%80%92%E7%9A%84%E8%BF%B7%E7%B3%8A%E5%A5%B3%E4%BB%86/release.json) | 未上架 |
