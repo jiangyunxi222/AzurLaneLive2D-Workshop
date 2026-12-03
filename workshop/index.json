@@ -2278,13 +2278,14 @@
     {
       "modelId": "qisheng_2",
       "source": "Live2D/qisheng_2/qisheng_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 1102011,
       "character": "七省",
       "skin": "相依偎的温度",
       "name": "七省（AzurLane） · 相依偎的温度",
       "affiliation": "风帆",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/风帆/七省/相依偎的温度/release.json"
     },
     {
       "modelId": "qiye_10",
