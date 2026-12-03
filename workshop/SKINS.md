@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 215 · 测试包 0 · 待制作 56 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 158
+GitHub WPK · 已发布 216 · 测试包 0 · 待制作 55 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 159
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -177,7 +177,7 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 158
 | 莫加多尔 | 静谧一隅的燥热 | 901071 | `mojiaduoer_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E9%9D%99%E8%B0%A7%E4%B8%80%E9%9A%85%E7%9A%84%E7%87%A5%E7%83%AD/release.json) | 未上架 |
 | 莫加多尔 | 嗅诊的护理天使 | 901072 | `mojiaduoer_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E5%97%85%E8%AF%8A%E7%9A%84%E6%8A%A4%E7%90%86%E5%A4%A9%E4%BD%BF/release.json) | 未上架 |
 | 莫加多尔 | 共坠的渴慕 | 901073 | `mojiaduoer_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E5%85%B1%E5%9D%A0%E7%9A%84%E6%B8%B4%E6%85%95/release.json) | 未上架 |
-| 让·巴尔 | 秘密的Après midi | 905012 | `rangbaer_3` | 待制作 | 未上架 |
+| 让·巴尔 | 秘密的Après midi | 905012 | `rangbaer_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%AE%A9%C2%B7%E5%B7%B4%E5%B0%94/%E7%A7%98%E5%AF%86%E7%9A%84Apr%C3%A8s%20midi/release.json) | 未上架 |
 | 让·巴尔 | 舶刀Première neige | 905013 | `rangbaer_4` | 待制作 | 未上架 |
 | 让·巴尔 | 灯映星展 | 905014 | `rangbaer_5` | 待制作 | 未上架 |
 | 霞飞 | 祝福的起步冲刺 | 907013 | `xiafei_4` | 待制作 | 未上架 |

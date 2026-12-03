@@ -1,0 +1,20 @@
+{
+  "modelId": "rangbaer_3",
+  "skinId": 905012,
+  "name": "让·巴尔（AzurLane） · 秘密的Après midi",
+  "affiliation": "维希教廷",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-905012-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905012-workshop/azurlane_905012_Workshop.wpk",
+    "sha256": "b09c2bf8d6c9d7339eea560514b1f9c0277206d8cd30efa99a6529f3e99882d2",
+    "bytes": 9167410
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905012-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905012-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

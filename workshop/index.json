@@ -2340,13 +2340,14 @@
     {
       "modelId": "rangbaer_3",
       "source": "Live2D/rangbaer_3/rangbaer_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 905012,
       "character": "让·巴尔",
       "skin": "秘密的Après midi",
       "name": "让·巴尔（AzurLane） · 秘密的Après midi",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/让·巴尔/秘密的Après midi/release.json"
     },
     {
       "modelId": "rangbaer_4",
