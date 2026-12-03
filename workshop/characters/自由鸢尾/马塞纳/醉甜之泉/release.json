@@ -1,0 +1,20 @@
+{
+  "modelId": "masaina_2",
+  "skinId": 804011,
+  "name": "马塞纳（AzurLane） · 醉甜之泉",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-804011-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-804011-workshop/azurlane_804011_Workshop.wpk",
+    "sha256": "d0ddbc24d4d97dc15b944b4e2df082bf75cfb638bdbc047500d65e7180c4c632",
+    "bytes": 31271502
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-804011-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-804011-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

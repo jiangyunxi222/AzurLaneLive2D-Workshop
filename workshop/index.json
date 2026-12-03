@@ -1960,13 +1960,14 @@
     {
       "modelId": "masaina_2",
       "source": "Live2D/masaina_2/masaina_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 804011,
       "character": "马塞纳",
       "skin": "醉甜之泉",
       "name": "马塞纳（AzurLane） · 醉甜之泉",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/马塞纳/醉甜之泉/release.json"
     },
     {
       "modelId": "meikelunbao_2",
