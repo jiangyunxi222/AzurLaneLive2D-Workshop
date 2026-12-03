@@ -1848,7 +1848,7 @@
     {
       "modelId": "longfeng_2_hx",
       "source": "Live2D/longfeng_2_hx/longfeng_2_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 306071,
       "character": "龙凤",
       "skin": "凤舞新年",
@@ -1856,7 +1856,8 @@
       "voiceListed": true,
       "name": "龙凤（AzurLane） · 凤舞新年（HX版）",
       "variant": "hx",
-      "variantOf": "longfeng_2"
+      "variantOf": "longfeng_2",
+      "entry": "characters/重樱/龙凤/凤舞新年/release-hx.json"
     },
     {
       "modelId": "longwu_2",

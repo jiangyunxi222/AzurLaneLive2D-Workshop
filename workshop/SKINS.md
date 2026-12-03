@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 189 · 测试包 0 · 待制作 82 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 142
+GitHub WPK · 已发布 190 · 测试包 0 · 待制作 81 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 143
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -266,7 +266,7 @@ Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 142
 | 骏河 | “不情愿”的圣夜祭 | 305143 | `junhe_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%AA%8F%E6%B2%B3/%E2%80%9C%E4%B8%8D%E6%83%85%E6%84%BF%E2%80%9D%E7%9A%84%E5%9C%A3%E5%A4%9C%E7%A5%AD/release.json) | 未上架 |
 | 高雄 | 武者的“内在”修养 | 303117 | `gaoxiong_7` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%AB%98%E9%9B%84/%E6%AD%A6%E8%80%85%E7%9A%84%E2%80%9C%E5%86%85%E5%9C%A8%E2%80%9D%E4%BF%AE%E5%85%BB/release.json) | 未上架 |
 | 龙凤 | 凤舞新年 | 306071 | `longfeng_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%BE%99%E5%87%A4/%E5%87%A4%E8%88%9E%E6%96%B0%E5%B9%B4/release.json) | 未上架 |
-| 龙凤 | 凤舞新年（HX版） | 306071 | `longfeng_2_hx` | 待制作 | 未上架 |
+| 龙凤 | 凤舞新年（HX版） | 306071 | `longfeng_2_hx` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%BE%99%E5%87%A4/%E5%87%A4%E8%88%9E%E6%96%B0%E5%B9%B4/release-hx.json) | 未上架 |
 
 ## 铁血
 

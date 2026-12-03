@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 2,
+  "modelId": "longfeng_2_hx",
+  "skinId": 306071,
+  "initialScene": 0,
+  "initialScale": 0.023,
+  "sourceInitialScale": 0.023,
+  "appliedScaleFactor": 0.046,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": -0.10764,
+    "y": 0.10764
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      5433.0,
+      7000.0
+    ],
+    "clientOffset": [
+      -26,
+      26,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "voice_plaque",
+    "from": 0,
+    "object": "石台下方的小语音牌",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": null,
+        "label": "摸头"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "niaoju",
+    "transparentDrawables": [
+      "square_black5",
+      "square_black6"
+    ],
+    "drivers": {
+      "square_black5": {
+        "ParamBaseT": 0.0
+      },
+      "square_black6": {
+        "ParamCoverT": 0.0
+      }
+    },
+    "standbyTransitionDefaults": {
+      "ParamBaseT": 0.0,
+      "ParamCoverT": 0.0,
+      "ParamModelPositionX": 0.0,
+      "ParamModelPositionY": 0.0,
+      "ParamModelScale": 0.0,
+      "ParamHudiePositionX": 0.0,
+      "ParamHudiePositionY2": 0.0,
+      "ParamHudieFlyY": 0.0,
+      "ParamHudieShijiaoX": 0.0,
+      "ParamHudieShijiao": 0.0,
+      "ParamHudieShan": 0.0,
+      "ParamHudieAngel": 0.0,
+      "ParamHudieScale": 0.0,
+      "ParamHudieAlpha": 0.0,
+      "ParamCircleLightAlpha": 0.0,
+      "ParamCircleLightScale": 0.0
+    },
+    "visibleMenuDrawable": "voice_plaque",
+    "androidResidualEvidence": {
+      "ParamModelPositionX": -59.327606,
+      "ParamModelPositionY": 28.587904,
+      "ParamModelScale": 30.0,
+      "ParamHudieAlpha": 1.0,
+      "observedState": "原首登结束进入 loop 后角色和原头部触框仍在画面之外。",
+      "observedVariant": "普通版"
+    }
+  },
+  "backgroundLoop": "effect",
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "ParamCaoYaoFrontL",
+      "ParamZhiRYao",
+      "ParamJianFu1Yao"
+    ]
+  },
+  "suspendOverlappingAmbient": true,
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "ParamMJD2WXYAngel"
+  ],
+  "showcaseSummary": "独立 HX 包 · 摄影镜头归位 · 三处原触框 · 石台语音牌",
+  "releaseSummary": "独立 HX 版保留首登及鸟居待机。特殊触点按 HX 客户端规则进入普通闲聊池。点按石台下方的语音牌可打开 AzurLane 原声菜单。",
+  "hxSpecialTouch": {
+    "mesh": "TouchSpecial",
+    "actionGroup": "body_touch",
+    "cuePool": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "source": "AssistantInfo.getAssistantTouchEvents remaps TouchSpecial to GetShipTouchEvents when HXSet.isHx()"
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "source": "GetShipTouchEvents"
+  },
+  "unvoicedSourceTouches": {
+    "TouchHead": "touch_head"
+  },
+  "nativeMenuPlaque": {
+    "id": "longfeng_2_hx_voice_plaque",
+    "centerInRootModel": {
+      "x": -1.22,
+      "y": 9.25
+    },
+    "manifest": "voice-plaque.model.json",
+    "originalOverhangGuards": [
+      "jieti",
+      "stone2"
+    ],
+    "sourceEvidence": "原 TouchBody 覆盖原画面。新增语音牌位于原触框下方。"
+  }
+}

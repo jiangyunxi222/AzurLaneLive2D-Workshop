@@ -1,0 +1,22 @@
+{
+  "modelId": "longfeng_2_hx",
+  "skinId": 306071,
+  "name": "龙凤（AzurLane） · 凤舞新年（HX版）",
+  "affiliation": "重樱",
+  "variant": "hx",
+  "variantOf": "longfeng_2",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-306071-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-306071-hx-workshop/azurlane_306071_HX_Workshop.wpk",
+    "sha256": "9d7b974035a5e327c36818d4c2d3db6bb670baf8bb12ebd7279af255223fc652",
+    "bytes": 13893706
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-306071-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-306071-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
