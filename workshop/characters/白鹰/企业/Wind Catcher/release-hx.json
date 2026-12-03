@@ -1,0 +1,22 @@
+{
+  "modelId": "qiye_7_hx",
+  "skinId": 107066,
+  "name": "企业（AzurLane） · Wind Catcher（HX版）",
+  "affiliation": "白鹰",
+  "variant": "hx",
+  "variantOf": "qiye_7",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-107066-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107066-hx-workshop/azurlane_107066_HX_Workshop.wpk",
+    "sha256": "616cb0c37d7ab39aac2ebb4209e1bfbc1fae5c29456052bb006b0ad578b97f6a",
+    "bytes": 11414700
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107066-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-107066-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
