@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 2,
+  "modelId": "qibolin_2",
+  "skinId": 407011,
+  "initialScene": 0,
+  "initialScale": 0.021,
+  "sourceInitialScale": 0.021,
+  "appliedScaleFactor": 0.042,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.11151,
+    "y": -0.26605385
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      3100.0,
+      3100.0
+    ],
+    "cubismPixelsPerUnit": 169.1216583251953,
+    "clientOffset": [
+      15.34,
+      -36.6,
+      0
+    ],
+    "clientScale": 52
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "transparentHitMeshes": [],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "paokou",
+    "from": 0,
+    "object": "右上方机械舰装的炮口",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": false,
+    "backgroundDrawable": "jz_10_1",
+    "visibleMenuDrawable": "paokou",
+    "transparentDrawables": [],
+    "standbyClearParameters": []
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "unvoicedSourceTouch": {
+    "mesh": "TouchHead",
+    "motion": "touch_head",
+    "baseBank": "cv-40701",
+    "searchedStreams": 29,
+    "reason": "源触框落在右侧啾啾。皮肤原声无摸头条目，角色共享银行中也无该录音。"
+  },
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "ParamAse1",
+    "ParamAse2",
+    "ParamAse3",
+    "ParamAse4",
+    "ParamLighting2",
+    "ParamMJEye2",
+    "ParamParticular"
+  ],
+  "showcaseSummary": "原待机 · 点击右侧啾啾 · 舰装炮口原声菜单",
+  "releaseSummary": "首次导入播放原登录后回到主待机。右侧啾啾保留原点击动作，点右上方机械舰装的炮口可打开 AzurLane 原声菜单。"
+}

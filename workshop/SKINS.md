@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 212 · 测试包 0 · 待制作 59 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 155
+GitHub WPK · 已发布 213 · 测试包 0 · 待制作 58 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 156
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -320,7 +320,7 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 155
 | 阿达尔伯特亲王 | 浴室中的小小意外 | 403102 | `adaerbote_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846613136) |
 | 雷根斯堡 | 暗之龙，光之岸 | 402101 | `Leigensibao_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%9B%B7%E6%A0%B9%E6%96%AF%E5%A0%A1/%E6%9A%97%E4%B9%8B%E9%BE%99%EF%BC%8C%E5%85%89%E4%B9%8B%E5%B2%B8/release.json) | 未上架 |
 | 鲁普雷希特亲王 | 腾龙戏春？ | 499071 | `lupuleixite_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%B2%81%E6%99%AE%E9%9B%B7%E5%B8%8C%E7%89%B9%E4%BA%B2%E7%8E%8B/%E8%85%BE%E9%BE%99%E6%88%8F%E6%98%A5%EF%BC%9F/release.json) | 未上架 |
-| 齐柏林伯爵 | 沙滩上的乌尔德 | 407011 | `qibolin_2` | 待制作 | 未上架 |
+| 齐柏林伯爵 | 沙滩上的乌尔德 | 407011 | `qibolin_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%BD%90%E6%9F%8F%E6%9E%97%E4%BC%AF%E7%88%B5/%E6%B2%99%E6%BB%A9%E4%B8%8A%E7%9A%84%E4%B9%8C%E5%B0%94%E5%BE%B7/release.json) | 未上架 |
 
 ## 风帆
 

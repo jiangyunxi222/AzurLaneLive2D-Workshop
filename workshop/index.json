@@ -2254,13 +2254,14 @@
     {
       "modelId": "qibolin_2",
       "source": "Live2D/qibolin_2/qibolin_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 407011,
       "character": "齐柏林伯爵",
       "skin": "沙滩上的乌尔德",
       "name": "齐柏林伯爵（AzurLane） · 沙滩上的乌尔德",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/齐柏林伯爵/沙滩上的乌尔德/release.json"
     },
     {
       "modelId": "qiershazhi_2",
