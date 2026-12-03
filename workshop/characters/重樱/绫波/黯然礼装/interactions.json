@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 2,
+  "modelId": "lingbo_10",
+  "skinId": 331051,
+  "initialScene": 0,
+  "initialScale": 0.029,
+  "sourceInitialScale": 0.029,
+  "appliedScaleFactor": 0.058,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.0,
+    "y": -0.3654
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      7600.0,
+      7168.0
+    ],
+    "clientOffset": [
+      0,
+      -70,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "ArtMesh438",
+    "from": 0,
+    "object": "画面左侧长靴的脚面",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "ArtMesh203",
+    "transparentDrawables": [
+      "ArtMesh406",
+      "ArtMesh407",
+      "ArtMesh408",
+      "ArtMesh409",
+      "ArtMesh452",
+      "ArtMesh453",
+      "ArtMesh454",
+      "ArtMesh455"
+    ],
+    "drivers": {
+      "ArtMesh406": {
+        "ParamHKCX": 0.0
+      },
+      "ArtMesh407": {
+        "ParamHKCX": 0.0
+      },
+      "ArtMesh408": {
+        "ParamHKCX": 0.0,
+        "ParamHKB": 30.0
+      },
+      "ArtMesh409": {
+        "ParamHKCX": 0.0,
+        "ParamHKB": 30.0
+      },
+      "ArtMesh452": {
+        "ParamHKCX": 0.0
+      },
+      "ArtMesh453": {
+        "ParamHKCX": 0.0
+      },
+      "ArtMesh454": {
+        "ParamHKCX": 0.0
+      },
+      "ArtMesh455": {
+        "ParamHKCX": 0.0
+      }
+    },
+    "standbyTransitionDefaults": {
+      "ParamHKCX": 0.0,
+      "ParamHKB": 30.0,
+      "ParamHKXKS": 0.0,
+      "Paramdl": 0.0,
+      "ParamZLT": 0.0,
+      "ParamMRT": 0.0
+    },
+    "visibleMenuDrawable": "ArtMesh438"
+  },
+  "backgroundLoop": "effect",
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "ParamHHFW",
+      "ParamQJY",
+      "ParamLANGUAGN"
+    ]
+  },
+  "suspendOverlappingAmbient": true,
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.08,
+    "Items": [
+      {
+        "Id": "ParamEyeBallX",
+        "Axis": 0,
+        "Min": -0.2,
+        "Max": 0.2,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallY",
+        "Axis": 1,
+        "Min": -1.0,
+        "Max": 1.0,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "transparentHitMeshes": [],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "ParamHHFW",
+    "ParamHRS"
+  ],
+  "showcaseSummary": "原登录及楼梯主场景 · 三处原触框 · 左靴原声菜单",
+  "releaseSummary": "首次导入自动播放原登录演出，收起遮幕后回到楼梯主场景。保留三处原角色触框，点按画面左侧长靴脚面可打开 AzurLane 原声菜单。"
+}
