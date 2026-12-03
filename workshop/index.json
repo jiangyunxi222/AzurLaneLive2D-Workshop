@@ -1874,13 +1874,14 @@
     {
       "modelId": "luoen_4",
       "source": "Live2D/luoen_4/luoen_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499012,
       "character": "罗恩",
       "skin": "苍翠的安眠曲",
       "name": "罗恩（AzurLane） · 苍翠的安眠曲",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/罗恩/苍翠的安眠曲/release.json"
     },
     {
       "modelId": "luoma_2",

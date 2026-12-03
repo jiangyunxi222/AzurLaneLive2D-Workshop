@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 2,
+  "modelId": "luoen_4",
+  "skinId": 499012,
+  "initialScene": 0,
+  "initialScale": 0.025,
+  "sourceInitialScale": 0.025,
+  "appliedScaleFactor": 0.05,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.09,
+    "y": -0.765
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      6416.0
+    ],
+    "clientOffset": [
+      20,
+      -170,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "ArtMesh258",
+    "from": 0,
+    "object": "钢琴右前方的啾啾",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": null,
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "ArtMesh272",
+    "transparentDrawables": [
+      "ArtMesh285",
+      "ArtMesh290"
+    ],
+    "drivers": {
+      "ArtMesh285": {
+        "heimutmd": 0.0
+      },
+      "ArtMesh290": {
+        "Param10": 0.0
+      }
+    },
+    "standbyTransitionDefaults": {
+      "Param10": 0.0
+    },
+    "visibleMenuDrawable": "ArtMesh258"
+  },
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.08,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -20,
+        "Max": 20,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamAngleY",
+        "Axis": 1,
+        "Min": -20,
+        "Max": 20,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamBodyAngleX",
+        "Axis": 0,
+        "Min": -10.0,
+        "Max": 5,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallX",
+        "Axis": 0,
+        "Min": -0.7,
+        "Max": 0.7,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallY",
+        "Axis": 1,
+        "Min": -0.7,
+        "Max": 0.7,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "suspendTrackingForActions": true,
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param92",
+    "Paramjhuangyingshou"
+  ],
+  "showcaseSummary": "原登录及钢琴主场景 · 三处原触框 · 啾啾原声菜单",
+  "releaseSummary": "首次导入自动播放原登录演出，收起过场遮罩后回到钢琴主场景。保留三处原角色触框，点按钢琴右前方的啾啾可打开 AzurLane 原声菜单。",
+  "unvoicedSourceTouches": {
+    "TouchHead": "touch_head"
+  },
+  "sourceVoiceTiming": {
+    "markersMs": {
+      "touch_special": 0,
+      "touch_body": 0,
+      "login": 0,
+      "mission": 0,
+      "mission_complete": 0,
+      "mail": 0,
+      "home": 0,
+      "wedding": 0,
+      "complete": 0,
+      "main_1": 0,
+      "main_2": 517,
+      "main_3": 717
+    },
+    "event": "OnAnimEvent",
+    "unityBundleSha256": "dea7954d43c4d056dcd965f4c0606051c8a6218a0535be77859536271d5e2357"
+  }
+}

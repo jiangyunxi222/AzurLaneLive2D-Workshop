@@ -1,0 +1,20 @@
+{
+  "modelId": "luoen_4",
+  "skinId": 499012,
+  "name": "罗恩（AzurLane） · 苍翠的安眠曲",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-499012-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499012-workshop/azurlane_499012_Workshop.wpk",
+    "sha256": "149f7aa4b85f5589a858eddac5622c1ba626b3304b5108932aa34cdd50b8cb67",
+    "bytes": 11566592
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499012-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499012-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
