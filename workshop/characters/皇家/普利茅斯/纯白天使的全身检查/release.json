@@ -1,0 +1,20 @@
+{
+  "modelId": "pulimaosi_3",
+  "skinId": 299052,
+  "name": "普利茅斯（AzurLane） · 纯白天使的全身检查",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-299052-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/azurlane_299052_Workshop.wpk",
+    "sha256": "3eb661fcc4de0411e3c99a9dc9d31dd4990301f669eec58eaf3bacb17b60a821",
+    "bytes": 47671846
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

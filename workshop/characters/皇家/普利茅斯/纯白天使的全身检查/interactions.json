@@ -1,0 +1,4687 @@
+{
+  "schemaVersion": 2,
+  "modelId": "pulimaosi_3",
+  "skinId": 299052,
+  "initialScene": 0,
+  "initialScale": 0.015,
+  "sourceInitialScale": 0.015,
+  "appliedScaleFactor": 0.03,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.19086207,
+    "y": -0.02327586
+  },
+  "sourcePanelParameters": [
+    "UI_1",
+    "UI_plus",
+    "Hair_UI_on",
+    "Idle_on"
+  ],
+  "sourceReachableRolePanelStates": {
+    "TouchSpecial": [
+      [
+        0,
+        "0000"
+      ]
+    ],
+    "TouchHead": [
+      [
+        0,
+        "0000"
+      ]
+    ],
+    "TouchBody": [
+      [
+        0,
+        "0000"
+      ]
+    ]
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      4740.0
+    ],
+    "cubismPixelsPerUnit": 280.0,
+    "clientOffset": [
+      41,
+      -5,
+      0,
+      58
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 130000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 2,
+      "motion": "idle2"
+    },
+    {
+      "id": 3,
+      "motion": "idle3"
+    },
+    {
+      "id": 4,
+      "motion": "idle4"
+    },
+    {
+      "id": 5,
+      "motion": "idle5"
+    },
+    {
+      "id": 6,
+      "motion": "idle6"
+    },
+    {
+      "id": 7,
+      "motion": "idle7"
+    },
+    {
+      "id": 8,
+      "motion": "idle8"
+    },
+    {
+      "id": 9,
+      "motion": "idle9"
+    },
+    {
+      "id": 10,
+      "motion": "idle10"
+    },
+    {
+      "id": 11,
+      "motion": "idle11"
+    },
+    {
+      "id": 12,
+      "motion": "idle12"
+    },
+    {
+      "id": 13,
+      "motion": "idle13"
+    },
+    {
+      "id": 14,
+      "motion": "idle14"
+    },
+    {
+      "id": 15,
+      "motion": "idle15"
+    },
+    {
+      "id": 16,
+      "motion": "idle16"
+    },
+    {
+      "id": 17,
+      "motion": "idle17"
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-02",
+      "sourceRule": 29905202,
+      "mesh": "TouchDrag2",
+      "from": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "to": null,
+      "motion": "touch_drag1",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1000",
+          "1100"
+        ],
+        "10": [
+          "1000",
+          "1100"
+        ],
+        "11": [
+          "1000",
+          "1100"
+        ],
+        "12": [
+          "1000",
+          "1100"
+        ],
+        "13": [
+          "1000",
+          "1100"
+        ],
+        "14": [
+          "1000",
+          "1100"
+        ],
+        "15": [
+          "1000",
+          "1100"
+        ],
+        "16": [
+          "1000",
+          "1100"
+        ],
+        "17": [
+          "1000",
+          "1100"
+        ],
+        "4": [
+          "1000",
+          "1100"
+        ],
+        "5": [
+          "1000",
+          "1100"
+        ],
+        "6": [
+          "1000",
+          "1100"
+        ],
+        "7": [
+          "1000",
+          "1100"
+        ],
+        "8": [
+          "1000",
+          "1100"
+        ],
+        "9": [
+          "1000",
+          "1100"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "onEnter": [
+        {
+          "sourceRule": 29905262,
+          "parameter": "Cloth_off",
+          "value": 2,
+          "easingMs": 175
+        }
+      ]
+    },
+    {
+      "id": "client-03",
+      "sourceRule": 29905203,
+      "mesh": "TouchDrag3",
+      "from": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "to": null,
+      "motion": "touch_drag2",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1000",
+          "1100"
+        ],
+        "10": [
+          "1000",
+          "1100"
+        ],
+        "11": [
+          "1000",
+          "1100"
+        ],
+        "12": [
+          "1000",
+          "1100"
+        ],
+        "13": [
+          "1000",
+          "1100"
+        ],
+        "14": [
+          "1000",
+          "1100"
+        ],
+        "15": [
+          "1000",
+          "1100"
+        ],
+        "16": [
+          "1000",
+          "1100"
+        ],
+        "17": [
+          "1000",
+          "1100"
+        ],
+        "4": [
+          "1000",
+          "1100"
+        ],
+        "5": [
+          "1000",
+          "1100"
+        ],
+        "6": [
+          "1000",
+          "1100"
+        ],
+        "7": [
+          "1000",
+          "1100"
+        ],
+        "8": [
+          "1000",
+          "1100"
+        ],
+        "9": [
+          "1000",
+          "1100"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "onEnter": [
+        {
+          "sourceRule": 29905262,
+          "parameter": "Cloth_off",
+          "value": 0,
+          "easingMs": 175
+        }
+      ]
+    },
+    {
+      "id": "client-04",
+      "sourceRule": 29905204,
+      "mesh": "TouchDrag4",
+      "from": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "to": null,
+      "motion": "touch_drag3",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1000",
+          "1100"
+        ],
+        "10": [
+          "1000",
+          "1100"
+        ],
+        "11": [
+          "1000",
+          "1100"
+        ],
+        "12": [
+          "1000",
+          "1100"
+        ],
+        "13": [
+          "1000",
+          "1100"
+        ],
+        "14": [
+          "1000",
+          "1100"
+        ],
+        "15": [
+          "1000",
+          "1100"
+        ],
+        "16": [
+          "1000",
+          "1100"
+        ],
+        "17": [
+          "1000",
+          "1100"
+        ],
+        "4": [
+          "1000",
+          "1100"
+        ],
+        "5": [
+          "1000",
+          "1100"
+        ],
+        "6": [
+          "1000",
+          "1100"
+        ],
+        "7": [
+          "1000",
+          "1100"
+        ],
+        "8": [
+          "1000",
+          "1100"
+        ],
+        "9": [
+          "1000",
+          "1100"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "onEnter": [
+        {
+          "sourceRule": 29905263,
+          "parameter": "Param273",
+          "value": 2,
+          "easingMs": 4500
+        }
+      ]
+    },
+    {
+      "id": "client-05",
+      "sourceRule": 29905205,
+      "mesh": "TouchDrag6",
+      "from": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "to": null,
+      "motion": "touch_drag5",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1000",
+          "1100"
+        ],
+        "10": [
+          "1000",
+          "1100"
+        ],
+        "11": [
+          "1000",
+          "1100"
+        ],
+        "12": [
+          "1000",
+          "1100"
+        ],
+        "13": [
+          "1000",
+          "1100"
+        ],
+        "14": [
+          "1000",
+          "1100"
+        ],
+        "15": [
+          "1000",
+          "1100"
+        ],
+        "16": [
+          "1000",
+          "1100"
+        ],
+        "17": [
+          "1000",
+          "1100"
+        ],
+        "4": [
+          "1000",
+          "1100"
+        ],
+        "5": [
+          "1000",
+          "1100"
+        ],
+        "6": [
+          "1000",
+          "1100"
+        ],
+        "7": [
+          "1000",
+          "1100"
+        ],
+        "8": [
+          "1000",
+          "1100"
+        ],
+        "9": [
+          "1000",
+          "1100"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-06",
+      "sourceRule": 29905206,
+      "mesh": "TouchDrag8",
+      "from": [
+        2
+      ],
+      "to": null,
+      "motion": "touch_drag7",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-08",
+      "sourceRule": 29905208,
+      "mesh": "TouchDrag10",
+      "from": [
+        5
+      ],
+      "to": null,
+      "motion": "touch_drag8",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "5": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-09",
+      "sourceRule": 29905209,
+      "mesh": "TouchDrag11",
+      "from": [
+        5
+      ],
+      "to": null,
+      "motion": "touch_drag9",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "5": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-10",
+      "sourceRule": 29905210,
+      "mesh": "TouchDrag12",
+      "from": [
+        8
+      ],
+      "to": null,
+      "motion": "touch_drag10",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "8": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-11",
+      "sourceRule": 29905211,
+      "mesh": "TouchDrag13",
+      "from": [
+        8
+      ],
+      "to": null,
+      "motion": "touch_drag11",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "8": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-12",
+      "sourceRule": 29905212,
+      "mesh": "TouchDrag14",
+      "from": [
+        9
+      ],
+      "to": null,
+      "motion": "touch_drag12",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "9": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-13",
+      "sourceRule": 29905213,
+      "mesh": "TouchDrag15",
+      "from": [
+        9
+      ],
+      "to": null,
+      "motion": "touch_drag13",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "9": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-14",
+      "sourceRule": 29905214,
+      "mesh": "TouchDrag16",
+      "from": [
+        4,
+        6
+      ],
+      "to": null,
+      "motion": "touch_drag14",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "4": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "1000",
+          "1001",
+          "1010",
+          "1011"
+        ],
+        "6": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "1000",
+          "1001",
+          "1010",
+          "1011"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-15",
+      "sourceRule": 29905215,
+      "mesh": "TouchDrag17",
+      "from": [
+        4,
+        6
+      ],
+      "to": null,
+      "motion": "touch_drag15",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "4": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "1000",
+          "1001",
+          "1010",
+          "1011"
+        ],
+        "6": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "1000",
+          "1001",
+          "1010",
+          "1011"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-16",
+      "sourceRule": 29905216,
+      "mesh": "TouchDrag18",
+      "from": [
+        8
+      ],
+      "to": null,
+      "motion": "touch_drag16",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "8": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-19",
+      "sourceRule": 29905219,
+      "mesh": "TouchDrag21",
+      "from": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "to": null,
+      "motion": "touch_drag6",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1000",
+          "1100"
+        ],
+        "10": [
+          "1000",
+          "1100"
+        ],
+        "11": [
+          "1000",
+          "1100"
+        ],
+        "12": [
+          "1000",
+          "1100"
+        ],
+        "13": [
+          "1000",
+          "1100"
+        ],
+        "14": [
+          "1000",
+          "1100"
+        ],
+        "15": [
+          "1000",
+          "1100"
+        ],
+        "16": [
+          "1000",
+          "1100"
+        ],
+        "17": [
+          "1000",
+          "1100"
+        ],
+        "4": [
+          "1000",
+          "1100"
+        ],
+        "5": [
+          "1000",
+          "1100"
+        ],
+        "6": [
+          "1000",
+          "1100"
+        ],
+        "7": [
+          "1000",
+          "1100"
+        ],
+        "8": [
+          "1000",
+          "1100"
+        ],
+        "9": [
+          "1000",
+          "1100"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "onEnter": [
+        {
+          "sourceRule": 29905263,
+          "parameter": "Param273",
+          "value": -5,
+          "easingMs": 4500
+        }
+      ]
+    },
+    {
+      "id": "client-20",
+      "sourceRule": 29905220,
+      "mesh": "TouchDrag22",
+      "from": [
+        2
+      ],
+      "to": null,
+      "motion": "touch_drag17",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-22",
+      "sourceRule": 29905222,
+      "mesh": "TouchDrag24",
+      "from": [
+        16
+      ],
+      "to": null,
+      "motion": "touch_drag18",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "16": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-23",
+      "sourceRule": 29905223,
+      "mesh": "TouchDrag25",
+      "from": [
+        14
+      ],
+      "to": null,
+      "motion": "touch_drag19",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "14": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-24",
+      "sourceRule": 29905224,
+      "mesh": "TouchDrag26",
+      "from": [
+        13
+      ],
+      "to": null,
+      "motion": "touch_drag20",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "13": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-25",
+      "sourceRule": 29905225,
+      "mesh": "TouchDrag27",
+      "from": [
+        12
+      ],
+      "to": null,
+      "motion": "touch_drag21",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "12": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-26",
+      "sourceRule": 29905226,
+      "mesh": "TouchDrag29",
+      "from": [
+        2
+      ],
+      "to": null,
+      "motion": "touch_drag22",
+      "gesture": "press",
+      "priority": 12,
+      "cooldownMs": 300,
+      "sourcePanelStates": {
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "pressCarrier": "Param187",
+      "focusDuringAction": true
+    },
+    {
+      "id": "client-27",
+      "sourceRule": 29905227,
+      "mesh": "TouchDrag30",
+      "from": [
+        2
+      ],
+      "to": null,
+      "motion": "touch_drag23",
+      "gesture": "press",
+      "priority": 12,
+      "cooldownMs": 300,
+      "sourcePanelStates": {
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION",
+      "pressCarrier": "Param187",
+      "focusDuringAction": true
+    },
+    {
+      "id": "client-31",
+      "sourceRule": 29905231,
+      "mesh": "TouchIdle1",
+      "from": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "to": 2,
+      "motion": "touch_idle1",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1000",
+          "1100"
+        ],
+        "10": [
+          "1000",
+          "1100"
+        ],
+        "11": [
+          "1000",
+          "1100"
+        ],
+        "12": [
+          "1000",
+          "1100"
+        ],
+        "13": [
+          "1000",
+          "1100"
+        ],
+        "14": [
+          "1000",
+          "1100"
+        ],
+        "15": [
+          "1000",
+          "1100"
+        ],
+        "16": [
+          "1000",
+          "1100"
+        ],
+        "17": [
+          "1000",
+          "1100"
+        ],
+        "4": [
+          "1000",
+          "1100"
+        ],
+        "5": [
+          "1000",
+          "1100"
+        ],
+        "6": [
+          "1000",
+          "1100"
+        ],
+        "7": [
+          "1000",
+          "1100"
+        ],
+        "8": [
+          "1000",
+          "1100"
+        ],
+        "9": [
+          "1000",
+          "1100"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-32",
+      "sourceRule": 29905232,
+      "mesh": "TouchIdle2",
+      "from": [
+        2
+      ],
+      "to": 3,
+      "motion": "touch_idle2",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-33",
+      "sourceRule": 29905233,
+      "mesh": "TouchIdle3",
+      "from": [
+        3
+      ],
+      "to": 2,
+      "motion": "touch_idle3",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "3": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-34",
+      "sourceRule": 29905234,
+      "mesh": "TouchIdle4",
+      "from": [
+        2
+      ],
+      "to": 0,
+      "motion": "touch_idle4",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-35",
+      "sourceRule": 29905235,
+      "mesh": "TouchIdle5",
+      "from": [
+        0,
+        2,
+        3,
+        12,
+        13,
+        14,
+        16
+      ],
+      "to": 4,
+      "motion": "touch_idle5",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111"
+        ],
+        "12": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111"
+        ],
+        "13": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111"
+        ],
+        "14": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111"
+        ],
+        "16": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111"
+        ],
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111"
+        ],
+        "3": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-36",
+      "sourceRule": 29905236,
+      "mesh": "TouchIdle6",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        12,
+        13,
+        14,
+        16
+      ],
+      "to": 5,
+      "motion": "touch_idle6",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "12": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "13": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "14": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "16": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "2": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "3": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "4": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-37",
+      "sourceRule": 29905237,
+      "mesh": "TouchIdle7",
+      "from": [
+        5
+      ],
+      "to": 6,
+      "motion": "touch_idle7",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "5": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-38",
+      "sourceRule": 29905238,
+      "mesh": "TouchIdle8",
+      "from": [
+        6
+      ],
+      "to": 5,
+      "motion": "touch_idle8",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "6": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-39",
+      "sourceRule": 29905239,
+      "mesh": "TouchIdle9",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        12,
+        13,
+        14,
+        16
+      ],
+      "to": 7,
+      "motion": "touch_idle9",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "12": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "13": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "14": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "16": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "2": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "3": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "4": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-40",
+      "sourceRule": 29905240,
+      "mesh": "TouchIdle10",
+      "from": [
+        11
+      ],
+      "to": 4,
+      "motion": "touch_idle10",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "11": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-41",
+      "sourceRule": 29905241,
+      "mesh": "TouchIdle11",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        12,
+        13,
+        14,
+        16
+      ],
+      "to": 8,
+      "motion": "touch_idle11",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "12": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "13": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "14": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "16": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "2": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "3": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "4": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-42",
+      "sourceRule": 29905242,
+      "mesh": "TouchIdle12",
+      "from": [
+        8
+      ],
+      "to": 4,
+      "motion": "touch_idle12",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "8": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-43",
+      "sourceRule": 29905243,
+      "mesh": "TouchIdle13",
+      "from": [
+        4,
+        6
+      ],
+      "to": 9,
+      "motion": "touch_idle13",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "4": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "1000",
+          "1001",
+          "1010",
+          "1011"
+        ],
+        "6": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "1000",
+          "1001",
+          "1010",
+          "1011"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-44",
+      "sourceRule": 29905244,
+      "mesh": "TouchIdle14",
+      "from": [
+        9
+      ],
+      "to": 4,
+      "motion": "touch_idle14",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "9": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-45",
+      "sourceRule": 29905245,
+      "mesh": "TouchIdle15",
+      "from": [
+        4,
+        6
+      ],
+      "to": 0,
+      "motion": "touch_idle15",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "4": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "1000",
+          "1001",
+          "1010",
+          "1011"
+        ],
+        "6": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "1000",
+          "1001",
+          "1010",
+          "1011"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-46",
+      "sourceRule": 29905246,
+      "mesh": "TouchIdle16",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        12,
+        13,
+        14,
+        16
+      ],
+      "to": 10,
+      "motion": "touch_idle16",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "12": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "13": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "14": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "16": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "2": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "3": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "4": [
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-47",
+      "sourceRule": 29905247,
+      "mesh": "TouchIdle17",
+      "from": [
+        10
+      ],
+      "to": 4,
+      "motion": "touch_idle17",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "10": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-48",
+      "sourceRule": 29905248,
+      "mesh": "TouchIdle18",
+      "from": [
+        7
+      ],
+      "to": 11,
+      "motion": "touch_idle18",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "7": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-49",
+      "sourceRule": 29905249,
+      "mesh": "TouchIdle19",
+      "from": [
+        0
+      ],
+      "to": 12,
+      "motion": "touch_idle19",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-50",
+      "sourceRule": 29905250,
+      "mesh": "TouchIdle20",
+      "from": [
+        12
+      ],
+      "to": 0,
+      "motion": "touch_idle20",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "12": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-51",
+      "sourceRule": 29905251,
+      "mesh": "TouchIdle21",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        17
+      ],
+      "to": 13,
+      "motion": "touch_idle21",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "10": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "11": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "15": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "17": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "2": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "3": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "4": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "5": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "6": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "7": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "8": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "9": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-52",
+      "sourceRule": 29905252,
+      "mesh": "TouchIdle22",
+      "from": [
+        13
+      ],
+      "to": 0,
+      "motion": "touch_idle22",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "13": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-53",
+      "sourceRule": 29905253,
+      "mesh": "TouchIdle23",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        17
+      ],
+      "to": 14,
+      "motion": "touch_idle23",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "10": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "11": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "15": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "17": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "2": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "3": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "4": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "5": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "6": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "7": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "8": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "9": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-54",
+      "sourceRule": 29905254,
+      "mesh": "TouchIdle24",
+      "from": [
+        14
+      ],
+      "to": 0,
+      "motion": "touch_idle24",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "14": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-55",
+      "sourceRule": 29905255,
+      "mesh": "TouchIdle25",
+      "from": [
+        5
+      ],
+      "to": 4,
+      "motion": "touch_idle25",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "5": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-56",
+      "sourceRule": 29905256,
+      "mesh": "TouchIdle26",
+      "from": [
+        8
+      ],
+      "to": 15,
+      "motion": "touch_idle27",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "8": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-57",
+      "sourceRule": 29905257,
+      "mesh": "TouchIdle27",
+      "from": [
+        15
+      ],
+      "to": 8,
+      "motion": "touch_idle28",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "15": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-58",
+      "sourceRule": 29905258,
+      "mesh": "TouchIdle28",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        17
+      ],
+      "to": 16,
+      "motion": "touch_idle29",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "0": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "10": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "11": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "15": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "17": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "2": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "3": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "4": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "5": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "6": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "7": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "8": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ],
+        "9": [
+          "1001",
+          "1011",
+          "1101",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-59",
+      "sourceRule": 29905259,
+      "mesh": "TouchIdle29",
+      "from": [
+        16
+      ],
+      "to": 0,
+      "motion": "touch_idle30",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "16": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-60",
+      "sourceRule": 29905260,
+      "mesh": "TouchIdle30",
+      "from": [
+        8
+      ],
+      "to": 17,
+      "motion": "touch_idle31",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "8": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    },
+    {
+      "id": "client-61",
+      "sourceRule": 29905261,
+      "mesh": "TouchIdle31",
+      "from": [
+        17
+      ],
+      "to": 8,
+      "motion": "touch_idle32",
+      "gesture": "click",
+      "priority": 12,
+      "cooldownMs": 1000,
+      "sourcePanelStates": {
+        "17": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "ignoredVanillaActions": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ],
+      "sourceGesture": "DRAG_CLICK_ACTION"
+    }
+  ],
+  "toggles": [
+    {
+      "sourceRule": 29905201,
+      "mesh": "TouchDrag1",
+      "parameter": "UI_1",
+      "from": [
+        0,
+        12,
+        13,
+        14,
+        16
+      ],
+      "values": [
+        0,
+        1
+      ],
+      "initialValue": 0,
+      "easingMs": 100,
+      "sourcePanelStates": {
+        "0": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1100"
+        ],
+        "12": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1100"
+        ],
+        "13": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1100"
+        ],
+        "14": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1100"
+        ],
+        "16": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1100"
+        ]
+      },
+      "cooldownMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "priority": 14
+    },
+    {
+      "sourceRule": 29905207,
+      "mesh": "TouchDrag9",
+      "parameter": "UI_plus",
+      "from": [
+        4
+      ],
+      "values": [
+        0,
+        1
+      ],
+      "initialValue": 0,
+      "easingMs": 100,
+      "sourcePanelStates": {
+        "4": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "cooldownMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "priority": 8
+    },
+    {
+      "sourceRule": 29905217,
+      "mesh": "TouchDrag19",
+      "parameter": "Hair_UI_on",
+      "from": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "values": [
+        0,
+        1
+      ],
+      "initialValue": 0,
+      "easingMs": 100,
+      "sourcePanelStates": {
+        "0": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "10": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "11": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "12": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "13": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "14": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "15": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "16": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "17": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "4": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "5": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "6": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "7": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "8": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ],
+        "9": [
+          "1000",
+          "1010",
+          "1100",
+          "1110"
+        ]
+      },
+      "cooldownMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "priority": 14
+    },
+    {
+      "sourceRule": 29905221,
+      "mesh": "TouchDrag23",
+      "parameter": "Idle_on",
+      "from": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        17
+      ],
+      "values": [
+        0,
+        1
+      ],
+      "initialValue": 0,
+      "easingMs": 100,
+      "sourcePanelStates": {
+        "0": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "10": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "11": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "15": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "17": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "4": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "5": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "6": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "7": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "8": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ],
+        "9": [
+          "1000",
+          "1001",
+          "1100",
+          "1101"
+        ]
+      },
+      "cooldownMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "priority": 14
+    },
+    {
+      "sourceRule": 29905228,
+      "mesh": "TouchDrag31",
+      "parameter": "Stock_broken",
+      "from": [
+        0,
+        2,
+        3,
+        12,
+        13,
+        14,
+        16
+      ],
+      "values": [
+        0,
+        1
+      ],
+      "initialValue": 0,
+      "easingMs": 100,
+      "sourcePanelStates": {
+        "0": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "12": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "13": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "14": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "16": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "3": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ]
+      },
+      "cooldownMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "priority": 8
+    },
+    {
+      "sourceRule": 29905229,
+      "mesh": "TouchDrag32",
+      "parameter": "Stock_off",
+      "from": [
+        0,
+        2,
+        3,
+        12,
+        13,
+        14,
+        16
+      ],
+      "values": [
+        0,
+        1
+      ],
+      "initialValue": 0,
+      "easingMs": 100,
+      "sourcePanelStates": {
+        "0": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "12": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "13": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "14": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "16": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "2": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "3": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ]
+      },
+      "cooldownMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "priority": 8
+    },
+    {
+      "sourceRule": 29905230,
+      "mesh": "TouchDrag33",
+      "parameter": "Glass",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "values": [
+        0,
+        1
+      ],
+      "initialValue": 0,
+      "easingMs": 100,
+      "sourcePanelStates": {
+        "0": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "10": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "11": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "12": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "13": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "14": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "15": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "16": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "17": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "2": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "3": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "4": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "5": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "6": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "7": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "8": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "9": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ]
+      },
+      "cooldownMs": 100,
+      "persist": true,
+      "tapRelease": true,
+      "priority": 8
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 29905218,
+      "mesh": "TouchDrag20",
+      "from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "mode": "drag",
+      "resetOnRelease": false,
+      "releaseMs": 100,
+      "smoothMs": 100,
+      "detents": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sourceRange": [
+        0,
+        3
+      ],
+      "sourcePanelStates": {
+        "0": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "10": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "11": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "12": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "13": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "14": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "15": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "16": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "17": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "2": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "3": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "4": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "5": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "6": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "7": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "8": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ],
+        "9": [
+          "1010",
+          "1011",
+          "1110",
+          "1111"
+        ]
+      },
+      "displayWitnesses": [
+        "ArtMesh664",
+        "ArtMesh665",
+        "ArtMesh267"
+      ],
+      "axes": [
+        {
+          "parameter": "Haircut",
+          "axis": 1,
+          "distance": 100,
+          "range": [
+            0,
+            3
+          ],
+          "luvPetFactor": 0.00135
+        }
+      ]
+    }
+  ],
+  "transparentHitMeshes": [],
+  "acceptancePaths": [
+    {
+      "id": "equipment",
+      "routes": [
+        "client-31",
+        "client-32",
+        "client-33",
+        "client-34",
+        "client-31",
+        "client-34"
+      ]
+    },
+    {
+      "id": "secondary-panel",
+      "routes": [
+        "client-35",
+        "client-36",
+        "client-37",
+        "client-38",
+        "client-55",
+        "client-45"
+      ]
+    },
+    {
+      "id": "side-branches",
+      "routes": [
+        "client-35",
+        "client-39",
+        "client-48",
+        "client-40",
+        "client-46",
+        "client-47",
+        "client-43",
+        "client-44",
+        "client-45"
+      ]
+    },
+    {
+      "id": "music-branches",
+      "routes": [
+        "client-35",
+        "client-41",
+        "client-60",
+        "client-61",
+        "client-56",
+        "client-57",
+        "client-42",
+        "client-45"
+      ]
+    },
+    {
+      "id": "pose-panel",
+      "routes": [
+        "client-49",
+        "client-50",
+        "client-51",
+        "client-52",
+        "client-53",
+        "client-54",
+        "client-58",
+        "client-59",
+        "client-49",
+        "client-50"
+      ]
+    }
+  ],
+  "missingClientRules": [
+    29905265,
+    29905266,
+    29905267,
+    29905268,
+    29905269,
+    29905270
+  ],
+  "clientRulesWithoutPointer": [
+    29905262,
+    29905263,
+    29905264
+  ],
+  "sourceListenerBindings": {
+    "TouchDrag2": {
+      "sourceRule": 29905262,
+      "parameter": "Cloth_off",
+      "value": 2,
+      "easingMs": 175
+    },
+    "TouchDrag3": {
+      "sourceRule": 29905262,
+      "parameter": "Cloth_off",
+      "value": 0,
+      "easingMs": 175
+    },
+    "TouchDrag4": {
+      "sourceRule": 29905263,
+      "parameter": "Param273",
+      "value": 2,
+      "easingMs": 4500
+    },
+    "TouchDrag21": {
+      "sourceRule": 29905263,
+      "parameter": "Param273",
+      "value": -5,
+      "easingMs": 4500
+    }
+  },
+  "sourceDefaultActionSuppression": {
+    "listener_data": "",
+    "offset_x": 0,
+    "gyro_y": 0,
+    "drag_direct": 0,
+    "react_condition": "",
+    "revert_action_index": 0,
+    "draw_able_name": "",
+    "ship_skin_id": 299052,
+    "mode": 1,
+    "react_pos_y": 0,
+    "revert": -1,
+    "react_pos_x": 0,
+    "shop_action": 0,
+    "id": 29905264,
+    "offset_y": 0,
+    "revert_smooth": 100,
+    "limit_time": 0.1,
+    "parts_data": "",
+    "relation_parameter": "",
+    "ignore_react": 1,
+    "gyro": 0,
+    "gyro_x": 0,
+    "ignore_action": 1,
+    "parameter": "",
+    "save_parameter": 0,
+    "revert_idle_index": "",
+    "gyro_z": 0,
+    "smooth": 100,
+    "start_value": 0,
+    "range_abs": 1,
+    "offset_circle": "",
+    "range": [
+      0,
+      1
+    ],
+    "action_trigger": {
+      "parameter": "UI_1",
+      "type": 12,
+      "num": [
+        0.01,
+        1
+      ]
+    },
+    "action_trigger_active": {
+      "enable": [],
+      "ignore": [
+        "main_1",
+        "main_2",
+        "main_3",
+        "main_4",
+        "mission",
+        "mission_complete",
+        "complete",
+        "login",
+        "home",
+        "mail",
+        "touch_body",
+        "touch_head"
+      ]
+    }
+  },
+  "sourceBackgroundMusic": {
+    "events": {
+      "touch_idle11": [
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmvolume_5",
+          "time": 0.0
+        },
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmsingle_4_100",
+          "time": 0.017
+        }
+      ],
+      "touch_idle12": [
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmvolume_100",
+          "time": 0.0
+        },
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmsingle_4_0",
+          "time": 0.017
+        }
+      ],
+      "touch_idle27": [
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmvolume_5",
+          "time": 0.0
+        },
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmsingle_4_100",
+          "time": 0.017
+        }
+      ],
+      "idle8": [
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmvolume_5",
+          "time": 0.0
+        },
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmsingle_4_100",
+          "time": 0.017
+        }
+      ],
+      "touch_idle28": [
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmvolume_5",
+          "time": 0.0
+        },
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmsingle_4_100",
+          "time": 0.017
+        }
+      ],
+      "idle4": [
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmvolume_100",
+          "time": 0.0
+        },
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmsingle_4_0",
+          "time": 0.017
+        }
+      ],
+      "idle15": [
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmvolume_5",
+          "time": 0.0
+        },
+        {
+          "name": "OnCommonTrigger",
+          "data": "bgmsingle_4_100",
+          "time": 0.017
+        }
+      ]
+    },
+    "status": "未找到可核验的 bgmsingle_4 音轨映射，原事件保留在动作及来源记录。"
+  },
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "menu": {
+    "mesh": "ArtMesh345",
+    "from": 0,
+    "object": "角色左上方墙上的小方钟",
+    "priority": 10,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "ArtMesh349",
+    "visibleMenuDrawable": "ArtMesh345",
+    "transparentDrawables": [
+      "ArtMesh381",
+      "ArtMesh382",
+      "ArtMesh383",
+      "ArtMesh384",
+      "P35",
+      "P36",
+      "ArtMesh393",
+      "ArtMesh585",
+      "ArtMesh588",
+      "ArtMesh546"
+    ],
+    "viewportFrames": [
+      "ArtMesh381",
+      "ArtMesh382",
+      "ArtMesh383",
+      "ArtMesh384"
+    ],
+    "standbyHiddenParts": [
+      "Part210",
+      "Part111"
+    ],
+    "mainCurtainParameters": [
+      "Param145",
+      "Param162",
+      "Param164",
+      "Param187"
+    ],
+    "standbyClearParameters": [
+      "Param145",
+      "Param162",
+      "Param164",
+      "Param187"
+    ],
+    "sourcePartsEnabledByMotion": {
+      "Part210": [
+        "home",
+        "idle15",
+        "idle2",
+        "main_1",
+        "touch_drag17",
+        "touch_drag22",
+        "touch_drag23",
+        "touch_drag7",
+        "touch_idle1",
+        "touch_idle11",
+        "touch_idle12",
+        "touch_idle14",
+        "touch_idle15",
+        "touch_idle2",
+        "touch_idle23",
+        "touch_idle24",
+        "touch_idle3",
+        "touch_idle4",
+        "touch_idle5"
+      ],
+      "Part111": [
+        "login",
+        "touch_special",
+        "wedding"
+      ]
+    }
+  },
+  "mainInteractionGuards": [
+    [
+      "UI_1",
+      "lower",
+      0.01
+    ]
+  ],
+  "continuousStandby": true,
+  "transitionTapLockMs": 210,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param11",
+    "Param27",
+    "Param30",
+    "Param383",
+    "Param9"
+  ],
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "sourceVoiceEventIndices": {
+    "login": [
+      0,
+      1
+    ],
+    "mission": [
+      0,
+      1
+    ],
+    "mission_complete": [
+      0,
+      1
+    ],
+    "mail": [
+      0,
+      1
+    ],
+    "home": [
+      0,
+      1
+    ],
+    "wedding": [
+      0,
+      1
+    ],
+    "complete": [
+      0,
+      1
+    ],
+    "main_1": [
+      0,
+      1
+    ],
+    "main_2": [
+      0,
+      1
+    ],
+    "main_3": [
+      0,
+      1
+    ],
+    "touch_special": [
+      0,
+      1
+    ],
+    "touch_head": [
+      0,
+      1
+    ],
+    "touch_body": [
+      0,
+      1
+    ]
+  },
+  "sourceVoiceTiming": {
+    "markersMs": {
+      "login": 0,
+      "mission": 0,
+      "mission_complete": 0,
+      "mail": 333,
+      "home": 17,
+      "wedding": 0,
+      "complete": 0,
+      "main_1": 0,
+      "main_2": 0,
+      "main_3": 0,
+      "touch_special": 0,
+      "touch_head": 0,
+      "touch_body": 0
+    }
+  },
+  "extraActions": [],
+  "showcaseSummary": "十七种原待机 · 诊疗面板、换发四档和原声菜单",
+  "releaseSummary": "保留诊疗面板、场景往返、换发四档和原道具联动。登录回待机后黑幕退场，点角色左上方墙上的小方钟可打开 AzurLane 原声菜单。"
+}

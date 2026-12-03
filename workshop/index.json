@@ -2216,7 +2216,7 @@
     {
       "modelId": "pulimaosi_3",
       "source": "Live2D/pulimaosi_3/pulimaosi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 299052,
       "character": "普利茅斯",
       "skin": "纯白天使的全身检查",
@@ -2224,7 +2224,8 @@
       "affiliation": "皇家",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/皇家/普利茅斯/纯白天使的全身检查/release.json"
     },
     {
       "modelId": "qianjian_2",
