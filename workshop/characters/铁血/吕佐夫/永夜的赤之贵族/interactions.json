@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 2,
+  "modelId": "lvzuofu_2",
+  "skinId": 404041,
+  "initialScene": 0,
+  "initialScale": 0.024,
+  "sourceInitialScale": 0.024,
+  "appliedScaleFactor": 0.048,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.54981818,
+    "y": 0.62836364
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      7000.0,
+      7000.0
+    ],
+    "clientOffset": [
+      42,
+      48,
+      0,
+      33
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "ArtMesh55",
+    "from": 0,
+    "object": "画面右下方裙摆旁的红玫瑰",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "ArtMesh74",
+    "transparentDrawables": [
+      "ArtMesh3",
+      "ArtMesh77",
+      "ArtMesh78",
+      "ArtMesh79",
+      "ArtMesh83",
+      "ArtMesh85",
+      "ArtMesh50",
+      "ArtMesh7",
+      "ArtMesh49",
+      "ArtMesh415",
+      "ArtMesh414",
+      "ArtMesh107",
+      "ArtMesh75",
+      "ArtMesh9",
+      "ArtMesh106",
+      "ArtMesh51",
+      "ArtMesh328"
+    ],
+    "drivers": {
+      "ArtMesh3": {
+        "heikxs": 0.0
+      },
+      "ArtMesh77": {
+        "heikxs": 0.0
+      },
+      "ArtMesh78": {
+        "heidi": 0.0
+      },
+      "ArtMesh79": {
+        "heidi": 0.0
+      },
+      "ArtMesh83": {
+        "pdccxs": 0.0
+      },
+      "ArtMesh85": {
+        "pdccxs": 0.0
+      },
+      "ArtMesh50": {
+        "pdccxs": 0.0
+      },
+      "ArtMesh7": {
+        "cjBxs": 0.0
+      },
+      "ArtMesh49": {
+        "pdccxs": 0.0
+      },
+      "ArtMesh415": {
+        "pdccxs": 0.0
+      },
+      "ArtMesh414": {
+        "pdccxs": 0.0
+      },
+      "ArtMesh107": {
+        "jtAmhxs": 0.0
+      },
+      "ArtMesh75": {
+        "dingguang": 0.0
+      },
+      "ArtMesh9": {
+        "dingguang": 0.0
+      },
+      "ArtMesh106": {
+        "jtBmhxs": 0.0
+      },
+      "ArtMesh51": {
+        "pdccxs": 0.0
+      },
+      "ArtMesh328": {
+        "zhedanghuaban": 0.0
+      }
+    },
+    "visibleMenuDrawable": "ArtMesh55"
+  },
+  "backgroundLoop": "effect",
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "piaodaiqX",
+      "piaodaiqY",
+      "shangguang1"
+    ]
+  },
+  "suspendOverlappingAmbient": true,
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.08,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamAngleY",
+        "Axis": 1,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallX",
+        "Axis": 0,
+        "Min": -0.3,
+        "Max": 0.3,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallY",
+        "Axis": 1,
+        "Min": -0.3,
+        "Max": 0.3,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "shangguang1",
+    "xinfengjd"
+  ],
+  "showcaseSummary": "原登录及烛光房间待机 · 三处原触框 · 红玫瑰原声菜单",
+  "releaseSummary": "首次导入自动播放原登录演出，收起过场遮幕后回到烛光房间待机。保留三处原角色触框，点按画面右下方裙摆旁的红玫瑰可打开 AzurLane 原声菜单。",
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L103-L124",
+    "nativeSelection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/mainlive2dpainting.lua#L226-L245"
+  },
+  "sourceVoiceTiming": {
+    "markersMs": {
+      "touch_special": 500,
+      "touch_head": 333,
+      "touch_body": 400,
+      "login": 0,
+      "mission": 333,
+      "mission_complete": 500,
+      "mail": 500,
+      "home": 2933,
+      "wedding": 500,
+      "complete": 400,
+      "main_1": 333,
+      "main_2": 333,
+      "main_3": 500
+    },
+    "event": "OnAnimEvent",
+    "unityBundleSha256": "614d2de9826dea0c0072505191c5759fbbd964b485cc1c51fb92e9ff160d2638"
+  },
+  "sourceSemantics": {
+    "ignoreOriginalDrag": true
+  }
+}

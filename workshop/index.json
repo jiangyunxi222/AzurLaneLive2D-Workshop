@@ -1936,13 +1936,14 @@
     {
       "modelId": "lvzuofu_2",
       "source": "Live2D/lvzuofu_2/lvzuofu_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 404041,
       "character": "吕佐夫",
       "skin": "永夜的赤之贵族",
       "name": "吕佐夫（AzurLane） · 永夜的赤之贵族",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/吕佐夫/永夜的赤之贵族/release.json"
     },
     {
       "modelId": "maliluosi_3_doa",

@@ -1,0 +1,20 @@
+{
+  "modelId": "lvzuofu_2",
+  "skinId": 404041,
+  "name": "吕佐夫（AzurLane） · 永夜的赤之贵族",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-404041-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404041-workshop/azurlane_404041_Workshop.wpk",
+    "sha256": "a6420f0a2feb8f64aae660d1927b5d42b8f4abf71361614e651c339f510dbaae",
+    "bytes": 13413650
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404041-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404041-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

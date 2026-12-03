@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 194 · 测试包 0 · 待制作 77 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 146
+GitHub WPK · 已发布 195 · 测试包 0 · 待制作 76 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 147
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -287,7 +287,7 @@ Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 146
 | 俾斯麦 | 未完成的圣诞惊喜 | 405013 | `bisimai_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E4%BF%BE%E6%96%AF%E9%BA%A6/%E6%9C%AA%E5%AE%8C%E6%88%90%E7%9A%84%E5%9C%A3%E8%AF%9E%E6%83%8A%E5%96%9C/release.json) | 未上架 |
 | 兴登堡 | 微醺胜负 | 499091 | `xingdengbao_2` | 待制作 | 未上架 |
 | 兴登堡 | 深阁舞戏 | 499092 | `xingdengbao_3` | 待制作 | 未上架 |
-| 吕佐夫 | 永夜的赤之贵族 | 404041 | `lvzuofu_2` | 待制作 | 未上架 |
+| 吕佐夫 | 永夜的赤之贵族 | 404041 | `lvzuofu_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%90%95%E4%BD%90%E5%A4%AB/%E6%B0%B8%E5%A4%9C%E7%9A%84%E8%B5%A4%E4%B9%8B%E8%B4%B5%E6%97%8F/release.json) | 未上架 |
 | 埃吉尔 | 港区的龙女仆 | 499051 | `aijier_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%90%89%E5%B0%94/%E6%B8%AF%E5%8C%BA%E7%9A%84%E9%BE%99%E5%A5%B3%E4%BB%86/release.json) | 未上架 |
 | 埃吉尔 | 金龙腾祥云 | 499052 | `aijier_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%90%89%E5%B0%94/%E9%87%91%E9%BE%99%E8%85%BE%E7%A5%A5%E4%BA%91/release.json) | 未上架 |
 | 埃吉尔 | 金龙腾祥云（HX版） | 499052 | `aijier_3_hx` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%9F%83%E5%90%89%E5%B0%94/%E9%87%91%E9%BE%99%E8%85%BE%E7%A5%A5%E4%BA%91/release-hx.json) | 未上架 |
