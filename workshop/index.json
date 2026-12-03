@@ -1738,13 +1738,14 @@
     {
       "modelId": "Leigensibao_2",
       "source": "Live2D/Leigensibao_2/Leigensibao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 402101,
       "character": "雷根斯堡",
       "skin": "暗之龙，光之岸",
       "name": "雷根斯堡（AzurLane） · 暗之龙，光之岸",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/雷根斯堡/暗之龙，光之岸/release.json"
     },
     {
       "modelId": "liekexingdunII_2",

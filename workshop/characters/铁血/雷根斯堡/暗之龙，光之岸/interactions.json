@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 2,
+  "modelId": "Leigensibao_2",
+  "skinId": 402101,
+  "initialScene": 0,
+  "initialScale": 0.019,
+  "sourceInitialScale": 0.019,
+  "scaleMultiplier": 2,
+  "appliedScaleFactor": 0.038,
+  "initialPlacement": {
+    "x": -0.2565,
+    "y": -0.1026
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      8000.0
+    ],
+    "clientOffset": [
+      -75,
+      -30,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [
+    {
+      "sourceRule": 4021011,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 0,
+          "range": [
+            -30,
+            10
+          ],
+          "distance": 5,
+          "luvPetFactor": 0.016
+        }
+      ],
+      "resetOnRelease": true,
+      "lingerMs": 100,
+      "releaseMs": 100,
+      "sourceBlend": "additive",
+      "carrier": "NULL7",
+      "clock": "NULL10",
+      "baseline": "NULL14",
+      "visibleWitness": "Mizugi_R4",
+      "nativeSignedCarrierFactor": 0.06666666666666667,
+      "androidSignedCarrierFactor": 0.0005333333333333334
+    },
+    {
+      "sourceRule": 4021012,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 0,
+          "range": [
+            -10,
+            30
+          ],
+          "distance": 8,
+          "luvPetFactor": 0.01
+        }
+      ],
+      "resetOnRelease": true,
+      "lingerMs": 100,
+      "releaseMs": 100,
+      "sourceBlend": "additive",
+      "carrier": "NULL11",
+      "clock": "NULL16",
+      "baseline": null,
+      "visibleWitness": "Mizugi_L5",
+      "nativeSignedCarrierFactor": 0.041666666666666664,
+      "androidSignedCarrierFactor": 0.0003333333333333333
+    }
+  ],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "continuousStandby": true,
+  "backgroundLoop": "effect",
+  "suspendAmbientForTouches": true,
+  "suspendOverlappingAmbient": true,
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "Param",
+      "Param2",
+      "Param9",
+      "Param7",
+      "Param8",
+      "Param14",
+      "Param15"
+    ]
+  },
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.15,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -20,
+        "Max": 20,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamBodyAngleX",
+        "Axis": 0,
+        "Min": -8,
+        "Max": 8,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamBodyAngleY",
+        "Axis": 1,
+        "Min": -5,
+        "Max": 5,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallX",
+        "Axis": 0,
+        "Min": -0.6,
+        "Max": 0.3,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallY",
+        "Axis": 1,
+        "Min": -0.5,
+        "Max": 0.5,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "suspendTrackingForActions": true,
+  "sourceSemantics": {
+    "additive": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2d.lua#L85-L89",
+    "drag": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/1de13f17662dc5a84c169a762fa37583f930100a/CN/view/ship/live2ddrag.lua#L688-L709"
+  },
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "menu": {
+    "mesh": "Tail_D6",
+    "object": "右侧海面机械龙尾的下段",
+    "from": 0,
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "transparentDrawables": [
+      "MB_blackbgjuxing",
+      "ArtMesh17",
+      "ArtMesh15",
+      "Flag2"
+    ],
+    "drivers": {
+      "MB_blackbgjuxing": {
+        "MB_DRFWXZKTMD": 0.0
+      },
+      "ArtMesh17": {
+        "BG_Black": 0.0
+      },
+      "ArtMesh15": {
+        "BG_White": 0.0
+      },
+      "Flag2": {
+        "Param28": 0.0
+      }
+    },
+    "visibleMenuDrawable": "Tail_D6"
+  },
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "Param9",
+    "ParamForearmLAngle",
+    "ParamForearmRAngle"
+  ],
+  "transparentHitMeshes": [],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "showcaseSummary": "原海滩待机 · 双侧横向拖动 · 机械龙尾原声菜单",
+  "releaseSummary": "首次导入播放原登录并回到海滩。保留两处横向拖动与松手归位。点按右侧海面机械龙尾的下段打开 AzurLane 原声菜单。"
+}

@@ -1,0 +1,20 @@
+{
+  "modelId": "Leigensibao_2",
+  "skinId": 402101,
+  "name": "雷根斯堡（AzurLane） · 暗之龙，光之岸",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-402101-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-402101-workshop/azurlane_402101_Workshop.wpk",
+    "sha256": "c037f0d84a45bd689faa2ce80c72f5ff9500b0347d1c6ad4bc5303d319e989e2",
+    "bytes": 10058699
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-402101-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-402101-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

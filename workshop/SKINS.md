@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 183 · 测试包 0 · 待制作 88 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 136
+GitHub WPK · 已发布 184 · 测试包 0 · 待制作 87 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 137
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -318,7 +318,7 @@ Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 136
 | 腓特烈大帝 | 红封之礼 | 499023 | `feiteliedadi_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%E5%A4%A7%E5%B8%9D/%E7%BA%A2%E5%B0%81%E4%B9%8B%E7%A4%BC/release.json) | 未上架 |
 | 阿达尔伯特亲王 | 闭店后的特别时光 | 403101 | `adaerbote_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846606870) |
 | 阿达尔伯特亲王 | 浴室中的小小意外 | 403102 | `adaerbote_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E6%B5%B4%E5%AE%A4%E4%B8%AD%E7%9A%84%E5%B0%8F%E5%B0%8F%E6%84%8F%E5%A4%96/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846613136) |
-| 雷根斯堡 | 暗之龙，光之岸 | 402101 | `Leigensibao_2` | 待制作 | 未上架 |
+| 雷根斯堡 | 暗之龙，光之岸 | 402101 | `Leigensibao_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%9B%B7%E6%A0%B9%E6%96%AF%E5%A0%A1/%E6%9A%97%E4%B9%8B%E9%BE%99%EF%BC%8C%E5%85%89%E4%B9%8B%E5%B2%B8/release.json) | 未上架 |
 | 鲁普雷希特亲王 | 腾龙戏春？ | 499071 | `lupuleixite_2` | 待制作 | 未上架 |
 | 齐柏林伯爵 | 沙滩上的乌尔德 | 407011 | `qibolin_2` | 待制作 | 未上架 |
 
