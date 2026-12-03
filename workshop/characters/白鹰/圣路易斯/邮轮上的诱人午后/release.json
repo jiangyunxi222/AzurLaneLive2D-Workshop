@@ -9,12 +9,13 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102134-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102134-workshop/azurlane_102134_Workshop.wpk",
-    "sha256": "dd92ad83473345159e750986343a0c4662070579fec6108e59ed8055164cd99f",
-    "bytes": 29283274
+    "sha256": "5cf79c77e0716e992c6f61cc7e27078e505113fcb2b477189d1627ec5e56c393",
+    "bytes": 29294061
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102134-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102134-workshop/authoring.json",
   "verified": [
-    "LuvPet Android 模拟器拖动与松手行为"
+    "LuvPet Android 模拟器拖动与松手行为",
+    "Live2DViewerEX Android 三个左侧控件端点反拖、轻点保值与开关复测"
   ]
 }
