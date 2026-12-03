@@ -1,0 +1,20 @@
+{
+  "modelId": "rangbaer_4",
+  "skinId": 905013,
+  "name": "让·巴尔（AzurLane） · 舶刀Première neige",
+  "affiliation": "维希教廷",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-905013-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905013-workshop/azurlane_905013_Workshop.wpk",
+    "sha256": "9302e3d96aa9c4e20ddc6e4e23449cab4e1dc6bf9a0fe9fa5b58c28305596720",
+    "bytes": 11847120
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905013-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905013-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

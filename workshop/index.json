@@ -2352,13 +2352,14 @@
     {
       "modelId": "rangbaer_4",
       "source": "Live2D/rangbaer_4/rangbaer_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 905013,
       "character": "让·巴尔",
       "skin": "舶刀Première neige",
       "name": "让·巴尔（AzurLane） · 舶刀Première neige",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/让·巴尔/舶刀Première neige/release.json"
     },
     {
       "modelId": "rangbaer_5",
