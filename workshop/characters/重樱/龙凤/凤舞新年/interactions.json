@@ -69,7 +69,7 @@
     }
   ],
   "menu": {
-    "mesh": "stone2",
+    "mesh": "voice_plaque",
     "from": 0,
     "object": "石台下方的小语音牌",
     "priority": 11,
@@ -204,7 +204,14 @@
       "ParamCircleLightAlpha": 0.0,
       "ParamCircleLightScale": 0.0
     },
-    "visibleMenuDrawable": "stone2"
+    "visibleMenuDrawable": "voice_plaque",
+    "androidResidualEvidence": {
+      "ParamModelPositionX": -59.327606,
+      "ParamModelPositionY": 28.587904,
+      "ParamModelScale": 30.0,
+      "ParamHudieAlpha": 1.0,
+      "observedState": "原首登结束进入 loop 后角色和原头部触框仍在画面之外。"
+    }
   },
   "backgroundLoop": "effect",
   "ambientEffect": {
@@ -230,5 +237,30 @@
     "ParamMJD2WXYAngel"
   ],
   "showcaseSummary": "原登录及鸟居待机 · 三处原触框 · 石台下方语音牌",
-  "releaseSummary": "首次导入自动播放原登录演出，收起开场遮幕后回到鸟居主场景。保留三处原角色触框，点按石台下方的小语音牌可打开 AzurLane 原声菜单。"
+  "releaseSummary": "首次导入自动播放原登录演出，收起开场遮幕后回到鸟居主场景。保留三处原角色触框，点按石台下方的小语音牌可打开 AzurLane 原声菜单。",
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "source": "GetShipTouchEvents"
+  },
+  "unvoicedSourceTouches": {
+    "TouchHead": "touch_head"
+  },
+  "nativeMenuPlaque": {
+    "id": "longfeng_2_voice_plaque",
+    "centerInRootModel": {
+      "x": -1.22,
+      "y": 9.25
+    },
+    "manifest": "voice-plaque.model.json",
+    "originalOverhangGuards": [
+      "jieti",
+      "stone2"
+    ],
+    "sourceEvidence": "原 TouchBody 覆盖原画面。新增语音牌位于原触框下方。"
+  }
 }
