@@ -1762,13 +1762,14 @@
     {
       "modelId": "lingbo",
       "source": "Live2D/lingbo/lingbo.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 301050,
       "character": "绫波",
       "skin": "默认衣装",
       "name": "绫波（AzurLane） · 默认衣装",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/绫波/默认衣装/release.json"
     },
     {
       "modelId": "lingbo_10",

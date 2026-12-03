@@ -1,0 +1,20 @@
+{
+  "modelId": "lingbo",
+  "skinId": 301050,
+  "name": "绫波（AzurLane） · 默认衣装",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-301050-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301050-workshop/azurlane_301050_Workshop.wpk",
+    "sha256": "8bbc91f4170e95b9284a4b01914faa2b817d8a86d26958ce30f32b8f361c351a",
+    "bytes": 4298703
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301050-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301050-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

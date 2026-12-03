@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 184 · 测试包 0 · 待制作 87 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 137
+GitHub WPK · 已发布 185 · 测试包 0 · 待制作 86 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 138
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -251,7 +251,7 @@ Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 137
 | 白凤 | 缭乱之花的忍者游戏 | 307161 | `baifeng_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603338) |
 | 白凤 | 晴雨狐嫁 | 307162 | `baifeng_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E6%99%B4%E9%9B%A8%E7%8B%90%E5%AB%81/release.json) | 未上架 |
 | 白龙 | 丝竹喧阗 | 399052 | `bailong_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E9%BE%99/%E4%B8%9D%E7%AB%B9%E5%96%A7%E9%98%97/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846622378) |
-| 绫波 | 默认衣装 | 301050 | `lingbo` | 待制作 | 未上架 |
+| 绫波 | 默认衣装 | 301050 | `lingbo` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%BB%AB%E6%B3%A2/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | 未上架 |
 | 绫波 | 黯然礼装 | 331051 | `lingbo_10` | 待制作 | 未上架 |
 | 翔鹤 | 散花舞鹤 | 307051 | `xianghe_2` | 待制作 | 未上架 |
 | 能代 | 祭典的秘境? | 302211 | `nengdai_2` | 待制作 | 未上架 |
