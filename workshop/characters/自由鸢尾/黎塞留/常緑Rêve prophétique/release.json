@@ -1,0 +1,20 @@
+{
+  "modelId": "lisailiu_3",
+  "skinId": 805012,
+  "name": "黎塞留（AzurLane） · 常緑Rêve prophétique",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-805012-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805012-workshop/azurlane_805012_Workshop.wpk",
+    "sha256": "c4ca03fd294982c08e04a6305abb52c88287d5f34711466f1a1b60379ccdc7fa",
+    "bytes": 9789773
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805012-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805012-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

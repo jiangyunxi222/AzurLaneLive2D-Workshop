@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 187 · 测试包 0 · 待制作 84 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 140
+GitHub WPK · 已发布 188 · 测试包 0 · 待制作 83 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 141
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -203,7 +203,7 @@ Steam 创意工坊 · 已上架 47 · WPK 已发布但未上架 140
 | 阿尔萨斯 | 圣宵之鬼的微醺 | 805032 | `aersasi_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E5%9C%A3%E5%AE%B5%E4%B9%8B%E9%AC%BC%E7%9A%84%E5%BE%AE%E9%86%BA/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603247) |
 | 马塞纳 | 醉甜之泉 | 804011 | `masaina_2` | 待制作 | 未上架 |
 | 黎塞留 | 潮风的Fleuron | 805011 | `lisailiu_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%BB%8E%E5%A1%9E%E7%95%99/%E6%BD%AE%E9%A3%8E%E7%9A%84Fleuron/release.json) | 未上架 |
-| 黎塞留 | 常緑Rêve prophétique | 805012 | `lisailiu_3` | 待制作 | 未上架 |
+| 黎塞留 | 常緑Rêve prophétique | 805012 | `lisailiu_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%BB%8E%E5%A1%9E%E7%95%99/%E5%B8%B8%E7%B7%91R%C3%AAve%20proph%C3%A9tique/release.json) | 未上架 |
 
 ## 重樱
 

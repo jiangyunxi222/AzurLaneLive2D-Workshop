@@ -1824,13 +1824,14 @@
     {
       "modelId": "lisailiu_3",
       "source": "Live2D/lisailiu_3/lisailiu_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 805012,
       "character": "黎塞留",
       "skin": "常緑Rêve prophétique",
       "name": "黎塞留（AzurLane） · 常緑Rêve prophétique",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/黎塞留/常緑Rêve prophétique/release.json"
     },
     {
       "modelId": "longfeng_2",
