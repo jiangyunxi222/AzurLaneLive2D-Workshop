@@ -1,0 +1,20 @@
+{
+  "modelId": "lupuleixite_2",
+  "skinId": 499071,
+  "name": "鲁普雷希特亲王（AzurLane） · 腾龙戏春？",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-499071-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499071-workshop/azurlane_499071_Workshop.wpk",
+    "sha256": "cd57b59740e2fe80f4aa9688269f2038ad0fc7ca50dcf342c6a361b1bdd69787",
+    "bytes": 25217426
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499071-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499071-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

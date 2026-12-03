@@ -1898,13 +1898,14 @@
     {
       "modelId": "lupuleixite_2",
       "source": "Live2D/lupuleixite_2/lupuleixite_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499071,
       "character": "鲁普雷希特亲王",
       "skin": "腾龙戏春？",
       "name": "鲁普雷希特亲王（AzurLane） · 腾龙戏春？",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/鲁普雷希特亲王/腾龙戏春？/release.json"
     },
     {
       "modelId": "luyijiushi_2",

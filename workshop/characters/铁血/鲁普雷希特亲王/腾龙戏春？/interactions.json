@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "modelId": "lupuleixite_2",
+  "skinId": 499071,
+  "initialScene": 0,
+  "initialScale": 0.026,
+  "sourceInitialScale": 0.026,
+  "appliedScaleFactor": 0.052,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.21996,
+    "y": 0.936
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      8000.0
+    ],
+    "clientOffset": [
+      47,
+      200,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 4990711,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "id": "client-01",
+      "to": null,
+      "motion": "touch_drag1",
+      "priority": 12,
+      "gesture": "held-drag",
+      "sourceGesture": "DRAG_TIME_ACTION",
+      "reset": [
+        "touch_drag1"
+      ],
+      "dragWindow": {
+        "contact": "rupprecht_dragon_contact",
+        "axes": [
+          [
+            "touch_drag1",
+            7.5001,
+            10
+          ]
+        ],
+        "holdMs": 500
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 4990711,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "mode": "drag",
+      "resetOnRelease": true,
+      "releaseMs": 100,
+      "lingerMs": 100,
+      "contact": "rupprecht_dragon_contact",
+      "clearContactOnRelease": true,
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 1,
+          "distance": 20,
+          "range": [
+            0,
+            10
+          ],
+          "luvPetFactor": 0.011832599954862213,
+          "calibratedViewerExFactor": 0.05,
+          "viewerExGain": 10
+        }
+      ]
+    }
+  ],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "controllerSceneWitnesses": {
+    "TouchDrag1": "longtou1_9"
+  },
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "J1hongbao",
+    "from": 0,
+    "object": "左下方啾啾手里的红包",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "jianzhu",
+    "transparentDrawables": [
+      "ArtMesh126",
+      "ArtMesh6",
+      "jianzhu2",
+      "ArtMesh544",
+      "ArtMesh552",
+      "ArtMesh553",
+      "ArtMesh93",
+      "yanwu_ArD19"
+    ],
+    "drivers": {
+      "ArtMesh126": {
+        "heikuangxs": 0.0
+      },
+      "ArtMesh6": {
+        "yuancjfw": 0.0
+      },
+      "jianzhu2": {
+        "changjingA": 0.0
+      },
+      "ArtMesh544": {
+        "changjingA": 0.0
+      },
+      "ArtMesh552": {
+        "heipbaipiung": 0.0
+      },
+      "ArtMesh553": {
+        "heipbaipiung": 0.0
+      },
+      "ArtMesh93": {
+        "heipbaipiung": 0.0
+      },
+      "yanwu_ArD19": {
+        "yanwuqie": 0.0
+      }
+    },
+    "visibleMenuDrawable": "J1hongbao"
+  },
+  "backgroundLoop": "effect",
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "Param_Angle_Rotation_17_longxuL",
+      "Param_Angle_Rotation_13_longxuR",
+      "ParamYanwu1_2"
+    ]
+  },
+  "suspendOverlappingAmbient": true,
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.08,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamAngleY",
+        "Axis": 1,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Factor": 1,
+        "Weight": 1,
+        "BlendMode": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "transparentHitMeshes": [
+    "TouchSpecial",
+    "TouchHead",
+    "TouchBody"
+  ],
+  "extraActions": [],
+  "acceptancePaths": [
+    {
+      "id": "dragon-pull-and-repeat",
+      "routes": [
+        "client-01"
+      ]
+    }
+  ],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "baixian",
+    "guanshux1",
+    "guanzhux2",
+    "guanzhuxian21",
+    "gunshzux22"
+  ],
+  "showcaseSummary": "原登录及新春夜景 · 下拉龙首 · 红包原声菜单",
+  "releaseSummary": "首次导入自动播放原登录演出，收起遮幕后回到新春夜景。向下拉左上方龙首并短暂停留触发原动作，松手回位。点按左下方啾啾手里的红包可打开 AzurLane 原声菜单。",
+  "sourceVoiceTiming": {
+    "markersMs": {
+      "touch_special": 500,
+      "touch_head": 1117,
+      "touch_body": 467,
+      "login": 0,
+      "mission": 683,
+      "mission_complete": 500,
+      "mail": 417,
+      "home": 0,
+      "wedding": 500,
+      "complete": 333,
+      "main_1": 433,
+      "main_2": 500,
+      "main_3": 800
+    },
+    "event": "OnAnimEvent",
+    "unityBundleSha256": "8ee72700c356cd71a3e0b5abaa62fb3e7ea2282ff4c0efa9d30774b3025635e8"
+  },
+  "sourceSemantics": {
+    "dragTime": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua",
+    "sourceDisplacementPerUnit": 20,
+    "nativeScreenDirection": "down",
+    "sourceThresholdTolerance": 2.5,
+    "sourceHoldMs": 500,
+    "sourceReturnDelayMs": 100,
+    "sourceReturnSmoothMs": 100,
+    "packageReleaseMs": 200
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L103-L124",
+    "nativeSelection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/mainlive2dpainting.lua#L226-L245"
+  }
+}
