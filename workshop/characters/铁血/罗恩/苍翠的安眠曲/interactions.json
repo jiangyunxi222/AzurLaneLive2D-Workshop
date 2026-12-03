@@ -269,6 +269,21 @@
   ],
   "showcaseSummary": "原登录及钢琴主场景 · 三处原触框 · 啾啾原声菜单",
   "releaseSummary": "首次导入自动播放原登录演出，收起过场遮罩后回到钢琴主场景。保留三处原角色触框，点按钢琴右前方的啾啾可打开 AzurLane 原声菜单。",
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L103-L124",
+    "nativeSelection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/mainlive2dpainting.lua#L226-L245"
+  },
   "unvoicedSourceTouches": {
     "TouchHead": "touch_head"
   },
