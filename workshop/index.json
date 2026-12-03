@@ -1984,13 +1984,14 @@
     {
       "modelId": "meiyinci_3",
       "source": "Live2D/meiyinci_3/meiyinci_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499033,
       "character": "美因茨",
       "skin": "静雅之所的安逸",
       "name": "美因茨（AzurLane） · 静雅之所的安逸",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/美因茨/静雅之所的安逸/release.json"
     },
     {
       "modelId": "mingji_2",

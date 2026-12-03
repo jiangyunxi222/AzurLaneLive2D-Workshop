@@ -1,0 +1,20 @@
+{
+  "modelId": "meiyinci_3",
+  "skinId": 499033,
+  "name": "美因茨（AzurLane） · 静雅之所的安逸",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-499033-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499033-workshop/azurlane_499033_Workshop.wpk",
+    "sha256": "9d9f2b9039b7d6e97f9c21ff760c9ec0fd546e959e1cd2c21d21efb3bbcdbcdb",
+    "bytes": 32462937
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499033-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499033-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
