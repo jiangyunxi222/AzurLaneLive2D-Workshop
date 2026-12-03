@@ -2020,13 +2020,14 @@
     {
       "modelId": "mojiaduoer_2",
       "source": "Live2D/mojiaduoer_2/mojiaduoer_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 901071,
       "character": "莫加多尔",
       "skin": "静谧一隅的燥热",
       "name": "莫加多尔（AzurLane） · 静谧一隅的燥热",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/莫加多尔/静谧一隅的燥热/release.json"
     },
     {
       "modelId": "mojiaduoer_3",

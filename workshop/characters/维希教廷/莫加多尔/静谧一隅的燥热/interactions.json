@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 2,
+  "modelId": "mojiaduoer_2",
+  "skinId": 901071,
+  "initialScene": 0,
+  "initialScale": 0.012,
+  "sourceInitialScale": 0.012,
+  "appliedScaleFactor": 0.024,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0,
+    "y": 0
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      8000.0,
+      8000.0
+    ],
+    "pixelsPerUnit": 388.8888854980469,
+    "sourceOffset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "postLogin": {
+    "transparentDrawables": [
+      "ArtMesh221",
+      "jizhongxian160",
+      "ArtMesh316",
+      "ArtMesh318",
+      "ArtMesh319"
+    ],
+    "backgroundDrawable": "ArtMesh156",
+    "visibleMenuDrawable": "ArtMesh164",
+    "drivers": {
+      "ArtMesh221": {
+        "peaks": {
+          "login": [
+            0.0,
+            1.0
+          ]
+        },
+        "defaultDrivers": {
+          "yjlstmd": 0.0
+        }
+      },
+      "jizhongxian160": {
+        "peaks": {
+          "home": [
+            0.06,
+            0.4551515281200409
+          ]
+        },
+        "defaultDrivers": {
+          "FG_White": 0.0
+        }
+      },
+      "ArtMesh316": {
+        "peaks": {
+          "home": [
+            0.82,
+            1.0
+          ]
+        },
+        "defaultDrivers": {
+          "nzyjtmd": 0.0
+        }
+      },
+      "ArtMesh318": {
+        "peaks": {
+          "home": [
+            0.88,
+            0.9377623796463013
+          ]
+        },
+        "defaultDrivers": {
+          "FG_Black": 0.0
+        }
+      },
+      "ArtMesh319": {
+        "peaks": {
+          "home": [
+            0.88,
+            0.9377623796463013
+          ]
+        },
+        "defaultDrivers": {
+          "FG_Black": 0.0
+        }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    },
+    {
+      "id": 2,
+      "motion": "idle2"
+    },
+    {
+      "id": 3,
+      "motion": "idle3"
+    },
+    {
+      "id": 4,
+      "motion": "idle4"
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-02",
+      "sourceRule": 90107102,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "motion": "touch_idle1",
+      "gesture": "click",
+      "priority": 12
+    },
+    {
+      "id": "client-03",
+      "sourceRule": 90107103,
+      "mesh": "TouchIdle2",
+      "from": [
+        1
+      ],
+      "to": 3,
+      "motion": "touch_idle2",
+      "gesture": "click",
+      "priority": 12
+    },
+    {
+      "id": "client-04",
+      "sourceRule": 90107104,
+      "mesh": "TouchIdle3",
+      "from": [
+        3
+      ],
+      "to": 0,
+      "motion": "touch_idle7",
+      "gesture": "click",
+      "priority": 12
+    },
+    {
+      "id": "client-05",
+      "sourceRule": 90107105,
+      "mesh": "TouchIdle4",
+      "from": [
+        1
+      ],
+      "to": 4,
+      "motion": "touch_idle3",
+      "gesture": "click",
+      "priority": 12
+    },
+    {
+      "id": "client-06",
+      "sourceRule": 90107106,
+      "mesh": "TouchIdle5",
+      "from": [
+        1
+      ],
+      "to": 0,
+      "motion": "touch_idle6",
+      "gesture": "click",
+      "priority": 12
+    },
+    {
+      "id": "client-07",
+      "sourceRule": 90107107,
+      "mesh": "TouchIdle6",
+      "from": [
+        4
+      ],
+      "to": 0,
+      "motion": "touch_idle8",
+      "gesture": "click",
+      "priority": 12
+    },
+    {
+      "id": "client-08",
+      "sourceRule": 90107108,
+      "mesh": "TouchIdle7",
+      "from": [
+        0
+      ],
+      "to": 2,
+      "motion": "touch_idle9",
+      "gesture": "click",
+      "priority": 12
+    },
+    {
+      "id": "client-09",
+      "sourceRule": 90107109,
+      "mesh": "TouchIdle8",
+      "from": [
+        2
+      ],
+      "to": 0,
+      "motion": "touch_idle4",
+      "gesture": "click",
+      "priority": 12
+    },
+    {
+      "id": "client-10",
+      "sourceRule": 90107110,
+      "mesh": "TouchDrag2",
+      "from": [
+        3
+      ],
+      "to": null,
+      "motion": "touch_drag2",
+      "gesture": "click",
+      "priority": 12
+    }
+  ],
+  "drags": [],
+  "toggles": [
+    {
+      "sourceRule": 90107101,
+      "mesh": "TouchDrag1",
+      "parameter": "touch_drag1",
+      "from": [
+        0
+      ],
+      "values": [
+        0,
+        1
+      ],
+      "persist": true,
+      "cooldownMs": 2000,
+      "easingMs": 100,
+      "witness": "ArtMesh180"
+    }
+  ],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 5,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "transparentHitMeshes": [
+    "TouchBody",
+    "TouchSpecial",
+    "TouchHead",
+    "TouchIdle4",
+    "TouchIdle1",
+    "TouchIdle2",
+    "TouchIdle3",
+    "TouchDrag2",
+    "TouchDrag1",
+    "TouchIdle5",
+    "TouchIdle6",
+    "TouchIdle7",
+    "TouchIdle8"
+  ],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "menu": {
+    "mesh": "ArtMesh164",
+    "from": 0,
+    "object": "画面右侧的白色凳子",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "main_4",
+        "cue": "main4",
+        "label": "闲聊四"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "acceptancePaths": [
+    {
+      "id": "locker-close-view",
+      "routes": [
+        "client-02",
+        "client-03",
+        "client-10",
+        "client-04",
+        "client-02",
+        "client-03",
+        "client-04"
+      ]
+    },
+    {
+      "id": "locker-side-view",
+      "routes": [
+        "client-02",
+        "client-05",
+        "client-07",
+        "client-02",
+        "client-05",
+        "client-07"
+      ]
+    },
+    {
+      "id": "locker-direct-return",
+      "routes": [
+        "client-02",
+        "client-06",
+        "client-02",
+        "client-06"
+      ]
+    },
+    {
+      "id": "main-close-view",
+      "routes": [
+        "client-08",
+        "client-09",
+        "client-08",
+        "client-09"
+      ]
+    }
+  ],
+  "continuousStandby": true,
+  "transitionTapLockMs": 210,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "MB_suduxianxunhuan",
+    "MB_xiantiaobianhuaA",
+    "MB_xiantiaobianhuaB",
+    "MB_xiantiaobianhuaC",
+    "ParamForearmLAngle",
+    "ParamForearmRAngle"
+  ],
+  "useIntakeAudioFiles": true,
+  "sourceSemantics": {
+    "emptyUnityEffect": {
+      "bindings": 0,
+      "floatCurves": 0,
+      "streamedCurves": 0,
+      "denseCurves": 0,
+      "constantCurves": 0
+    },
+    "extraSceneActionRule": 90107110,
+    "pointerGestures": "All ten client rules are clicks."
+  },
+  "showcaseSummary": "更衣室原切场 · 点按开关 · 白凳原声菜单",
+  "releaseSummary": "保留更衣室原场景、切换动作和点按开关。画面右侧的白色凳子打开 AzurLane 原声菜单。",
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "main_4",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "main_4"
+    ],
+    "events": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/gamecfg/assistantinfo.lua#L103-L124",
+    "nativeSelection": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/mainlive2dpainting.lua#L226-L245"
+  },
+  "sourceVoiceTiming": {
+    "markersMs": {
+      "touch_special": 0,
+      "touch_head": 0,
+      "touch_body": 0,
+      "login": 0,
+      "mission": 0,
+      "mission_complete": 0,
+      "mail": 0,
+      "home": 0,
+      "wedding": 0,
+      "complete": 0,
+      "main_1": 0,
+      "main_2": 0,
+      "main_3": 0,
+      "main_4": 0
+    },
+    "event": "OnAnimEvent",
+    "unityBundleSha256": "35419b52a19cfa7624fd4b9cee83e4596606b31991aa01af35d4403cc73cc84f"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "modelId": "mojiaduoer_2",
+  "skinId": 901071,
+  "name": "莫加多尔（AzurLane） · 静谧一隅的燥热",
+  "affiliation": "维希教廷",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-901071-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901071-workshop/azurlane_901071_Workshop.wpk",
+    "sha256": "c41fd508fe5ad092ffa703e4c39b267f7e24affe51e2f82a842e3b69a2e059b5",
+    "bytes": 28864285
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901071-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901071-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
