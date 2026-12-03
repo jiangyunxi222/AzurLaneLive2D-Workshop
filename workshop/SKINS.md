@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 211 · 测试包 0 · 待制作 60 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 154
+GitHub WPK · 已发布 212 · 测试包 0 · 待制作 59 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 155
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -122,7 +122,7 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 154
 | 光荣 | 凉夜香雪 | 207062 | `guangrong_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%85%89%E8%8D%A3/%E5%87%89%E5%A4%9C%E9%A6%99%E9%9B%AA/release.json) | 未上架 |
 | 光辉 | 二人的学习时间 | 207037 | `guanghui_7` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%85%89%E8%BE%89/%E4%BA%8C%E4%BA%BA%E7%9A%84%E5%AD%A6%E4%B9%A0%E6%97%B6%E9%97%B4/release.json) | 未上架 |
 | 光辉 | 幽影徘徊之夜 | 237031 | `guanghui_9` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%85%89%E8%BE%89/%E5%B9%BD%E5%BD%B1%E5%BE%98%E5%BE%8A%E4%B9%8B%E5%A4%9C/release.json) | 未上架 |
-| 前卫 | 摇摆不定的伪装 | 205131 | `qianwei_2` | 待制作 | 未上架 |
+| 前卫 | 摇摆不定的伪装 | 205131 | `qianwei_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%89%8D%E5%8D%AB/%E6%91%87%E6%91%86%E4%B8%8D%E5%AE%9A%E7%9A%84%E4%BC%AA%E8%A3%85/release.json) | 未上架 |
 | 半人马 | 沙滨的水之精灵 | 206041 | `banrenma_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8D%8A%E4%BA%BA%E9%A9%AC/%E6%B2%99%E6%BB%A8%E7%9A%84%E6%B0%B4%E4%B9%8B%E7%B2%BE%E7%81%B5/release.json) | 未上架 |
 | 卡律布狄斯 | 治愈的红闺 | 202301 | `kalvbudisi_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8D%A1%E5%BE%8B%E5%B8%83%E7%8B%84%E6%96%AF/%E6%B2%BB%E6%84%88%E7%9A%84%E7%BA%A2%E9%97%BA/release.json) | 未上架 |
 | 可畏 | 值日时的春心萌动 | 207053 | `kewei_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8F%AF%E7%95%8F/%E5%80%BC%E6%97%A5%E6%97%B6%E7%9A%84%E6%98%A5%E5%BF%83%E8%90%8C%E5%8A%A8/release.json) | 未上架 |

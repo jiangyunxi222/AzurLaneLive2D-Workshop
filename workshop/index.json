@@ -2242,13 +2242,14 @@
     {
       "modelId": "qianwei_2",
       "source": "Live2D/qianwei_2/qianwei_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 205131,
       "character": "前卫",
       "skin": "摇摆不定的伪装",
       "name": "前卫（AzurLane） · 摇摆不定的伪装",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/前卫/摇摆不定的伪装/release.json"
     },
     {
       "modelId": "qibolin_2",
