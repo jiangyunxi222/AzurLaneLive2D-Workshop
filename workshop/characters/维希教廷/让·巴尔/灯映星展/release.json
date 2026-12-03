@@ -1,0 +1,20 @@
+{
+  "modelId": "rangbaer_5",
+  "skinId": 905014,
+  "name": "让·巴尔（AzurLane） · 灯映星展",
+  "affiliation": "维希教廷",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-905014-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905014-workshop/azurlane_905014_Workshop.wpk",
+    "sha256": "4592af3ae695d0ac7fa112cbf4fd59db41304214868ecb1dc943e3da79af915e",
+    "bytes": 30697851
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905014-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-905014-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

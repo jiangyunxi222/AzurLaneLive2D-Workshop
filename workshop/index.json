@@ -2364,13 +2364,14 @@
     {
       "modelId": "rangbaer_5",
       "source": "Live2D/rangbaer_5/rangbaer_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 905014,
       "character": "让·巴尔",
       "skin": "灯映星展",
       "name": "让·巴尔（AzurLane） · 灯映星展",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/让·巴尔/灯映星展/release.json"
     },
     {
       "modelId": "sailimiye_2",
