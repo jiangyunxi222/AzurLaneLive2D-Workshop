@@ -1,0 +1,20 @@
+{
+  "modelId": "mojiaduoer_4",
+  "skinId": 901073,
+  "name": "莫加多尔（AzurLane） · 共坠的渴慕",
+  "affiliation": "维希教廷",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-901073-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901073-workshop/azurlane_901073_Workshop.wpk",
+    "sha256": "803602da29506a9f772f701606ed0214e2782bcea533345755ebdb36446e175d",
+    "bytes": 66756992
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901073-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-901073-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

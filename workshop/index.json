@@ -2044,7 +2044,7 @@
     {
       "modelId": "mojiaduoer_4",
       "source": "Live2D/mojiaduoer_4/mojiaduoer_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 901073,
       "character": "莫加多尔",
       "skin": "共坠的渴慕",
@@ -2052,7 +2052,8 @@
       "affiliation": "维希教廷",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/维希教廷/莫加多尔/共坠的渴慕/release.json"
     },
     {
       "modelId": "nabulesi_2",
