@@ -2082,13 +2082,14 @@
     {
       "modelId": "nengdai_2",
       "source": "Live2D/nengdai_2/nengdai_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 302211,
       "character": "能代",
       "skin": "祭典的秘境?",
       "name": "能代（AzurLane） · 祭典的秘境?",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/能代/祭典的秘境？/release.json"
     },
     {
       "modelId": "nengdai_3",

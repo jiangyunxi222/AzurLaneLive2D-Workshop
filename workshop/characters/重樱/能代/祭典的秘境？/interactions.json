@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 2,
+  "modelId": "nengdai_2",
+  "skinId": 302211,
+  "initialScene": 0,
+  "initialScale": 0.016,
+  "sourceInitialScale": 0.016,
+  "appliedScaleFactor": 0.032,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.11076923,
+    "y": 0.27692308
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      6489.0,
+      7439.0
+    ],
+    "cubismPixelsPerUnit": 259.55999755859375,
+    "clientOffset": [
+      20,
+      50,
+      0
+    ],
+    "clientScale": 52
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "acceptancePaths": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "transparentHitMeshes": [],
+  "extraActions": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "from": [
+        0
+      ],
+      "priority": 10
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "from": [
+        0
+      ],
+      "priority": 9
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "from": [
+        0
+      ],
+      "priority": 8
+    }
+  ],
+  "menu": {
+    "mesh": "dly04",
+    "from": 0,
+    "object": "右侧鸟居上排第二盏灯笼",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "niaojuyz1",
+    "visibleMenuDrawable": "dly04",
+    "transparentDrawables": [
+      "ArtMesh90",
+      "ArtMesh96",
+      "ArtMesh0"
+    ],
+    "standbyClearParameters": [
+      "heimu",
+      "Param59",
+      "shangxiabiankuang"
+    ],
+    "drivers": {
+      "heimu": 0,
+      "Param59": 0,
+      "shangxiabiankuang": 0
+    }
+  },
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "showcaseSummary": "原登录与烟花 · 三处原触框 · 鸟居灯笼原声菜单",
+  "releaseSummary": "保留国服原登录、回港和待机，清理待机的过场黑幕。点击右侧鸟居的灯笼打开 AzurLane 原声菜单。"
+}

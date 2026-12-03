@@ -1,0 +1,20 @@
+{
+  "modelId": "nengdai_2",
+  "skinId": 302211,
+  "name": "能代（AzurLane） · 祭典的秘境?",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-302211-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302211-workshop/azurlane_302211_Workshop.wpk",
+    "sha256": "b8110b7e78a5fb60798bacc11a3005c9798396d3c8f1ec4255a919eeec8b0a84",
+    "bytes": 10062989
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302211-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302211-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

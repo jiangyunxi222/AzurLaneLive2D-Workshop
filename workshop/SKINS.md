@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 203 · 测试包 0 · 待制作 68 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 155
+GitHub WPK · 已发布 204 · 测试包 0 · 待制作 67 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 156
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -254,7 +254,7 @@ Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 155
 | 绫波 | 默认衣装 | 301050 | `lingbo` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%BB%AB%E6%B3%A2/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | 未上架 |
 | 绫波 | 黯然礼装 | 331051 | `lingbo_10` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%BB%AB%E6%B3%A2/%E9%BB%AF%E7%84%B6%E7%A4%BC%E8%A3%85/release.json) | 未上架 |
 | 翔鹤 | 散花舞鹤 | 307051 | `xianghe_2` | 待制作 | 未上架 |
-| 能代 | 祭典的秘境? | 302211 | `nengdai_2` | 待制作 | 未上架 |
+| 能代 | 祭典的秘境? | 302211 | `nengdai_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%83%BD%E4%BB%A3/%E7%A5%AD%E5%85%B8%E7%9A%84%E7%A7%98%E5%A2%83%EF%BC%9F/release.json) | 未上架 |
 | 能代 | 阳光·沙滩·假日 | 302216 | `nengdai_3` | 待制作 | 未上架 |
 | 赤城 | 朝凰来仪 | 307014 | `chicheng_5` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%B5%A4%E5%9F%8E/%E6%9C%9D%E5%87%B0%E6%9D%A5%E4%BB%AA/release.json) | 未上架 |
 | 近江 | 逃脱失败……？ | 305161 | `jinjiang_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%BF%91%E6%B1%9F/%E9%80%83%E8%84%B1%E5%A4%B1%E8%B4%A5%E2%80%A6%E2%80%A6%EF%BC%9F/release.json) | 未上架 |
