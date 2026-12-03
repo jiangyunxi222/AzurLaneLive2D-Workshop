@@ -2230,13 +2230,14 @@
     {
       "modelId": "qianjian_2",
       "source": "Live2D/qianjian_2/qianjian_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 303201,
       "character": "浅间",
       "skin": "绽放于至深之夜",
       "name": "浅间（AzurLane） · 绽放于至深之夜",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/浅间/绽放于至深之夜/release.json"
     },
     {
       "modelId": "qianwei_2",

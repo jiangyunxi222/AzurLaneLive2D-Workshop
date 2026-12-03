@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 210 · 测试包 0 · 待制作 61 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 153
+GitHub WPK · 已发布 211 · 测试包 0 · 待制作 60 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 154
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -245,7 +245,7 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 153
 | 樫野 | 花绽之乐章 | 319013 | `jianye_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%A8%AB%E9%87%8E/%E8%8A%B1%E7%BB%BD%E4%B9%8B%E4%B9%90%E7%AB%A0/release.json) | 未上架 |
 | 武藏 | 堇色兔的狙击游戏 | 305102 | `wuzang_3` | 待制作 | 未上架 |
 | 武藏 | 只为你献上的应援 | 305103 | `wuzang_4` | 待制作 | 未上架 |
-| 浅间 | 绽放于至深之夜 | 303201 | `qianjian_2` | 待制作 | 未上架 |
+| 浅间 | 绽放于至深之夜 | 303201 | `qianjian_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%B5%85%E9%97%B4/%E7%BB%BD%E6%94%BE%E4%BA%8E%E8%87%B3%E6%B7%B1%E4%B9%8B%E5%A4%9C/release.json) | 未上架 |
 | 渡良濑 | 不会消失的换装魔法 | 302251 | `dulianglai_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%B8%A1%E8%89%AF%E6%BF%91/%E4%B8%8D%E4%BC%9A%E6%B6%88%E5%A4%B1%E7%9A%84%E6%8D%A2%E8%A3%85%E9%AD%94%E6%B3%95/release.json) | 未上架 |
 | 爱宕 | 盛夏进行曲 | 303121 | `aidang_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603300) |
 | 白凤 | 缭乱之花的忍者游戏 | 307161 | `baifeng_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%99%BD%E5%87%A4/%E7%BC%AD%E4%B9%B1%E4%B9%8B%E8%8A%B1%E7%9A%84%E5%BF%8D%E8%80%85%E6%B8%B8%E6%88%8F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603338) |
