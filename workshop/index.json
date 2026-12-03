@@ -2094,13 +2094,14 @@
     {
       "modelId": "nengdai_3",
       "source": "Live2D/nengdai_3/nengdai_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 302216,
       "character": "能代",
       "skin": "阳光·沙滩·假日",
       "name": "能代（AzurLane） · 阳光·沙滩·假日",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/能代/阳光·沙滩·假日/release.json"
     },
     {
       "modelId": "ninghai_4",
