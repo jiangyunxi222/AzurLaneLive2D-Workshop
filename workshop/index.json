@@ -1812,13 +1812,14 @@
     {
       "modelId": "lisailiu_2",
       "source": "Live2D/lisailiu_2/lisailiu_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 805011,
       "character": "黎塞留",
       "skin": "潮风的Fleuron",
       "name": "黎塞留（AzurLane） · 潮风的Fleuron",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/黎塞留/潮风的Fleuron/release.json"
     },
     {
       "modelId": "lisailiu_3",

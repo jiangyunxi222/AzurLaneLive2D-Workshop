@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "modelId": "lisailiu_2",
+  "skinId": 805011,
+  "initialScene": 0,
+  "initialScale": 0.026,
+  "sourceInitialScale": 0.026,
+  "appliedScaleFactor": 0.052,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      10000.0,
+      10000.0
+    ],
+    "clientOffset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 65000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "mesh": "bingqiling",
+    "from": 0,
+    "object": "手中的粉色冰淇淋",
+    "priority": 11,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "BGquanjing",
+    "transparentDrawables": [
+      "ArtMesh5",
+      "BGzhiwu5",
+      "BGzhiwu2",
+      "BGzhiwumohu5",
+      "BGzhiwumohu3",
+      "BGzhiwumohu2",
+      "BGzhiwumohu4"
+    ],
+    "drivers": {
+      "ArtMesh5": {
+        "zoulutmd": 0.0
+      },
+      "BGzhiwu5": {
+        "zoulutmd": 0.0
+      },
+      "BGzhiwu2": {
+        "zoulutmd": 0.0
+      },
+      "BGzhiwumohu5": {
+        "zoulutmd": 0.0,
+        "qianzhiwutmd": 0.0
+      },
+      "BGzhiwumohu3": {
+        "zoulutmd": 0.0,
+        "qianzhiwutmd": 0.0
+      },
+      "BGzhiwumohu2": {
+        "zoulutmd": 0.0,
+        "qianzhiwutmd": 0.0
+      },
+      "BGzhiwumohu4": {
+        "zoulutmd": 0.0,
+        "qianzhiwutmd": 0.0
+      }
+    },
+    "standbyTransitionDefaults": {
+      "jiaohuanjingguang": 0.0,
+      "yanGGgundong": 0.0,
+      "dimianbuguan": 0.0,
+      "weizhitiaozhendaxiao": 0.0
+    },
+    "visibleMenuDrawable": "bingqiling"
+  },
+  "backgroundLoop": "effect",
+  "ambientEffect": {
+    "sourceMotion": "effect",
+    "parameters": [
+      "reqipiaodong",
+      "zhiwu3yaobai",
+      "zhiwu4yaobai"
+    ]
+  },
+  "suspendOverlappingAmbient": true,
+  "transparentHitMeshes": [],
+  "extraActions": [],
+  "acceptancePaths": [],
+  "continuousStandby": true,
+  "useIntakeAudioFiles": true,
+  "normalizeViewerExCurveOrder": true,
+  "bakeRepeatParameters": [
+    "reqipiaodong"
+  ],
+  "showcaseSummary": "原登录及海边主场景 · 三处原触框 · 冰淇淋原声菜单",
+  "releaseSummary": "首次导入自动播放原登录演出，回到原海边主场景。保留三处原角色触框，点按手中的粉色冰淇淋可打开 AzurLane 原声菜单。"
+}

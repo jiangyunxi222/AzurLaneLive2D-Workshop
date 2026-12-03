@@ -1,0 +1,20 @@
+{
+  "modelId": "lisailiu_2",
+  "skinId": 805011,
+  "name": "黎塞留（AzurLane） · 潮风的Fleuron",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-805011-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805011-workshop/azurlane_805011_Workshop.wpk",
+    "sha256": "fd1fd98482fbb5d1db3b3080f0eb4c7302f47adeaa24abe47cfd87a2ff3797af",
+    "bytes": 10899074
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805011-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-805011-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
