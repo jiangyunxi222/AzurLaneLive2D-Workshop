@@ -2130,13 +2130,14 @@
     {
       "modelId": "ougen_6",
       "source": "Live2D/ougen_6/ougen_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403035,
       "character": "欧根亲王",
       "skin": "沉醉于夜",
       "name": "欧根亲王（AzurLane） · 沉醉于夜",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/欧根亲王/沉醉于夜/release.json"
     },
     {
       "modelId": "ougen_6_hx",

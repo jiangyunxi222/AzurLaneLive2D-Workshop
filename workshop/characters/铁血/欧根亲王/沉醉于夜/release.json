@@ -1,0 +1,20 @@
+{
+  "modelId": "ougen_6",
+  "skinId": 403035,
+  "name": "欧根亲王（AzurLane） · 沉醉于夜",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-403035-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403035-workshop/azurlane_403035_Workshop.wpk",
+    "sha256": "fc5890b067afac8933010e1596244cc148bc9c516be340ab5606ece891042d64",
+    "bytes": 10523828
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403035-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-403035-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
