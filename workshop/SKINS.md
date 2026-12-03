@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 198 · 测试包 0 · 待制作 73 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 150
+GitHub WPK · 已发布 199 · 测试包 0 · 待制作 72 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 151
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -219,7 +219,7 @@ Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 150
 | 信浓 | 幻梦奇术 | 307084 | `xinnong_5` | 待制作 | 未上架 |
 | 信浓 | 相融一梦 | 307085 | `xinnong_6` | 待制作 | 未上架 |
 | 初月 | 八月恋夏 | 301891 | `chuyue_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%88%9D%E6%9C%88/%E5%85%AB%E6%9C%88%E6%81%8B%E5%A4%8F/release.json) | 未上架 |
-| 名寄 | Electric Affection | 302291 | `mingji_2` | 待制作 | 未上架 |
+| 名寄 | Electric Affection | 302291 | `mingji_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%8D%E5%AF%84/Electric%20Affection/release.json) | 未上架 |
 | 吹雪 | Music Pixy | 301013 | `chuixue_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%B9%E9%9B%AA/Music%20Pixy/release.json) | 未上架 |
 | 吾妻 | 细语春霞 | 399041 | `wuqi_2` | 待制作 | 未上架 |
 | 吾妻 | 心向何方的指导课 | 399042 | `wuqi_3` | 待制作 | 未上架 |

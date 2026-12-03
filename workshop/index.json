@@ -1996,13 +1996,14 @@
     {
       "modelId": "mingji_2",
       "source": "Live2D/mingji_2/mingji_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 302291,
       "character": "名寄",
       "skin": "Electric Affection",
       "name": "名寄（AzurLane） · Electric Affection",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/名寄/Electric Affection/release.json"
     },
     {
       "modelId": "mingshi",

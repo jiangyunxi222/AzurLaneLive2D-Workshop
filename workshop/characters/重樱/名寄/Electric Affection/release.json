@@ -1,0 +1,20 @@
+{
+  "modelId": "mingji_2",
+  "skinId": 302291,
+  "name": "名寄（AzurLane） · Electric Affection",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-302291-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302291-workshop/azurlane_302291_Workshop.wpk",
+    "sha256": "7a66ac9798b00d3596b96214bdef85c40c8b7305b805a1ae4082bcd3a1d46fd0",
+    "bytes": 58620600
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302291-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-302291-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
