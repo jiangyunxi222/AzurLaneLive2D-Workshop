@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 204 · 测试包 0 · 待制作 67 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 156
+Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 147
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -68,7 +68,7 @@ Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 156
 | 企业 | 天际的潜水者 | 137060 | `qiye_9` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85/release.json) | 未上架 |
 | 企业 | 雨霁于心晴之时 | 137061 | `qiye_10` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E9%9B%A8%E9%9C%81%E4%BA%8E%E5%BF%83%E6%99%B4%E4%B9%8B%E6%97%B6/release.json) | 未上架 |
 | 克利夫兰 | 骑士之夜 | 102092 | `kelifulan_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E9%AA%91%E5%A3%AB%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849892119) |
-| 克利夫兰 | 休息室的意外邂逅？ | 102097 | `kelifulan_8` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E4%BC%91%E6%81%AF%E5%AE%A4%E7%9A%84%E6%84%8F%E5%A4%96%E9%82%82%E9%80%85%EF%BC%9F/release.json) | 未上架 |
+| 克利夫兰 | 休息室的意外邂逅？ | 102097 | `kelifulan_8` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E4%BC%91%E6%81%AF%E5%AE%A4%E7%9A%84%E6%84%8F%E5%A4%96%E9%82%82%E9%80%85%EF%BC%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150639) |
 | 关岛 | 魅力舞台 | 118021 | `guandao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E9%AD%85%E5%8A%9B%E8%88%9E%E5%8F%B0/release.json) | 未上架 |
 | 关岛 | 女忍者的危险综艺秀 | 118022 | `guandao_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E5%A5%B3%E5%BF%8D%E8%80%85%E7%9A%84%E5%8D%B1%E9%99%A9%E7%BB%BC%E8%89%BA%E7%A7%80/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838806) |
 | 列克星敦II | 轻飘飘的拂拭时光 | 107161 | `liekexingdunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%88%97%E5%85%8B%E6%98%9F%E6%95%A6II/%E8%BD%BB%E9%A3%98%E9%A3%98%E7%9A%84%E6%8B%82%E6%8B%AD%E6%97%B6%E5%85%89/release.json) | 未上架 |
@@ -76,11 +76,11 @@ Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 156
 | 北卡罗来纳 | 秘密的换装练习？（HX版） | 105121 | `beikaluolaina_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release-hx.json) | 未上架 |
 | 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%AE%89%E6%99%AE%E6%95%A6II/%E7%AB%9E%E6%B3%B3%E4%B9%8B%E6%98%9F/release.json) | 未上架 |
 | 匹兹堡 | 斟酒女郎的赌局 | 103281 | `pizibao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%B9%E5%85%B9%E5%A0%A1/%E6%96%9F%E9%85%92%E5%A5%B3%E9%83%8E%E7%9A%84%E8%B5%8C%E5%B1%80/release.json) | 未上架 |
-| 博伊西 | 羞怯的蓝宝石 | 102291 | `boyixi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8D%9A%E4%BC%8A%E8%A5%BF/%E7%BE%9E%E6%80%AF%E7%9A%84%E8%93%9D%E5%AE%9D%E7%9F%B3/release.json) | 未上架 |
-| 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release.json) | 未上架 |
+| 博伊西 | 羞怯的蓝宝石 | 102291 | `boyixi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8D%9A%E4%BC%8A%E8%A5%BF/%E7%BE%9E%E6%80%AF%E7%9A%84%E8%93%9D%E5%AE%9D%E7%9F%B3/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850149599) |
+| 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150427) |
 | 圣路易斯 | 春之华（HX版） | 102131 | `shengluyisi_2_hx` | 待制作 | 未上架 |
-| 圣路易斯 | 雪下之饮 | 102132 | `shengluyisi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%9B%AA%E4%B8%8B%E4%B9%8B%E9%A5%AE/release.json) | 未上架 |
-| 圣路易斯 | Luxury Handle | 102133 | `shengluyisi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/Luxury%20Handle/release.json) | 未上架 |
+| 圣路易斯 | 雪下之饮 | 102132 | `shengluyisi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%9B%AA%E4%B8%8B%E4%B9%8B%E9%A5%AE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850148572) |
+| 圣路易斯 | Luxury Handle | 102133 | `shengluyisi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/Luxury%20Handle/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150266) |
 | 圣路易斯 | 邮轮上的诱人午后 | 102134 | `shengluyisi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E9%82%AE%E8%BD%AE%E4%B8%8A%E7%9A%84%E8%AF%B1%E4%BA%BA%E5%8D%88%E5%90%8E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849993906) |
 | 埃塞克斯 | Craft Fairytail | 107092 | `aisaikesi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%A1%9E%E5%85%8B%E6%96%AF/Craft%20Fairytail/release.json) | 未上架 |
 | 埃尔德里奇 | 正月的牵手 | 101263 | `aierdeliqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9F%83%E5%B0%94%E5%BE%B7%E9%87%8C%E5%A5%87/%E6%AD%A3%E6%9C%88%E7%9A%84%E7%89%B5%E6%89%8B/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849527898) |
@@ -90,7 +90,7 @@ Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 156
 | 安克雷奇 | 海豚、海洋、游泳课（HX版） | 199031 | `ankeleiqi_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E6%B5%B7%E8%B1%9A%E3%80%81%E6%B5%B7%E6%B4%8B%E3%80%81%E6%B8%B8%E6%B3%B3%E8%AF%BE/release-hx.json) | 未上架 |
 | 安克雷奇 | 舟畔共明月 | 199032 | `ankeleiqi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846618262) |
 | 安克雷奇 | 香甜牛奶味之夜 | 199033 | `ankeleiqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E9%A6%99%E7%94%9C%E7%89%9B%E5%A5%B6%E5%91%B3%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846661648) |
-| 巴尔的摩 | 夜风Minuet | 103163 | `baerdimo_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E5%A4%9C%E9%A3%8EMinuet/release.json) | 未上架 |
+| 巴尔的摩 | 夜风Minuet | 103163 | `baerdimo_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E5%A4%9C%E9%A3%8EMinuet/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850151147) |
 | 巴尔的摩 | 迅疾的蓝星 | 103165 | `baerdimo_6` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E8%BF%85%E7%96%BE%E7%9A%84%E8%93%9D%E6%98%9F/release.json) | 未上架 |
 | 布莱默顿 | 功夫少女！ | 103242 | `bulaimodun_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release.json) | 未上架 |
 | 布莱默顿 | 功夫少女！（HX版） | 103242 | `bulaimodun_4_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release-hx.json) | 未上架 |
@@ -103,15 +103,15 @@ Steam 创意工坊 · 已上架 48 · WPK 已发布但未上架 156
 | 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%96%B0%E6%B3%BD%E8%A5%BF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E9%97%B2%E6%9A%87/release.json) | 未上架 |
 | 新泽西 | 漆黑的超极速前奏 | 105174 | `xinzexi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%96%B0%E6%B3%BD%E8%A5%BF/%E6%BC%86%E9%BB%91%E7%9A%84%E8%B6%85%E6%9E%81%E9%80%9F%E5%89%8D%E5%A5%8F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838518) |
 | 海伦娜 | 耀眼的波纹 | 102053 | `hailunna_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%B5%B7%E4%BC%A6%E5%A8%9C/%E8%80%80%E7%9C%BC%E7%9A%84%E6%B3%A2%E7%BA%B9/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838073) |
-| 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E7%9B%9B%E5%A4%8F%E7%9A%84%E3%80%8C%E7%81%BE%E9%9A%BE%E3%80%8D/release.json) | 未上架 |
-| 火奴鲁鲁 | 两人的夏日祭 | 102124 | `huonululu_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E4%B8%A4%E4%BA%BA%E7%9A%84%E5%A4%8F%E6%97%A5%E7%A5%AD/release.json) | 未上架 |
+| 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E7%9B%9B%E5%A4%8F%E7%9A%84%E3%80%8C%E7%81%BE%E9%9A%BE%E3%80%8D/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150932) |
+| 火奴鲁鲁 | 两人的夏日祭 | 102124 | `huonululu_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E4%B8%A4%E4%BA%BA%E7%9A%84%E5%A4%8F%E6%97%A5%E7%A5%AD/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850149850) |
 | 科本斯 | 心动营养灌输中 | 107251 | `kebensi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%A7%91%E6%9C%AC%E6%96%AF/%E5%BF%83%E5%8A%A8%E8%90%A5%E5%85%BB%E7%81%8C%E8%BE%93%E4%B8%AD/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838678) |
 | 约克城II | 交错的温柔时光 | 107102 | `yuekechengII_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%BA%A6%E5%85%8B%E5%9F%8EII/%E4%BA%A4%E9%94%99%E7%9A%84%E6%B8%A9%E6%9F%94%E6%97%B6%E5%85%89/release.json) | 未上架 |
 | 艾伦·萨姆纳 | Charming Rabbit | 101451 | `ailunsamuna_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/Charming%20Rabbit/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849891942) |
 | 艾伦·萨姆纳 | Charming Rabbit（HX版） | 101451 | `ailunsamuna_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/Charming%20Rabbit/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849891874) |
 | 艾伦·萨姆纳 | 双面侠盗 | 101452 | `ailunsamuna_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/%E5%8F%8C%E9%9D%A2%E4%BE%A0%E7%9B%97/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849891785) |
 | 里诺 | bunny·reno！ | 102263 | `linuo_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E9%87%8C%E8%AF%BA/bunny%C2%B7reno%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838235) |
-| 里诺 | bunny·reno！（HX版） | 102263 | `linuo_3_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E9%87%8C%E8%AF%BA/bunny%C2%B7reno%EF%BC%81/release-hx.json) | 未上架 |
+| 里诺 | bunny·reno！（HX版） | 102263 | `linuo_3_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E9%87%8C%E8%AF%BA/bunny%C2%B7reno%EF%BC%81/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850149386) |
 
 ## 皇家
 

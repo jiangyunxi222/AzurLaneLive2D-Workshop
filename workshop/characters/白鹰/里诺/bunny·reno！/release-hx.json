@@ -18,5 +18,10 @@
     "LuvPet Android 模拟器"
   ],
   "variant": "hx",
-  "variantOf": "linuo_3"
+  "variantOf": "linuo_3",
+  "steam": {
+    "id": "3850149386",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850149386",
+    "sourceWpkSha256": "09088aba5c38899fca3f5234e324b0f6156b611d1994829647f3bb3c9b8f6ed1"
+  }
 }
