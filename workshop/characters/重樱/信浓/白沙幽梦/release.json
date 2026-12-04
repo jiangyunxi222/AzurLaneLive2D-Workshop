@@ -1,0 +1,20 @@
+{
+  "modelId": "xinnong_4",
+  "skinId": 307083,
+  "name": "信浓（AzurLane） · 白沙幽梦",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307083-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307083-workshop/azurlane_307083_Workshop.wpk",
+    "sha256": "3b7e78834152139476cb5d7bb92371941aacf2aea5984735466baea8270d46fd",
+    "bytes": 39888185
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307083-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307083-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

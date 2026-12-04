@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 250 · 测试包 0 · 待制作 21 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 183
+GitHub WPK · 已发布 251 · 测试包 0 · 待制作 20 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 184
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -215,7 +215,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 183
 | 伊吹 | 永梦的青女 | 399011 | `yichui_2` | 待制作 | 未上架 |
 | 信浓 | 轰鸣的银轮 | 307082 | `xinnong_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E4%BF%A1%E6%B5%93/%E8%BD%B0%E9%B8%A3%E7%9A%84%E9%93%B6%E8%BD%AE/release.json) | 未上架 |
 | 信浓 | 轰鸣的银轮（HX版） | 307082 | `xinnong_3_hx` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E4%BF%A1%E6%B5%93/%E8%BD%B0%E9%B8%A3%E7%9A%84%E9%93%B6%E8%BD%AE/release-hx.json) | 未上架 |
-| 信浓 | 白沙幽梦 | 307083 | `xinnong_4` | 待制作 | 未上架 |
+| 信浓 | 白沙幽梦 | 307083 | `xinnong_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E4%BF%A1%E6%B5%93/%E7%99%BD%E6%B2%99%E5%B9%BD%E6%A2%A6/release.json) | 未上架 |
 | 信浓 | 幻梦奇术 | 307084 | `xinnong_5` | 待制作 | 未上架 |
 | 信浓 | 相融一梦 | 307085 | `xinnong_6` | 待制作 | 未上架 |
 | 初月 | 八月恋夏 | 301891 | `chuyue_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%88%9D%E6%9C%88/%E5%85%AB%E6%9C%88%E6%81%8B%E5%A4%8F/release.json) | 未上架 |
