@@ -1,0 +1,20 @@
+{
+  "modelId": "siwanshi_3",
+  "skinId": 399062,
+  "name": "四万十（AzurLane） · 优哉游哉的龙神大人",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-399062-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399062-workshop/azurlane_399062_Workshop.wpk",
+    "sha256": "0f3640038166b353de5cbea79fa00046bb64bc330a3c9eedebf01b4a03252dd9",
+    "bytes": 59914635
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399062-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399062-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

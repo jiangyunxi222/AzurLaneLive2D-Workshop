@@ -2556,13 +2556,14 @@
     {
       "modelId": "siwanshi_3",
       "source": "Live2D/siwanshi_3/siwanshi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 399062,
       "character": "四万十",
       "skin": "优哉游哉的龙神大人",
       "name": "四万十（AzurLane） · 优哉游哉的龙神大人",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/四万十/优哉游哉的龙神大人/release.json"
     },
     {
       "modelId": "suweiaitongmeng_2",
