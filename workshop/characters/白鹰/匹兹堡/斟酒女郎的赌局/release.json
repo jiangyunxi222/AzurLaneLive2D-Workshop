@@ -16,5 +16,10 @@
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-103281-workshop/authoring.json",
   "verified": [
     "LuvPet Android 模拟器拖动与松手行为"
-  ]
+  ],
+  "steam": {
+    "id": "3850440760",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850440760",
+    "sourceWpkSha256": "bf4ae2220420b690dda27f09f350ef18aa89a844f74601f1c47b3c2315642519"
+  }
 }

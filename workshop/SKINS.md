@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 224 · 测试包 0 · 待制作 47 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 66 · WPK 已发布但未上架 158
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 157
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -75,7 +75,7 @@ Steam 创意工坊 · 已上架 66 · WPK 已发布但未上架 158
 | 北卡罗来纳 | 秘密的换装练习？ | 105121 | `beikaluolaina_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439919) |
 | 北卡罗来纳 | 秘密的换装练习？（HX版） | 105121 | `beikaluolaina_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439589) |
 | 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%AE%89%E6%99%AE%E6%95%A6II/%E7%AB%9E%E6%B3%B3%E4%B9%8B%E6%98%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439870) |
-| 匹兹堡 | 斟酒女郎的赌局 | 103281 | `pizibao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%B9%E5%85%B9%E5%A0%A1/%E6%96%9F%E9%85%92%E5%A5%B3%E9%83%8E%E7%9A%84%E8%B5%8C%E5%B1%80/release.json) | 未上架 |
+| 匹兹堡 | 斟酒女郎的赌局 | 103281 | `pizibao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%B9%E5%85%B9%E5%A0%A1/%E6%96%9F%E9%85%92%E5%A5%B3%E9%83%8E%E7%9A%84%E8%B5%8C%E5%B1%80/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850440760) |
 | 博伊西 | 羞怯的蓝宝石 | 102291 | `boyixi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8D%9A%E4%BC%8A%E8%A5%BF/%E7%BE%9E%E6%80%AF%E7%9A%84%E8%93%9D%E5%AE%9D%E7%9F%B3/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850149599) |
 | 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150427) |
 | 圣路易斯 | 春之华（HX版） | 102131 | `shengluyisi_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release-hx.json) | 未上架 |
