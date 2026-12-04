@@ -2852,13 +2852,14 @@
     {
       "modelId": "wuzang_3",
       "source": "Live2D/wuzang_3/wuzang_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 305102,
       "character": "武藏",
       "skin": "堇色兔的狙击游戏",
       "name": "武藏（AzurLane） · 堇色兔的狙击游戏",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/武藏/堇色兔的狙击游戏/release.json"
     },
     {
       "modelId": "wuzang_4",

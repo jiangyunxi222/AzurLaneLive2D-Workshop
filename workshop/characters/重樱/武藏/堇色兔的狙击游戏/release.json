@@ -1,0 +1,20 @@
+{
+  "modelId": "wuzang_3",
+  "skinId": 305102,
+  "name": "武藏（AzurLane） · 堇色兔的狙击游戏",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-305102-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305102-workshop/azurlane_305102_Workshop.wpk",
+    "sha256": "6fe2998b2bdebbb87312135576c557297766b7ef579b0d9468a5d87998b40440",
+    "bytes": 49761187
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305102-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305102-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
