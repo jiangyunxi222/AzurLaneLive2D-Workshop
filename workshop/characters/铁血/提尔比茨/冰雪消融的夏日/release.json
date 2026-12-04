@@ -1,0 +1,20 @@
+{
+  "modelId": "tierbici_2",
+  "skinId": 405021,
+  "name": "提尔比茨（AzurLane） · 冰雪消融的夏日",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-405021-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405021-workshop/azurlane_405021_Workshop.wpk",
+    "sha256": "596e35ea6fe1d024d7a5d836e53496df652f70cc4baca103b9f5651a942f8077",
+    "bytes": 8666755
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405021-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405021-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

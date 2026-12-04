@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 232 · 测试包 0 · 待制作 39 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 165
+GitHub WPK · 已发布 233 · 测试包 0 · 待制作 38 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 166
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -299,7 +299,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 165
 | 弗里茨·鲁梅 | Schwarzes Kaninchen | 407041 | `fulici_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%BC%97%E9%87%8C%E8%8C%A8%C2%B7%E9%B2%81%E6%A2%85/Schwarzes%20Kaninchen/release.json) | 未上架 |
 | 彼得·史特拉塞 | 节庆的Chronos | 407031 | `shitelasai_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%BD%BC%E5%BE%97%C2%B7%E5%8F%B2%E7%89%B9%E6%8B%89%E5%A1%9E/%E8%8A%82%E5%BA%86%E7%9A%84Chronos/release.json) | 未上架 |
 | 德意志 | 艳阳下的“福利”时间 | 403042 | `deyizhi_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E5%BE%B7%E6%84%8F%E5%BF%97/%E8%89%B3%E9%98%B3%E4%B8%8B%E7%9A%84%E2%80%9C%E7%A6%8F%E5%88%A9%E2%80%9D%E6%97%B6%E9%97%B4/release.json) | 未上架 |
-| 提尔比茨 | 冰雪消融的夏日 | 405021 | `tierbici_2` | 待制作 | 未上架 |
+| 提尔比茨 | 冰雪消融的夏日 | 405021 | `tierbici_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%8F%90%E5%B0%94%E6%AF%94%E8%8C%A8/%E5%86%B0%E9%9B%AA%E6%B6%88%E8%9E%8D%E7%9A%84%E5%A4%8F%E6%97%A5/release.json) | 未上架 |
 | 斯佩伯爵海军上将 | 铁血♥最可爱 | 403054 | `sipeibojue_5` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%96%AF%E4%BD%A9%E4%BC%AF%E7%88%B5%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E9%93%81%E8%A1%80%E2%99%A5%E6%9C%80%E5%8F%AF%E7%88%B1/release.json) | 未上架 |
 | 易北 | 清纯的“反派小姐”？ | 406022 | `yibei_3` | 待制作 | 未上架 |
 | 曾克海军上将 | 心动审讯练习中  | 404071 | `zengkehaijunshangjiang_2` | 待制作 | 未上架 |

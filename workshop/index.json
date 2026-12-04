@@ -2678,13 +2678,14 @@
     {
       "modelId": "tierbici_2",
       "source": "Live2D/tierbici_2/tierbici_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 405021,
       "character": "提尔比茨",
       "skin": "冰雪消融的夏日",
       "name": "提尔比茨（AzurLane） · 冰雪消融的夏日",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/提尔比茨/冰雪消融的夏日/release.json"
     },
     {
       "modelId": "u2501_2",
