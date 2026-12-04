@@ -1,0 +1,20 @@
+{
+  "modelId": "wuerlixi_3",
+  "skinId": 405032,
+  "name": "乌尔里希·冯·胡滕（AzurLane） · 一骑绝尘",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-405032-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405032-workshop/azurlane_405032_Workshop.wpk",
+    "sha256": "f1c41410e168302aac18ebed1ad420219d31e7ad07e4809a264585f06bfb768e",
+    "bytes": 26341059
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405032-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405032-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

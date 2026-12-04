@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 2,
+  "modelId": "wuerlixi_3",
+  "skinId": 405032,
+  "sourceAssetDirectory": "hutten-405032-audio-intake/official-assets",
+  "initialScene": 0,
+  "initialScale": 0.019,
+  "sourceInitialScale": 0.019,
+  "appliedScaleFactor": 0.038,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.11628,
+    "y": -0.2907
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      7824.0,
+      7343.0
+    ],
+    "cubismPixelsPerUnit": 300.9230651855469,
+    "sourceClientOffset": [
+      34,
+      -85,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    },
+    {
+      "id": 1,
+      "motion": "idle1"
+    }
+  ],
+  "routes": [
+    {
+      "id": "client-05",
+      "sourceRule": 40503205,
+      "mesh": "TouchIdle1",
+      "from": [
+        0
+      ],
+      "to": 1,
+      "gesture": "click",
+      "motion": "touch_idle1",
+      "sourceClick": {
+        "delayMs": 100
+      },
+      "sourceRowSkinId": 399052
+    },
+    {
+      "id": "client-06",
+      "sourceRule": 40503206,
+      "mesh": "TouchIdle",
+      "from": [
+        1
+      ],
+      "to": 0,
+      "gesture": "click",
+      "motion": "touch_idle",
+      "sourceClick": {
+        "delayMs": 100
+      },
+      "sourceRowSkinId": 399052
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 40503201,
+      "mesh": "TouchDrag1",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 0,
+          "range": [
+            0,
+            1
+          ],
+          "distance": 150,
+          "luvPetFactor": 0.0009202453987730061
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseDelayMs": 100,
+      "releaseMs": 50,
+      "sourceDirection": "right",
+      "sourceSmoothMs": 150,
+      "sourceBlend": 2,
+      "witness": "ArtMesh121"
+    },
+    {
+      "sourceRule": 40503202,
+      "mesh": "TouchDrag2",
+      "from": [
+        0,
+        1
+      ],
+      "mode": "drag",
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 1,
+          "range": [
+            0,
+            1
+          ],
+          "distance": 150,
+          "luvPetFactor": 0.0009202453987730061
+        }
+      ],
+      "resetOnRelease": true,
+      "releaseDelayMs": 100,
+      "releaseMs": 50,
+      "sourceDirection": "down",
+      "sourceSmoothMs": 150,
+      "sourceBlend": 1,
+      "witness": "ArtMesh239"
+    }
+  ],
+  "toggles": [
+    {
+      "sourceRule": 40503203,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag3",
+      "values": [
+        0,
+        1
+      ],
+      "easingMs": 150,
+      "cooldownMs": 0,
+      "persist": true,
+      "witness": "ArtMesh79"
+    },
+    {
+      "sourceRule": 40503204,
+      "mesh": "TouchDrag4",
+      "from": [
+        0
+      ],
+      "parameter": "touch_drag4",
+      "values": [
+        0,
+        1
+      ],
+      "easingMs": 150,
+      "cooldownMs": 0,
+      "persist": true,
+      "witness": "ArtMesh99"
+    }
+  ],
+  "clientRulesWithoutPointer": [],
+  "transparentHitMeshes": [],
+  "derivedRules": [],
+  "missingClientRules": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 11,
+      "from": [
+        0,
+        1
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 10,
+      "from": [
+        0,
+        1
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 9,
+      "from": [
+        0,
+        1
+      ]
+    }
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh451",
+    "object": "左下轮胎旁的啾啾",
+    "priority": 12,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "ArtMesh196",
+    "visibleMenuDrawable": "ArtMesh451",
+    "transparentDrawables": [
+      "ArtMesh448",
+      "ArtMesh449",
+      "ArtMesh424",
+      "ArtMesh430"
+    ],
+    "standbyClearParameters": [
+      "touch_drag1",
+      "touch_drag2"
+    ],
+    "keepsOpeningBackdrop": true
+  },
+  "sourceClick": {
+    "distanceBelowReferencePixels": 30,
+    "durationBelowMs": 500,
+    "delayMs": 100
+  },
+  "acceptancePaths": [
+    {
+      "id": "race-pose-and-return",
+      "routes": [
+        "client-05",
+        "client-06"
+      ]
+    }
+  ],
+  "continuousStandby": true,
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "normalizeViewerExCurveOrder": true,
+  "useIntakeAudioFiles": true,
+  "bakeRepeatParameters": [
+    "liuxuexunh",
+    "yanchenB",
+    "yanchenC"
+  ],
+  "sourceVoiceEventIndices": {
+    "login": [
+      1,
+      2
+    ],
+    "mission": [
+      1,
+      2
+    ],
+    "mission_complete": [
+      1,
+      2
+    ],
+    "mail": [
+      1,
+      2
+    ],
+    "home": [
+      1,
+      2
+    ],
+    "wedding": [
+      1,
+      2
+    ],
+    "complete": [
+      1,
+      2
+    ],
+    "main_1": [
+      1,
+      2
+    ],
+    "main_2": [
+      1,
+      2
+    ],
+    "main_3": [
+      1,
+      2
+    ],
+    "touch_body": [
+      1,
+      2
+    ],
+    "touch_head": [
+      1,
+      2
+    ],
+    "touch_special": [
+      1,
+      2
+    ]
+  },
+  "sourceVoiceTiming": {
+    "markersMs": {
+      "login": 1317,
+      "mission": 350,
+      "mission_complete": 367,
+      "mail": 417,
+      "home": 3200,
+      "wedding": 383,
+      "complete": 333,
+      "main_1": 350,
+      "main_2": 417,
+      "main_3": 450,
+      "touch_body": 367,
+      "touch_head": 400,
+      "touch_special": 417
+    },
+    "source": "CN Unity OnAnimEvent"
+  },
+  "sourceAnimatorWriteDefaults": {
+    "baseLayerStates": 109,
+    "restoresUnkeyedParameters": true
+  },
+  "extraActions": [
+    "main_4"
+  ],
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.2,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 0,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamAngleY",
+        "Axis": 1,
+        "Min": -15,
+        "Max": 15,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 0,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallX",
+        "Axis": 0,
+        "Min": -0.5,
+        "Max": 0.5,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 0,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamEyeBallY",
+        "Axis": 1,
+        "Min": -0.5,
+        "Max": 0.5,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "BlendMode": 0,
+        "Enabled": true
+      }
+    ]
+  },
+  "suspendTrackingForActions": true,
+  "showcaseSummary": "原赛车开场 · 双待机往返 · 两处拖动 · 轮胎旁啾啾语音菜单",
+  "releaseSummary": "保留原赛车开场。点两处原触点往返两套待机，横向与纵向拖动松手复位。轮胎旁的啾啾打开 AzurLane 原声菜单。"
+}

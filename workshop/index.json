@@ -2802,13 +2802,14 @@
     {
       "modelId": "wuerlixi_3",
       "source": "Live2D/wuerlixi_3/wuerlixi_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 405032,
       "character": "乌尔里希·冯·胡滕",
       "skin": "一骑绝尘",
       "name": "乌尔里希·冯·胡滕（AzurLane） · 一骑绝尘",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/乌尔里希·冯·胡滕/一骑绝尘/release.json"
     },
     {
       "modelId": "wuqi_2",
