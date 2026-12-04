@@ -1,0 +1,20 @@
+{
+  "modelId": "xinnong_3",
+  "skinId": 307082,
+  "name": "信浓（AzurLane） · 轰鸣的银轮",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307082-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307082-workshop/azurlane_307082_Workshop.wpk",
+    "sha256": "f8d5b9c7cd7fb458a609d7c7f1273db6e0f2d4bddf4ac7ceb9fe3dd79431b29e",
+    "bytes": 28988869
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307082-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307082-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

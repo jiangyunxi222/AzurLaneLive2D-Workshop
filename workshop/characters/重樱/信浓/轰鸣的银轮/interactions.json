@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 2,
+  "modelId": "xinnong_3",
+  "skinId": 307082,
+  "sourceAssetDirectory": "shinano-307082-audio-intake/official-assets",
+  "initialScene": 0,
+  "initialScale": 0.018,
+  "sourceInitialScale": 0.018,
+  "appliedScaleFactor": 0.036,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.0,
+    "y": -0.06230769
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      7000.0,
+      6848.0
+    ],
+    "pixelsPerUnit": 233.3333282470703,
+    "sourceClientOffset": [
+      0,
+      -10,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [
+    {
+      "sourceRule": 3070821,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "id": "client-01",
+      "to": null,
+      "motion": "touch_drag1",
+      "gesture": "drag-duration",
+      "dragWindow": {
+        "contact": "azurlane_shinano_held_1",
+        "holdMs": 100,
+        "axes": [
+          [
+            "touch_drag1",
+            0.7501,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "sourceRule": 3070824,
+      "mesh": "TouchDrag4",
+      "from": [
+        0
+      ],
+      "id": "client-04",
+      "to": null,
+      "motion": "touch_drag4",
+      "gesture": "drag-duration",
+      "dragWindow": {
+        "contact": "azurlane_shinano_held_4",
+        "holdMs": 100,
+        "axes": [
+          [
+            "touch_drag4",
+            0.7501,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "drags": [
+    {
+      "sourceRule": 3070821,
+      "mesh": "TouchDrag1",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag1",
+          "axis": 1,
+          "distance": 20,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.007714285714285714
+        }
+      ],
+      "releaseMs": 100,
+      "witnesses": [
+        "ArtMesh25"
+      ],
+      "contact": "azurlane_shinano_held_1",
+      "clearContactOnRelease": true,
+      "resetOnRelease": true,
+      "lingerMs": 30
+    },
+    {
+      "sourceRule": 3070822,
+      "mesh": "TouchDrag2",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag2",
+          "axis": 1,
+          "distance": 80,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.0019285714285714286
+        }
+      ],
+      "releaseMs": 200,
+      "witnesses": [
+        "ArtMesh187",
+        "ArtMesh186",
+        "ArtMesh196"
+      ],
+      "resetOnRelease": false,
+      "persist": true
+    },
+    {
+      "sourceRule": 3070823,
+      "mesh": "TouchDrag3",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag3",
+          "axis": 1,
+          "distance": -70,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.002204081632653061
+        }
+      ],
+      "releaseMs": 200,
+      "witnesses": [
+        "ArtMesh215",
+        "ArtMesh490",
+        "ArtMesh54"
+      ],
+      "resetOnRelease": false,
+      "persist": true
+    },
+    {
+      "sourceRule": 3070824,
+      "mesh": "TouchDrag4",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag4",
+          "axis": 0,
+          "distance": 80,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": 0.0019285714285714286
+        }
+      ],
+      "releaseMs": 100,
+      "witnesses": [
+        "ArtMesh131"
+      ],
+      "contact": "azurlane_shinano_held_4",
+      "clearContactOnRelease": true,
+      "resetOnRelease": true,
+      "lingerMs": 30
+    },
+    {
+      "sourceRule": 3070825,
+      "mesh": "TouchDrag5",
+      "from": [
+        0
+      ],
+      "axes": [
+        {
+          "parameter": "touch_drag5",
+          "axis": 1,
+          "distance": -100,
+          "range": [
+            0,
+            1
+          ],
+          "luvPetFactor": -0.001542857142857143
+        }
+      ],
+      "releaseMs": 200,
+      "witnesses": [
+        "ArtMesh404",
+        "ArtMesh399",
+        "ArtMesh403"
+      ],
+      "resetOnRelease": false,
+      "persist": true
+    }
+  ],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 11,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": "headtouch",
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh251",
+    "object": "车头右侧的赛车字样",
+    "priority": 16,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_head",
+        "cue": "headtouch",
+        "label": "摸头"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "ArtMesh121",
+    "transparentDrawables": [
+      "square_black6"
+    ],
+    "standbyClearParameters": [],
+    "visibleMenuDrawable": "ArtMesh251",
+    "keepsOpeningBackdrop": true
+  },
+  "transparentHitMeshes": [],
+  "clientRulesWithoutPointer": [],
+  "missingClientRules": [],
+  "derivedRules": [],
+  "mouseTracking": {
+    "Enabled": true,
+    "SmoothTime": 0.15,
+    "Items": [
+      {
+        "Id": "ParamAngleX",
+        "Axis": 0,
+        "Min": -15,
+        "Max": 15,
+        "BlendMode": 1,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "Enabled": true
+      },
+      {
+        "Id": "ParamAngleY",
+        "Axis": 1,
+        "Min": -15,
+        "Max": 15,
+        "BlendMode": 1,
+        "DefaultValue": 0,
+        "Weight": 1,
+        "Enabled": true
+      }
+    ]
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "sourceVoiceEventIndices": {
+    "login": [
+      0,
+      2
+    ],
+    "mission": [
+      0,
+      2
+    ],
+    "mission_complete": [
+      0,
+      2
+    ],
+    "mail": [
+      1,
+      2
+    ],
+    "home": [
+      0,
+      2
+    ],
+    "wedding": [
+      0,
+      2
+    ],
+    "complete": [
+      1,
+      2
+    ],
+    "main_1": [
+      1,
+      2
+    ],
+    "main_2": [
+      1,
+      2
+    ],
+    "main_3": [
+      0,
+      2
+    ],
+    "touch_body": [
+      0,
+      2
+    ],
+    "touch_head": [
+      0,
+      2
+    ],
+    "touch_special": [
+      0,
+      2
+    ]
+  },
+  "sourceVoiceTiming": {
+    "markersMs": {
+      "login": 0,
+      "mission": 0,
+      "mission_complete": 0,
+      "mail": 517,
+      "home": 0,
+      "wedding": 0,
+      "complete": 517,
+      "main_1": 517,
+      "main_2": 417,
+      "main_3": 0,
+      "touch_body": 0,
+      "touch_head": 0,
+      "touch_special": 0
+    },
+    "source": "CN Unity OnAnimEvent"
+  },
+  "sourceAnimatorWriteDefaults": {
+    "baseLayerStates": 109,
+    "restoresUnkeyedParameters": true
+  },
+  "backgroundLoop": "effect",
+  "continuousStandby": true,
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "bakeRepeatParameters": [
+    "FENG1",
+    "FENG2",
+    "FENG3",
+    "FENG4",
+    "FENG5",
+    "MB_wutixialuoxunhuan",
+    "MB_xiantiaobianhuaA",
+    "MB_xiantiaobianhuaB",
+    "MB_xiantiaobianhuaC",
+    "Param53",
+    "Param73",
+    "Param77",
+    "Param78",
+    "Param79",
+    "Param90",
+    "ParamHHFW",
+    "Yun1",
+    "jizhongxianDH"
+  ],
+  "normalizeViewerExCurveOrder": true,
+  "useIntakeAudioFiles": true,
+  "sourceSemantics": {
+    "directionClamp": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L899-L925",
+    "heldWindow": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L986-L1024",
+    "release": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L925-L944",
+    "savedParameters": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2ddrag.lua#L1442-L1490"
+  },
+  "acceptancePaths": [
+    {
+      "id": "race-1",
+      "routes": [
+        "client-01",
+        "client-01"
+      ]
+    },
+    {
+      "id": "race-4",
+      "routes": [
+        "client-04",
+        "client-04"
+      ]
+    }
+  ],
+  "showcaseSummary": "原赛车场景 · 五处方向拖动 · 车头原声菜单",
+  "releaseSummary": "在原触区按住拖动，保留五处原轴向和松手规则。两处拖入触发区短暂停留会播放原动作。点车头右侧的赛车字样打开 AzurLane 原声菜单。"
+}
