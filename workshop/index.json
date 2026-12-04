@@ -2616,13 +2616,14 @@
     {
       "modelId": "tiancheng_3",
       "source": "Live2D/tiancheng_3/tiancheng_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 304052,
       "character": "天城",
       "skin": "红鸢的闲暇片刻",
       "name": "天城（AzurLane） · 红鸢的闲暇片刻",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/天城/红鸢的闲暇片刻/release.json"
     },
     {
       "modelId": "tiancheng_cv_2",
