@@ -2790,13 +2790,14 @@
     {
       "modelId": "wuerlixi_2",
       "source": "Live2D/wuerlixi_2/wuerlixi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 405031,
       "character": "乌尔里希·冯·胡滕",
       "skin": "Mädchen Trümmer",
       "name": "乌尔里希·冯·胡滕（AzurLane） · Mädchen Trümmer",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/乌尔里希·冯·胡滕/Mädchen Trümmer/release.json"
     },
     {
       "modelId": "wuerlixi_3",
