@@ -2628,13 +2628,14 @@
     {
       "modelId": "tiancheng_cv_2",
       "source": "Live2D/tiancheng_cv_2/tiancheng_cv_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307151,
       "character": "天城",
       "skin": "落于王座之花",
       "name": "天城（AzurLane） · 落于王座之花",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/天城/落于王座之花/release.json"
     },
     {
       "modelId": "tiancheng_cv_3",

@@ -1,0 +1,20 @@
+{
+  "modelId": "tiancheng_cv_2",
+  "skinId": 307151,
+  "name": "天城（AzurLane） · 落于王座之花",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307151-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307151-workshop/azurlane_307151_Workshop.wpk",
+    "sha256": "ab72f8623c8179ff540cd9d1c053fd1fc1328e502bd8330f4cda2c1b4309f1a8",
+    "bytes": 36578028
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307151-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307151-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
