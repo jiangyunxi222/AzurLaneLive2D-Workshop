@@ -2530,13 +2530,14 @@
     {
       "modelId": "sitelasibao_2",
       "source": "Live2D/sitelasibao_2/sitelasibao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 904021,
       "character": "斯特拉斯堡",
       "skin": "赛场上的电子妖精",
       "name": "斯特拉斯堡（AzurLane） · 赛场上的电子妖精",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/斯特拉斯堡/赛场上的电子妖精/release.json"
     },
     {
       "modelId": "sitelasibao_2_hx",
