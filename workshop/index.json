@@ -2878,13 +2878,14 @@
     {
       "modelId": "xiafei_4",
       "source": "Live2D/xiafei_4/xiafei_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 907013,
       "character": "霞飞",
       "skin": "祝福的起步冲刺",
       "name": "霞飞（AzurLane） · 祝福的起步冲刺",
       "affiliation": "维希教廷",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/维希教廷/霞飞/祝福的起步冲刺/release.json"
     },
     {
       "modelId": "xianghe_2",

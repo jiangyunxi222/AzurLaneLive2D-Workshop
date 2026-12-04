@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 244 · 测试包 0 · 待制作 27 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 177
+GitHub WPK · 已发布 245 · 测试包 0 · 待制作 26 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 178
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -180,7 +180,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 177
 | 让·巴尔 | 秘密的Après midi | 905012 | `rangbaer_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%AE%A9%C2%B7%E5%B7%B4%E5%B0%94/%E7%A7%98%E5%AF%86%E7%9A%84Apr%C3%A8s%20midi/release.json) | 未上架 |
 | 让·巴尔 | 舶刀Première neige | 905013 | `rangbaer_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%AE%A9%C2%B7%E5%B7%B4%E5%B0%94/%E8%88%B6%E5%88%80Premi%C3%A8re%20neige/release.json) | 未上架 |
 | 让·巴尔 | 灯映星展 | 905014 | `rangbaer_5` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%AE%A9%C2%B7%E5%B7%B4%E5%B0%94/%E7%81%AF%E6%98%A0%E6%98%9F%E5%B1%95/release.json) | 未上架 |
-| 霞飞 | 祝福的起步冲刺 | 907013 | `xiafei_4` | 待制作 | 未上架 |
+| 霞飞 | 祝福的起步冲刺 | 907013 | `xiafei_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E9%9C%9E%E9%A3%9E/%E7%A5%9D%E7%A6%8F%E7%9A%84%E8%B5%B7%E6%AD%A5%E5%86%B2%E5%88%BA/release.json) | 未上架 |
 
 ## 自由鸢尾
 
