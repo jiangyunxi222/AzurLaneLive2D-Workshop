@@ -2690,7 +2690,7 @@
     {
       "modelId": "u2501_2",
       "source": "Live2D/u2501_2/u2501_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 408151,
       "character": "U-2501",
       "skin": "水幕后的珍宝",
@@ -2698,7 +2698,8 @@
       "affiliation": "铁血",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/铁血/U-2501/水幕后的珍宝/release.json"
     },
     {
       "modelId": "weineituo_2",

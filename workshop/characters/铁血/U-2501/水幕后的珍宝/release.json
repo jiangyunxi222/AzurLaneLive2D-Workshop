@@ -1,0 +1,20 @@
+{
+  "modelId": "u2501_2",
+  "skinId": 408151,
+  "name": "U-2501（AzurLane） · 水幕后的珍宝",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-408151-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-408151-workshop/azurlane_408151_Workshop.wpk",
+    "sha256": "f3c91ca50b491e5c39f05264da32f2854d01cb7c070407bf09931f917ece7392",
+    "bytes": 61649467
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-408151-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-408151-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
