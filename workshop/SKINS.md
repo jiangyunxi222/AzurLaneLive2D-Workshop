@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 224 · 测试包 0 · 待制作 47 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 167
+Steam 创意工坊 · 已上架 66 · WPK 已发布但未上架 158
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -72,9 +72,9 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 167
 | 关岛 | 魅力舞台 | 118021 | `guandao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E9%AD%85%E5%8A%9B%E8%88%9E%E5%8F%B0/release.json) | 未上架 |
 | 关岛 | 女忍者的危险综艺秀 | 118022 | `guandao_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%B3%E5%B2%9B/%E5%A5%B3%E5%BF%8D%E8%80%85%E7%9A%84%E5%8D%B1%E9%99%A9%E7%BB%BC%E8%89%BA%E7%A7%80/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838806) |
 | 列克星敦II | 轻飘飘的拂拭时光 | 107161 | `liekexingdunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%88%97%E5%85%8B%E6%98%9F%E6%95%A6II/%E8%BD%BB%E9%A3%98%E9%A3%98%E7%9A%84%E6%8B%82%E6%8B%AD%E6%97%B6%E5%85%89/release.json) | 未上架 |
-| 北卡罗来纳 | 秘密的换装练习？ | 105121 | `beikaluolaina_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release.json) | 未上架 |
-| 北卡罗来纳 | 秘密的换装练习？（HX版） | 105121 | `beikaluolaina_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release-hx.json) | 未上架 |
-| 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%AE%89%E6%99%AE%E6%95%A6II/%E7%AB%9E%E6%B3%B3%E4%B9%8B%E6%98%9F/release.json) | 未上架 |
+| 北卡罗来纳 | 秘密的换装练习？ | 105121 | `beikaluolaina_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439919) |
+| 北卡罗来纳 | 秘密的换装练习？（HX版） | 105121 | `beikaluolaina_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3/%E7%A7%98%E5%AF%86%E7%9A%84%E6%8D%A2%E8%A3%85%E7%BB%83%E4%B9%A0%EF%BC%9F/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439589) |
+| 北安普敦II | 竞泳之星 | 103261 | `beianpudunII_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%97%E5%AE%89%E6%99%AE%E6%95%A6II/%E7%AB%9E%E6%B3%B3%E4%B9%8B%E6%98%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439870) |
 | 匹兹堡 | 斟酒女郎的赌局 | 103281 | `pizibao_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8C%B9%E5%85%B9%E5%A0%A1/%E6%96%9F%E9%85%92%E5%A5%B3%E9%83%8E%E7%9A%84%E8%B5%8C%E5%B1%80/release.json) | 未上架 |
 | 博伊西 | 羞怯的蓝宝石 | 102291 | `boyixi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%8D%9A%E4%BC%8A%E8%A5%BF/%E7%BE%9E%E6%80%AF%E7%9A%84%E8%93%9D%E5%AE%9D%E7%9F%B3/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850149599) |
 | 圣路易斯 | 春之华 | 102131 | `shengluyisi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%9C%A3%E8%B7%AF%E6%98%93%E6%96%AF/%E6%98%A5%E4%B9%8B%E5%8D%8E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150427) |
@@ -91,16 +91,16 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 167
 | 安克雷奇 | 舟畔共明月 | 199032 | `ankeleiqi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E8%88%9F%E7%95%94%E5%85%B1%E6%98%8E%E6%9C%88/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846618262) |
 | 安克雷奇 | 香甜牛奶味之夜 | 199033 | `ankeleiqi_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87/%E9%A6%99%E7%94%9C%E7%89%9B%E5%A5%B6%E5%91%B3%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846661648) |
 | 巴尔的摩 | 夜风Minuet | 103163 | `baerdimo_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E5%A4%9C%E9%A3%8EMinuet/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850151147) |
-| 巴尔的摩 | 迅疾的蓝星 | 103165 | `baerdimo_6` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E8%BF%85%E7%96%BE%E7%9A%84%E8%93%9D%E6%98%9F/release.json) | 未上架 |
-| 布莱默顿 | 功夫少女！ | 103242 | `bulaimodun_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release.json) | 未上架 |
-| 布莱默顿 | 功夫少女！（HX版） | 103242 | `bulaimodun_4_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release-hx.json) | 未上架 |
-| 布莱默顿 | Happy Dating！ | 103243 | `bulaimodun_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/Happy%20Dating%EF%BC%81/release.json) | 未上架 |
-| 布莱默顿 | 悠然放松时光 | 103244 | `bulaimodun_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E6%82%A0%E7%84%B6%E6%94%BE%E6%9D%BE%E6%97%B6%E5%85%89/release.json) | 未上架 |
+| 巴尔的摩 | 迅疾的蓝星 | 103165 | `baerdimo_6` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B7%B4%E5%B0%94%E7%9A%84%E6%91%A9/%E8%BF%85%E7%96%BE%E7%9A%84%E8%93%9D%E6%98%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439650) |
+| 布莱默顿 | 功夫少女！ | 103242 | `bulaimodun_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439732) |
+| 布莱默顿 | 功夫少女！（HX版） | 103242 | `bulaimodun_4_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E5%8A%9F%E5%A4%AB%E5%B0%91%E5%A5%B3%EF%BC%81/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439993) |
+| 布莱默顿 | Happy Dating！ | 103243 | `bulaimodun_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/Happy%20Dating%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850439795) |
+| 布莱默顿 | 悠然放松时光 | 103244 | `bulaimodun_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%B8%83%E8%8E%B1%E9%BB%98%E9%A1%BF/%E6%82%A0%E7%84%B6%E6%94%BE%E6%9D%BE%E6%97%B6%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850440069) |
 | 库珀 | 烈日的网球场 | 101441 | `kubo_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%BA%93%E7%8F%80/%E7%83%88%E6%97%A5%E7%9A%84%E7%BD%91%E7%90%83%E5%9C%BA/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849527761) |
 | 拉菲 | 默认衣装 | 101170 | `lafei` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849527851) |
 | 拉菲 | 白兔迎春 | 101173 | `lafei_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2/%E7%99%BD%E5%85%94%E8%BF%8E%E6%98%A5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849528016) |
 | 拉菲II | 睡意满满忙碌DAY | 101511 | `lafeiII_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%8B%89%E8%8F%B2II/%E7%9D%A1%E6%84%8F%E6%BB%A1%E6%BB%A1%E5%BF%99%E7%A2%8CDAY/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849892022) |
-| 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%96%B0%E6%B3%BD%E8%A5%BF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E9%97%B2%E6%9A%87/release.json) | 未上架 |
+| 新泽西 | 盛夏的闲暇 | 105172 | `xinzexi_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%96%B0%E6%B3%BD%E8%A5%BF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E9%97%B2%E6%9A%87/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850440162) |
 | 新泽西 | 漆黑的超极速前奏 | 105174 | `xinzexi_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%96%B0%E6%B3%BD%E8%A5%BF/%E6%BC%86%E9%BB%91%E7%9A%84%E8%B6%85%E6%9E%81%E9%80%9F%E5%89%8D%E5%A5%8F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838518) |
 | 海伦娜 | 耀眼的波纹 | 102053 | `hailunna_4` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%B5%B7%E4%BC%A6%E5%A8%9C/%E8%80%80%E7%9C%BC%E7%9A%84%E6%B3%A2%E7%BA%B9/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838073) |
 | 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E7%9B%9B%E5%A4%8F%E7%9A%84%E3%80%8C%E7%81%BE%E9%9A%BE%E3%80%8D/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150932) |
