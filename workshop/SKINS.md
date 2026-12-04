@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 239 · 测试包 0 · 待制作 32 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 172
+GitHub WPK · 已发布 240 · 测试包 0 · 待制作 31 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 173
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -221,7 +221,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 172
 | 初月 | 八月恋夏 | 301891 | `chuyue_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%88%9D%E6%9C%88/%E5%85%AB%E6%9C%88%E6%81%8B%E5%A4%8F/release.json) | 未上架 |
 | 名寄 | Electric Affection | 302291 | `mingji_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%8D%E5%AF%84/Electric%20Affection/release.json) | 未上架 |
 | 吹雪 | Music Pixy | 301013 | `chuixue_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%B9%E9%9B%AA/Music%20Pixy/release.json) | 未上架 |
-| 吾妻 | 细语春霞 | 399041 | `wuqi_2` | 待制作 | 未上架 |
+| 吾妻 | 细语春霞 | 399041 | `wuqi_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%BE%E5%A6%BB/%E7%BB%86%E8%AF%AD%E6%98%A5%E9%9C%9E/release.json) | 未上架 |
 | 吾妻 | 心向何方的指导课 | 399042 | `wuqi_3` | 待制作 | 未上架 |
 | 吾妻 | 心向何方的指导课（HX版） | 399042 | `wuqi_3_hx` | 待制作 | 未上架 |
 | 四万十 | 优哉游哉的龙神大人 | 399062 | `siwanshi_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%9B%9B%E4%B8%87%E5%8D%81/%E4%BC%98%E5%93%89%E6%B8%B8%E5%93%89%E7%9A%84%E9%BE%99%E7%A5%9E%E5%A4%A7%E4%BA%BA/release.json) | 未上架 |

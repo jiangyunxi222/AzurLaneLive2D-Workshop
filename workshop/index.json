@@ -2814,13 +2814,14 @@
     {
       "modelId": "wuqi_2",
       "source": "Live2D/wuqi_2/wuqi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 399041,
       "character": "吾妻",
       "skin": "细语春霞",
       "name": "吾妻（AzurLane） · 细语春霞",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/吾妻/细语春霞/release.json"
     },
     {
       "modelId": "wuqi_3",

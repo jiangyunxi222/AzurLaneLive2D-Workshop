@@ -1,0 +1,20 @@
+{
+  "modelId": "wuqi_2",
+  "skinId": 399041,
+  "name": "吾妻（AzurLane） · 细语春霞",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-399041-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399041-workshop/azurlane_399041_Workshop.wpk",
+    "sha256": "3b42952649e544345a0ae7289d8a51aa1daa5dbb74273afb026feebf91d15477",
+    "bytes": 12150032
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399041-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399041-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
