@@ -1,0 +1,20 @@
+{
+  "modelId": "tianlangxing_3",
+  "skinId": 202202,
+  "name": "天狼星（AzurLane） · 盛夏的Seirios",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-202202-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202202-workshop/azurlane_202202_Workshop.wpk",
+    "sha256": "3ffbf2a070a558e088d0fadda744d7bebe3a8ffec8492fe58abd7903f05f0b8f",
+    "bytes": 9147833
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202202-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202202-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

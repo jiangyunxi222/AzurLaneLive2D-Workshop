@@ -2654,13 +2654,14 @@
     {
       "modelId": "tianlangxing_3",
       "source": "Live2D/tianlangxing_3/tianlangxing_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 202202,
       "character": "天狼星",
-      "skin": "盛夏的Seirios ",
-      "name": "天狼星（AzurLane） · 盛夏的Seirios ",
+      "skin": "盛夏的Seirios",
+      "name": "天狼星（AzurLane） · 盛夏的Seirios",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/天狼星/盛夏的Seirios/release.json"
     },
     {
       "modelId": "tianlangxing_5",

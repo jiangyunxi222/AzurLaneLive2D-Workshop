@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 230 · 测试包 0 · 待制作 41 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 163
+GitHub WPK · 已发布 231 · 测试包 0 · 待制作 40 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 164
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -129,7 +129,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 163
 | 可畏 | 纪念印记 | 207055 | `kewei_6` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8F%AF%E7%95%8F/%E7%BA%AA%E5%BF%B5%E5%8D%B0%E8%AE%B0/release.json) | 未上架 |
 | 君主 | 海滩享受计划 | 299024 | `junzhu_5` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%90%9B%E4%B8%BB/%E6%B5%B7%E6%BB%A9%E4%BA%AB%E5%8F%97%E8%AE%A1%E5%88%92/release.json) | 未上架 |
 | 吸血鬼 | 夜姬的正装? | 201233 | `xixuegui_4` | 待制作 | 未上架 |
-| 天狼星 | 盛夏的Seirios  | 202202 | `tianlangxing_3` | 待制作 | 未上架 |
+| 天狼星 | 盛夏的Seirios  | 202202 | `tianlangxing_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%A4%A9%E7%8B%BC%E6%98%9F/%E7%9B%9B%E5%A4%8F%E7%9A%84Seirios/release.json) | 未上架 |
 | 天狼星 | 至高乐园的白兔 | 202204 | `tianlangxing_5` | 待制作 | 未上架 |
 | 德文郡 | 红月下的恶魔 | 203131 | `dewenjun_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%BE%B7%E6%96%87%E9%83%A1/%E7%BA%A2%E6%9C%88%E4%B8%8B%E7%9A%84%E6%81%B6%E9%AD%94/release.json) | 未上架 |
 | 怨仇 | 杯盏盈芳华 | 207072 | `yuanchou_3` | 待制作 | 未上架 |
