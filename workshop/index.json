@@ -2864,7 +2864,7 @@
     {
       "modelId": "wuzang_4",
       "source": "Live2D/wuzang_4/wuzang_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 305103,
       "character": "武藏",
       "skin": "只为你献上的应援",
@@ -2872,7 +2872,8 @@
       "affiliation": "重樱",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/重樱/武藏/只为你献上的应援/release.json"
     },
     {
       "modelId": "xiafei_4",

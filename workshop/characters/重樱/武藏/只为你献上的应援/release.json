@@ -1,0 +1,20 @@
+{
+  "modelId": "wuzang_4",
+  "skinId": 305103,
+  "name": "武藏（AzurLane） · 只为你献上的应援",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-305103-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305103-workshop/azurlane_305103_Workshop.wpk",
+    "sha256": "978c41c210068e6623056e0caad90478670184faf9ce1d874993206101625a94",
+    "bytes": 149955636
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305103-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-305103-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
