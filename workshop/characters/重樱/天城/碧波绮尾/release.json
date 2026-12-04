@@ -1,0 +1,20 @@
+{
+  "modelId": "tiancheng_cv_3",
+  "skinId": 307152,
+  "name": "天城（AzurLane） · 碧波绮尾",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307152-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307152-workshop/azurlane_307152_Workshop.wpk",
+    "sha256": "7e222cc948677774a47cf2d170dcbc2ac1324316d910b00909cd5c7233190c03",
+    "bytes": 82651115
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307152-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307152-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
