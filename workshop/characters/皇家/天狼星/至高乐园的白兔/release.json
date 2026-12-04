@@ -1,0 +1,20 @@
+{
+  "modelId": "tianlangxing_5",
+  "skinId": 202204,
+  "name": "天狼星（AzurLane） · 至高乐园的白兔",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-202204-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202204-workshop/azurlane_202204_Workshop.wpk",
+    "sha256": "4fb229513574b578b375cf53dad944cdcabe51bc82c32c9a4af553e246544285",
+    "bytes": 35919787
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202204-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-202204-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
