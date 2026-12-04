@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 2,
+  "modelId": "weixi_2",
+  "skinId": 406012,
+  "sourceAssetDirectory": "weser-406012-audio-intake/official-assets",
+  "initialScene": 0,
+  "initialScale": 0.022,
+  "sourceInitialScale": 0.022,
+  "appliedScaleFactor": 0.044,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": -0.0792,
+    "y": -0.1188
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      10618.0,
+      11431.0
+    ],
+    "cubismPixelsPerUnit": 303.3704833984375,
+    "sourceClientOffset": [
+      -20,
+      -30,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "transparentHitMeshes": [],
+  "derivedRules": [],
+  "missingClientRules": [],
+  "acceptancePaths": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 11,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "lazhu4",
+    "object": "红毯右前方的蜡烛",
+    "priority": 12,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": true,
+    "backgroundDrawable": "louti3",
+    "visibleMenuDrawable": "lazhu4",
+    "transparentDrawables": [
+      "heikuang2",
+      "heikuang3",
+      "heikuang4"
+    ],
+    "standbyClearParameters": [],
+    "keepsOpeningBackdrop": true
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "backgroundLoop": "effect",
+  "suspendOverlappingAmbient": true,
+  "suspendAmbientForTouches": true,
+  "sourceEffects": [
+    {
+      "trigger": "login",
+      "cue": "event:/ui/yinxiao",
+      "delayMs": 10,
+      "channel": 1,
+      "source": "ship_skin_template:406012:l2d_se.login",
+      "asset": {
+        "cue": "yinxiao",
+        "qualifiedCue": "event:/ui/yinxiao",
+        "sourceStreamName": "ui-yinxiao",
+        "sourceSubsong": 218,
+        "bank": {
+          "manifest": "https://line3-patch-blhx.bilibiligame.net/android/hash/$azhash$9$7$456$78ca5bbe7c74c402",
+          "manifestSha256": "cbd5b2049bb299f0d60dd842962ba95ef327b5a33c2979f29fcde96f13cd7bc5",
+          "asset": "cue/se-ui.b",
+          "url": "https://line3-patch-blhx.bilibiligame.net/android/resource/f7d426845b851a5c7f1dd5f16790dd07",
+          "md5": "f7d426845b851a5c7f1dd5f16790dd07",
+          "sha256": "6cc101239c0bfa5d894eb109f4a550fbbeaeec5db44c2d7373ddbcb08990f627",
+          "bytes": 4500704
+        },
+        "file": "login-yinxiao.wav",
+        "sha256": "75e18666475d14686c14db1d3c3f751a9acd9c628bd332a5080f71565a7ebfea",
+        "bytes": 3603364,
+        "pcm": {
+          "rateHz": 48000,
+          "channels": 2,
+          "frames": 900830,
+          "bits": 16
+        },
+        "decoder": {
+          "name": "vgmstream-cli",
+          "release": "r2168",
+          "installerSha256": "692d45070852a35c1fa42726aa3c9de528e44eec925d37d99b1074256b99a229",
+          "link": "https://github.com/vgmstream/vgmstream/releases/tag/r2168"
+        }
+      }
+    }
+  ],
+  "continuousStandby": true,
+  "normalizeViewerExCurveOrder": true,
+  "useIntakeAudioFiles": true,
+  "bakeRepeatParameters": [],
+  "sourceAnimatorWriteDefaults": {
+    "baseLayerStates": 17,
+    "restoresUnkeyedParameters": true
+  },
+  "showcaseSummary": "原烛光开场 · 三处角色触框 · 红毯旁蜡烛语音菜单",
+  "releaseSummary": "首次导入播放原烛光演出与开场音效，随后回到旋梯待机。点红毯右前方的蜡烛打开 AzurLane 原声菜单。"
+}

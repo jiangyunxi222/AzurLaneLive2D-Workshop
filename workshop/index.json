@@ -2716,13 +2716,14 @@
     {
       "modelId": "weixi_2",
       "source": "Live2D/weixi_2/weixi_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 406012,
       "character": "威悉",
       "skin": "黯调铅华",
       "name": "威悉（AzurLane） · 黯调铅华",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/威悉/黯调铅华/release.json"
     },
     {
       "modelId": "weiyan_2",
