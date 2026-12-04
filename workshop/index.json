@@ -2416,7 +2416,7 @@
     {
       "modelId": "shengluyisi_2_hx",
       "source": "Live2D/shengluyisi_2_hx/shengluyisi_2_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 102131,
       "character": "圣路易斯",
       "skin": "春之华",
@@ -2424,7 +2424,8 @@
       "voiceListed": true,
       "name": "圣路易斯（AzurLane） · 春之华（HX版）",
       "variant": "hx",
-      "variantOf": "shengluyisi_2"
+      "variantOf": "shengluyisi_2",
+      "entry": "characters/白鹰/圣路易斯/春之华/release-hx.json"
     },
     {
       "modelId": "shengluyisi_3",

@@ -1,0 +1,22 @@
+{
+  "modelId": "shengluyisi_2_hx",
+  "skinId": 102131,
+  "name": "圣路易斯（AzurLane） · 春之华（HX版）",
+  "affiliation": "白鹰",
+  "variant": "hx",
+  "variantOf": "shengluyisi_2",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102131-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102131-hx-workshop/azurlane_102131_HX_Workshop.wpk",
+    "sha256": "8b62d362985bbf873cad27741cd8a186b50d1093dc0d66e335f1fa336250e4d1",
+    "bytes": 7464989
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102131-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102131-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

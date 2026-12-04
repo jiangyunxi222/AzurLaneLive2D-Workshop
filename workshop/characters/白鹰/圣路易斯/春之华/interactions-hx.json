@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "skinId": 102131,
+  "modelId": "shengluyisi_2_hx",
+  "initialScene": 0,
+  "initialScale": 0.048,
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 8,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 7,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 6,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "transparentHitMeshes": [],
+  "clientRulesWithoutPointer": [],
+  "derivedRules": [],
+  "bakeRepeatParameters": [],
+  "menu": {
+    "from": 0,
+    "mesh": "bottle_1",
+    "object": "右侧小桌上的酒壶",
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ],
+    "priority": 10
+  },
+  "acceptancePaths": [],
+  "showcaseSummary": "独立 HX 版 · 三处原触框 · 酒壶原声菜单",
+  "releaseSummary": "独立 HX 版保留站位、首次登录和三处触框。点右侧小桌的酒壶打开 AzurLane 原声菜单。按 HX 客户端规则，原特殊触点进入普通互动语音池。",
+  "sourceInitialScale": 0.048,
+  "appliedScaleFactor": 0.096,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0,
+    "y": 0
+  },
+  "initialScaleEvidence": {
+    "normalVerifiedPortraitFactor": 0.116,
+    "rejectedHxFactor": 0.116,
+    "framingReason": "安卓默认构图下，右侧酒壶中心超出画面。",
+    "sourceClientOffset": [
+      59,
+      -132,
+      0
+    ]
+  },
+  "missingClientRules": [],
+  "extraActions": [
+    "touch_special"
+  ],
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "hxTouchMode": {
+    "TouchSpecial": "ordinaryBody",
+    "disabledVoiceCue": "touch2",
+    "source": "AssistantInfo.getAssistantTouchEvents and AssistantInfo.isDisableSpecialClick"
+  },
+  "postLogin": {
+    "requiresMainBackground": false,
+    "backgroundDrawable": "chair_m",
+    "visibleMenuDrawable": "bottle_1",
+    "transparentDrawables": [],
+    "standbyClearParameters": [],
+    "keepsOpeningBackdrop": true
+  },
+  "continuousStandby": true,
+  "normalizeViewerExCurveOrder": true,
+  "useIntakeAudioFiles": true
+}
