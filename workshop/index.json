@@ -2938,7 +2938,7 @@
     {
       "modelId": "xinnong_3_hx",
       "source": "Live2D/xinnong_3_hx/xinnong_3_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307082,
       "character": "信浓",
       "skin": "轰鸣的银轮",
@@ -2946,7 +2946,8 @@
       "voiceListed": true,
       "name": "信浓（AzurLane） · 轰鸣的银轮（HX版）",
       "variant": "hx",
-      "variantOf": "xinnong_3"
+      "variantOf": "xinnong_3",
+      "entry": "characters/重樱/信浓/轰鸣的银轮/release-hx.json"
     },
     {
       "modelId": "xinnong_4",
