@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 236 · 测试包 0 · 待制作 35 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 169
+GitHub WPK · 已发布 237 · 测试包 0 · 待制作 34 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 170
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -234,7 +234,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 169
 | 天城 | 红鸢的闲暇片刻 | 304052 | `tiancheng_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A9%E5%9F%8E/%E7%BA%A2%E9%B8%A2%E7%9A%84%E9%97%B2%E6%9A%87%E7%89%87%E5%88%BB/release.json) | 未上架 |
 | 天城 | 落于王座之花 | 307151 | `tiancheng_cv_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A9%E5%9F%8E/%E8%90%BD%E4%BA%8E%E7%8E%8B%E5%BA%A7%E4%B9%8B%E8%8A%B1/release.json) | 未上架 |
 | 天城 | 碧波绮尾 | 307152 | `tiancheng_cv_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A9%E5%9F%8E/%E7%A2%A7%E6%B3%A2%E7%BB%AE%E5%B0%BE/release.json) | 未上架 |
-| 尾张 | 愿望为“爱” | 305132 | `weizhang_3` | 待制作 | 未上架 |
+| 尾张 | 愿望为“爱” | 305132 | `weizhang_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B0%BE%E5%BC%A0/%E6%84%BF%E6%9C%9B%E4%B8%BA%E2%80%9C%E7%88%B1%E2%80%9D/release.json) | 未上架 |
 | 岛风 | 最速兔兔的邀请函(?) | 301291 | `daofeng_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B2%9B%E9%A3%8E/%E6%9C%80%E9%80%9F%E5%85%94%E5%85%94%E7%9A%84%E9%82%80%E8%AF%B7%E5%87%BD%28%EF%BC%9F%29/release.json) | 未上架 |
 | 岛风 | 不思议国度的白兔 | 301292 | `daofeng_5` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B2%9B%E9%A3%8E/%E4%B8%8D%E6%80%9D%E8%AE%AE%E5%9B%BD%E5%BA%A6%E7%9A%84%E7%99%BD%E5%85%94/release.json) | 未上架 |
 | 岛风 | 不思议国度的白兔（HX版） | 301292 | `daofeng_5_hx` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B2%9B%E9%A3%8E/%E4%B8%8D%E6%80%9D%E8%AE%AE%E5%9B%BD%E5%BA%A6%E7%9A%84%E7%99%BD%E5%85%94/release-hx.json) | 未上架 |

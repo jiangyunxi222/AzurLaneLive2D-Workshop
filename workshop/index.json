@@ -2778,13 +2778,14 @@
     {
       "modelId": "weizhang_3",
       "source": "Live2D/weizhang_3/weizhang_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 305132,
       "character": "尾张",
       "skin": "愿望为“爱”",
       "name": "尾张（AzurLane） · 愿望为“爱”",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/尾张/愿望为“爱”/release.json"
     },
     {
       "modelId": "wuerlixi_2",
