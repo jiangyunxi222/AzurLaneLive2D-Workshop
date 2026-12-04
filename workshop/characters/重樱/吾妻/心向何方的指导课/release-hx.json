@@ -1,0 +1,22 @@
+{
+  "modelId": "wuqi_3_hx",
+  "skinId": 399042,
+  "name": "吾妻（AzurLane） · 心向何方的指导课（HX版）",
+  "affiliation": "重樱",
+  "variant": "hx",
+  "variantOf": "wuqi_3",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-399042-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399042-hx-workshop/azurlane_399042_HX_Workshop.wpk",
+    "sha256": "3c7bfdc0adbdb5a0cd3668cdbd41235cb9ab0b1536213f0557cbc5a460c5a477",
+    "bytes": 43632342
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399042-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399042-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

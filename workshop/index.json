@@ -2838,7 +2838,7 @@
     {
       "modelId": "wuqi_3_hx",
       "source": "Live2D/wuqi_3_hx/wuqi_3_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 399042,
       "character": "吾妻",
       "skin": "心向何方的指导课",
@@ -2846,7 +2846,8 @@
       "voiceListed": true,
       "name": "吾妻（AzurLane） · 心向何方的指导课（HX版）",
       "variant": "hx",
-      "variantOf": "wuqi_3"
+      "variantOf": "wuqi_3",
+      "entry": "characters/重樱/吾妻/心向何方的指导课/release-hx.json"
     },
     {
       "modelId": "wuzang_3",
