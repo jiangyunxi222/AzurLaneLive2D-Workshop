@@ -2902,13 +2902,14 @@
     {
       "modelId": "xingdengbao_2",
       "source": "Live2D/xingdengbao_2/xingdengbao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499091,
       "character": "兴登堡",
       "skin": "微醺胜负",
       "name": "兴登堡（AzurLane） · 微醺胜负",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/兴登堡/微醺胜负/release.json"
     },
     {
       "modelId": "xingdengbao_3",

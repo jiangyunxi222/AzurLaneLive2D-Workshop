@@ -1,0 +1,20 @@
+{
+  "modelId": "xingdengbao_2",
+  "skinId": 499091,
+  "name": "兴登堡（AzurLane） · 微醺胜负",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-499091-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499091-workshop/azurlane_499091_Workshop.wpk",
+    "sha256": "ce0eef536ec7b480b998594755a5fa7e9777f05dbe20513bc4925bf58d445924",
+    "bytes": 27786500
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499091-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-499091-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
