@@ -2518,13 +2518,14 @@
     {
       "modelId": "sipeibojue_5",
       "source": "Live2D/sipeibojue_5/sipeibojue_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 403054,
       "character": "斯佩伯爵海军上将",
       "skin": "铁血♥最可爱",
       "name": "斯佩伯爵海军上将（AzurLane） · 铁血♥最可爱",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/斯佩伯爵海军上将/铁血♥最可爱/release.json"
     },
     {
       "modelId": "sitelasibao_2",
