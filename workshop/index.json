@@ -2890,13 +2890,14 @@
     {
       "modelId": "xianghe_2",
       "source": "Live2D/xianghe_2/xianghe_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307051,
       "character": "翔鹤",
       "skin": "散花舞鹤",
       "name": "翔鹤（AzurLane） · 散花舞鹤",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/翔鹤/散花舞鹤/release.json"
     },
     {
       "modelId": "xingdengbao_2",

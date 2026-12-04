@@ -1,0 +1,20 @@
+{
+  "modelId": "xianghe_2",
+  "skinId": 307051,
+  "name": "翔鹤（AzurLane） · 散花舞鹤",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307051-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307051-workshop/azurlane_307051_Workshop.wpk",
+    "sha256": "9f15fb34b33636098564d312658571f84ab7fa90bcb91f3e00e37fa46378d8d9",
+    "bytes": 10657958
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307051-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307051-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
