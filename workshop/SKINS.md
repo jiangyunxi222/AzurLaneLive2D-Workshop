@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 219 · 测试包 0 · 待制作 52 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 162
+GitHub WPK · 已发布 220 · 测试包 0 · 待制作 51 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 163
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -186,7 +186,7 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 162
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Cherbourg | 布偶熊里面的是……？ | 818011 | `sebao_2` | 待制作 | 未上架 |
+| Cherbourg | 布偶熊里面的是……？ | 818011 | `sebao_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/Cherbourg/%E5%B8%83%E5%81%B6%E7%86%8A%E9%87%8C%E9%9D%A2%E7%9A%84%E6%98%AF%E2%80%A6%E2%80%A6%EF%BC%9F/release.json) | 未上架 |
 | 伴尔维 | 清凉的甜蜜滋味 | 807022 | `banerwei_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E4%BC%B4%E5%B0%94%E7%BB%B4/%E6%B8%85%E5%87%89%E7%9A%84%E7%94%9C%E8%9C%9C%E6%BB%8B%E5%91%B3/release.json) | 未上架 |
 | 埃米尔·贝尔汀 | 蓝色海岸 | 802011 | `aimierbeierding_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E5%9F%83%E7%B1%B3%E5%B0%94%C2%B7%E8%B4%9D%E5%B0%94%E6%B1%80/%E8%93%9D%E8%89%B2%E6%B5%B7%E5%B2%B8/release.json) | 未上架 |
 | 埃米尔·贝尔汀 | 「女仆」浪漫 | 802012 | `aimierbeierding_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E5%9F%83%E7%B1%B3%E5%B0%94%C2%B7%E8%B4%9D%E5%B0%94%E6%B1%80/%E3%80%8C%E5%A5%B3%E4%BB%86%E3%80%8D%E6%B5%AA%E6%BC%AB/release.json) | 未上架 |

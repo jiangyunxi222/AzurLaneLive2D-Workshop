@@ -2390,7 +2390,7 @@
     {
       "modelId": "sebao_2",
       "source": "Live2D/sebao_2/sebao_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 818011,
       "character": "Cherbourg",
       "skin": "布偶熊里面的是……？",
@@ -2398,7 +2398,8 @@
       "affiliation": "自由鸢尾",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/自由鸢尾/Cherbourg/布偶熊里面的是……？/release.json"
     },
     {
       "modelId": "shengluyisi_2",
