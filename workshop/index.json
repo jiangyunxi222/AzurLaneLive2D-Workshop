@@ -2914,13 +2914,14 @@
     {
       "modelId": "xingdengbao_3",
       "source": "Live2D/xingdengbao_3/xingdengbao_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 499092,
       "character": "兴登堡",
       "skin": "深阁舞戏",
       "name": "兴登堡（AzurLane） · 深阁舞戏",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/兴登堡/深阁舞戏/release.json"
     },
     {
       "modelId": "xinnong_3",
