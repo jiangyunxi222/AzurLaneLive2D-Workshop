@@ -1,0 +1,22 @@
+{
+  "modelId": "sitelasibao_2_hx",
+  "skinId": 904021,
+  "name": "斯特拉斯堡（AzurLane） · 赛场上的电子妖精（HX版）",
+  "affiliation": "维希教廷",
+  "variant": "hx",
+  "variantOf": "sitelasibao_2",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-904021-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-904021-hx-workshop/azurlane_904021_HX_Workshop.wpk",
+    "sha256": "e8dd953903efb2e594053af84cff98a04723eedbcbb7ce18e34f034c6063f377",
+    "bytes": 40242333
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-904021-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-904021-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 225 · 测试包 0 · 待制作 46 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 158
+GitHub WPK · 已发布 226 · 测试包 0 · 待制作 45 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 159
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -173,7 +173,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 158
 | 拉·加利索尼埃 | 黑猫与南瓜之夜（HX版） | 902013 | `jialisuoniye_3_hx` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%8B%89%C2%B7%E5%8A%A0%E5%88%A9%E7%B4%A2%E5%B0%BC%E5%9F%83/%E9%BB%91%E7%8C%AB%E4%B8%8E%E5%8D%97%E7%93%9C%E4%B9%8B%E5%A4%9C/release-hx.json) | 未上架 |
 | 敦刻尔克 | “甜蜜”夏日 | 904011 | `dunkeerke_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B/%E2%80%9C%E7%94%9C%E8%9C%9C%E2%80%9D%E5%A4%8F%E6%97%A5/release.json) | 未上架 |
 | 斯特拉斯堡 | 赛场上的电子妖精 | 904021 | `sitelasibao_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%96%AF%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1/%E8%B5%9B%E5%9C%BA%E4%B8%8A%E7%9A%84%E7%94%B5%E5%AD%90%E5%A6%96%E7%B2%BE/release.json) | 未上架 |
-| 斯特拉斯堡 | 赛场上的电子妖精（HX版） | 904021 | `sitelasibao_2_hx` | 待制作 | 未上架 |
+| 斯特拉斯堡 | 赛场上的电子妖精（HX版） | 904021 | `sitelasibao_2_hx` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%96%AF%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1/%E8%B5%9B%E5%9C%BA%E4%B8%8A%E7%9A%84%E7%94%B5%E5%AD%90%E5%A6%96%E7%B2%BE/release-hx.json) | 未上架 |
 | 莫加多尔 | 静谧一隅的燥热 | 901071 | `mojiaduoer_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E9%9D%99%E8%B0%A7%E4%B8%80%E9%9A%85%E7%9A%84%E7%87%A5%E7%83%AD/release.json) | 未上架 |
 | 莫加多尔 | 嗅诊的护理天使 | 901072 | `mojiaduoer_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E5%97%85%E8%AF%8A%E7%9A%84%E6%8A%A4%E7%90%86%E5%A4%A9%E4%BD%BF/release.json) | 未上架 |
 | 莫加多尔 | 共坠的渴慕 | 901073 | `mojiaduoer_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E5%85%B1%E5%9D%A0%E7%9A%84%E6%B8%B4%E6%85%95/release.json) | 未上架 |
