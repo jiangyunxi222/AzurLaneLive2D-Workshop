@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 235 · 测试包 0 · 待制作 36 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 168
+GitHub WPK · 已发布 236 · 测试包 0 · 待制作 35 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 169
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -39,7 +39,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 168
 | 基洛夫 | 疾速截击 | 702042 | `jiluofu_3` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%9F%BA%E6%B4%9B%E5%A4%AB/%E7%96%BE%E9%80%9F%E6%88%AA%E5%87%BB/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847839147) |
 | 威严 | 囚牢里的危险兔 | 701021 | `weiyan_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E5%9B%9A%E7%89%A2%E9%87%8C%E7%9A%84%E5%8D%B1%E9%99%A9%E5%85%94/release.json) | 未上架 |
 | 威严 | 突袭！暗黑基地！ | 701023 | `weiyan_4` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E7%AA%81%E8%A2%AD%EF%BC%81%E6%9A%97%E9%BB%91%E5%9F%BA%E5%9C%B0%EF%BC%81/release.json) | 未上架 |
-| 威严 | 突袭！暗黑基地！（HX版） | 701023 | `weiyan_4_hx` | 待制作 | 未上架 |
+| 威严 | 突袭！暗黑基地！（HX版） | 701023 | `weiyan_4_hx` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E7%AA%81%E8%A2%AD%EF%BC%81%E6%9A%97%E9%BB%91%E5%9F%BA%E5%9C%B0%EF%BC%81/release-hx.json) | 未上架 |
 | 威严 | 野兔和蒸汽房 | 701025 | `weiyan_6` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E9%87%8E%E5%85%94%E5%92%8C%E8%92%B8%E6%B1%BD%E6%88%BF/release.json) | 未上架 |
 | 库尔斯克 | 雾中雪狼 | 703021 | `kuersike_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B/%E9%9B%BE%E4%B8%AD%E9%9B%AA%E7%8B%BC/release.json) | 未上架 |
 | 纳希莫夫海军上将 | 聚光灯下的初体验 | 799021 | `naximofu_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E7%BA%B3%E5%B8%8C%E8%8E%AB%E5%A4%AB%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E8%81%9A%E5%85%89%E7%81%AF%E4%B8%8B%E7%9A%84%E5%88%9D%E4%BD%93%E9%AA%8C/release.json) | 未上架 |

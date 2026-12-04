@@ -2752,7 +2752,7 @@
     {
       "modelId": "weiyan_4_hx",
       "source": "Live2D/weiyan_4_hx/weiyan_4_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 701023,
       "character": "威严",
       "skin": "突袭！暗黑基地！",
@@ -2760,7 +2760,8 @@
       "voiceListed": true,
       "name": "威严（AzurLane） · 突袭！暗黑基地！（HX版）",
       "variant": "hx",
-      "variantOf": "weiyan_4"
+      "variantOf": "weiyan_4",
+      "entry": "characters/北方联合/威严/突袭！暗黑基地！/release-hx.json"
     },
     {
       "modelId": "weiyan_6",
