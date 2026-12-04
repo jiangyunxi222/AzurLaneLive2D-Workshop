@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 218 · 测试包 0 · 待制作 53 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 161
+GitHub WPK · 已发布 219 · 测试包 0 · 待制作 52 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 162
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -327,7 +327,7 @@ Steam 创意工坊 · 已上架 57 · WPK 已发布但未上架 161
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
 | Merkuriy | 天使降临之日 | 9600171 | `shuixinghao_2` | 待制作 | 未上架 |
-| Selimiye | 自投罗网的预言家？ | 9600191 | `sailimiye_2` | 待制作 | 未上架 |
+| Selimiye | 自投罗网的预言家？ | 9600191 | `sailimiye_2` | [已发布](characters/%E9%A3%8E%E5%B8%86/Selimiye/%E8%87%AA%E6%8A%95%E7%BD%97%E7%BD%91%E7%9A%84%E9%A2%84%E8%A8%80%E5%AE%B6%EF%BC%9F/release.json) | 未上架 |
 | 七省 | 相依偎的温度 | 1102011 | `qisheng_2` | [已发布](characters/%E9%A3%8E%E5%B8%86/%E4%B8%83%E7%9C%81/%E7%9B%B8%E4%BE%9D%E5%81%8E%E7%9A%84%E6%B8%A9%E5%BA%A6/release.json) | 未上架 |
 | 冈依沙瓦号 | 真我的显影 | 9600072 | `gangyishawa_3` | [已发布](characters/%E9%A3%8E%E5%B8%86/%E5%86%88%E4%BE%9D%E6%B2%99%E7%93%A6%E5%8F%B7/%E7%9C%9F%E6%88%91%E7%9A%84%E6%98%BE%E5%BD%B1/release.json) | 未上架 |
 | 金狮 | 朦胧的宠溺时刻 | 1199011 | `jinshi_2` | [已发布](characters/%E9%A3%8E%E5%B8%86/%E9%87%91%E7%8B%AE/%E6%9C%A6%E8%83%A7%E7%9A%84%E5%AE%A0%E6%BA%BA%E6%97%B6%E5%88%BB/release.json) | 未上架 |

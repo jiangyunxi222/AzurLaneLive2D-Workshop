@@ -2376,7 +2376,7 @@
     {
       "modelId": "sailimiye_2",
       "source": "Live2D/sailimiye_2/sailimiye_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 9600191,
       "character": "Selimiye",
       "skin": "自投罗网的预言家？",
@@ -2384,7 +2384,8 @@
       "affiliation": "风帆",
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
-      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a"
+      "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
+      "entry": "characters/风帆/Selimiye/自投罗网的预言家？/release.json"
     },
     {
       "modelId": "sebao_2",
