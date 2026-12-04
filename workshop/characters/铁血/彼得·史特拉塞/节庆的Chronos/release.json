@@ -1,0 +1,20 @@
+{
+  "modelId": "shitelasai_2",
+  "skinId": 407031,
+  "name": "彼得·史特拉塞（AzurLane） · 节庆的Chronos",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-407031-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-407031-workshop/azurlane_407031_Workshop.wpk",
+    "sha256": "fed6b4ff2aedbc5c3972269ab29430dcf8a8153eb4c54a7d44ca87f5abaaa2f8",
+    "bytes": 12967662
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-407031-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-407031-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

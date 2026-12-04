@@ -2492,13 +2492,14 @@
     {
       "modelId": "shitelasai_2",
       "source": "Live2D/shitelasai_2/shitelasai_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 407031,
       "character": "彼得·史特拉塞",
       "skin": "节庆的Chronos",
       "name": "彼得·史特拉塞（AzurLane） · 节庆的Chronos",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/彼得·史特拉塞/节庆的Chronos/release.json"
     },
     {
       "modelId": "shuixinghao_2",
