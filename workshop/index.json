@@ -3136,13 +3136,14 @@
     {
       "modelId": "yilishabai_6",
       "source": "Live2D/yilishabai_6/yilishabai_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 205015,
       "character": "伊丽莎白女王",
       "skin": "Maid·My·Highness",
       "name": "伊丽莎白女王（AzurLane） · Maid·My·Highness",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/伊丽莎白女王/Maid·My·Highness/release.json"
     },
     {
       "modelId": "yingrui_3",

@@ -1,0 +1,20 @@
+{
+  "modelId": "yilishabai_6",
+  "skinId": 205015,
+  "name": "伊丽莎白女王（AzurLane） · Maid·My·Highness",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-205015-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205015-workshop/azurlane_205015_Workshop.wpk",
+    "sha256": "409305347804eee11fa9c2023ee58371fa401a4ff97dcb4eae576d3554cef7dd",
+    "bytes": 15243005
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205015-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-205015-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
