@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 262 · 测试包 0 · 待制作 9 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 195
+GitHub WPK · 已发布 263 · 测试包 0 · 待制作 8 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 196
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -132,7 +132,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 195
 | 天狼星 | 盛夏的Seirios  | 202202 | `tianlangxing_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%A4%A9%E7%8B%BC%E6%98%9F/%E7%9B%9B%E5%A4%8F%E7%9A%84Seirios/release.json) | 未上架 |
 | 天狼星 | 至高乐园的白兔 | 202204 | `tianlangxing_5` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%A4%A9%E7%8B%BC%E6%98%9F/%E8%87%B3%E9%AB%98%E4%B9%90%E5%9B%AD%E7%9A%84%E7%99%BD%E5%85%94/release.json) | 未上架 |
 | 德文郡 | 红月下的恶魔 | 203131 | `dewenjun_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%BE%B7%E6%96%87%E9%83%A1/%E7%BA%A2%E6%9C%88%E4%B8%8B%E7%9A%84%E6%81%B6%E9%AD%94/release.json) | 未上架 |
-| 怨仇 | 杯盏盈芳华 | 207072 | `yuanchou_3` | 待制作 | 未上架 |
+| 怨仇 | 杯盏盈芳华 | 207072 | `yuanchou_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%80%A8%E4%BB%87/%E6%9D%AF%E7%9B%8F%E7%9B%88%E8%8A%B3%E5%8D%8E/release.json) | 未上架 |
 | 普利茅斯 | 纯白天使的全身检查 | 299052 | `pulimaosi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%99%AE%E5%88%A9%E8%8C%85%E6%96%AF/%E7%BA%AF%E7%99%BD%E5%A4%A9%E4%BD%BF%E7%9A%84%E5%85%A8%E8%BA%AB%E6%A3%80%E6%9F%A5/release.json) | 未上架 |
 | 柴郡 | 音乐绚烂CaitSith | 299032 | `chaijun_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E9%9F%B3%E4%B9%90%E7%BB%9A%E7%83%82CaitSith/release.json) | 未上架 |
 | 柴郡 | 冰雪公主 | 299033 | `chaijun_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E5%86%B0%E9%9B%AA%E5%85%AC%E4%B8%BB/release.json) | 未上架 |

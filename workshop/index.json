@@ -3172,13 +3172,14 @@
     {
       "modelId": "yuanchou_3",
       "source": "Live2D/yuanchou_3/yuanchou_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 207072,
       "character": "怨仇",
       "skin": "杯盏盈芳华",
       "name": "怨仇（AzurLane） · 杯盏盈芳华",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/怨仇/杯盏盈芳华/release.json"
     },
     {
       "modelId": "yuekechengII_3",

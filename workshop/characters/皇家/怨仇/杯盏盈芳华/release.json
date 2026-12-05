@@ -1,0 +1,20 @@
+{
+  "modelId": "yuanchou_3",
+  "skinId": 207072,
+  "name": "怨仇（AzurLane） · 杯盏盈芳华",
+  "affiliation": "皇家",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-207072-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207072-workshop/azurlane_207072_Workshop.wpk",
+    "sha256": "e66858d1515ab68f802a749c685fc7c3fb9187f755739c51c44db578170dee2c",
+    "bytes": 64659487
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207072-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-207072-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
