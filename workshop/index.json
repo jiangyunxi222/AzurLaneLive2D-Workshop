@@ -3196,13 +3196,14 @@
     {
       "modelId": "yunxian_2",
       "source": "Live2D/yunxian_2/yunxian_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 303191,
       "character": "云仙",
       "skin": "嬉水碧海",
       "name": "云仙（AzurLane） · 嬉水碧海",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/云仙/嬉水碧海/release.json"
     },
     {
       "modelId": "yunxian_3",
