@@ -1,0 +1,20 @@
+{
+  "modelId": "xuefeng",
+  "skinId": 301160,
+  "name": "雪风（AzurLane） · 默认衣装",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-301160-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301160-workshop/azurlane_301160_Workshop.wpk",
+    "sha256": "8708b3906469cde943f2e34ea07680cd932f4612e69029f9ed1a1b7db39999b8",
+    "bytes": 5922428
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301160-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301160-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 254 · 测试包 0 · 待制作 17 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 187
+GitHub WPK · 已发布 255 · 测试包 0 · 待制作 16 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 188
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -259,7 +259,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 187
 | 赤城 | 朝凰来仪 | 307014 | `chicheng_5` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%B5%A4%E5%9F%8E/%E6%9C%9D%E5%87%B0%E6%9D%A5%E4%BB%AA/release.json) | 未上架 |
 | 近江 | 逃脱失败……？ | 305161 | `jinjiang_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%BF%91%E6%B1%9F/%E9%80%83%E8%84%B1%E5%A4%B1%E8%B4%A5%E2%80%A6%E2%80%A6%EF%BC%9F/release.json) | 未上架 |
 | 酒匂 | 团子的诱惑 | 302231 | `jiuyun_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%85%92%E5%8C%82/%E5%9B%A2%E5%AD%90%E7%9A%84%E8%AF%B1%E6%83%91/release.json) | 未上架 |
-| 雪风 | 默认衣装 | 301160 | `xuefeng` | 待制作 | 未上架 |
+| 雪风 | 默认衣装 | 301160 | `xuefeng` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%9B%AA%E9%A3%8E/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | 未上架 |
 | 雪风 | 冬之雪风 | 301162 | `xuefeng_3` | 待制作 | 未上架 |
 | 风云 | 热茶与女仆修行 | 301863 | `fengyun_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%A3%8E%E4%BA%91/%E7%83%AD%E8%8C%B6%E4%B8%8E%E5%A5%B3%E4%BB%86%E4%BF%AE%E8%A1%8C/release.json) | 未上架 |
 | 骏河 | 百花庆云 | 305141 | `junhe_5` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%AA%8F%E6%B2%B3/%E7%99%BE%E8%8A%B1%E5%BA%86%E4%BA%91/release.json) | 未上架 |
