@@ -3244,7 +3244,7 @@
     {
       "modelId": "z23_hx",
       "source": "Live2D/z23_hx/z23_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 401230,
       "character": "Z23",
       "skin": "默认衣装",
@@ -3252,7 +3252,8 @@
       "voiceListed": true,
       "name": "Z23（AzurLane） · 默认衣装（HX版）",
       "variant": "hx",
-      "variantOf": "Z23"
+      "variantOf": "Z23",
+      "entry": "characters/铁血/Z23/默认衣装/release-hx.json"
     },
     {
       "modelId": "Z46_2",

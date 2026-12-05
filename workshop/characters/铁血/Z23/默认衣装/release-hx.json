@@ -1,0 +1,22 @@
+{
+  "modelId": "z23_hx",
+  "skinId": 401230,
+  "name": "Z23（AzurLane） · 默认衣装（HX版）",
+  "affiliation": "铁血",
+  "variant": "hx",
+  "variantOf": "Z23",
+  "status": "released",
+  "cover": "cover-hx.png",
+  "interactionTable": "interactions-hx.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-401230-hx-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401230-hx-workshop/azurlane_401230_HX_Workshop.wpk",
+    "sha256": "970b151edbac5cf569a964b025bc9f42304fa67d3615e33d5034eb33fd22d52b",
+    "bytes": 4708000
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401230-hx-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401230-hx-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
