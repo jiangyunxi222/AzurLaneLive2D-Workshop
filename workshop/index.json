@@ -3282,13 +3282,14 @@
     {
       "modelId": "z46_4",
       "source": "Live2D/z46_4/z46_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 401463,
       "character": "Z46",
       "skin": "未知的闪亮舞台",
       "name": "Z46（AzurLane） · 未知的闪亮舞台",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/Z46/未知的闪亮舞台/release.json"
     },
     {
       "modelId": "zengkehaijunshangjiang_2",

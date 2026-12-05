@@ -1,0 +1,20 @@
+{
+  "modelId": "z46_4",
+  "skinId": 401463,
+  "name": "Z46（AzurLane） · 未知的闪亮舞台",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-401463-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401463-workshop/azurlane_401463_Workshop.wpk",
+    "sha256": "4b9d8fc6c4c4eb435e0d3693585906ea8463460080e47d4eeb13bce7d5931b3f",
+    "bytes": 13792606
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401463-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401463-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

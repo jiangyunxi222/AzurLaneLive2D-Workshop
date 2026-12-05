@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 269 · 测试包 0 · 待制作 2 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 202
+GitHub WPK · 已发布 270 · 测试包 0 · 待制作 1 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 203
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -279,7 +279,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 202
 | Z23 | 默认衣装（HX版） | 401230 | `z23_hx` | [已发布](characters/%E9%93%81%E8%A1%80/Z23/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release-hx.json) | 未上架 |
 | Z46 | 夏之初体验 | 401461 | `Z46_2` | [已发布](characters/%E9%93%81%E8%A1%80/Z46/%E5%A4%8F%E4%B9%8B%E5%88%9D%E4%BD%93%E9%AA%8C/release.json) | 未上架 |
 | Z46 | 少女的借物竞赛 | 401462 | `Z46_3` | [已发布](characters/%E9%93%81%E8%A1%80/Z46/%E5%B0%91%E5%A5%B3%E7%9A%84%E5%80%9F%E7%89%A9%E7%AB%9E%E8%B5%9B/release.json) | 未上架 |
-| Z46 | 未知的闪亮舞台 | 401463 | `z46_4` | 待制作 | 未上架 |
+| Z46 | 未知的闪亮舞台 | 401463 | `z46_4` | [已发布](characters/%E9%93%81%E8%A1%80/Z46/%E6%9C%AA%E7%9F%A5%E7%9A%84%E9%97%AA%E4%BA%AE%E8%88%9E%E5%8F%B0/release.json) | 未上架 |
 | 乌尔里希·冯·胡滕 | Mädchen Trümmer | 405031 | `wuerlixi_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E4%B9%8C%E5%B0%94%E9%87%8C%E5%B8%8C%C2%B7%E5%86%AF%C2%B7%E8%83%A1%E6%BB%95/M%C3%A4dchen%20Tr%C3%BCmmer/release.json) | 未上架 |
 | 乌尔里希·冯·胡滕 | 一骑绝尘 | 405032 | `wuerlixi_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E4%B9%8C%E5%B0%94%E9%87%8C%E5%B8%8C%C2%B7%E5%86%AF%C2%B7%E8%83%A1%E6%BB%95/%E4%B8%80%E9%AA%91%E7%BB%9D%E5%B0%98/release.json) | 未上架 |
 | 俾斯麦 | 铁血的辉光 | 405011 | `bisimai_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E4%BF%BE%E6%96%AF%E9%BA%A6/%E9%93%81%E8%A1%80%E7%9A%84%E8%BE%89%E5%85%89/release.json) | 未上架 |
