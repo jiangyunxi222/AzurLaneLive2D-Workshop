@@ -1,0 +1,20 @@
+{
+  "modelId": "zengkehaijunshangjiang_2",
+  "skinId": 404071,
+  "name": "曾克海军上将（AzurLane） · 心动审讯练习中",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-404071-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404071-workshop/azurlane_404071_Workshop.wpk",
+    "sha256": "0615dd4bfab1fc1caf8c6e32871de46b083fdbe616aa95c8b01d21785e3f4034",
+    "bytes": 36562463
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404071-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-404071-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

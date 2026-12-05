@@ -3294,13 +3294,14 @@
     {
       "modelId": "zengkehaijunshangjiang_2",
       "source": "Live2D/zengkehaijunshangjiang_2/zengkehaijunshangjiang_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 404071,
       "character": "曾克海军上将",
-      "skin": "心动审讯练习中 ",
-      "name": "曾克海军上将（AzurLane） · 心动审讯练习中 ",
+      "skin": "心动审讯练习中",
+      "name": "曾克海军上将（AzurLane） · 心动审讯练习中",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/曾克海军上将/心动审讯练习中/release.json"
     },
     {
       "modelId": "zhala_2",

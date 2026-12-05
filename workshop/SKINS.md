@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 270 · 测试包 0 · 待制作 1 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 203
+GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 204
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -302,7 +302,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 203
 | 提尔比茨 | 冰雪消融的夏日 | 405021 | `tierbici_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%8F%90%E5%B0%94%E6%AF%94%E8%8C%A8/%E5%86%B0%E9%9B%AA%E6%B6%88%E8%9E%8D%E7%9A%84%E5%A4%8F%E6%97%A5/release.json) | 未上架 |
 | 斯佩伯爵海军上将 | 铁血♥最可爱 | 403054 | `sipeibojue_5` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%96%AF%E4%BD%A9%E4%BC%AF%E7%88%B5%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E9%93%81%E8%A1%80%E2%99%A5%E6%9C%80%E5%8F%AF%E7%88%B1/release.json) | 未上架 |
 | 易北 | 清纯的“反派小姐”？ | 406022 | `yibei_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%98%93%E5%8C%97/%E6%B8%85%E7%BA%AF%E7%9A%84%E2%80%9C%E5%8F%8D%E6%B4%BE%E5%B0%8F%E5%A7%90%E2%80%9D%EF%BC%9F/release.json) | 未上架 |
-| 曾克海军上将 | 心动审讯练习中  | 404071 | `zengkehaijunshangjiang_2` | 待制作 | 未上架 |
+| 曾克海军上将 | 心动审讯练习中  | 404071 | `zengkehaijunshangjiang_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%9B%BE%E5%85%8B%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E5%BF%83%E5%8A%A8%E5%AE%A1%E8%AE%AF%E7%BB%83%E4%B9%A0%E4%B8%AD/release.json) | 未上架 |
 | 格奈森瑙 | 梦魇魅影 | 404021 | `genaisennao_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%A0%BC%E5%A5%88%E6%A3%AE%E7%91%99/%E6%A2%A6%E9%AD%87%E9%AD%85%E5%BD%B1/release.json) | 未上架 |
 | 梅克伦堡 | 作茧自缚 | 499101 | `meikelunbao_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%A2%85%E5%85%8B%E4%BC%A6%E5%A0%A1/%E4%BD%9C%E8%8C%A7%E8%87%AA%E7%BC%9A/release.json) | 未上架 |
 | 欧根亲王 | Final Lap | 403034 | `ougen_5` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/Final%20Lap/release.json) | 未上架 |
