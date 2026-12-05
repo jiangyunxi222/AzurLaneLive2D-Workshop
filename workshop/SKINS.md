@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 258 · 测试包 0 · 待制作 13 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 191
+GitHub WPK · 已发布 259 · 测试包 0 · 待制作 12 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 192
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -195,7 +195,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 191
 | 布雷斯特 | 良夜春景 | 899032 | `buleisite_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E5%B8%83%E9%9B%B7%E6%96%AF%E7%89%B9/%E8%89%AF%E5%A4%9C%E6%98%A5%E6%99%AF/release.json) | 未上架 |
 | 絮库夫 | 购物时光！ | 808011 | `xukufu_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E7%B5%AE%E5%BA%93%E5%A4%AB/%E8%B4%AD%E7%89%A9%E6%97%B6%E5%85%89%EF%BC%81/release.json) | 未上架 |
 | 絮库夫 | Loisirs balnéaires | 808012 | `xukufu_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E7%B5%AE%E5%BA%93%E5%A4%AB/Loisirs%20baln%C3%A9aires/release.json) | 未上架 |
-| 絮库夫 | Loisirs balnéaires（HX版） | 808012 | `xukufu_3_hx` | 待制作 | 未上架 |
+| 絮库夫 | Loisirs balnéaires（HX版） | 808012 | `xukufu_3_hx` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E7%B5%AE%E5%BA%93%E5%A4%AB/Loisirs%20baln%C3%A9aires/release-hx.json) | 未上架 |
 | 贝劳森林 | 水色疗愈 | 806011 | `beilaosenlin_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E8%B4%9D%E5%8A%B3%E6%A3%AE%E6%9E%97/%E6%B0%B4%E8%89%B2%E7%96%97%E6%84%88/release.json) | 未上架 |
 | 路易九世 | 华服的圣骑士 | 899011 | `luyijiushi_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E8%B7%AF%E6%98%93%E4%B9%9D%E4%B8%96/%E5%8D%8E%E6%9C%8D%E7%9A%84%E5%9C%A3%E9%AA%91%E5%A3%AB/release.json) | 未上架 |
 | 路易九世 | 微醺的静谧时光 | 899013 | `luyijiushi_4` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E8%B7%AF%E6%98%93%E4%B9%9D%E4%B8%96/%E5%BE%AE%E9%86%BA%E7%9A%84%E9%9D%99%E8%B0%A7%E6%97%B6%E5%85%89/release.json) | 未上架 |

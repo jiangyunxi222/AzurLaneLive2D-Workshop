@@ -3072,7 +3072,7 @@
     {
       "modelId": "xukufu_3_hx",
       "source": "Live2D/xukufu_3_hx/xukufu_3_hx.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 808012,
       "character": "絮库夫",
       "skin": "Loisirs balnéaires",
@@ -3080,7 +3080,8 @@
       "voiceListed": true,
       "name": "絮库夫（AzurLane） · Loisirs balnéaires（HX版）",
       "variant": "hx",
-      "variantOf": "xukufu_3"
+      "variantOf": "xukufu_3",
+      "entry": "characters/自由鸢尾/絮库夫/Loisirs balnéaires/release-hx.json"
     },
     {
       "modelId": "yanusi_3",
