@@ -1,0 +1,20 @@
+{
+  "modelId": "xinnong_6",
+  "skinId": 307085,
+  "name": "信浓（AzurLane） · 相融一梦",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307085-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307085-workshop/azurlane_307085_Workshop.wpk",
+    "sha256": "9fef1a27b7378cfa9bfb29adcfe86dc83ad13231e2f32541ab51d5106d07a3f1",
+    "bytes": 45473369
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307085-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307085-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

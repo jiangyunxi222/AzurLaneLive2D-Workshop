@@ -2976,13 +2976,14 @@
     {
       "modelId": "xinnong_6",
       "source": "Live2D/xinnong_6/xinnong_6.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307085,
       "character": "信浓",
       "skin": "相融一梦",
       "name": "信浓（AzurLane） · 相融一梦",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/信浓/相融一梦/release.json"
     },
     {
       "modelId": "xinzexi_3",
