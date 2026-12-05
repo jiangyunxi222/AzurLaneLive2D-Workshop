@@ -3258,13 +3258,14 @@
     {
       "modelId": "Z46_2",
       "source": "Live2D/Z46_2/Z46_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 401461,
       "character": "Z46",
       "skin": "夏之初体验",
       "name": "Z46（AzurLane） · 夏之初体验",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/Z46/夏之初体验/release.json"
     },
     {
       "modelId": "Z46_3",
