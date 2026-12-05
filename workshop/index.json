@@ -3270,13 +3270,14 @@
     {
       "modelId": "Z46_3",
       "source": "Live2D/Z46_3/Z46_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 401462,
       "character": "Z46",
       "skin": "少女的借物竞赛",
       "name": "Z46（AzurLane） · 少女的借物竞赛",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/Z46/少女的借物竞赛/release.json"
     },
     {
       "modelId": "z46_4",
