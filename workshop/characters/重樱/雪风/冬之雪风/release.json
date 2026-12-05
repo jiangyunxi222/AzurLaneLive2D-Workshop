@@ -1,0 +1,20 @@
+{
+  "modelId": "xuefeng_3",
+  "skinId": 301162,
+  "name": "雪风（AzurLane） · 冬之雪风",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-301162-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301162-workshop/azurlane_301162_Workshop.wpk",
+    "sha256": "07d7505f58d11163cc569177b4fc05246e738a1cb6b96858b2db47e95738bf3d",
+    "bytes": 9784953
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301162-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-301162-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

@@ -3036,13 +3036,14 @@
     {
       "modelId": "xuefeng_3",
       "source": "Live2D/xuefeng_3/xuefeng_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 301162,
       "character": "雪风",
       "skin": "冬之雪风",
       "name": "雪风（AzurLane） · 冬之雪风",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/雪风/冬之雪风/release.json"
     },
     {
       "modelId": "xukufu_2",
