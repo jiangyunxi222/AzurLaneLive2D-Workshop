@@ -3220,13 +3220,14 @@
     {
       "modelId": "z13_2",
       "source": "Live2D/z13_2/z13_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 401131,
       "character": "Z13",
-      "skin": "战略性约会进行时 ",
-      "name": "Z13（AzurLane） · 战略性约会进行时 ",
+      "skin": "战略性约会进行时",
+      "name": "Z13（AzurLane） · 战略性约会进行时",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/Z13/战略性约会进行时/release.json"
     },
     {
       "modelId": "Z23",

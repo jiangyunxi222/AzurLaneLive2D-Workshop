@@ -1,0 +1,20 @@
+{
+  "modelId": "z13_2",
+  "skinId": 401131,
+  "name": "Z13（AzurLane） · 战略性约会进行时",
+  "affiliation": "铁血",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-401131-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401131-workshop/azurlane_401131_Workshop.wpk",
+    "sha256": "99e22b3cec0c7cbfade85a934b2b803ff16727a6892deeadf23bb7951fbed5df",
+    "bytes": 46954316
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401131-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-401131-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
