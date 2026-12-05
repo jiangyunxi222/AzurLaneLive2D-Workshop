@@ -1,0 +1,20 @@
+{
+  "modelId": "xukufu_3",
+  "skinId": 808012,
+  "name": "絮库夫（AzurLane） · Loisirs balnéaires",
+  "affiliation": "自由鸢尾",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-808012-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-808012-workshop/azurlane_808012_Workshop.wpk",
+    "sha256": "e761fb9398e7e9758a866fb4ebafad69e5b30445c4224df66244f3b00d0f3351",
+    "bytes": 13544866
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-808012-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-808012-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
