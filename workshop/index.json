@@ -3012,13 +3012,14 @@
     {
       "modelId": "xixuegui_4",
       "source": "Live2D/xixuegui_4/xixuegui_4.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 201233,
       "character": "吸血鬼",
       "skin": "夜姬的正装?",
       "name": "吸血鬼（AzurLane） · 夜姬的正装?",
       "affiliation": "皇家",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/皇家/吸血鬼/夜姬的正装？/release.json"
     },
     {
       "modelId": "xuefeng",

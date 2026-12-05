@@ -2,8 +2,8 @@
 
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
-GitHub WPK · 已发布 253 · 测试包 0 · 待制作 18 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 186
+GitHub WPK · 已发布 254 · 测试包 0 · 待制作 17 · 待核对皮肤 0
+Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 187
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -128,7 +128,7 @@ Steam 创意工坊 · 已上架 67 · WPK 已发布但未上架 186
 | 可畏 | 值日时的春心萌动 | 207053 | `kewei_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8F%AF%E7%95%8F/%E5%80%BC%E6%97%A5%E6%97%B6%E7%9A%84%E6%98%A5%E5%BF%83%E8%90%8C%E5%8A%A8/release.json) | 未上架 |
 | 可畏 | 纪念印记 | 207055 | `kewei_6` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%8F%AF%E7%95%8F/%E7%BA%AA%E5%BF%B5%E5%8D%B0%E8%AE%B0/release.json) | 未上架 |
 | 君主 | 海滩享受计划 | 299024 | `junzhu_5` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%90%9B%E4%B8%BB/%E6%B5%B7%E6%BB%A9%E4%BA%AB%E5%8F%97%E8%AE%A1%E5%88%92/release.json) | 未上架 |
-| 吸血鬼 | 夜姬的正装? | 201233 | `xixuegui_4` | 待制作 | 未上架 |
+| 吸血鬼 | 夜姬的正装? | 201233 | `xixuegui_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%90%B8%E8%A1%80%E9%AC%BC/%E5%A4%9C%E5%A7%AC%E7%9A%84%E6%AD%A3%E8%A3%85%EF%BC%9F/release.json) | 未上架 |
 | 天狼星 | 盛夏的Seirios  | 202202 | `tianlangxing_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%A4%A9%E7%8B%BC%E6%98%9F/%E7%9B%9B%E5%A4%8F%E7%9A%84Seirios/release.json) | 未上架 |
 | 天狼星 | 至高乐园的白兔 | 202204 | `tianlangxing_5` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%A4%A9%E7%8B%BC%E6%98%9F/%E8%87%B3%E9%AB%98%E4%B9%90%E5%9B%AD%E7%9A%84%E7%99%BD%E5%85%94/release.json) | 未上架 |
 | 德文郡 | 红月下的恶魔 | 203131 | `dewenjun_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%BE%B7%E6%96%87%E9%83%A1/%E7%BA%A2%E6%9C%88%E4%B8%8B%E7%9A%84%E6%81%B6%E9%AD%94/release.json) | 未上架 |
