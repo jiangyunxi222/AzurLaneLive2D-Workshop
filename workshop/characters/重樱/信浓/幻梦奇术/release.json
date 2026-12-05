@@ -1,0 +1,20 @@
+{
+  "modelId": "xinnong_5",
+  "skinId": 307084,
+  "name": "信浓（AzurLane） · 幻梦奇术",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-307084-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307084-workshop/azurlane_307084_Workshop.wpk",
+    "sha256": "635867a87b60b4390f925ff5ea0c3138d30450c33d9de50d856e13af6a9a2620",
+    "bytes": 45000474
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307084-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-307084-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}

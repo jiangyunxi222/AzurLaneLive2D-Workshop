@@ -2964,13 +2964,14 @@
     {
       "modelId": "xinnong_5",
       "source": "Live2D/xinnong_5/xinnong_5.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 307084,
       "character": "信浓",
       "skin": "幻梦奇术",
       "name": "信浓（AzurLane） · 幻梦奇术",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/信浓/幻梦奇术/release.json"
     },
     {
       "modelId": "xinnong_6",
