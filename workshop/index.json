@@ -3112,13 +3112,14 @@
     {
       "modelId": "yibei_3",
       "source": "Live2D/yibei_3/yibei_3.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 406022,
       "character": "易北",
       "skin": "清纯的“反派小姐”？",
       "name": "易北（AzurLane） · 清纯的“反派小姐”？",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/易北/清纯的“反派小姐”？/release.json"
     },
     {
       "modelId": "yichui_2",
