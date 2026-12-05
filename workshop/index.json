@@ -3124,13 +3124,14 @@
     {
       "modelId": "yichui_2",
       "source": "Live2D/yichui_2/yichui_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 399011,
       "character": "伊吹",
       "skin": "永梦的青女",
       "name": "伊吹（AzurLane） · 永梦的青女",
       "affiliation": "重樱",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/重樱/伊吹/永梦的青女/release.json"
     },
     {
       "modelId": "yilishabai_6",

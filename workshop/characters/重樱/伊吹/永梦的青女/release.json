@@ -1,0 +1,20 @@
+{
+  "modelId": "yichui_2",
+  "skinId": 399011,
+  "name": "伊吹（AzurLane） · 永梦的青女",
+  "affiliation": "重樱",
+  "status": "released",
+  "cover": "cover.png",
+  "interactionTable": "interactions.json",
+  "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-399011-workshop",
+  "wpk": {
+    "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399011-workshop/azurlane_399011_Workshop.wpk",
+    "sha256": "d267c7543c2b6e1423821557d64d9e8faf3748171a101acba3f3f877c19cdabf",
+    "bytes": 15393837
+  },
+  "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399011-workshop/authoring.json",
+  "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-399011-workshop/sources.md",
+  "verified": [
+    "LuvPet Android 模拟器"
+  ]
+}
