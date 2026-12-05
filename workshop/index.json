@@ -3048,13 +3048,14 @@
     {
       "modelId": "xukufu_2",
       "source": "Live2D/xukufu_2/xukufu_2.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 808011,
       "character": "絮库夫",
       "skin": "购物时光！",
       "name": "絮库夫（AzurLane） · 购物时光！",
       "affiliation": "自由鸢尾",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/自由鸢尾/絮库夫/购物时光！/release.json"
     },
     {
       "modelId": "xukufu_3",

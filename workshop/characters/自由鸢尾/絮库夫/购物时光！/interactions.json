@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 2,
+  "modelId": "xukufu_2",
+  "skinId": 808011,
+  "sourceAssetDirectory": "surcouf-808011-audio-intake/official-assets",
+  "initialScene": 0,
+  "initialScale": 0.032,
+  "sourceInitialScale": 0.032,
+  "appliedScaleFactor": 0.064,
+  "scaleMultiplier": 2,
+  "initialPlacement": {
+    "x": 0.1152,
+    "y": -0.8064
+  },
+  "initialScaleEvidence": {
+    "canvas": [
+      7000.0,
+      7000.0
+    ],
+    "cubismPixelsPerUnit": 395.4801940917969,
+    "sourceClientOffset": [
+      20,
+      -140,
+      0
+    ]
+  },
+  "firstImport": {
+    "motion": "login",
+    "returnsTo": 0,
+    "maxWaitMs": 120000
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "motion": "idle"
+    }
+  ],
+  "routes": [],
+  "drags": [],
+  "toggles": [],
+  "clientRulesWithoutPointer": [],
+  "transparentHitMeshes": [],
+  "derivedRules": [],
+  "missingClientRules": [],
+  "acceptancePaths": [],
+  "touches": [
+    {
+      "mesh": "TouchSpecial",
+      "motion": "touch_special",
+      "cue": "touch2",
+      "priority": 11,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchHead",
+      "motion": "touch_head",
+      "cue": null,
+      "priority": 10,
+      "from": [
+        0
+      ]
+    },
+    {
+      "mesh": "TouchBody",
+      "motion": "touch_body",
+      "cue": "touch",
+      "priority": 9,
+      "from": [
+        0
+      ]
+    }
+  ],
+  "menu": {
+    "from": 0,
+    "mesh": "ArtMesh87",
+    "object": "踏板车旁的小狗头部",
+    "priority": 12,
+    "choices": [
+      {
+        "motion": "login",
+        "cue": "login",
+        "label": "登录"
+      },
+      {
+        "motion": "mission",
+        "cue": "mission",
+        "label": "任务提醒"
+      },
+      {
+        "motion": "mission_complete",
+        "cue": "mission_complete",
+        "label": "任务完成"
+      },
+      {
+        "motion": "mail",
+        "cue": "mail",
+        "label": "邮件提醒"
+      },
+      {
+        "motion": "home",
+        "cue": "home",
+        "label": "回港"
+      },
+      {
+        "motion": "wedding",
+        "cue": "propose",
+        "label": "誓约"
+      },
+      {
+        "motion": "complete",
+        "cue": "expedition",
+        "label": "委托完成"
+      },
+      {
+        "motion": "main_1",
+        "cue": "main1",
+        "label": "闲聊一"
+      },
+      {
+        "motion": "main_2",
+        "cue": "main2",
+        "label": "闲聊二"
+      },
+      {
+        "motion": "main_3",
+        "cue": "main3",
+        "label": "闲聊三"
+      },
+      {
+        "motion": "touch_body",
+        "cue": "touch",
+        "label": "触摸"
+      },
+      {
+        "motion": "touch_special",
+        "cue": "touch2",
+        "label": "特殊触摸"
+      }
+    ],
+    "standalone": [
+      {
+        "cue": "unlock",
+        "label": "获得皮肤"
+      },
+      {
+        "cue": "detail",
+        "label": "查看详情"
+      },
+      {
+        "cue": "feeling5",
+        "label": "好感度·爱"
+      },
+      {
+        "cue": "battle",
+        "label": "出击"
+      },
+      {
+        "cue": "lose",
+        "label": "战斗失败"
+      },
+      {
+        "cue": "skill",
+        "label": "技能"
+      },
+      {
+        "cue": "win_mvp",
+        "label": "MVP"
+      }
+    ]
+  },
+  "postLogin": {
+    "requiresMainBackground": false,
+    "visibleMenuDrawable": "ArtMesh87",
+    "transparentDrawables": [
+      "ArtMesh126",
+      "ArtMesh66"
+    ],
+    "standbyClearParameters": [],
+    "keepsOpeningBackdrop": true
+  },
+  "dialoguePools": {
+    "body": [
+      "main_1",
+      "main_2",
+      "main_3",
+      "touch_body"
+    ],
+    "unmarkedModelArea": [
+      "main_1",
+      "main_2",
+      "main_3"
+    ],
+    "bodyRule": "GetShipTouchEvents"
+  },
+  "continuousStandby": true,
+  "normalizeViewerExCurveOrder": true,
+  "useIntakeAudioFiles": true,
+  "bakeRepeatParameters": [
+    "ParamSHPS",
+    "ParamYLXZ",
+    "Param_EFFECT_ROT"
+  ],
+  "sourceAnimatorWriteDefaults": {
+    "baseLayerStates": 17,
+    "restoresUnkeyedParameters": true
+  },
+  "showcaseSummary": "原踏板车 · 三处角色触框 · 小狗语音菜单",
+  "releaseSummary": "首次导入播放原登录动作，登录过场结束后，保留原踏板车、购物袋和小狗。点踏板车旁的小狗头部打开 AzurLane 原声菜单。"
+}
