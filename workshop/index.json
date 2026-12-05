@@ -3232,13 +3232,14 @@
     {
       "modelId": "Z23",
       "source": "Live2D/Z23/Z23.model3.json",
-      "status": "pending",
+      "status": "released",
       "skinId": 401230,
       "character": "Z23",
       "skin": "默认衣装",
       "name": "Z23（AzurLane） · 默认衣装",
       "affiliation": "铁血",
-      "voiceListed": true
+      "voiceListed": true,
+      "entry": "characters/铁血/Z23/默认衣装/release.json"
     },
     {
       "modelId": "z23_hx",
