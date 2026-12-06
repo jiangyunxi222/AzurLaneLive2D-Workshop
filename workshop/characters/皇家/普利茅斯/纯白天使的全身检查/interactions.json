@@ -4114,9 +4114,10 @@
             0,
             3
           ],
-          "luvPetFactor": 0.00135
+          "luvPetFactor": 0.000135
         }
-      ]
+      ],
+      "viewerExFactor": 0.01
     }
   ],
   "transparentHitMeshes": [],
@@ -4545,8 +4546,7 @@
       "ArtMesh384"
     ],
     "standbyHiddenParts": [
-      "Part210",
-      "Part111"
+      "Part210"
     ],
     "mainCurtainParameters": [
       "Param145",
@@ -4581,11 +4581,6 @@
         "touch_idle3",
         "touch_idle4",
         "touch_idle5"
-      ],
-      "Part111": [
-        "login",
-        "touch_special",
-        "wedding"
       ]
     }
   },

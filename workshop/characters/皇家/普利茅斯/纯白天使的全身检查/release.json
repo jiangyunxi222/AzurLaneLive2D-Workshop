@@ -9,17 +9,18 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-299052-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/azurlane_299052_Workshop.wpk",
-    "sha256": "3eb661fcc4de0411e3c99a9dc9d31dd4990301f669eec58eaf3bacb17b60a821",
-    "bytes": 47671846
+    "sha256": "68f11b7d98c638ddcfd3448559dec8d453c60d46835223118c5af99365d8bcf1",
+    "bytes": 47669829
   },
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/authoring.json",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/sources.md",
   "verified": [
-    "LuvPet Android 模拟器"
+    "LuvPet Android 模拟器",
+    "LuvPet Windows 同包换发滑条与 Cubism 斜躺右手掌复测"
   ],
   "steam": {
     "id": "3851751717",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851751717",
-    "sourceWpkSha256": "3eb661fcc4de0411e3c99a9dc9d31dd4990301f669eec58eaf3bacb17b60a821"
+    "sourceWpkSha256": "68f11b7d98c638ddcfd3448559dec8d453c60d46835223118c5af99365d8bcf1"
   }
 }
