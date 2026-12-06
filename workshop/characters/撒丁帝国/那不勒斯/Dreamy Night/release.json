@@ -9,17 +9,18 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-699021-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-699021-workshop/azurlane_699021_Workshop.wpk",
-    "sha256": "7a160bb3dcf3cdb38bd93b65632bd1126409906a609debae84b76a0617c14165",
-    "bytes": 34726870
+    "sha256": "de1094cbb5cafd106e71b7a9f5d5ec5d266e6298932e94a77f93d78a317ddcea",
+    "bytes": 34761185
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-699021-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-699021-workshop/authoring.json",
   "verified": [
-    "LuvPet Android 模拟器拖动与松手行为"
+    "LuvPet Android 模拟器拖动与松手行为",
+    "桌面 Live2DViewerEX 商店弹层复测，Windows LuvPet 同包实点瓜盘、眼镜和白色服装"
   ],
   "steam": {
     "id": "3851752488",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851752488",
-    "sourceWpkSha256": "7a160bb3dcf3cdb38bd93b65632bd1126409906a609debae84b76a0617c14165"
+    "sourceWpkSha256": "de1094cbb5cafd106e71b7a9f5d5ec5d266e6298932e94a77f93d78a317ddcea"
   }
 }
