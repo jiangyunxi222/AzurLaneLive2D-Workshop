@@ -9,18 +9,19 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-299052-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/azurlane_299052_Workshop.wpk",
-    "sha256": "68f11b7d98c638ddcfd3448559dec8d453c60d46835223118c5af99365d8bcf1",
-    "bytes": 47669829
+    "sha256": "2a6794498a1dc96051c443a432d7086ce83253af26ecfbe577ed9cdaa5084c3b",
+    "bytes": 47670982
   },
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/authoring.json",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/sources.md",
   "verified": [
     "LuvPet Android 模拟器",
-    "LuvPet Windows 同包换发滑条与 Cubism 斜躺右手掌复测"
+    "LuvPet Windows 同包换发滑条与 Cubism 斜躺右手掌复测",
+    "LuvPet Windows 同包复测喝水触框与电笔口型"
   ],
   "steam": {
     "id": "3851751717",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851751717",
-    "sourceWpkSha256": "68f11b7d98c638ddcfd3448559dec8d453c60d46835223118c5af99365d8bcf1"
+    "sourceWpkSha256": "2a6794498a1dc96051c443a432d7086ce83253af26ecfbe577ed9cdaa5084c3b"
   }
 }
