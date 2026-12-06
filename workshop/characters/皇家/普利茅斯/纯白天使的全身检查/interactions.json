@@ -4117,7 +4117,7 @@
           "luvPetFactor": 0.000135
         }
       ],
-      "viewerExFactor": 0.01
+      "viewerExFactor": 0.1
     }
   ],
   "transparentHitMeshes": [],
