@@ -16,5 +16,10 @@
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-206041-workshop/sources.md",
   "verified": [
     "LuvPet Android 模拟器"
-  ]
+  ],
+  "steam": {
+    "id": "3854242575",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854242575",
+    "sourceWpkSha256": "994e09154bcd4535ccfa415dc5ae1cd4e6e10aaea0aa33037997f7947b28f431"
+  }
 }
