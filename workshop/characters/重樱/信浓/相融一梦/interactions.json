@@ -814,5 +814,46 @@
     }
   ],
   "showcaseSummary": "原卧房 · 开关解锁分场 · 三档拖动 · 青瓷壶语音菜单",
-  "releaseSummary": "在卧房点按原触区切换道具和场景。在三档入口按住拖动，松手后会吸附到最近一档。点床左小几上的青瓷壶打开 AzurLane 原声菜单。"
+  "releaseSummary": "在卧房点按原触区切换道具和场景。在三档入口按住拖动，松手后会吸附到最近一档。点床左小几上的青瓷壶打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "10058ca177db99ed902f9a5dffc95e76aae5230224a8c39ef7eaec83f34bfa6e",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 8,
+      "singleReturn": 46,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 22,
+      "sceneHits": 20,
+      "returnOnClip": 14,
+      "switchTapGuard": 3,
+      "modalBoxes": 28,
+      "initialBoxes": 2,
+      "reverseSlider": 1,
+      "coldBoxes": 29,
+      "inputMaps": 45
+    }
+  }
 }

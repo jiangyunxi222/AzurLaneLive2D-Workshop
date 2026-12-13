@@ -936,6 +936,52 @@
       ]
     }
   ],
-  "showcaseSummary": "赛车座舱 · 九处待机 · 四处两段长按 · 十一档滑条与中控台语音菜单",
-  "releaseSummary": "点赛车方向盘进入座舱，原按钮可切换场景和道具。四处长按保留原动作顺序，横向滑条有十一档。在主待机点中控台可打开 AzurLane 原声菜单。"
+  "showcaseSummary": "赛车座舱 · 四处单击动作 · 十一档滑条与中控台语音菜单",
+  "releaseSummary": "点击方向盘进入座舱，用按钮切换场景和道具。四处动作触框改为单击，保留两段动作顺序。横向滑条有十一档，点击主场景中控台打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "d49d3db136a04986e46d0b5e5d931fc3caccedae6077eb659fbb3f96d4f854f2",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchIdle5": "joffre_hold_TouchIdle5",
+      "TouchIdle10": "joffre_hold_TouchIdle10",
+      "TouchIdle15": "joffre_hold_TouchIdle15",
+      "TouchIdle20": "joffre_hold_TouchIdle20"
+    },
+    "changes": {
+      "duplicateRelease": 4,
+      "interruptibleToggle": 16,
+      "singleReturn": 43,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 21,
+      "sceneHits": 21,
+      "returnOnClip": 1,
+      "holdClick": 4,
+      "modalBoxes": 30,
+      "initialBoxes": 2,
+      "coldBoxes": 33,
+      "inputMaps": 27,
+      "visibleDragEnd": 2
+    }
+  }
 }

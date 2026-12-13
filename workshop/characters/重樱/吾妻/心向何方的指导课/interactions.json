@@ -1595,5 +1595,55 @@
   },
   "suspendTrackingForActions": true,
   "showcaseSummary": "原教室演出 · 十一套待机 · 讲台道具互动 · 挂钟语音菜单",
-  "releaseSummary": "按原触点进入教室的各段演出，保留点按切换、连续拖动和灯光条件。点黑板旁挂钟的指针打开 AzurLane 原声菜单。"
+  "releaseSummary": "按原触点进入教室的各段演出，保留点按切换、连续拖动和灯光条件。点黑板旁挂钟的指针打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "770576db330b6a31e8a8e32f4f6d293443e1bf787f4d66693dc1783502977f7e",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchIdle17": "scene_client_27",
+      "TouchIdle18": "scene_client_29",
+      "TouchIdle22": "scene_client_31"
+    },
+    "changes": {
+      "interruptibleToggle": 10,
+      "singleReturn": 43,
+      "meshTargets": 5,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 20,
+      "sceneHits": 17,
+      "singlePostReturn": 2,
+      "pressClick": 3,
+      "standbyBorders": 1,
+      "standbyVariants": 3,
+      "panelExit": 1,
+      "panelStandby": 6,
+      "switchTapGuard": 5,
+      "modalBoxes": 25,
+      "initialBoxes": 2,
+      "guardedBoxes": 3,
+      "coldBoxes": 33,
+      "inputMaps": 33
+    }
+  }
 }

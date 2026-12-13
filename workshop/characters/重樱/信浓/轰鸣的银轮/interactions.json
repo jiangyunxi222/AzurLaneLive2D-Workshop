@@ -529,6 +529,48 @@
       ]
     }
   ],
-  "showcaseSummary": "原赛车场景 · 五处方向拖动 · 车头原声菜单",
-  "releaseSummary": "在原触区按住拖动，保留五处原轴向和松手规则。两处拖入触发区短暂停留会播放原动作。点车头右侧的赛车字样打开 AzurLane 原声菜单。"
+  "showcaseSummary": "赛车场景 · 点按和拖动 · 车头语音菜单",
+  "releaseSummary": "单击两处动作触框，其他区域按原方向拖动。点击车头右侧的赛车字样打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "43a0d4a8e5acbbdb7f69a91943ff9d9b3ed0a54ca2377a65b279c4b95a393b8a",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag1": "ex_tap_TouchDrag1",
+      "TouchDrag4": "ex_tap_TouchDrag4"
+    },
+    "changes": {
+      "shortStroke": 4,
+      "duplicateRelease": 2,
+      "singleReturn": 25,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "returnOnClip": 1,
+      "holdClick": 2,
+      "modalBoxes": 27,
+      "initialBoxes": 2,
+      "coldBoxes": 9,
+      "inputMaps": 3
+    }
+  }
 }

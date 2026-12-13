@@ -1087,5 +1087,45 @@
     }
   ],
   "showcaseSummary": "十一处原待机 · 双分支点按解锁 · 青瓷杯语音菜单",
-  "releaseSummary": "在宴席点按原触区进入各个场景。两处分支需要完成两次原互动，再点出现的新入口。主待机右侧青瓷杯打开 AzurLane 原声菜单。"
+  "releaseSummary": "在宴席点按原触区进入各个场景。两处分支需要完成两次原互动，再点出现的新入口。主待机右侧青瓷杯打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "073684fc1f8c2dbd4e7f9358c33d9c176de9b6c164a2db52baaed51c3aea4cb5",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 14,
+      "singleReturn": 46,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 33,
+      "nativeClick": 23,
+      "switchTapGuard": 3,
+      "guardedBoxes": 6,
+      "modalBoxes": 25,
+      "initialBoxes": 2,
+      "coldBoxes": 31,
+      "inputMaps": 33
+    }
+  }
 }

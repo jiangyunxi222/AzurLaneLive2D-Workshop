@@ -1528,5 +1528,53 @@
     }
   ],
   "showcaseSummary": "原射击摊 · 六档蓄力 · 双轴瞄准 · 黑板道具与红旗语音菜单",
-  "releaseSummary": "点原射击摊入口，按住武藏瞄准和蓄力，按原触点触发各档射击演出。黑板的开关、分档和拖动保留原位置，点摊位右上方红旗打开 AzurLane 原声菜单。"
+  "releaseSummary": "点击摊位入口进入小游戏，按场景提示操作。点击右上方红旗打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "94102e43cec522a3945ebd2bc2c07c65f61eb79d41d8ef66ef0d3e4c64dec494",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "闲聊五",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag2": "musashi_fire#5"
+    },
+    "changes": {
+      "shortStroke": 2,
+      "interruptibleToggle": 40,
+      "singleReturn": 37,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 6,
+      "sceneHits": 16,
+      "returnOnClip": 11,
+      "singlePostReturn": 8,
+      "holdClick": 1,
+      "switchTapGuard": 2,
+      "guardedBoxes": 7,
+      "modalBoxes": 30,
+      "initialBoxes": 2,
+      "coldBoxes": 17,
+      "inputMaps": 27
+    }
+  }
 }

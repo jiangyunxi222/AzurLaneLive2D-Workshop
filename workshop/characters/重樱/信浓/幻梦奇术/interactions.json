@@ -1807,5 +1807,50 @@
     }
   ],
   "showcaseSummary": "左右侧栏选景 · 原档位和双轴拖动 · 箱框灯泡语音菜单",
-  "releaseSummary": "轻点玻璃箱两侧打开原选景面板。拖动面板切换档位，点选入口进入对应场景。箱框中央偏上的小灯泡打开 AzurLane 原声菜单。"
+  "releaseSummary": "轻点玻璃箱两侧打开原选景面板。拖动面板切换档位，点选入口进入对应场景。箱框中央偏上的小灯泡打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "a2f4d5a51ad32cd5d088d5347fb4d8268ad8b9511125bcbcbc68f01ea3dd0250",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "shortStroke": 2,
+      "interruptibleToggle": 6,
+      "singleReturn": 67,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 41,
+      "sceneHits": 41,
+      "switchTapGuard": 3,
+      "guardedBoxes": 20,
+      "modalBoxes": 26,
+      "initialBoxes": 2,
+      "layoutStandby": 1,
+      "reverseSlider": 3,
+      "coldBoxes": 50,
+      "inputMaps": 80,
+      "dualCommit": 1
+    }
+  }
 }

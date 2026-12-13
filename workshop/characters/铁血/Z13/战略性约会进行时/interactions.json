@@ -1258,5 +1258,46 @@
     }
   ],
   "showcaseSummary": "办公室待机 · 原面板与道具开关 · 挂包语音菜单",
-  "releaseSummary": "在办公室点按原道具进入分场。打开原面板时会暂时屏蔽角色语音互动。点转椅右侧的黑色手包打开 AzurLane 原声菜单。"
+  "releaseSummary": "在办公室点按原道具进入分场。打开原面板时会暂时屏蔽角色语音互动。点转椅右侧的黑色手包打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "de44b7e250b97b286570671304aec958eddf7e01f8ec3eaf1355ca9de345a1db",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 6,
+      "singleReturn": 50,
+      "menuReopen": 1,
+      "meshOpacity": 35,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 33,
+      "nativeClick": 14,
+      "switchTapGuard": 3,
+      "guardedBoxes": 4,
+      "initialBoxes": 2,
+      "modalBoxes": 4,
+      "coldBoxes": 21,
+      "inputMaps": 33
+    }
+  }
 }

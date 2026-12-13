@@ -1569,5 +1569,53 @@
     }
   ],
   "showcaseSummary": "首次登录 · 多场景探索 · 道具点击与拖动 · 语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。主场景中拖动道具可打开分支入口，进入后可探索各处触控和拖动交互。"
+  "releaseSummary": "首次导入会播放登录动作。主场景中拖动道具可打开分支入口，进入后可探索各处触控和拖动交互。",
+  "viewerEx": {
+    "wpkSha256": "4f0449b0c6b3fb073d9f1910a82483eb7688de36bc60de55d740834d3aca4129",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 102,
+      "singleReturn": 28,
+      "menuReopen": 1,
+      "loopSelfEdge": 27,
+      "sceneHits": 44,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "singlePostReturn": 48,
+      "stowDuringClip": 1,
+      "guardedBoxes": 20,
+      "modalBoxes": 35,
+      "initialBoxes": 1,
+      "reverseSlider": 6,
+      "coldBoxes": 8,
+      "inputMaps": 54,
+      "variantStandby": 3,
+      "releaseInputState": 6,
+      "returnInputState": 3,
+      "autoBreathGuard": 1
+    }
+  }
 }

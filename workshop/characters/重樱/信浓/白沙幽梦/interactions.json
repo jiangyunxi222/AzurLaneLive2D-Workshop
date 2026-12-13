@@ -1005,5 +1005,52 @@
     }
   ],
   "showcaseSummary": "海滩选景 · 七处场景 · 原拖动触区 · 礁石语音菜单",
-  "releaseSummary": "轻点画面下方靠中的脚边，打开滚动选景。点选七处场景，点原返回触区可回到选景。主画面的原触区支持拖动，点右下礁石打开 AzurLane 原声菜单。"
+  "releaseSummary": "轻点画面下方靠中的脚边，打开滚动选景。点选七处场景，点原返回触区可回到选景。主画面的原触区支持拖动，点右下礁石打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "dce69fee1aa6b46a9664d71ae5cd69258f0ad6d4c23d83db6f77bc91c634d066",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag3": "ex_tap_TouchDrag3",
+      "TouchDrag4": "ex_tap_TouchDrag4"
+    },
+    "changes": {
+      "duplicateRelease": 2,
+      "singleReturn": 45,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 17,
+      "sceneHits": 18,
+      "dragClockOnDemand": 1,
+      "clockEventsRemoved": 54,
+      "returnOnClip": 4,
+      "holdClick": 2,
+      "modalBoxes": 33,
+      "initialBoxes": 2,
+      "coldBoxes": 25,
+      "inputMaps": 30,
+      "transitionRevision": 1,
+      "ambientFlow": 13
+    }
+  }
 }

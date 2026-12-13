@@ -927,8 +927,8 @@
       ]
     }
   ],
-  "showcaseSummary": "海滩吊床 · 实际拖动方向与原点按分场 · 栈桥语音菜单",
-  "releaseSummary": "在海滩与吊床场景点按原触区。按原方向拖动相应部位，超过四分之三并累计短暂停留可触发原动作。点右上木栈桥短支脚打开 AzurLane 原声菜单。",
+  "showcaseSummary": "海滩与吊床 · 单击切场和动作 · 栈桥语音菜单",
+  "releaseSummary": "在海滩和吊床场景单击对应触框切换场景或播放动作。点击右上方木栈桥的短支脚打开语音菜单。",
   "sourceTimingRuntime": {
     "clock": "NULL01",
     "periodMs": 1500,
@@ -958,5 +958,54 @@
         "maxMeshDelta": 0
       }
     ]
+  },
+  "viewerEx": {
+    "wpkSha256": "d68ae4e88f790d1a092b272c74bd018ffea23cf0ae485576bf0b178bea0021b8",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag1": "ex_tap_TouchDrag1",
+      "TouchDrag2": "ex_tap_TouchDrag2",
+      "TouchDrag3": "ex_tap_TouchDrag3"
+    },
+    "changes": {
+      "duplicateRelease": 3,
+      "singleReturn": 46,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 9,
+      "directFollow": 3,
+      "nativeClick": 7,
+      "clockEventsRemoved": 44,
+      "returnOnClip": 3,
+      "holdClick": 3,
+      "initialBoxes": 2,
+      "modalBoxes": 2,
+      "coldBoxes": 14,
+      "inputMaps": 9,
+      "autoMouth": 1,
+      "transitionRevision": 1,
+      "ambientFlow": 20
+    }
   }
 }

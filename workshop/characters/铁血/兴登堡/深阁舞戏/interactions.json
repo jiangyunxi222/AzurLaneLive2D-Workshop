@@ -858,5 +858,53 @@
     }
   ],
   "showcaseSummary": "原厅室 · 六条往返路线 · 两处开关 · 青花盆栽语音菜单",
-  "releaseSummary": "点按原触区切换场景。保留三处按下触发的动作和两处原开关，回到主待机可点左侧青花盆栽打开 AzurLane 原声菜单。"
+  "releaseSummary": "点按原触区切换场景。保留三处按下触发的动作和两处原开关，回到主待机可点左侧青花盆栽打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "462fe3dc0af7aa77637b59f88a194bc268368d8036c5e0b562db09696a1b2b38",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag6": "scene_client_28",
+      "TouchDrag7": "scene_client_29",
+      "TouchDrag8": "scene_client_30"
+    },
+    "changes": {
+      "interruptibleToggle": 28,
+      "singleReturn": 49,
+      "meshTargets": 29,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 25,
+      "sceneHits": 18,
+      "singlePostReturn": 2,
+      "pressClick": 3,
+      "switchTapGuard": 2,
+      "modalBoxes": 30,
+      "initialBoxes": 2,
+      "coldBoxes": 31,
+      "inputMaps": 39,
+      "transitionRevision": 1,
+      "ambientFlow": 3
+    }
+  }
 }

@@ -1529,5 +1529,49 @@
     }
   ],
   "showcaseSummary": "仓库待机 · 七档面板与双轴道具 · AzurLane 原声菜单",
-  "releaseSummary": "点左侧灭火器进入原面板。上下拖动可换到七个档位，并按档位使用原道具。主待机点右侧货架旁的小标牌打开 AzurLane 原声菜单。"
+  "releaseSummary": "点左侧灭火器进入原面板。上下拖动可换到七个档位，并按档位使用原道具。主待机点右侧货架旁的小标牌打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "ee2a0886ce9958e9ba0082b7e13c63c69184053d5a85c74360d5b240fd22367c",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "shortStroke": 2,
+      "interruptibleToggle": 86,
+      "singleReturn": 42,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 24,
+      "nativeClick": 17,
+      "switchTapGuard": 2,
+      "guardedBoxes": 51,
+      "initialBoxes": 2,
+      "modalBoxes": 3,
+      "reverseSlider": 1,
+      "coldBoxes": 31,
+      "inputMaps": 24,
+      "transitionRevision": 1,
+      "ambientFlow": 7
+    }
+  }
 }

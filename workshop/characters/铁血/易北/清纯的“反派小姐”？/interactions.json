@@ -318,5 +318,41 @@
     "restoresUnkeyedParameters": true
   },
   "showcaseSummary": "长椅待机 · 原单向拖动 · 小啾啾语音菜单",
-  "releaseSummary": "首次导入播放原登录动作。按住原触区向下拖，松手后回位。点长椅左侧的小啾啾打开 AzurLane 原声菜单。"
+  "releaseSummary": "首次导入播放原登录动作。按住原触区向下拖，松手后回位。点长椅左侧的小啾啾打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "6ff3e4088945af3760c59cba460bc1173388d4b49a66428bc5cdbcb31b56ac58",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "singleReturn": 23,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "returnOnClip": 1,
+      "modalBoxes": 23,
+      "initialBoxes": 2,
+      "coldBoxes": 5,
+      "inputMaps": 3
+    }
+  }
 }

@@ -438,6 +438,46 @@
       ]
     }
   ],
-  "showcaseSummary": "独立 HX 赛车场景 · 原触点与车头语音菜单",
-  "releaseSummary": "保留 HX 原包可达的两处拖动。向下拖至原阈值后短暂停留可触发动作，侧边道具向上拖动后保留位置。点车头右侧的赛车字样打开 AzurLane 原声菜单。"
+  "showcaseSummary": "HX · 赛车场景 · 点按和拖动 · 车头语音菜单",
+  "releaseSummary": "单击动作触框，侧边道具向上拖动后保留位置。点击车头右侧的赛车字样打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "c2bcc1b52441bf93f885fb1062a8acdc247350041a63b8ec4a2de0f95e6c9589",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag1": "ex_tap_TouchDrag1"
+    },
+    "changes": {
+      "shortStroke": 1,
+      "duplicateRelease": 1,
+      "singleReturn": 23,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "returnOnClip": 1,
+      "holdClick": 1,
+      "modalBoxes": 25,
+      "initialBoxes": 2,
+      "coldBoxes": 6,
+      "inputMaps": 3
+    }
+  }
 }

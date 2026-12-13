@@ -806,5 +806,56 @@
     }
   ],
   "showcaseSummary": "18 个待机场景 · 左右餐盘联动 · 酒杯语音菜单",
-  "releaseSummary": "点按右侧吧台内侧的酒杯打开语音菜单。餐盘互动随原场景和当前盘子状态切换。"
+  "releaseSummary": "点按右侧吧台内侧的酒杯打开语音菜单。餐盘互动随原场景和当前盘子状态切换。",
+  "viewerEx": {
+    "wpkSha256": "5980acf5fd0821b4499d53ff11dde2497987ba6ce2c3ee85932b069a9262fcef",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchIdle18": "scene_client_18"
+    },
+    "changes": {
+      "interruptibleToggle": 6,
+      "singleReturn": 48,
+      "menuReopen": 1,
+      "standbyUnlock": 36,
+      "sceneHits": 24,
+      "menuOrder": 1,
+      "menuAdded": 4,
+      "menuRecordings": 1,
+      "pressClick": 1,
+      "standbyBorders": 4,
+      "standbyVariants": 2,
+      "guardedBoxes": 2,
+      "modalBoxes": 30,
+      "initialBoxes": 1,
+      "coldBoxes": 8,
+      "inputMaps": 36,
+      "standbyBackdrop": 2,
+      "seedSwitch": 1,
+      "transitionRevision": 1,
+      "imageSteps": 4
+    }
+  }
 }
