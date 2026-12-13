@@ -128,5 +128,95 @@
   },
   "acceptancePaths": [],
   "showcaseSummary": "盛夏互动 · 三处点按 · 甜品杯语音菜单",
-  "releaseSummary": "可点按头部、身体及原有特殊触控区。点按手里的甜品杯打开语音菜单。"
+  "releaseSummary": "可点按头部、身体及原有特殊触控区。点按手里的甜品杯打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "97384c2e51171b73ffce9196562570ac242fc7f9483524cbe430684856c80a01",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "mouthVariant": 1,
+      "menuAdded": 5,
+      "initialOff": 4,
+      "singleReturn": 15,
+      "modalOff": 16,
+      "menuReopen": 1,
+      "recordings": 3
+    }
+  }
 }

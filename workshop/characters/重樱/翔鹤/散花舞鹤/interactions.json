@@ -214,5 +214,93 @@
     "qiwu"
   ],
   "showcaseSummary": "原芭蕾登录演出 · 三处角色触框 · 丹顶鹤语音菜单",
-  "releaseSummary": "首次导入播放翔鹤的原芭蕾演出，待机时透出应用背景，保留原薄雾和丹顶鹤。点右侧丹顶鹤头部打开 AzurLane 原声菜单。"
+  "releaseSummary": "首次导入播放翔鹤的原芭蕾演出，待机时透出应用背景，保留原薄雾和丹顶鹤。点右侧丹顶鹤头部打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "f03d4ea152c074f7905401f30e2282481ef92e219d2e930dd744d2242cdb591f",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "initialOff": 4,
+      "singleReturn": 22,
+      "clipReturn": 21,
+      "modalOff": 24,
+      "menuReopen": 1
+    }
+  }
 }

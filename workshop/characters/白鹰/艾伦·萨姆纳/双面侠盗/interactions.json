@@ -290,5 +290,130 @@
     }
   ],
   "releaseSummary": "点按右侧镜面切换侠盗与警装。点按左下方红色兔牌打开语音菜单。",
-  "showcaseSummary": "镜面切换两套衣装 · 红色兔牌语音菜单"
+  "showcaseSummary": "镜面切换两套衣装 · 红色兔牌语音菜单",
+  "viewerEx": {
+    "wpkSha256": "66983497b4e672439bb66c27b6eacc86f50055c02a33f221d2d9d1fc0564bba0",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "闲聊四",
+        "NextMtn": "select:main_4"
+      },
+      {
+        "Text": "闲聊五",
+        "NextMtn": "select:main_5"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "select:detail"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "select:battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "select:lose"
+      },
+      {
+        "Text": "获得角色",
+        "NextMtn": "select:unlock"
+      },
+      {
+        "Text": "战斗胜利",
+        "NextMtn": "select:win_mvp"
+      },
+      {
+        "Text": "低血提醒",
+        "NextMtn": "select:hp_warning"
+      },
+      {
+        "Text": "释放技能",
+        "NextMtn": "select:skill"
+      },
+      {
+        "Text": "升级",
+        "NextMtn": "select:upgrade"
+      },
+      {
+        "Text": "好感一",
+        "NextMtn": "select:feeling1"
+      },
+      {
+        "Text": "好感二",
+        "NextMtn": "select:feeling2"
+      },
+      {
+        "Text": "好感三",
+        "NextMtn": "select:feeling3"
+      },
+      {
+        "Text": "好感四",
+        "NextMtn": "select:feeling4"
+      },
+      {
+        "Text": "好感五",
+        "NextMtn": "select:feeling5"
+      }
+    ],
+    "changes": {
+      "menuAdded": 3,
+      "initialOff": 5,
+      "singleReturn": 61,
+      "modalOff": 63,
+      "menuReopen": 1,
+      "standbyUnlock": 6
+    }
+  }
 }

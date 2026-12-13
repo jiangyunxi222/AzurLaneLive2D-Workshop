@@ -7,21 +7,119 @@
   "cover": "cover.png",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/azurlane_213042_Workshop_r2.wpk",
-    "sha256": "a9c89ffcd2bd032b660fd7e3ef558991ddd495a68f8883c78c70171935252011",
-    "bytes": 10889701
+    "sha256": "a0c82b3a86b717cca47657574c755d64f09f612dcf68fcb0ec4f322d592e72cf",
+    "bytes": 11357983
   },
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-213042-workshop-r2",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-213042-workshop-r2/authoring.json",
   "verified": [
-    "LuvPet Windows",
-    "LuvPet Android 模拟器",
-    "Live2DViewerEX Android 模拟器"
+    "Live2DViewerEX 配置转换与 WPK 资源校验"
   ],
   "revision": 2,
   "steam": {
     "id": "3846609459",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846609459",
     "sourceWpkSha256": "a9c89ffcd2bd032b660fd7e3ef558991ddd495a68f8883c78c70171935252011"
+  },
+  "previousVerification": {
+    "sha256": "a9c89ffcd2bd032b660fd7e3ef558991ddd495a68f8883c78c70171935252011",
+    "verified": [
+      "LuvPet Windows",
+      "LuvPet Android 模拟器",
+      "Live2DViewerEX Android 模拟器"
+    ]
+  },
+  "authoringSha256": "43bb67da782e0380a880d98ba01e01aea2bd85bc2d3f4dd813b478ab151bce20",
+  "viewerEx": {
+    "wpkSha256": "a0c82b3a86b717cca47657574c755d64f09f612dcf68fcb0ec4f322d592e72cf",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "menuAdded": 9,
+      "initialOff": 4,
+      "loopSelfEdge": 1,
+      "singleReturn": 6,
+      "modalOff": 2,
+      "menuReopen": 1,
+      "standbyFrame": 2,
+      "recordings": 7
+    }
   }
 }

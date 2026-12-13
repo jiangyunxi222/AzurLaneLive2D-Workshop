@@ -9,20 +9,28 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-9600121-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/azurlane_9600121_Workshop.wpk",
-    "sha256": "75966a56e977ae45d9718429eefb07f7a693990feaf46bcec1e9df60dc923bf1",
-    "bytes": 43974484
+    "sha256": "0181e0f2885ec5f633009ef7b3e8c39af89dda203d57a79d1b18dcaff86b03da",
+    "bytes": 44714083
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-9600121-workshop/authoring.json",
   "verified": [
-    "安卓原生 Live2DViewerEX 实测血条退出、恢复主场触框和色盘互斥",
-    "成品 WPK 解包核对主场恢复、色盘触框与两轴系数",
-    "冰棒动作资源与正式旧版逐字节相同",
-    "成品 WPK 黑幕网格指令与 Cubism 渲染对照"
+    "Live2DViewerEX 配置转换与 WPK 资源校验",
+    "Live2DViewerEX Windows 接口抽测动作与返回待机"
   ],
   "steam": {
     "id": "3847839265",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847839265",
     "sourceWpkSha256": "75966a56e977ae45d9718429eefb07f7a693990feaf46bcec1e9df60dc923bf1"
-  }
+  },
+  "previousVerification": {
+    "sha256": "75966a56e977ae45d9718429eefb07f7a693990feaf46bcec1e9df60dc923bf1",
+    "verified": [
+      "安卓原生 Live2DViewerEX 实测血条退出、恢复主场触框和色盘互斥",
+      "成品 WPK 解包核对主场恢复、色盘触框与两轴系数",
+      "冰棒动作资源与正式旧版逐字节相同",
+      "成品 WPK 黑幕网格指令与 Cubism 渲染对照"
+    ]
+  },
+  "authoringSha256": "8d64865821675109acbebf26ab673f1a73e1a9bba73f491db62bd1e475ad07a0"
 }

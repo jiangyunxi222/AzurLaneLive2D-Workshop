@@ -104,5 +104,111 @@
   },
   "acceptancePaths": [],
   "showcaseSummary": "首次登录 · 三处角色触控 · 兔子挂饰语音菜单",
-  "releaseSummary": "点击画面右侧袖口的兔子挂饰打开语音菜单。"
+  "releaseSummary": "点击画面右侧袖口的兔子挂饰打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "a570b21d39dd97ebb53fa3b621518c3019a87ed52ae1e99e262f0ad7097004ff",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "闲聊四",
+        "NextMtn": "profile_voice#10:voice_main4"
+      },
+      {
+        "Text": "闲聊五",
+        "NextMtn": "profile_voice#10:voice_main5"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      },
+      {
+        "Text": "闲聊六",
+        "NextMtn": "profile_voice#10:voice_main6"
+      }
+    ],
+    "changes": {
+      "menuAdded": 13,
+      "initialOff": 4,
+      "singleReturn": 16,
+      "modalOff": 17,
+      "menuReopen": 1,
+      "loopSelfEdge": 1,
+      "recordings": 10
+    }
+  }
 }

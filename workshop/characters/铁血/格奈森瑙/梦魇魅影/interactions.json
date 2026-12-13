@@ -203,5 +203,92 @@
   "normalizeViewerExCurveOrder": true,
   "bakeRepeatParameters": [],
   "showcaseSummary": "原登录和主待机 · 三处角色触框 · 金色小骷髅原声菜单",
-  "releaseSummary": "首次导入自动播放原登录并回到主待机。保留三处角色触框，点按角色右侧饰板上的金色小骷髅可打开 AzurLane 原声菜单。"
+  "releaseSummary": "首次导入自动播放原登录并回到主待机。保留三处角色触框，点按角色右侧饰板上的金色小骷髅可打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "6aa1e4e42b4b9a70a15040aec65d2d600d9ab1981eac0cccaa71ce353ff8a540",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "initialOff": 4,
+      "singleReturn": 22,
+      "modalOff": 23,
+      "menuReopen": 1
+    }
+  }
 }

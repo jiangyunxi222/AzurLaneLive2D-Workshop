@@ -200,5 +200,94 @@
     "changdaixuanzhuang"
   ],
   "showcaseSummary": "原首登与红裙待机 · 三处原触框 · 留声机原声菜单",
-  "releaseSummary": "独立 HX 模型。点右侧留声机唱片中心打开 AzurLane 原声菜单。"
+  "releaseSummary": "独立 HX 模型。点右侧留声机唱片中心打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "5387612b1b998d18eb7d07635c013ed5edb5e9a897668b5f4e632e5d5d9d6555",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "profile_voice#10:voice_touch2"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "menuAdded": 1,
+      "initialOff": 4,
+      "singleReturn": 21,
+      "modalOff": 23,
+      "menuReopen": 1,
+      "recordings": 1
+    }
+  }
 }

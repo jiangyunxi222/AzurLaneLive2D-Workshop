@@ -1576,6 +1576,111 @@
       ]
     }
   ],
-  "showcaseSummary": "首次登录 · 多场景互动 · 道具拖动 · 12 项语音",
-  "releaseSummary": "首次导入自动播放登录。保留原始场景切换、姿态调整与道具拖动。点击泳池右前方的浅色浮球，可打开 12 项语音菜单。"
+  "showcaseSummary": "首次登录 · 多场景互动 · 道具拖动 · 22 项语音",
+  "releaseSummary": "首次导入自动播放登录。保留原始场景切换、姿态调整与道具拖动。点击泳池右前方的浅色浮球，可打开 22 项语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "964a23c374be6f368d03615b18c70874f98a3860d65e5e6819a9a04198cd1bed",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "闲聊四",
+        "NextMtn": "select:main_4"
+      },
+      {
+        "Text": "闲聊五",
+        "NextMtn": "select:main_5"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "mouthVariant": 1,
+      "menuAdded": 10,
+      "duplicateTap": 20,
+      "initialOff": 34,
+      "singleReturn": 43,
+      "modalOff": 46,
+      "menuReopen": 1,
+      "loopSelfEdge": 13,
+      "recordings": 7,
+      "cameraMatch": 6
+    }
+  }
 }

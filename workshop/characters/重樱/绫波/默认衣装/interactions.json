@@ -271,5 +271,97 @@
   "useIntakeAudioFiles": true,
   "normalizeViewerExCurveOrder": true,
   "showcaseSummary": "原登录和主待机 · 三处原触框 · 右侧发饰原声菜单",
-  "releaseSummary": "首次导入自动播放原登录并回到透明主待机。保留三处原触框，点击右侧红色发饰上端可打开 AzurLane 原声菜单。"
+  "releaseSummary": "首次导入自动播放原登录并回到透明主待机。保留三处原触框，点击右侧红色发饰上端可打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "fd1e0dc5a858077f3f69bc333069ad51d09b5929e2083dc7341429c13a8af6cc",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得角色",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "initialOff": 55,
+      "singleReturn": 16,
+      "modalOff": 17,
+      "staleHit": 2,
+      "menuReopen": 1
+    }
+  }
 }

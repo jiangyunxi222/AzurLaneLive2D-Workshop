@@ -7,18 +7,129 @@
   "cover": "cover.png",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/azurlane_199032_Workshop.wpk",
-    "sha256": "d527189bcdd9a6c2d99bafdc4bb5607c092f5cdf5a15790d9c34ca8824bda86e",
-    "bytes": 37907649
+    "sha256": "535a0617de8eb84934e7b9228c351a6313f55444262bc36d280d820b987314d5",
+    "bytes": 38683740
   },
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-199032-workshop",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199032-workshop/authoring.json",
   "verified": [
-    "LuvPet Android 模拟器换位连线方向与进场复位"
+    "Live2DViewerEX 配置转换与 WPK 资源校验",
+    "Live2DViewerEX Windows 接口抽测动作与返回待机"
   ],
   "steam": {
     "id": "3846618262",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846618262",
     "sourceWpkSha256": "d527189bcdd9a6c2d99bafdc4bb5607c092f5cdf5a15790d9c34ca8824bda86e"
+  },
+  "previousVerification": {
+    "sha256": "d527189bcdd9a6c2d99bafdc4bb5607c092f5cdf5a15790d9c34ca8824bda86e",
+    "verified": [
+      "LuvPet Android 模拟器换位连线方向与进场复位"
+    ]
+  },
+  "authoringSha256": "1d767d2128b2d577057a1c27863f1b2269125b0b9118875fc7e55a453d3267e1",
+  "viewerEx": {
+    "wpkSha256": "535a0617de8eb84934e7b9228c351a6313f55444262bc36d280d820b987314d5",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "闲聊四",
+        "NextMtn": "select:main_4"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "mouthVariant": 1,
+      "menuAdded": 10,
+      "reverseSlider": 7,
+      "singlePairCommit": 2,
+      "initialOff": 45,
+      "singleReturn": 36,
+      "returnMissing": 10,
+      "modalOff": 39,
+      "clipReturn": 3,
+      "menuReopen": 1,
+      "loopSelfEdge": 15,
+      "recordings": 7
+    }
   }
 }

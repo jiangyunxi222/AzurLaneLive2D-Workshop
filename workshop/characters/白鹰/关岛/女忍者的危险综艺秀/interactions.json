@@ -995,6 +995,102 @@
       ]
     }
   ],
-  "showcaseSummary": "首次登录 · 啾啾入口 · 四条场景往返 · 10 项语音菜单",
-  "releaseSummary": "点击左右两只啾啾进入不同互动。各条路径可回到主场景，右上方窗格打开语音菜单。"
+  "showcaseSummary": "首次登录 · 啾啾入口 · 四条场景往返 · 20 项语音菜单",
+  "releaseSummary": "点击左右两只啾啾进入不同互动。各条路径可回到主场景，右上方窗格打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "2fceb5d12f05bc893b8e93c84c6675a91368448d01f107dba1ee3b35187fc473",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "menuAdded": 10,
+      "duplicateTap": 23,
+      "initialOff": 27,
+      "singleReturn": 39,
+      "modalOff": 44,
+      "parameterTargets": 73,
+      "menuReopen": 1,
+      "loopSelfEdge": 17,
+      "recordings": 7
+    }
+  }
 }

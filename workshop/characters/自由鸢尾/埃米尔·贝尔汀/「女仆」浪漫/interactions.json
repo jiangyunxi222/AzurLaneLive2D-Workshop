@@ -252,5 +252,94 @@
     }
   },
   "showcaseSummary": "沙发兔子语音菜单 · 原触点和沙发道具动作",
-  "releaseSummary": "点按沙发左侧靠近角色的兔子头部打开 AzurLane 语音菜单。保留原触点、随机闲聊和沙发道具动作。首次导入播放登录。"
+  "releaseSummary": "点按沙发左侧靠近角色的兔子头部打开 AzurLane 语音菜单。保留原触点、随机闲聊和沙发道具动作。首次导入播放登录。",
+  "viewerEx": {
+    "wpkSha256": "b1c6e45ed0f3c7f8e6dd8121f31d935acca1a3c77f3f6ca99c51c3799c876a48",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "initialOff": 4,
+      "singleReturn": 21,
+      "clipReturn": 18,
+      "modalOff": 22,
+      "parameterTargets": 23,
+      "menuReopen": 1
+    }
+  }
 }

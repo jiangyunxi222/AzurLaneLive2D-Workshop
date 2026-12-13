@@ -9,17 +9,25 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-101441-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101441-workshop/azurlane_101441_Workshop.wpk",
-    "sha256": "293d67f9ab0b0638f975a98e5ee2d83eed29109791a6dbff76b900bbd1f78421",
-    "bytes": 7663169
+    "sha256": "907ead94fed424737c956a12df8b983ac6a4fab0c34da3fc21e93c62ceaa8606",
+    "bytes": 8171397
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101441-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-101441-workshop/authoring.json",
   "verified": [
-    "LuvPet Android 模拟器"
+    "Live2DViewerEX 配置转换与 WPK 资源校验",
+    "Live2DViewerEX Windows 接口抽测动作与返回待机"
   ],
   "steam": {
     "id": "3849527761",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849527761",
     "sourceWpkSha256": "293d67f9ab0b0638f975a98e5ee2d83eed29109791a6dbff76b900bbd1f78421"
-  }
+  },
+  "previousVerification": {
+    "sha256": "293d67f9ab0b0638f975a98e5ee2d83eed29109791a6dbff76b900bbd1f78421",
+    "verified": [
+      "LuvPet Android 模拟器"
+    ]
+  },
+  "authoringSha256": "8158e92172a2982979ec695fe6006d72cc7ee0538d390780b8bb0745fe38c088"
 }

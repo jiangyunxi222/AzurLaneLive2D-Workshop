@@ -804,5 +804,103 @@
   },
   "acceptancePaths": [],
   "showcaseSummary": "随机发牌 · 三套牌面 · 拖卡选牌 · 啾啾语音菜单",
-  "releaseSummary": "点左侧沙发上的牌进入发牌，拖动卡牌选择分支。点击分支里的牌堆可回到主场景，点击主场景右侧沙发上的啾啾打开语音菜单。"
+  "releaseSummary": "点左侧沙发上的牌进入发牌，拖动卡牌选择分支。点击分支里的牌堆可回到主场景，点击主场景右侧沙发上的啾啾打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "aa518ae265df37007090da7d1f28809077ddf3cefda7a901e14b322bd7c11c6e",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "mouthVariant": 1,
+      "menuAdded": 10,
+      "duplicateTap": 5,
+      "duplicateEnd": 12,
+      "initialOff": 18,
+      "singleReturn": 48,
+      "modalOff": 50,
+      "menuReopen": 1,
+      "standbyUnlock": 14,
+      "loopSelfEdge": 7,
+      "recordings": 7
+    }
+  }
 }

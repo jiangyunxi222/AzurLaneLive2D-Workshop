@@ -805,5 +805,107 @@
     }
   ],
   "showcaseSummary": "首次登录 · 多场景往返 · 道具拖动与切换 · 语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。点击原场景触区可切换场景，点击手里的牛奶盒可打开语音菜单。"
+  "releaseSummary": "首次导入会播放登录动作。点击原场景触区可切换场景，点击手里的牛奶盒可打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "e990aa2887f24e5cdc4e7a41f1adc52df89c94b1732b4679fa38d74329305be3",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "闲聊四",
+        "NextMtn": "select:main_4"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      },
+      {
+        "Text": "切换光环",
+        "NextMtn": "toggle_touch_drag3#28"
+      }
+    ],
+    "changes": {
+      "menuAdded": 10,
+      "initialOff": 9,
+      "singleReturn": 42,
+      "modalOff": 44,
+      "menuReopen": 1,
+      "loopSelfEdge": 14,
+      "recordings": 7
+    }
+  }
 }

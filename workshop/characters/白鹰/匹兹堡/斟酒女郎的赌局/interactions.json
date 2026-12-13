@@ -670,6 +670,107 @@
       ]
     }
   ],
-  "showcaseSummary": "首次登录 · 多场景互动 · 道具拖动 · 11 项语音菜单",
-  "releaseSummary": "首次导入自动播放登录。点击海报进入场景选择。点击角色右侧戴墨镜的啾啾可打开 11 项语音菜单。"
+  "showcaseSummary": "首次登录 · 多场景互动 · 道具拖动 · 21 项语音菜单",
+  "releaseSummary": "首次导入自动播放登录。点击海报进入场景选择。点击角色右侧戴墨镜的啾啾可打开 21 项语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "3c7a514b1b6baed3b829b64eaf1c4b3501759960d4ba71be6e0b47719ce26352",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "闲聊四",
+        "NextMtn": "select:main_4"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "menuAdded": 10,
+      "reverseSlider": 1,
+      "shortStroke": 1,
+      "duplicateTap": 19,
+      "initialOff": 24,
+      "singleReturn": 37,
+      "modalOff": 39,
+      "menuReopen": 1,
+      "loopSelfEdge": 7,
+      "recordings": 7
+    }
+  }
 }

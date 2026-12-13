@@ -6,9 +6,11 @@
 
 ## Live2DViewerEX 更新
 
-本批 107 个版本沿用原发布页和下载地址。已导入旧版的用户可重新下载 WPK，在模型列表中替换旧包。部分原本需要长按的动作已改为单击，具体操作见对应发布页。
+[已上架皮肤的修复记录](workshop/INTERACTION-WORKFLOW.md#ex-steam-20261213)涵盖 161 个版本。此次仅更新 GitHub 下载包，Steam 订阅版本保持不变。
 
-本批皮肤的 `release.json` 记录 WPK 和 `authoring.json` 的 SHA-256。交互表中的 `viewerEx` 字段列出新版菜单、单击绑定和修订项。原始交互规则保留供对照，实际运行配置见同一发布页的 `authoring.json`。
+两批更新均沿用原发布页和下载地址。已导入旧版的用户可重新下载 WPK，在模型列表中替换旧包。此前更新的 107 个版本中，部分长按动作已改为单击，具体操作见对应发布页。
+
+更新包的 `release.json` 记录 WPK 和 `authoring.json` 的 SHA-256。交互表中的 `viewerEx` 字段列出新版菜单、单击绑定和修订项。原始交互规则保留供对照，实际运行配置见同一发布页的 `authoring.json`。
 
 [2026-12-13 修复记录与复测方法](workshop/INTERACTION-WORKFLOW.md#ex-20261213)
 

@@ -110,5 +110,99 @@
   },
   "acceptancePaths": [],
   "showcaseSummary": "HX 服装 · 头部与身体触控 · 鼓架语音菜单",
-  "releaseSummary": "HX 版使用自己的服装贴图与动作。可触控头部和身体，点击左侧鼓架的金色饰牌打开语音菜单。登录动作带相机取景效果。"
+  "releaseSummary": "HX 版使用自己的服装贴图与动作。可触控头部和身体，点击左侧鼓架的金色饰牌打开语音菜单。登录动作带相机取景效果。",
+  "viewerEx": {
+    "wpkSha256": "b9374a4908eab4f9588baf446c28ace95bcdea2502e16213ce43bad093e99b70",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "profile_voice#10:voice_touch2"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "menuAdded": 10,
+      "initialOff": 3,
+      "singleReturn": 14,
+      "modalOff": 16,
+      "menuReopen": 1,
+      "loopSelfEdge": 1,
+      "recordings": 8
+    }
+  }
 }

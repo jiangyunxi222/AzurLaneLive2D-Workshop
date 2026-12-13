@@ -9,13 +9,14 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-102263-hx-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-hx-workshop/azurlane_102263_hx_Workshop.wpk",
-    "sha256": "09088aba5c38899fca3f5234e324b0f6156b611d1994829647f3bb3c9b8f6ed1",
-    "bytes": 9153835
+    "sha256": "eef8bbc8593cf92084cd79e43ea77963c898c1c03ee25bc9671fc9ba9071cc68",
+    "bytes": 9174571
   },
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-hx-workshop/sources.md",
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-102263-hx-workshop/authoring.json",
   "verified": [
-    "LuvPet Android 模拟器"
+    "Live2DViewerEX 配置转换与 WPK 资源校验",
+    "Live2DViewerEX Windows 接口抽测动作与返回待机"
   ],
   "variant": "hx",
   "variantOf": "linuo_3",
@@ -23,5 +24,12 @@
     "id": "3850149386",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850149386",
     "sourceWpkSha256": "09088aba5c38899fca3f5234e324b0f6156b611d1994829647f3bb3c9b8f6ed1"
-  }
+  },
+  "previousVerification": {
+    "sha256": "09088aba5c38899fca3f5234e324b0f6156b611d1994829647f3bb3c9b8f6ed1",
+    "verified": [
+      "LuvPet Android 模拟器"
+    ]
+  },
+  "authoringSha256": "69a2b0540d4f9f97bbdf354342da967108047b94f14282422a35dad37668666d"
 }
