@@ -997,5 +997,55 @@
   "bakeRepeatParameters": [],
   "extraActions": [],
   "showcaseSummary": "泳池与五条场景分支 · 原道具横纵拖动 · 花瓣原声菜单",
-  "releaseSummary": "首次导入后自动播放登录动作，结束回到泳池待机。保留五处场景入口、原道具开关、双轴拖动和分档。泳池左下方的粉色花瓣可以打开 AzurLane 语音菜单。"
+  "releaseSummary": "点击头发进入分支。左框支持双向拖动，中间框可单击换档或上下拖动，点击右侧大框返回。点击泳池左下方的粉色花瓣打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "7e957952a89c6e0b7592c7c3ee1403589067f84abc1068da626ebb0044067e7f",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "clickAndDrag": {
+      "TouchDrag11": "drag_Parampigu_snap#21"
+    },
+    "changes": {
+      "interruptibleToggle": 4,
+      "singleReturn": 40,
+      "menuReopen": 1,
+      "standbyUnlock": 12,
+      "nativeClick": 13,
+      "sceneHits": 10,
+      "returnOnClip": 1,
+      "switchTapGuard": 2,
+      "modalBoxes": 30,
+      "initialBoxes": 7,
+      "reverseSlider": 1,
+      "coldBoxes": 11,
+      "inputMaps": 12,
+      "cameraBlink": 1,
+      "poolLoop": 16,
+      "poolCamera": 1,
+      "visibleDragEnd": 1,
+      "dualCommit": 1,
+      "directPose": 1
+    }
+  }
 }

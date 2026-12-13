@@ -983,6 +983,53 @@
       ]
     }
   ],
-  "showcaseSummary": "首次登录 · 镜中场景 · 道具开关与拖动 · 11 项语音菜单",
-  "releaseSummary": "点击镜面进入互动，按画面中的道具和角色推进。点击扫地机器人上的啾啾可打开语音菜单。"
+  "showcaseSummary": "首次登录 · 镜中场景 · 道具开关与拖动 · 21 项语音菜单",
+  "releaseSummary": "点击镜面进入互动，按画面中的道具和角色推进。点击扫地机器人上的啾啾可打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "9584e1546f69885eba5942270dcebc46b51f81c2ade33ae6081d4911d8d8d65c",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "release100ms": 1,
+      "duplicateTap": 31,
+      "interruptibleToggle": 8,
+      "singleReturn": 45,
+      "parameterTargets": 77,
+      "menuReopen": 1,
+      "loopSelfEdge": 16,
+      "sceneHits": 22,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "standbyBorders": 1,
+      "standbyVariants": 2,
+      "modalBoxes": 28,
+      "initialBoxes": 1,
+      "coldBoxes": 39,
+      "inputMaps": 32,
+      "autoBreathGuard": 1
+    }
+  }
 }

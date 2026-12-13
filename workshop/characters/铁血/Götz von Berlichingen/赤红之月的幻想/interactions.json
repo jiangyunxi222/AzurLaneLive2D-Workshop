@@ -1020,5 +1020,50 @@
       "GL2",
       "Param46"
     ]
+  },
+  "viewerEx": {
+    "wpkSha256": "79a6a282dd7a2900d5ccd65bcd111dcab50e634672b85ccacf841bee34ce501f",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 14,
+      "singleReturn": 42,
+      "menuReopen": 1,
+      "standbyUnlock": 48,
+      "nativeClick": 26,
+      "sceneHits": 22,
+      "menuOrder": 1,
+      "standbyBorders": 4,
+      "standbyVariants": 3,
+      "guardedBoxes": 1,
+      "modalBoxes": 21,
+      "initialBoxes": 17,
+      "coldBoxes": 15,
+      "inputMaps": 48,
+      "cameraBlink": 1,
+      "dualCommit": 2
+    }
   }
 }

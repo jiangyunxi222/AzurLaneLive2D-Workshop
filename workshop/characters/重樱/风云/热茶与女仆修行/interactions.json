@@ -425,5 +425,45 @@
       ],
       "prefix": "tea_tap_05"
     }
+  },
+  "viewerEx": {
+    "wpkSha256": "47f4e500d5ff20b4b8e1a6e9b4f23b320c9c31fcd011fcc76b2334c6109bce1d",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag3": "ex_tap_TouchDrag3"
+    },
+    "changes": {
+      "release100ms": 2,
+      "singleReturn": 28,
+      "menuReopen": 1,
+      "nativeClick": 3,
+      "returnOnClip": 2,
+      "holdClick": 1,
+      "modalBoxes": 30,
+      "initialBoxes": 2,
+      "coldBoxes": 8,
+      "inputMaps": 2
+    }
   }
 }

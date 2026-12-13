@@ -1371,5 +1371,55 @@
     "completion": "Cubism motion completion advances transitions; a fixed real-time interval on slow devices cuts animations short."
   },
   "showcaseSummary": "浴帘与多场景分支 · 计时互动 · 原语音",
-  "releaseSummary": "首次导入播放登录动作。点击左侧触腕打开语音菜单；浴帘分支和道具依原位置与时机触发。"
+  "releaseSummary": "首次导入播放登录动作。点击左侧触腕打开语音菜单；浴帘分支和道具依原位置与时机触发。",
+  "viewerEx": {
+    "wpkSha256": "3fb958b2bd253e4d597ec99e7db5b7abacdf42d0c409e182af5157e688787469",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 61,
+      "toggleTimer": 18,
+      "interruptibleToggle": 18,
+      "singleReturn": 79,
+      "parameterTargets": 77,
+      "menuReopen": 1,
+      "standbyUnlock": 72,
+      "sceneHits": 45,
+      "menuOrder": 1,
+      "returnOnClip": 5,
+      "singlePostReturn": 2,
+      "standbyBorders": 4,
+      "standbyVariants": 2,
+      "guardedBoxes": 9,
+      "modalBoxes": 43,
+      "initialBoxes": 1,
+      "coldBoxes": 65,
+      "inputMaps": 72,
+      "cameraBlink": 1,
+      "transitionRevision": 1,
+      "cameraMatch": 1,
+      "positionMatch": 1
+    }
+  }
 }

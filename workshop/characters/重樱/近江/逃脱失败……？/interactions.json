@@ -1163,7 +1163,7 @@
     }
   ],
   "showcaseSummary": "海边木栈道 · 四组尾巴分支和原场景开关",
-  "releaseSummary": "点击左上小桌上的饮料罐打开语音菜单。点原尾巴触区打开四组分支，保留明暗切换、折返和原道具控制。",
+  "releaseSummary": "点击尾巴触区进入分支。两段拖动按进度衔接，拖到交界处后可选择下一段或反向拖回。点击左上小桌上的饮料罐打开语音菜单。",
   "backgroundLoop": "effect",
   "suspendOverlappingAmbient": true,
   "suspendAmbientForTouches": true,
@@ -1247,5 +1247,66 @@
         "client-51"
       ]
     }
-  ]
+  ],
+  "viewerEx": {
+    "wpkSha256": "632b5bc765cce874b93c9623370376b6026868e40bf620155cd16ae1e6cc9049",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag3": "scene_client_10",
+      "TouchDrag6": "scene_client_11",
+      "TouchDrag11": "scene_client_18",
+      "TouchDrag14": "scene_client_19",
+      "TouchDrag19": "scene_client_26",
+      "TouchDrag22": "scene_client_27",
+      "TouchDrag27": "scene_client_34",
+      "TouchDrag30": "scene_client_35"
+    },
+    "linkedDragAreas": [
+      "TouchDrag41",
+      "TouchDrag42"
+    ],
+    "changes": {
+      "duplicateTap": 40,
+      "toggleTimer": 74,
+      "interruptibleToggle": 74,
+      "singleReturn": 57,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 54,
+      "sceneHits": 33,
+      "menuOrder": 1,
+      "menuAdded": 3,
+      "singlePostReturn": 1,
+      "pressClick": 8,
+      "standbyBorders": 4,
+      "standbyVariants": 3,
+      "guardedBoxes": 18,
+      "modalBoxes": 20,
+      "initialBoxes": 2,
+      "coldBoxes": 47,
+      "inputMaps": 54,
+      "linkedHandles": 9
+    }
+  }
 }

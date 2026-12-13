@@ -2412,5 +2412,47 @@
   },
   "nativeDrags": true,
   "showcaseSummary": "春节寝室 · 原场景分支与道具 · AzurLane 原声菜单",
-  "releaseSummary": "首次导入播放登录动作，结束后恢复春节寝室画面。左右两侧和角色上的原触点进入不同分支，部分道具有横拖、分档或点按互动。点按左侧床面上的一束发梢打开 AzurLane 语音菜单。"
+  "releaseSummary": "首次导入播放登录动作，结束后恢复春节寝室画面。左右两侧和角色上的原触点进入不同分支，部分道具有横拖、分档或点按互动。点按左侧床面上的一束发梢打开 AzurLane 语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "86812f3914ab5017e0ede5f8cd345368a61406b1f718a8fbd029877e9fb551b1",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "release100ms": 2,
+      "interruptibleToggle": 5,
+      "singleReturn": 90,
+      "menuReopen": 1,
+      "standbyUnlock": 80,
+      "nativeClick": 62,
+      "sceneHits": 41,
+      "returnOnClip": 6,
+      "guardedBoxes": 5,
+      "modalBoxes": 31,
+      "initialBoxes": 41,
+      "reverseSlider": 1,
+      "coldBoxes": 8,
+      "inputMaps": 80
+    }
+  }
 }

@@ -904,5 +904,45 @@
         "Param111"
       ]
     }
+  },
+  "viewerEx": {
+    "wpkSha256": "c33f18ed58dd40acab25b4ad11bec4be5f933da2813985c703f64051a6186d38",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 40,
+      "singleReturn": 32,
+      "menuReopen": 1,
+      "standbyUnlock": 21,
+      "nativeClick": 10,
+      "sceneHits": 9,
+      "switchTapGuard": 3,
+      "modalBoxes": 23,
+      "initialBoxes": 8,
+      "coldBoxes": 9,
+      "inputMaps": 21,
+      "transitionRevision": 1,
+      "ambientFlow": 7
+    }
   }
 }

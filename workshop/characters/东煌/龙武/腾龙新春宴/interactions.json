@@ -575,6 +575,51 @@
       ]
     }
   ],
-  "showcaseSummary": "首次登录 · 随机场景 · 道具拖动 · 10 项语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。点击主场景窗外的烟花可进入随机分支，分支内保留角色互动、道具拖动和返回入口。点击右侧桌上的茶杯可打开语音菜单。"
+  "showcaseSummary": "首次登录 · 随机场景 · 道具拖动 · 20 项语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。点击主场景窗外的烟花可进入随机分支，分支内保留角色互动、道具拖动和返回入口。点击右侧桌上的茶杯可打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "7f20f767b29e5318554c75064de3ab916e03b4812228d1ed289a9c90a74485c0",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "release100ms": 2,
+      "interruptibleToggle": 18,
+      "singleReturn": 42,
+      "menuReopen": 1,
+      "loopSelfEdge": 11,
+      "sceneHits": 26,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "modalBoxes": 19,
+      "initialBoxes": 1,
+      "coldBoxes": 5,
+      "inputMaps": 22,
+      "autoMouth": 1,
+      "voiceMouthLayer": 7,
+      "transitionRevision": 1,
+      "imageSteps": 5
+    }
+  }
 }

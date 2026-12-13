@@ -896,8 +896,8 @@
       "hudietuceng"
     ]
   },
-  "showcaseSummary": "原学习房 · 翻页档位、益智小游戏和长拖动作 · 白板涂鸦原声菜单",
-  "releaseSummary": "首次导入自动登录并回到原学习房。保留翻页档位、小游戏结果分支和原拖动。点按白板左下方的涂鸦可打开 AzurLane 原声菜单。",
+  "showcaseSummary": "学习房 · 翻页、小游戏和单击动作 · 白板涂鸦语音菜单",
+  "releaseSummary": "在学习房中翻页、体验小游戏或单击动作触框。点击白板左下方的涂鸦打开语音菜单。",
   "shortTapBindings": {
     "TouchIdle12": {
       "timer": "Param15",
@@ -1080,6 +1080,49 @@
         "Param16",
         "Param17"
       ]
+    }
+  },
+  "viewerEx": {
+    "wpkSha256": "ab6e9c45c520f51328c06dbf1b162dba8a5a620f7e2831247860a2ebff98cb95",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag13": "ex_tap_TouchDrag13"
+    },
+    "changes": {
+      "duplicateRelease": 1,
+      "interruptibleToggle": 52,
+      "singleReturn": 67,
+      "parameterTargets": 43,
+      "menuReopen": 1,
+      "standbyUnlock": 30,
+      "nativeClick": 17,
+      "sceneHits": 43,
+      "holdClick": 1,
+      "modalBoxes": 25,
+      "initialBoxes": 11,
+      "coldBoxes": 11,
+      "inputMaps": 30
     }
   }
 }

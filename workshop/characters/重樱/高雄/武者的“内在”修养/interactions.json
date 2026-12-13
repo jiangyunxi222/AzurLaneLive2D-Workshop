@@ -2123,5 +2123,47 @@
     30311705,
     30311706,
     30311715
-  ]
+  ],
+  "viewerEx": {
+    "wpkSha256": "a88f258101b7851975d1ddbcabdc03fcf482d6265cf618b60ce934b1a78a0e15",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 10,
+      "singleReturn": 96,
+      "menuReopen": 8,
+      "standbyUnlock": 76,
+      "nativeClick": 20,
+      "sceneHits": 57,
+      "standbyBorders": 1,
+      "standbyVariants": 2,
+      "guardedBoxes": 4,
+      "modalBoxes": 39,
+      "initialBoxes": 39,
+      "coldBoxes": 13,
+      "inputMaps": 76,
+      "seedSwitch": 2
+    }
+  }
 }

@@ -648,5 +648,48 @@
       "Storyboard_X",
       "Storyboard_Y"
     ]
+  },
+  "viewerEx": {
+    "wpkSha256": "48e41f3264e9134cc6d9bb5f171669285d8a56e029a760dcde300103172b48e4",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "toggleTimer": 50,
+      "interruptibleToggle": 50,
+      "singleReturn": 43,
+      "parameterTargets": 2,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "sceneHits": 17,
+      "switchTapGuard": 3,
+      "modalBoxes": 26,
+      "initialBoxes": 2,
+      "coldBoxes": 10,
+      "inputMaps": 27,
+      "transitionRevision": 1,
+      "ambientFlow": 40
+    }
   }
 }

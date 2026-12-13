@@ -659,5 +659,48 @@
       "XXXXXXX16"
     ],
     "horizontalDisplacementCarrier": "XXXXXXX14"
+  },
+  "viewerEx": {
+    "wpkSha256": "23c560ba10441d44aac140374aefca56f75d0ec951ed97764173585a69a31b95",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateRelease": 5,
+      "singleReturn": 47,
+      "parameterTargets": 10,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "directFollow": 5,
+      "sceneHits": 10,
+      "modalBoxes": 37,
+      "initialBoxes": 2,
+      "coldBoxes": 6,
+      "inputMaps": 18,
+      "releaseInputState": 1,
+      "returnInputState": 1,
+      "transitionRevision": 1,
+      "ambientFlow": 5
+    }
   }
 }

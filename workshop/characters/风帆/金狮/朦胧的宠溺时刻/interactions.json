@@ -841,5 +841,49 @@
   "continuousStandby": true,
   "normalizeViewerExCurveOrder": true,
   "showcaseSummary": "两组可往返分支 · 道具点按和开关 · 原声菜单",
-  "releaseSummary": "首次导入播放登录动作。点击盆旁的白色皂盒打开 AzurLane 语音菜单。原触框可切换场景、触发道具和控制开关。"
+  "releaseSummary": "首次导入播放登录动作。点击盆旁的白色皂盒打开 AzurLane 语音菜单。原触框可切换场景、触发道具和控制开关。",
+  "viewerEx": {
+    "wpkSha256": "e79c4fbd5c2c96ae7b767c3b128bf766dbd6fa1681a67a76e3006c65d5e9628d",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 37,
+      "toggleTimer": 2,
+      "interruptibleToggle": 2,
+      "singleReturn": 56,
+      "menuReopen": 2,
+      "parameterTargets": 1,
+      "standbyUnlock": 42,
+      "sceneHits": 22,
+      "menuOrder": 1,
+      "returnOnClip": 5,
+      "guardedBoxes": 8,
+      "modalBoxes": 29,
+      "initialBoxes": 1,
+      "coldBoxes": 41,
+      "inputMaps": 42
+    }
+  }
 }

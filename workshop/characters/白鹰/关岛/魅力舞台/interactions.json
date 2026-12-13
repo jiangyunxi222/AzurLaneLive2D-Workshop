@@ -344,6 +344,51 @@
     ]
   },
   "acceptancePaths": [],
-  "showcaseSummary": "首次登录 · 左右灯效 · 分支姿势 · 10 项语音菜单",
-  "releaseSummary": "点舞台左右灯效，再点角色可进入对应姿势。两边同时开启时可触发合灯动作。最右侧的小屏幕打开语音菜单。"
+  "showcaseSummary": "首次登录 · 左右灯效 · 分支姿势 · 22 项语音菜单",
+  "releaseSummary": "点舞台左右灯效，再点角色可进入对应姿势。两边同时开启时可触发合灯动作。最右侧的小屏幕打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "367193af60ae7950ff7603fba377b7268e73748bef330f7b135b28c6041f489e",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "闲聊五",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 5,
+      "interruptibleToggle": 18,
+      "singleReturn": 22,
+      "parameterTargets": 28,
+      "menuReopen": 1,
+      "loopSelfEdge": 3,
+      "menuOrder": 1,
+      "menuAdded": 12,
+      "menuRecordings": 9,
+      "guardedBoxes": 8,
+      "modalBoxes": 26,
+      "initialBoxes": 1,
+      "coldBoxes": 14,
+      "inputMaps": 6,
+      "autoMouth": 1
+    }
+  }
 }

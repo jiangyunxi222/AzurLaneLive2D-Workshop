@@ -3903,7 +3903,7 @@
     "touch_idle53"
   ],
   "showcaseSummary": "午夜电视 · 原频道、三档视角与分支 · 桌面杯子原声菜单",
-  "releaseSummary": "首次导入播放登录，回到原电视房间待机。保留原频道切换、按下响应、拖动、三档视角和分支往返。点按桌面左边的杯子打开 AzurLane 语音菜单。",
+  "releaseSummary": "首次导入播放登录，回到原电视房间待机。保留原频道切换、单击响应、拖动、三档视角和分支往返。点按桌面左边的杯子打开 AzurLane 语音菜单。",
   "shortTapBindings": {
     "TouchDrag46": {
       "timer": "l2d_hx",
@@ -4150,5 +4150,70 @@
       40314395
     ]
   },
-  "cameraPersistenceVariable": "azurlane_midnight_camera"
+  "cameraPersistenceVariable": "azurlane_midnight_camera",
+  "viewerEx": {
+    "wpkSha256": "f7b91a26bfe3848feb05a25582ba75863475ee5adad1cb38a788a8d92e70f483",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag1": "midnight_press_01#24",
+      "TouchDrag2": "midnight_press_02#24",
+      "TouchDrag3": "midnight_press_03#24",
+      "TouchDrag8": "midnight_press_08#24",
+      "TouchDrag9": "midnight_press_09#24",
+      "TouchDrag10": "midnight_press_10#24",
+      "TouchDrag14": "midnight_press_14#24",
+      "TouchDrag15": "midnight_press_15#24",
+      "TouchDrag17": "midnight_press_17#24",
+      "TouchDrag18": "midnight_press_18#24",
+      "TouchDrag19": "midnight_press_19#24",
+      "TouchDrag22": "midnight_press_22#24",
+      "TouchDrag45": "midnight_press_37#24",
+      "TouchDrag11": "ex_tap_TouchDrag11",
+      "TouchDrag12": "ex_tap_TouchDrag12",
+      "TouchDrag20": "ex_tap_TouchDrag20",
+      "TouchDrag21": "ex_tap_TouchDrag21"
+    },
+    "changes": {
+      "shortStroke": 8,
+      "interruptibleToggle": 14,
+      "singleReturn": 105,
+      "menuReopen": 1,
+      "standbyUnlock": 64,
+      "nativeClick": 26,
+      "sceneHits": 42,
+      "returnOnClip": 7,
+      "pressClick": 13,
+      "holdClick": 4,
+      "standbyBorders": 2,
+      "standbyVariants": 2,
+      "guardedBoxes": 34,
+      "modalBoxes": 39,
+      "initialBoxes": 33,
+      "reverseSlider": 1,
+      "coldBoxes": 9,
+      "inputMaps": 64,
+      "seedSwitch": 1
+    }
+  }
 }

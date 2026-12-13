@@ -420,5 +420,46 @@
       "declaredId": "ParanShoulderRStretch"
     }
   ],
-  "sourceNotes": "jianye_4-source-discovery.json"
+  "sourceNotes": "jianye_4-source-discovery.json",
+  "viewerEx": {
+    "wpkSha256": "eac1c0a6610c219a7be736153b19c8d6f714343159c2c7b389e13ba4dc93d293",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 7,
+      "interruptibleToggle": 8,
+      "singleReturn": 23,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 12,
+      "menuOrder": 1,
+      "menuAdded": 3,
+      "guardedBoxes": 4,
+      "modalBoxes": 27,
+      "initialBoxes": 2,
+      "coldBoxes": 12,
+      "inputMaps": 12
+    }
+  }
 }

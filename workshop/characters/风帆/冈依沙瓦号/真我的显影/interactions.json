@@ -6481,5 +6481,49 @@
         "Param171"
       ]
     }
+  },
+  "viewerEx": {
+    "wpkSha256": "2822a65bcade576b850c1cce39c6d422f22a8568653762a60d8b22f6aaaf992d",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 6,
+      "singleReturn": 57,
+      "menuReopen": 2,
+      "standbyUnlock": 26,
+      "nativeClick": 34,
+      "sceneHits": 14,
+      "returnOnClip": 12,
+      "switchTapGuard": 3,
+      "stowDuringClip": 3,
+      "guardedBoxes": 3,
+      "modalBoxes": 40,
+      "initialBoxes": 14,
+      "coldBoxes": 15,
+      "inputMaps": 26,
+      "transitionRevision": 1,
+      "ambientFlow": 2
+    }
   }
 }

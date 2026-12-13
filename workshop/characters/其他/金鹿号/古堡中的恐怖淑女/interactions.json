@@ -383,5 +383,50 @@
     }
   ],
   "showcaseSummary": "首次登录 · 场景往返 · 道具拖动 · 语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。保留原始场景切换和道具拖动。点击画面右侧的触腕可打开语音菜单。"
+  "releaseSummary": "首次导入会播放登录动作。保留原始场景切换和道具拖动。点击画面右侧的触腕可打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "44700778309e0c80e0de3ed3ff59635820635e6f35c6821acd6d9f0868ed4eb9",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag2": "ex_tap_TouchDrag2"
+    },
+    "changes": {
+      "sourceDistance": 4,
+      "releaseAtLimit": 1,
+      "singleReturn": 20,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "sceneHits": 2,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "holdClick": 2,
+      "modalBoxes": 23,
+      "initialBoxes": 1,
+      "coldBoxes": 7,
+      "inputMaps": 4,
+      "autoMouth": 1
+    }
+  }
 }

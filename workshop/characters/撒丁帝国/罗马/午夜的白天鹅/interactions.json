@@ -162,6 +162,49 @@
       ]
     }
   ],
-  "showcaseSummary": "首次登录 · 镜面下拉互动 · 10 项语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。向下拖住左侧镜面可触发互动，点击右上方吊灯可打开语音菜单。"
+  "showcaseSummary": "首次登录 · 点击镜面互动 · 语音菜单",
+  "releaseSummary": "单击左侧镜面触发互动。点击右上方吊灯打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "f548ad9c28cfadf5a4b089601ad0ca8a2708f455e550237d16b24b54c0599dd0",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag": "ex_tap_TouchDrag"
+    },
+    "changes": {
+      "release100ms": 1,
+      "duplicateRelease": 1,
+      "singleReturn": 14,
+      "menuReopen": 1,
+      "loopSelfEdge": 1,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "holdClick": 1,
+      "modalBoxes": 19,
+      "initialBoxes": 1,
+      "coldBoxes": 5,
+      "inputMaps": 2
+    }
+  }
 }

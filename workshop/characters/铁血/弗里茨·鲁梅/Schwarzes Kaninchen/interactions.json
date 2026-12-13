@@ -761,5 +761,49 @@
         "NULL12"
       ]
     }
+  },
+  "viewerEx": {
+    "wpkSha256": "6d48ccf76911cf6a42b9a37cd1269447e6902e536c41211161e0be2c7186a891",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 22,
+      "singleReturn": 33,
+      "menuReopen": 1,
+      "standbyUnlock": 12,
+      "nativeClick": 10,
+      "sceneHits": 9,
+      "menuOrder": 1,
+      "switchTapGuard": 2,
+      "guardedBoxes": 5,
+      "modalBoxes": 24,
+      "initialBoxes": 7,
+      "reverseSlider": 1,
+      "coldBoxes": 7,
+      "inputMaps": 12,
+      "autoMouth": 1
+    }
   }
 }

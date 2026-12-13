@@ -1666,5 +1666,47 @@
         "MB_fenweiqiushangxia"
       ]
     }
+  },
+  "viewerEx": {
+    "wpkSha256": "65744fa5c382796055074e9e27f18702333eadf3b072e6a7b62d4d2bf20d883b",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateRelease": 2,
+      "interruptibleToggle": 14,
+      "singleReturn": 74,
+      "menuReopen": 2,
+      "standbyUnlock": 90,
+      "nativeClick": 53,
+      "sceneHits": 43,
+      "standbyBorders": 3,
+      "standbyVariants": 3,
+      "guardedBoxes": 10,
+      "modalBoxes": 31,
+      "initialBoxes": 31,
+      "coldBoxes": 14,
+      "inputMaps": 90
+    }
   }
 }
