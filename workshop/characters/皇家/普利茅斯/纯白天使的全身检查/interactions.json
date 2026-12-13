@@ -4678,5 +4678,673 @@
   },
   "extraActions": [],
   "showcaseSummary": "十七种原待机 · 诊疗面板、换发四档和原声菜单",
-  "releaseSummary": "保留诊疗面板、场景往返、换发四档和原道具联动。登录回待机后黑幕退场，点角色左上方墙上的小方钟可打开 AzurLane 原声菜单。"
+  "releaseSummary": "保留诊疗面板、场景往返、换发四档和原道具联动。登录回待机后黑幕退场，点角色左上方墙上的小方钟可打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "22128de650ea36bfc33054b8c2c624424514a38ddf9e75aa1d6ee45da749f8a7",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "pressRelease": 2,
+      "ballDrag": 1,
+      "instantSwitch": 154,
+      "stateLayouts": 62,
+      "mouthCrossings": 1,
+      "effectLoop": 2,
+      "initialOff": 27,
+      "singleReturn": 234,
+      "parameterTargets": 234,
+      "menuReopen": 1,
+      "meshTargets": 2,
+      "standbyUnlock": 51
+    },
+    "pointerControllers": [
+      {
+        "HitArea": "TouchDrag29",
+        "Id": "Param187",
+        "Type": 2,
+        "Axis": 0,
+        "Factor": 0,
+        "MinValue": 0,
+        "MaxValue": 1,
+        "LockParam": false,
+        "Release": 100,
+        "BeginMtn": "scene_client_26"
+      },
+      {
+        "HitArea": "TouchDrag30",
+        "Id": "Param187",
+        "Type": 2,
+        "Axis": 0,
+        "Factor": 0,
+        "MinValue": 0,
+        "MaxValue": 1,
+        "LockParam": false,
+        "Release": 100,
+        "BeginMtn": "scene_client_27"
+      },
+      {
+        "HitArea": "TouchDrag20",
+        "Id": "Haircut",
+        "Type": 0,
+        "Axis": 1,
+        "Factor": 0.023,
+        "MinValue": 0,
+        "MaxValue": 3,
+        "LockParam": true,
+        "Release": 0,
+        "BeginMtn": "ex_hair_begin#20"
+      }
+    ],
+    "releaseMotions": {
+      "TouchDrag29": "ex_release_26#18",
+      "TouchDrag30": "ex_release_27#18",
+      "TouchDrag20": "drag_Haircut_snap#21"
+    },
+    "panelStateOrder": [
+      "UI_1",
+      "Hair_UI_on",
+      "Idle_on",
+      "UI_plus"
+    ],
+    "panelStates": {
+      "0": {
+        "0000": [
+          "ArtMesh345",
+          "TouchBody",
+          "TouchDrag1",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchHead",
+          "TouchIdle5",
+          "TouchSpecial"
+        ],
+        "1000": [
+          "TouchDrag1",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle19",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "2": {
+        "0000": [
+          "TouchDrag22",
+          "TouchDrag29",
+          "TouchDrag30",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchDrag8",
+          "TouchIdle2",
+          "TouchIdle4",
+          "TouchIdle5"
+        ],
+        "1000": [
+          "TouchDrag22",
+          "TouchDrag29",
+          "TouchDrag30",
+          "TouchDrag8",
+          "TouchIdle2",
+          "TouchIdle4"
+        ]
+      },
+      "3": {
+        "0000": [
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchIdle3",
+          "TouchIdle5"
+        ],
+        "1000": [
+          "TouchIdle3"
+        ]
+      },
+      "4": {
+        "0000": [
+          "TouchDrag16",
+          "TouchDrag17",
+          "TouchDrag9",
+          "TouchIdle13",
+          "TouchIdle15"
+        ],
+        "1000": [
+          "TouchDrag16",
+          "TouchDrag17",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchDrag9",
+          "TouchIdle1",
+          "TouchIdle13",
+          "TouchIdle15"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ],
+        "0001": [
+          "TouchDrag9",
+          "TouchIdle11",
+          "TouchIdle16",
+          "TouchIdle6",
+          "TouchIdle9"
+        ],
+        "1001": [
+          "TouchDrag9",
+          "TouchIdle11",
+          "TouchIdle16",
+          "TouchIdle6",
+          "TouchIdle9"
+        ]
+      },
+      "5": {
+        "0000": [
+          "TouchDrag10",
+          "TouchDrag11",
+          "TouchIdle25",
+          "TouchIdle7"
+        ],
+        "1000": [
+          "TouchDrag10",
+          "TouchDrag11",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle25",
+          "TouchIdle7"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "6": {
+        "0000": [
+          "TouchDrag16",
+          "TouchDrag17",
+          "TouchIdle13",
+          "TouchIdle15",
+          "TouchIdle8"
+        ],
+        "1000": [
+          "TouchDrag16",
+          "TouchDrag17",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle13",
+          "TouchIdle15",
+          "TouchIdle8"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "7": {
+        "0000": [
+          "TouchIdle18"
+        ],
+        "1000": [
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle18"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "8": {
+        "0000": [
+          "TouchDrag12",
+          "TouchDrag13",
+          "TouchDrag18",
+          "TouchIdle12",
+          "TouchIdle26",
+          "TouchIdle30"
+        ],
+        "1000": [
+          "TouchDrag12",
+          "TouchDrag13",
+          "TouchDrag18",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle12",
+          "TouchIdle26",
+          "TouchIdle30"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "9": {
+        "0000": [
+          "TouchDrag14",
+          "TouchDrag15",
+          "TouchIdle14"
+        ],
+        "1000": [
+          "TouchDrag14",
+          "TouchDrag15",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle14"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "10": {
+        "0000": [
+          "TouchIdle17"
+        ],
+        "1000": [
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle17"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "11": {
+        "0000": [
+          "TouchIdle10"
+        ],
+        "1000": [
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle10"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "12": {
+        "0000": [
+          "TouchDrag1",
+          "TouchDrag27",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchIdle20",
+          "TouchIdle5"
+        ],
+        "1000": [
+          "TouchDrag1",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag27",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle20"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchDrag33"
+        ]
+      },
+      "13": {
+        "0000": [
+          "TouchDrag1",
+          "TouchDrag26",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchIdle22",
+          "TouchIdle5"
+        ],
+        "1000": [
+          "TouchDrag1",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag26",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle22"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchDrag33"
+        ]
+      },
+      "14": {
+        "0000": [
+          "TouchDrag1",
+          "TouchDrag25",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchIdle24",
+          "TouchIdle5"
+        ],
+        "1000": [
+          "TouchDrag1",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag25",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle24"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchDrag33"
+        ]
+      },
+      "15": {
+        "0000": [
+          "TouchIdle27"
+        ],
+        "1000": [
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle27"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      },
+      "16": {
+        "0000": [
+          "TouchDrag1",
+          "TouchDrag24",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchIdle29",
+          "TouchIdle5"
+        ],
+        "1000": [
+          "TouchDrag1",
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag24",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle29"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag31",
+          "TouchDrag32",
+          "TouchDrag33"
+        ]
+      },
+      "17": {
+        "0000": [
+          "TouchIdle31"
+        ],
+        "1000": [
+          "TouchDrag19",
+          "TouchDrag2",
+          "TouchDrag21",
+          "TouchDrag23",
+          "TouchDrag3",
+          "TouchDrag4",
+          "TouchDrag6",
+          "TouchIdle1",
+          "TouchIdle31"
+        ],
+        "1100": [
+          "TouchDrag19",
+          "TouchDrag20",
+          "TouchDrag33"
+        ],
+        "1010": [
+          "TouchDrag23",
+          "TouchIdle21",
+          "TouchIdle23",
+          "TouchIdle28"
+        ]
+      }
+    },
+    "stateTable": "trigger-state-machine.md",
+    "hairControl": {
+      "mesh": "TouchDrag20",
+      "close": "TouchDrag19",
+      "parameter": "Haircut",
+      "detents": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "snapMs": 0
+    }
+  }
 }

@@ -9,15 +9,24 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-299052-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/azurlane_299052_Workshop.wpk",
-    "sha256": "5ac723fc28b16d8dd4108bb052e03bb2f260747901dda321bf5ca372d1ebf987",
-    "bytes": 47688913
+    "sha256": "22128de650ea36bfc33054b8c2c624424514a38ddf9e75aa1d6ee45da749f8a7",
+    "bytes": 47753362
   },
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/authoring.json",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299052-workshop/sources.md",
   "verified": [
-    "LuvPet Android 模拟器",
-    "LuvPet Windows 同包换发滑条与 Cubism 斜躺右手掌复测",
-    "LuvPet Windows 同包复测喝水触框与电笔口型",
-    "桌面 Live2DViewerEX 原生口型与滑条反向位移，LuvPet Windows 同包实拖和水杯时序"
-  ]
+    "Live2DViewerEX 配置转换、WPK 资源校验、场景路径与 Cubism 拖动触框采样",
+    "Live2DViewerEX Windows 播放接口抽测场景往返、菜单开关、换发档位和按压释放"
+  ],
+  "steamStatus": "unpublished",
+  "previousVerification": {
+    "sha256": "5ac723fc28b16d8dd4108bb052e03bb2f260747901dda321bf5ca372d1ebf987",
+    "verified": [
+      "LuvPet Android 模拟器",
+      "LuvPet Windows 同包换发滑条与 Cubism 斜躺右手掌复测",
+      "LuvPet Windows 同包复测喝水触框与电笔口型",
+      "桌面 Live2DViewerEX 原生口型与滑条反向位移，LuvPet Windows 同包实拖和水杯时序"
+    ]
+  },
+  "authoringSha256": "0662b1cf9411c3010ebdc40bc9358d2c5a5804d3563874170ba946aacb5a2877"
 }

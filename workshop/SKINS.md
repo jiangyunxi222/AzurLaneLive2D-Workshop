@@ -133,12 +133,12 @@ Steam 创意工坊 · 已上架 162 · WPK 已发布但未上架 109
 | 天狼星 | 至高乐园的白兔 | 202204 | `tianlangxing_5` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%A4%A9%E7%8B%BC%E6%98%9F/%E8%87%B3%E9%AB%98%E4%B9%90%E5%9B%AD%E7%9A%84%E7%99%BD%E5%85%94/release.json) | 未上架 |
 | 德文郡 | 红月下的恶魔 | 203131 | `dewenjun_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E5%BE%B7%E6%96%87%E9%83%A1/%E7%BA%A2%E6%9C%88%E4%B8%8B%E7%9A%84%E6%81%B6%E9%AD%94/release.json) | 未上架 |
 | 怨仇 | 杯盏盈芳华 | 207072 | `yuanchou_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%80%A8%E4%BB%87/%E6%9D%AF%E7%9B%8F%E7%9B%88%E8%8A%B3%E5%8D%8E/release.json) | 未上架 |
-| 普利茅斯 | 纯白天使的全身检查 | 299052 | `pulimaosi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%99%AE%E5%88%A9%E8%8C%85%E6%96%AF/%E7%BA%AF%E7%99%BD%E5%A4%A9%E4%BD%BF%E7%9A%84%E5%85%A8%E8%BA%AB%E6%A3%80%E6%9F%A5/release.json) | 未上架 |
+| 普利茅斯 | 纯白天使的全身检查 | 299052 | `pulimaosi_3` | [GitHub 已发布，Steam 未上架](characters/%E7%9A%87%E5%AE%B6/%E6%99%AE%E5%88%A9%E8%8C%85%E6%96%AF/%E7%BA%AF%E7%99%BD%E5%A4%A9%E4%BD%BF%E7%9A%84%E5%85%A8%E8%BA%AB%E6%A3%80%E6%9F%A5/release.json) | 未上架 |
 | 柴郡 | 音乐绚烂CaitSith | 299032 | `chaijun_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E9%9F%B3%E4%B9%90%E7%BB%9A%E7%83%82CaitSith/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3854242243) |
 | 柴郡 | 冰雪公主 | 299033 | `chaijun_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E5%86%B0%E9%9B%AA%E5%85%AC%E4%B8%BB/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853764397) |
 | 柴郡 | 冰雪公主（HX版） | 299033 | `chaijun_4_hx` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E5%86%B0%E9%9B%AA%E5%85%AC%E4%B8%BB/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855338117) |
 | 柴郡 | 绚烂夜梦 | 299034 | `chaijun_5` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E7%BB%9A%E7%83%82%E5%A4%9C%E6%A2%A6/release.json) | 未上架 |
-| 柴郡 | 柴郡猫的童话书迷宫 | 299035 | `chaijun_6` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E6%9F%B4%E9%83%A1%E7%8C%AB%E7%9A%84%E7%AB%A5%E8%AF%9D%E4%B9%A6%E8%BF%B7%E5%AE%AB/release.json) | 未上架 |
+| 柴郡 | 柴郡猫的童话书迷宫 | 299035 | `chaijun_6` | [GitHub 已发布，Steam 未上架](characters/%E7%9A%87%E5%AE%B6/%E6%9F%B4%E9%83%A1/%E6%9F%B4%E9%83%A1%E7%8C%AB%E7%9A%84%E7%AB%A5%E8%AF%9D%E4%B9%A6%E8%BF%B7%E5%AE%AB/release.json) | 未上架 |
 | 标枪 | 默认衣装 | 201210 | `biaoqiang` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%A0%87%E6%9E%AA/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855337732) |
 | 标枪 | 沙滩野餐会 | 201212 | `biaoqiang_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%A0%87%E6%9E%AA/%E6%B2%99%E6%BB%A9%E9%87%8E%E9%A4%90%E4%BC%9A/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855337799) |
 | 欧若拉 | 渝城秘技 | 202153 | `ouruola_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E6%AC%A7%E8%8B%A5%E6%8B%89/%E6%B8%9D%E5%9F%8E%E7%A7%98%E6%8A%80/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852894679) |
@@ -244,7 +244,7 @@ Steam 创意工坊 · 已上架 162 · WPK 已发布但未上架 109
 | 樫野 | 绊倒的迷糊女仆 | 319012 | `jianye_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%A8%AB%E9%87%8E/%E7%BB%8A%E5%80%92%E7%9A%84%E8%BF%B7%E7%B3%8A%E5%A5%B3%E4%BB%86/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3854844705) |
 | 樫野 | 花绽之乐章 | 319013 | `jianye_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%A8%AB%E9%87%8E/%E8%8A%B1%E7%BB%BD%E4%B9%8B%E4%B9%90%E7%AB%A0/release.json) | 未上架 |
 | 武藏 | 堇色兔的狙击游戏 | 305102 | `wuzang_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%AD%A6%E8%97%8F/%E5%A0%87%E8%89%B2%E5%85%94%E7%9A%84%E7%8B%99%E5%87%BB%E6%B8%B8%E6%88%8F/release.json) | 未上架 |
-| 武藏 | 只为你献上的应援 | 305103 | `wuzang_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%AD%A6%E8%97%8F/%E5%8F%AA%E4%B8%BA%E4%BD%A0%E7%8C%AE%E4%B8%8A%E7%9A%84%E5%BA%94%E6%8F%B4/release.json) | 未上架 |
+| 武藏 | 只为你献上的应援 | 305103 | `wuzang_4` | [GitHub 已发布，Steam 未上架](characters/%E9%87%8D%E6%A8%B1/%E6%AD%A6%E8%97%8F/%E5%8F%AA%E4%B8%BA%E4%BD%A0%E7%8C%AE%E4%B8%8A%E7%9A%84%E5%BA%94%E6%8F%B4/release.json) | 未上架 |
 | 浅间 | 绽放于至深之夜 | 303201 | `qianjian_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%B5%85%E9%97%B4/%E7%BB%BD%E6%94%BE%E4%BA%8E%E8%87%B3%E6%B7%B1%E4%B9%8B%E5%A4%9C/release.json) | 未上架 |
 | 渡良濑 | 不会消失的换装魔法 | 302251 | `dulianglai_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E6%B8%A1%E8%89%AF%E6%BF%91/%E4%B8%8D%E4%BC%9A%E6%B6%88%E5%A4%B1%E7%9A%84%E6%8D%A2%E8%A3%85%E9%AD%94%E6%B3%95/release.json) | 未上架 |
 | 爱宕 | 盛夏进行曲 | 303121 | `aidang_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%88%B1%E5%AE%95/%E7%9B%9B%E5%A4%8F%E8%BF%9B%E8%A1%8C%E6%9B%B2/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603300) |

@@ -789,7 +789,8 @@
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
       "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
-      "entry": "characters/皇家/柴郡/柴郡猫的童话书迷宫/release.json"
+      "entry": "characters/皇家/柴郡/柴郡猫的童话书迷宫/release.json",
+      "steamStatus": "unpublished"
     },
     {
       "modelId": "chicheng_5",
@@ -2225,7 +2226,8 @@
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
       "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
-      "entry": "characters/皇家/普利茅斯/纯白天使的全身检查/release.json"
+      "entry": "characters/皇家/普利茅斯/纯白天使的全身检查/release.json",
+      "steamStatus": "unpublished"
     },
     {
       "modelId": "qianjian_2",
@@ -2873,7 +2875,8 @@
       "voiceListed": true,
       "skinMapping": "upstream-asset-list",
       "clientDataRevision": "1de13f17662dc5a84c169a762fa37583f930100a",
-      "entry": "characters/重樱/武藏/只为你献上的应援/release.json"
+      "entry": "characters/重樱/武藏/只为你献上的应援/release.json",
+      "steamStatus": "unpublished"
     },
     {
       "modelId": "xiafei_4",

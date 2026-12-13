@@ -2328,5 +2328,218 @@
     "restoresUnkeyedParameters": true
   },
   "showcaseSummary": "原庆功舞台 · 四张场景卡 · 四档道具与横向拖动 · 射灯语音菜单",
-  "releaseSummary": "首次导入保留原庆功演出，主待机恢复原舞台。按原触点浏览四组场景，保留横拖、分档和独立开关。点舞台上方亮蓝射灯打开 AzurLane 原声菜单。"
+  "releaseSummary": "首次导入保留原庆功演出，主待机恢复原舞台。按原触点浏览四组场景，保留横拖、分档和独立开关。点舞台上方亮蓝射灯打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "885774d2b854bbe3fc09cb6d9cb014018128b3dd0131e9bc07cfff1080a11723",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "闲聊四",
+        "NextMtn": "select:main_4"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "directTap": 81,
+      "dragResume": 2,
+      "cycleTimers": 2,
+      "sceneDuration": 76,
+      "effectLoop": 2,
+      "initialOff": 85,
+      "singleReturn": 102,
+      "clipReturn": 26,
+      "menuReopen": 1
+    },
+    "pointerControllers": [
+      {
+        "HitArea": "TouchDrag3",
+        "Id": "touch_drag3",
+        "Type": 0,
+        "Axis": 1,
+        "Factor": -0.025,
+        "MinValue": 0,
+        "MaxValue": 3,
+        "LockParam": true,
+        "Release": 0,
+        "BeginMtn": "ex_drag_touch_drag3#48"
+      },
+      {
+        "HitArea": "TouchDrag4",
+        "Id": "touch_drag4",
+        "Type": 0,
+        "Axis": 0,
+        "Factor": 0.025,
+        "MinValue": -1,
+        "MaxValue": 1,
+        "LockParam": true,
+        "Release": 0,
+        "BeginMtn": "ex_drag_touch_drag4#48"
+      }
+    ],
+    "releaseMotions": {
+      "TouchDrag3": "drag_touch_drag3_snap#21",
+      "TouchDrag4": "drag_touch_drag4_save#18"
+    },
+    "directTap": {
+      "TouchIdle1": "scene_client_06",
+      "TouchIdle2": "scene_client_07",
+      "TouchIdle3": "scene_client_08",
+      "TouchIdle4": "scene_client_09",
+      "TouchIdle5": "scene_client_10",
+      "TouchIdle6": "scene_client_11",
+      "TouchIdle7": "scene_client_12",
+      "TouchIdle8": "scene_client_13",
+      "TouchIdle9": "scene_client_14",
+      "TouchIdle10": "scene_client_15",
+      "TouchIdle11": "scene_client_16",
+      "TouchIdle12": "scene_client_17",
+      "TouchIdle13": "scene_client_18",
+      "TouchIdle14": "scene_client_19",
+      "TouchIdle15": "scene_client_20",
+      "TouchIdle16": "scene_client_21",
+      "TouchIdle17": "scene_client_22",
+      "TouchIdle18": "scene_client_23",
+      "TouchIdle19": "scene_client_24",
+      "TouchIdle20": "scene_client_25",
+      "TouchIdle21": "scene_client_26",
+      "TouchIdle22": "scene_client_27",
+      "TouchIdle23": "scene_client_28",
+      "TouchIdle24": "scene_client_29",
+      "TouchIdle25": "scene_client_30",
+      "TouchIdle26": "scene_client_31",
+      "TouchIdle27": "scene_client_32",
+      "TouchIdle28": "scene_client_33",
+      "TouchIdle29": "scene_client_34",
+      "TouchIdle30": "scene_client_35",
+      "TouchIdle31": "scene_client_36",
+      "TouchIdle32": "scene_client_37",
+      "TouchIdle33": "scene_client_38",
+      "TouchIdle34": "scene_client_39",
+      "TouchIdle35": "scene_client_40",
+      "TouchIdle36": "scene_client_41",
+      "TouchIdle37": "scene_client_42",
+      "TouchIdle38": "scene_client_43",
+      "TouchIdle39": "scene_client_44",
+      "TouchIdle40": "scene_client_45",
+      "TouchIdle41": "scene_client_46",
+      "TouchIdle42": "scene_client_47",
+      "TouchIdle43": "scene_client_48",
+      "TouchIdle44": "scene_client_49",
+      "TouchIdle45": "scene_client_50",
+      "TouchIdle46": "scene_client_51",
+      "TouchIdle47": "scene_client_52",
+      "TouchIdle48": "scene_client_53",
+      "TouchIdle49": "scene_client_54",
+      "TouchIdle50": "scene_client_55",
+      "TouchIdle51": "scene_client_56",
+      "TouchIdle52": "scene_client_57",
+      "TouchIdle53": "scene_client_58",
+      "TouchIdle54": "scene_client_59",
+      "TouchIdle55": "scene_client_60",
+      "TouchIdle56": "scene_client_61",
+      "TouchIdle57": "scene_client_62",
+      "TouchIdle58": "scene_client_63",
+      "TouchIdle59": "scene_client_64",
+      "TouchIdle60": "scene_client_65",
+      "TouchIdle61": "scene_client_66",
+      "TouchIdle62": "scene_client_67",
+      "TouchIdle63": "scene_client_68",
+      "TouchIdle64": "scene_client_69",
+      "TouchIdle65": "scene_client_70",
+      "TouchIdle66": "scene_client_71",
+      "TouchIdle67": "scene_client_72",
+      "TouchIdle68": "scene_client_73",
+      "TouchIdle69": "scene_client_74",
+      "TouchIdle70": "scene_client_75",
+      "TouchDrag11": "scene_client_76",
+      "TouchDrag12": "scene_client_77",
+      "TouchDrag13": "scene_client_78",
+      "TouchDrag14": "scene_client_79",
+      "TouchDrag15": "scene_client_80",
+      "TouchDrag2": "toggle_touch_drag2#27",
+      "TouchDrag8": "toggle_touch_drag8#27",
+      "TouchDrag5": "toggle_touch_drag5#27",
+      "TouchDrag6": "toggle_touch_drag6#27",
+      "TouchDrag1": "cheering_cycle_touch_drag1#24",
+      "TouchDrag7": "cheering_cycle_touch_drag7#24"
+    }
+  }
 }

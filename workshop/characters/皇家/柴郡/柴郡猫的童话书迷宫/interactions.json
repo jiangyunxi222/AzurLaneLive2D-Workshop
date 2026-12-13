@@ -3504,5 +3504,270 @@
     ]
   },
   "showcaseSummary": "镜中章节与翻页 · 原拖动和计数门槛 · 小椅原声菜单",
-  "releaseSummary": "通过右侧镜进入原有章节。左侧悬浮小椅打开 AzurLane 原声菜单。"
+  "releaseSummary": "通过右侧镜进入原有章节。左侧悬浮小椅打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "2d86ed451e66204d0e0b8ea19c775afc6c5af2fb6ecf13d558c738f52d408fc6",
+    "voiceMenu": [
+      {
+        "Text": "登录",
+        "NextMtn": "select:login"
+      },
+      {
+        "Text": "任务提醒",
+        "NextMtn": "select:mission"
+      },
+      {
+        "Text": "任务完成",
+        "NextMtn": "select:mission_complete"
+      },
+      {
+        "Text": "邮件提醒",
+        "NextMtn": "select:mail"
+      },
+      {
+        "Text": "回港",
+        "NextMtn": "select:home"
+      },
+      {
+        "Text": "誓约",
+        "NextMtn": "select:wedding"
+      },
+      {
+        "Text": "委托完成",
+        "NextMtn": "select:complete"
+      },
+      {
+        "Text": "闲聊一",
+        "NextMtn": "select:main_1"
+      },
+      {
+        "Text": "闲聊二",
+        "NextMtn": "select:main_2"
+      },
+      {
+        "Text": "闲聊三",
+        "NextMtn": "select:main_3"
+      },
+      {
+        "Text": "触摸",
+        "NextMtn": "select:touch_body"
+      },
+      {
+        "Text": "摸头",
+        "NextMtn": "select:touch_head"
+      },
+      {
+        "Text": "特殊触摸",
+        "NextMtn": "select:touch_special"
+      },
+      {
+        "Text": "获得皮肤",
+        "NextMtn": "profile_voice#10:voice_unlock"
+      },
+      {
+        "Text": "查看详情",
+        "NextMtn": "profile_voice#10:voice_detail"
+      },
+      {
+        "Text": "好感度·爱",
+        "NextMtn": "profile_voice#10:voice_feeling5"
+      },
+      {
+        "Text": "出击",
+        "NextMtn": "profile_voice#10:voice_battle"
+      },
+      {
+        "Text": "战斗失败",
+        "NextMtn": "profile_voice#10:voice_lose"
+      },
+      {
+        "Text": "技能",
+        "NextMtn": "profile_voice#10:voice_skill"
+      },
+      {
+        "Text": "MVP",
+        "NextMtn": "profile_voice#10:voice_win_mvp"
+      }
+    ],
+    "changes": {
+      "directTap": 81,
+      "dragResume": 2,
+      "effectLoop": 2,
+      "duplicateEnd": 1,
+      "initialOff": 8,
+      "singleReturn": 153,
+      "menuReopen": 1,
+      "standbyUnlock": 87
+    },
+    "pointerControllers": [
+      {
+        "HitArea": "TouchDrag1",
+        "Id": "touch_drag1",
+        "Type": 0,
+        "Axis": 0,
+        "Factor": 0.1,
+        "MinValue": 0,
+        "MaxValue": 1,
+        "LockParam": true,
+        "Release": 0,
+        "BeginMtn": "ex_drag_touch_drag1#48"
+      },
+      {
+        "HitArea": "TouchDrag6",
+        "Id": "touch_drag6",
+        "Type": 0,
+        "Axis": 0,
+        "Factor": 0.01,
+        "MinValue": -1,
+        "MaxValue": 1,
+        "LockParam": false,
+        "Release": 200
+      },
+      {
+        "HitArea": "TouchDrag6",
+        "Id": "touch_drag7",
+        "Type": 0,
+        "Axis": 1,
+        "Factor": -0.02,
+        "MinValue": -1,
+        "MaxValue": 1,
+        "LockParam": false,
+        "Release": 200
+      },
+      {
+        "HitArea": "TouchDrag8",
+        "Id": "touch_drag8",
+        "Type": 0,
+        "Axis": 0,
+        "Factor": 0.01,
+        "MinValue": -2,
+        "MaxValue": 2,
+        "LockParam": false,
+        "Release": 200
+      },
+      {
+        "HitArea": "TouchDrag8",
+        "Id": "touch_drag9",
+        "Type": 0,
+        "Axis": 1,
+        "Factor": -0.02,
+        "MinValue": -1,
+        "MaxValue": 1,
+        "LockParam": false,
+        "Release": 200
+      },
+      {
+        "HitArea": "TouchDrag31",
+        "Id": "touch_drag31",
+        "Type": 0,
+        "Axis": 0,
+        "Factor": -0.01,
+        "MinValue": 0,
+        "MaxValue": 3,
+        "LockParam": true,
+        "Release": 0,
+        "BeginMtn": "maze_detent_begin#21"
+      },
+      {
+        "HitArea": "TouchDrag8",
+        "Id": "Lighteffecttransition23",
+        "Type": 2,
+        "Axis": 0,
+        "Factor": 0,
+        "MinValue": 0,
+        "MaxValue": 1,
+        "LockParam": false,
+        "Release": 0,
+        "BeginMtn": "maze_drag8_begin#20"
+      }
+    ],
+    "releaseMotions": {
+      "TouchDrag1": "drag_touch_drag1_save#18",
+      "TouchDrag8": "maze_drag8_release#20",
+      "TouchDrag31": "drag_touch_drag31_snap#21"
+    },
+    "directTap": {
+      "TouchDrag2": "scene_client_02",
+      "TouchDrag3": "scene_client_03",
+      "TouchDrag4": "scene_client_04",
+      "TouchDrag11": "scene_client_07",
+      "TouchDrag12": "scene_client_08",
+      "TouchDrag13": "scene_client_09",
+      "TouchDrag14": "scene_client_10",
+      "TouchDrag15": "scene_client_11",
+      "TouchDrag16": "scene_client_12",
+      "TouchDrag22": "scene_client_16",
+      "TouchDrag23": "scene_client_17",
+      "TouchDrag24": "scene_client_18",
+      "TouchDrag27": "scene_client_21",
+      "TouchDrag28": "scene_client_83",
+      "TouchDrag29": "scene_client_84",
+      "TouchDrag34": "scene_client_85",
+      "TouchIdle1": "scene_client_26",
+      "TouchIdle2": "scene_client_27",
+      "TouchIdle3": "scene_client_28",
+      "TouchIdle4": "scene_client_29",
+      "TouchIdle5": "scene_client_30",
+      "TouchIdle6": "scene_client_31",
+      "TouchIdle7": "scene_client_32",
+      "TouchIdle10": "scene_client_33",
+      "TouchIdle11": "scene_client_34",
+      "TouchIdle12": "scene_client_35",
+      "TouchIdle13": "scene_client_36",
+      "TouchIdle14": "scene_client_37",
+      "TouchIdle15": "scene_client_38",
+      "TouchIdle16": "scene_client_39",
+      "TouchIdle17": "scene_client_40",
+      "TouchIdle18": "scene_client_41",
+      "TouchIdle19": "scene_client_42",
+      "TouchIdle20": "scene_client_43",
+      "TouchIdle21": "scene_client_44",
+      "TouchIdle22": "scene_client_45",
+      "TouchIdle23": "scene_client_46",
+      "TouchIdle24": "scene_client_47",
+      "TouchIdle25": "scene_client_48",
+      "TouchIdle26": "scene_client_49",
+      "TouchIdle27": "scene_client_50",
+      "TouchIdle28": "scene_client_51",
+      "TouchIdle29": "scene_client_52",
+      "TouchIdle30": "scene_client_53",
+      "TouchIdle31": "scene_client_54",
+      "TouchIdle32": "scene_client_55",
+      "TouchIdle33": "scene_client_56",
+      "TouchIdle34": "scene_client_57",
+      "TouchIdle35": "scene_client_58",
+      "TouchIdle36": "scene_client_59",
+      "TouchIdle37": "scene_client_60",
+      "TouchIdle38": "scene_client_61",
+      "TouchIdle39": "scene_client_62",
+      "TouchIdle40": "scene_client_63",
+      "TouchIdle41": "scene_client_64",
+      "TouchIdle42": "scene_client_65",
+      "TouchIdle43": "scene_client_66",
+      "TouchIdle44": "scene_client_67",
+      "TouchIdle45": "scene_client_68",
+      "TouchIdle46": "scene_client_69",
+      "TouchIdle47": "scene_client_70",
+      "TouchIdle48": "scene_client_71",
+      "TouchIdle50": "scene_client_72",
+      "TouchIdle51": "scene_client_73",
+      "TouchIdle52": "scene_client_74",
+      "TouchIdle53": "scene_client_75",
+      "TouchIdle54": "scene_client_76",
+      "TouchIdle8": "scene_client_77",
+      "TouchIdle9": "scene_client_78",
+      "TouchIdle49": "scene_client_79",
+      "TouchIdle55": "scene_client_80",
+      "TouchIdle56": "scene_client_81",
+      "TouchIdle57": "scene_client_82",
+      "TouchDrag17": "toggle_touch_drag17#31",
+      "TouchDrag25": "toggle_touch_drag25#31",
+      "TouchDrag32": "toggle_touch_drag32#31",
+      "TouchDrag33": "toggle_touch_drag33#31",
+      "TouchDrag18": "prop_touch_drag18#29",
+      "TouchDrag19": "prop_touch_drag19#30",
+      "TouchDrag26": "prop_touch_drag26#27",
+      "TouchDrag30": "prop_touch_drag30#28"
+    }
+  }
 }

@@ -9,12 +9,21 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-299035-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299035-workshop/azurlane_299035_Workshop.wpk",
-    "sha256": "1189057e97a536367f2b5b6aa6cc3beb5a57eef6009ff5659dd0f0db8e954c6a",
-    "bytes": 65978634
+    "sha256": "2d86ed451e66204d0e0b8ea19c775afc6c5af2fb6ecf13d558c738f52d408fc6",
+    "bytes": 65918760
   },
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299035-workshop/authoring.json",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-299035-workshop/sources.md",
   "verified": [
-    "LuvPet Android 模拟器"
-  ]
+    "Live2DViewerEX 配置转换、WPK 资源校验、场景路径与 Cubism 拖动触框采样",
+    "Live2DViewerEX Windows 播放接口抽测场景往返"
+  ],
+  "steamStatus": "unpublished",
+  "previousVerification": {
+    "sha256": "1189057e97a536367f2b5b6aa6cc3beb5a57eef6009ff5659dd0f0db8e954c6a",
+    "verified": [
+      "LuvPet Android 模拟器"
+    ]
+  },
+  "authoringSha256": "f598b0970ec33c9954305ac18caa0d457eab1b42b36e98842a2c69c570ca133b"
 }
