@@ -1491,5 +1491,50 @@
     "leavesBackgroundTrackSeparate": true
   },
   "showcaseSummary": "原水族箱演出 · 16 个待机场景 · 相机平移、缩放与调色 · 贝壳语音菜单",
-  "releaseSummary": "点原水族箱、尾鳍和相机图标进入各个场景。相机保留双轴平移和缩放，离场复位。主待机点缸底白色贝壳打开 AzurLane 原声菜单。"
+  "releaseSummary": "点原水族箱、尾鳍和相机图标进入各个场景。相机保留双轴平移和缩放，离场复位。主待机点缸底白色贝壳打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "700412a103b107bbbbdd4a1836d56b4717eda47e47651ec11b33785de5678c7b",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 2,
+      "singleReturn": 28,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 31,
+      "sceneHits": 26,
+      "singlePostReturn": 29,
+      "standbyBorders": 1,
+      "standbyVariants": 3,
+      "modalBoxes": 31,
+      "initialBoxes": 2,
+      "coldBoxes": 36,
+      "inputMaps": 48,
+      "transitionRevision": 1,
+      "ambientFlow": 15,
+      "dualCommit": 1
+    }
+  }
 }

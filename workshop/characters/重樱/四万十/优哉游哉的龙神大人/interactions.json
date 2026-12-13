@@ -1749,5 +1749,48 @@
     "sourceFraction": 0.9,
     "seconds": 3.5253,
     "clock": "Cubism motion frame"
+  },
+  "viewerEx": {
+    "wpkSha256": "7ff7dbb273f7bb1c492496438e931375e26a5b3c89e927754fb43b039bde2e85",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 22,
+      "duplicateRelease": 1,
+      "singleReturn": 50,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 36,
+      "sceneHits": 19,
+      "returnOnClip": 9,
+      "modalBoxes": 33,
+      "initialBoxes": 2,
+      "coldBoxes": 27,
+      "inputMaps": 36,
+      "transitionRevision": 1,
+      "ambientFlow": 3
+    }
   }
 }

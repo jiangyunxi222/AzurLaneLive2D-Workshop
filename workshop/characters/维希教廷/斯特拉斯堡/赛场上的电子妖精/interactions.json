@@ -925,5 +925,46 @@
     "leavesBackgroundTrackSeparate": true
   },
   "showcaseSummary": "原赛车演出 · 九个待机场景 · 赛道竖牌语音菜单",
-  "releaseSummary": "点赛车和角色周边原触框进入不同演出与待机场景。点击左侧赛道边的黄色竖牌打开 AzurLane 原声菜单。"
+  "releaseSummary": "点赛车和角色周边原触框进入不同演出与待机场景。点击左侧赛道边的黄色竖牌打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "9a73ef52d8b7982f28510c6a3ec207667d560cbe68c516936d551b6ecb4a6d88",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 22,
+      "singleReturn": 45,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 27,
+      "sceneHits": 12,
+      "returnOnClip": 13,
+      "modalBoxes": 33,
+      "initialBoxes": 2,
+      "coldBoxes": 26,
+      "inputMaps": 27,
+      "transitionRevision": 1,
+      "ambientFlow": 9
+    }
+  }
 }

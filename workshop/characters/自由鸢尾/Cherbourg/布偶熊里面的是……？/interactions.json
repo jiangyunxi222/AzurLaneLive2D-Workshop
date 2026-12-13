@@ -2028,5 +2028,63 @@
     "source": "CN Unity OnAnimEvent"
   },
   "showcaseSummary": "原抓娃娃机 · 奖品解锁分支 · 两组计分互动 · 20 项原声",
-  "releaseSummary": "点白色玩偶进入选择场景。拖动原摇杆选奖品，集齐后开放两条新路线。点画面底部的黄啾啾打开 AzurLane 原声菜单。"
+  "releaseSummary": "点白色玩偶进入选择场景。拖动原摇杆选奖品，集齐后开放两条新路线。点画面底部的黄啾啾打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "892b5a2526368dc1cc8bddf2ab935752b59af75b9831dbad9d5fa4b4622b68d3",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag18": "scene_client_40",
+      "TouchDrag19": "scene_client_41",
+      "TouchDrag20": "scene_client_42",
+      "TouchDrag21": "scene_client_43",
+      "TouchDrag22": "scene_client_44",
+      "TouchDrag23": "scene_client_45",
+      "TouchDrag24": "scene_client_46",
+      "TouchDrag25": "scene_client_47",
+      "TouchDrag26": "scene_client_48"
+    },
+    "changes": {
+      "duplicatePress": 9,
+      "duplicateTap": 2,
+      "toggleTimer": 4,
+      "interruptibleToggle": 4,
+      "singleReturn": 70,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 45,
+      "sceneHits": 22,
+      "singlePostReturn": 3,
+      "pressClick": 9,
+      "standbyBorders": 4,
+      "standbyVariants": 3,
+      "guardedBoxes": 8,
+      "modalBoxes": 35,
+      "initialBoxes": 2,
+      "coldBoxes": 16,
+      "inputMaps": 45,
+      "transitionRevision": 1,
+      "cameraMatch": 1
+    }
+  }
 }

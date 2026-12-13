@@ -934,5 +934,45 @@
     "leavesBackgroundTrackSeparate": true
   },
   "showcaseSummary": "原王座开场 · 两条表演路线 · 两处点按开关 · 骷髅挂坠语音菜单",
-  "releaseSummary": "点王座左侧原落点会播放动作并打开两条表演路线。回到主待机后，点王座右侧骷髅前的小挂坠打开 AzurLane 原声菜单。"
+  "releaseSummary": "点王座左侧原落点会播放动作并打开两条表演路线。回到主待机后，点王座右侧骷髅前的小挂坠打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "16c2567af6160989defa10271162971c1b3cfb731dc85cc346de0456e6acc0c2",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 14,
+      "singleReturn": 41,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 10,
+      "sceneHits": 9,
+      "guardedBoxes": 2,
+      "modalBoxes": 32,
+      "initialBoxes": 2,
+      "coldBoxes": 15,
+      "inputMaps": 24,
+      "seedSwitch": 1
+    }
+  }
 }

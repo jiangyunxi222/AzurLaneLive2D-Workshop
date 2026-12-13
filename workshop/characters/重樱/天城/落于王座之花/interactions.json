@@ -851,5 +851,49 @@
     "leavesBackgroundTrackSeparate": true
   },
   "showcaseSummary": "原王座演出 · 六处分支 · 原分档拖动 · 左侧狐尾语音菜单",
-  "releaseSummary": "短点画面右侧进入王座场景，点王座或狐尾周边的原落点进入六个分支。主待机保留开关和分档拖动。点王座左侧狐尾打开 AzurLane 原声菜单。"
+  "releaseSummary": "短点画面右侧进入王座场景，点王座或狐尾周边的原落点进入六个分支。主待机保留开关和分档拖动。点王座左侧狐尾打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "29f8c642e52b20776867174f3d52d112048fde0d2690a50e9f8365f473d484a1",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 6,
+      "singleReturn": 40,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 8,
+      "sceneHits": 14,
+      "returnOnClip": 3,
+      "switchTapGuard": 3,
+      "modalBoxes": 26,
+      "initialBoxes": 2,
+      "reverseSlider": 3,
+      "coldBoxes": 17,
+      "inputMaps": 24,
+      "transitionRevision": 1,
+      "imageSteps": 2
+    }
+  }
 }

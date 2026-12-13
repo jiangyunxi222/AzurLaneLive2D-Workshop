@@ -1392,6 +1392,65 @@
       ]
     }
   ],
-  "showcaseSummary": "首次登录 · 多场景触控 · 九格棋盘 · 11 项语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。保留场景切换、道具拖动和九格棋盘，包含 11 项语音菜单。"
+  "showcaseSummary": "首次登录 · 多场景触控 · 九格棋盘 · 21 项语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。保留场景切换、道具拖动和九格棋盘，包含 21 项语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "c029a225a84618e4d0d2013961a3b90d1b1ba11ee272175f4ebf80612ae0a437",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag1": "scene_client_1",
+      "TouchDrag2": "scene_client_2",
+      "TouchDrag7": "ex_tap_TouchDrag7",
+      "TouchDrag11": "ex_tap_TouchDrag11",
+      "TouchDrag12": "ex_tap_TouchDrag12"
+    },
+    "changes": {
+      "shortStroke": 9,
+      "duplicateTap": 15,
+      "duplicateRelease": 3,
+      "toggleTimer": 112,
+      "interruptibleToggle": 112,
+      "singleReturn": 46,
+      "parameterTargets": 82,
+      "menuReopen": 1,
+      "sceneHits": 25,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "singlePostReturn": 2,
+      "pressClick": 2,
+      "holdClick": 3,
+      "standbyBorders": 4,
+      "standbyVariants": 2,
+      "modalBoxes": 31,
+      "initialBoxes": 1,
+      "guardedBoxes": 9,
+      "coldBoxes": 31,
+      "inputMaps": 34,
+      "transitionRevision": 1,
+      "cameraMatch": 5
+    }
+  }
 }

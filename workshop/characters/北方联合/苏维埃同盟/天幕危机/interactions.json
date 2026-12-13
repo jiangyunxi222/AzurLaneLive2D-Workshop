@@ -359,6 +359,54 @@
     }
   ],
   "independentPropChecks": true,
-  "showcaseSummary": "首次登录 · 道具触控 · 双轴拖动 · 11 项语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。保留道具开关、双轴拖动及拖动触发动作。点击左上方显示屏可打开语音菜单。"
+  "showcaseSummary": "首次登录 · 道具触控 · 双轴拖动 · 21 项语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。保留道具开关、双轴拖动及拖动触发动作。点击左上方显示屏可打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "b5dcee957a2d110547e62aa59cd909010eb5a741f73eb696069d0f2e9882c57e",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag12": "ex_tap_TouchDrag12"
+    },
+    "changes": {
+      "releaseAtLimit": 1,
+      "duplicateTap": 8,
+      "toggleTimer": 16,
+      "interruptibleToggle": 16,
+      "singleReturn": 15,
+      "menuReopen": 1,
+      "loopSelfEdge": 1,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "holdClick": 1,
+      "panelPress": 5,
+      "guardedBoxes": 4,
+      "modalBoxes": 20,
+      "initialBoxes": 1,
+      "coldBoxes": 14,
+      "inputMaps": 2
+    }
+  }
 }

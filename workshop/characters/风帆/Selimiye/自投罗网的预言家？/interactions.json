@@ -2082,5 +2082,49 @@
     "source": "CN Unity OnAnimEvent"
   },
   "showcaseSummary": "甲板主待机 · 原面板与分档拖动 · 20 项原声",
-  "releaseSummary": "点甲板左侧的原入口打开三组选项。保留原点击、横向分档拖动和进度入口。点左侧甲板的绳结打开 AzurLane 原声菜单。"
+  "releaseSummary": "点甲板左侧的原入口打开三组选项。保留原点击、横向分档拖动和进度入口。点左侧甲板的绳结打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "1f8f28888d267f9fd19be835242701e44cf4fc829d14d326974e9c980b4aee7b",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 10,
+      "toggleTimer": 4,
+      "interruptibleToggle": 4,
+      "singleReturn": 84,
+      "meshTargets": 105,
+      "menuReopen": 1,
+      "standbyUnlock": 105,
+      "nativeClick": 8,
+      "standbyBorders": 2,
+      "standbyVariants": 3,
+      "guardedBoxes": 10,
+      "initialBoxes": 2,
+      "modalBoxes": 34,
+      "reverseSlider": 1,
+      "coldBoxes": 15,
+      "inputMaps": 105
+    }
+  }
 }

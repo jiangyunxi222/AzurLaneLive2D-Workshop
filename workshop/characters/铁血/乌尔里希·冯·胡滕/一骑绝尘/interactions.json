@@ -484,5 +484,48 @@
   },
   "suspendTrackingForActions": true,
   "showcaseSummary": "原赛车开场 · 双待机往返 · 两处拖动 · 轮胎旁啾啾语音菜单",
-  "releaseSummary": "保留原赛车开场。点两处原触点往返两套待机，横向与纵向拖动松手复位。轮胎旁的啾啾打开 AzurLane 原声菜单。"
+  "releaseSummary": "保留原赛车开场。点两处原触点往返两套待机，横向与纵向拖动松手复位。轮胎旁的啾啾打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "c750798bc6ba6d538e14f97dca09265bc9b1aa4f537af1a42bc5b71b951fb754",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 4,
+      "singleReturn": 35,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 2,
+      "sceneHits": 2,
+      "switchTapGuard": 2,
+      "modalBoxes": 34,
+      "initialBoxes": 2,
+      "coldBoxes": 10,
+      "inputMaps": 6,
+      "autoMouth": 1,
+      "autoBreathGuard": 1,
+      "transitionRevision": 1,
+      "ambientFlow": 2
+    }
+  }
 }

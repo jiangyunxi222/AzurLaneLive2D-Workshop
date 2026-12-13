@@ -1464,5 +1464,45 @@
     "leavesBackgroundTrackSeparate": true
   },
   "showcaseSummary": "原舞台演出 · 四条场景路线 · 五个点按开关 · 左上幕带语音菜单",
-  "releaseSummary": "短点舞台原落点，可沿四条路线切换表演并返回主舞台。部分入口随表演进度出现。点舞台左上幕带打开 AzurLane 原声菜单。"
+  "releaseSummary": "短点舞台原落点，可沿四条路线切换表演并返回主舞台。部分入口随表演进度出现。点舞台左上幕带打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "2a86b1eff2e5a20df0e6746682f62779a5e46208acebd04c1441f9d6e5fb4378",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 72,
+      "singleReturn": 51,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "nativeClick": 26,
+      "sceneHits": 14,
+      "returnOnClip": 8,
+      "switchTapGuard": 5,
+      "modalBoxes": 37,
+      "initialBoxes": 2,
+      "coldBoxes": 35,
+      "inputMaps": 33
+    }
+  }
 }

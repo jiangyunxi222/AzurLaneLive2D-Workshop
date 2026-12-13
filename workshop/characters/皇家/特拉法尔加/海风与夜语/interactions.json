@@ -384,5 +384,44 @@
     }
   ],
   "showcaseSummary": "六个原待机场景 · 十三处道具触发 · 棕榈叶语音菜单",
-  "releaseSummary": "点按主场景右侧的棕榈叶可打开 AzurLane 菜单。"
+  "releaseSummary": "点按主场景右侧的棕榈叶可打开 AzurLane 菜单。",
+  "viewerEx": {
+    "wpkSha256": "37877323570d7455679b1e4706569b90760f47bbd962ec654f14829e0c56cf64",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "singleReturn": 27,
+      "menuReopen": 1,
+      "sceneHits": 8,
+      "menuOrder": 1,
+      "menuAdded": 4,
+      "menuRecordings": 1,
+      "modalBoxes": 23,
+      "initialBoxes": 1,
+      "coldBoxes": 8,
+      "inputMaps": 12
+    }
+  }
 }
