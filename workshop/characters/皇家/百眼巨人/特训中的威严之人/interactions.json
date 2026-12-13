@@ -1277,5 +1277,47 @@
   ],
   "independentPropChecks": true,
   "showcaseSummary": "泳池特训 · 场景分支 · 小黄鸡语音菜单",
-  "releaseSummary": "点按池边托盘旁的小黄鸡打开语音菜单。保留原场景分支、道具拖动和原语音。"
+  "releaseSummary": "点按池边托盘旁的小黄鸡打开语音菜单。保留原场景分支、道具拖动和原语音。",
+  "viewerEx": {
+    "wpkSha256": "4ebdff9cb799bd05b3412345fd32863bd5e1f3153b09de8364eddc1b6fb580c1",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 2,
+      "singleReturn": 44,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "sceneHits": 30,
+      "menuOrder": 1,
+      "menuAdded": 4,
+      "menuRecordings": 1,
+      "singlePostReturn": 4,
+      "modalBoxes": 21,
+      "initialBoxes": 2,
+      "reverseSlider": 1,
+      "coldBoxes": 8,
+      "inputMaps": 66
+    }
+  }
 }

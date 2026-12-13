@@ -11,17 +11,24 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-199031-hx-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-hx-workshop/azurlane_199031_HX_Workshop.wpk",
-    "sha256": "7bab0ccdb6a8e63ffab29997803b5fc6afd61aa950eed898ca828b858fe89a47",
-    "bytes": 24615186
+    "sha256": "bfbc808c5d7172f2badc2dbce2056b2941dd5a6d2407b30712d34908384a8fbc",
+    "bytes": 24804052
   },
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-hx-workshop/authoring.json",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-199031-hx-workshop/sources.md",
   "verified": [
-    "LuvPet Android 模拟器（部分实测）"
+    "Live2DViewerEX 本地导入与配置检查"
   ],
-  "androidVerification": {
-    "requestedByUser": true,
-    "scope": "按用户要求停止补测并直接发布。安卓同包已测首登、重启、两处拖动、左侧浮圈、摸头和特殊触点复点，以及语音菜单打开。",
-    "remaining": "身体专用触点复点、长待机复点、语音菜单逐项播放、独立录音驱动口型和 ViewerEX 实机。"
+  "authoringSha256": "67be33b0fdab921f3ad12e334065e212bfed4728ecacf3547803762ef22543a4",
+  "previousVerification": {
+    "sha256": "7bab0ccdb6a8e63ffab29997803b5fc6afd61aa950eed898ca828b858fe89a47",
+    "verified": [
+      "LuvPet Android 模拟器（部分实测）"
+    ],
+    "androidVerification": {
+      "requestedByUser": true,
+      "scope": "按用户要求停止补测并直接发布。安卓同包已测首登、重启、两处拖动、左侧浮圈、摸头和特殊触点复点，以及语音菜单打开。",
+      "remaining": "身体专用触点复点、长待机复点、语音菜单逐项播放、独立录音驱动口型和 ViewerEX 实机。"
+    }
   }
 }

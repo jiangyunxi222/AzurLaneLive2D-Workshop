@@ -9,12 +9,19 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-304091-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-304091-workshop/azurlane_304091_Workshop.wpk",
-    "sha256": "3418fc52bc0436ee1c0fd3ec1f68f30a2bd179148a5fd50d34b457d15dae4f47",
-    "bytes": 51849688
+    "sha256": "14abae851a1e7363cad3ec1af41751e420d0aae49d1113a27ad2cc7c1edfbfb0",
+    "bytes": 51154615
   },
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-304091-workshop/authoring.json",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-304091-workshop/sources.md",
   "verified": [
-    "LuvPet Android 模拟器"
-  ]
+    "Live2DViewerEX 本地导入与配置检查"
+  ],
+  "authoringSha256": "6eb315788f0ceefe83e7f7d378e1f5666cdb32123419683a454da68fdb7bcb0c",
+  "previousVerification": {
+    "sha256": "3418fc52bc0436ee1c0fd3ec1f68f30a2bd179148a5fd50d34b457d15dae4f47",
+    "verified": [
+      "LuvPet Android 模拟器"
+    ]
+  }
 }

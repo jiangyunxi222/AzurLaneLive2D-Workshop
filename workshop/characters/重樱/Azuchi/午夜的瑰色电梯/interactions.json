@@ -1451,5 +1451,45 @@
     "next": 304092,
     "state": 4,
     "index": 1
+  },
+  "viewerEx": {
+    "wpkSha256": "14abae851a1e7363cad3ec1af41751e420d0aae49d1113a27ad2cc7c1edfbfb0",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "singleReturn": 89,
+      "menuReopen": 1,
+      "standbyUnlock": 66,
+      "sceneHits": 35,
+      "returnOnClip": 18,
+      "modalBoxes": 47,
+      "initialBoxes": 2,
+      "coldBoxes": 5,
+      "inputMaps": 66,
+      "transitionRevision": 1,
+      "cameraMatch": 2
+    }
   }
 }

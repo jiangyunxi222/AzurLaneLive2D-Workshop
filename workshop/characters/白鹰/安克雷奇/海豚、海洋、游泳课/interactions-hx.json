@@ -347,5 +347,43 @@
     }
   ],
   "showcaseSummary": "HX 左侧浮圈动作 · 原双向拖动 · 小鸭浮圈语音菜单",
-  "releaseSummary": "点按右侧小鸭浮圈打开 AzurLane 语音菜单。保留左侧浮圈的 HX 动作、两处原拖动和 HX 身体随机互动。"
+  "releaseSummary": "点按右侧小鸭浮圈打开 AzurLane 语音菜单。保留左侧浮圈的 HX 动作、两处原拖动和 HX 身体随机互动。",
+  "viewerEx": {
+    "wpkSha256": "bfbc808c5d7172f2badc2dbce2056b2941dd5a6d2407b30712d34908384a8fbc",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "release100ms": 1,
+      "singleReturn": 22,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "openingBorders": 1,
+      "openingHits": 1,
+      "returnOnClip": 10,
+      "modalBoxes": 21,
+      "initialBoxes": 2,
+      "coldBoxes": 7,
+      "inputMaps": 3
+    }
+  }
 }

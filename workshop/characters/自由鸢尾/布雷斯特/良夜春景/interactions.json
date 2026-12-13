@@ -645,5 +645,47 @@
     }
   ],
   "showcaseSummary": "红包随机切换五组场景 · 三处道具开关 · 原声菜单",
-  "releaseSummary": "从桌上的红包进入五组原场景。再次切换时会排除当前场景。床沿垂下的红色织物打开 AzurLane 原声菜单。"
+  "releaseSummary": "从桌上的红包进入五组原场景。再次切换时会排除当前场景。床沿垂下的红色织物打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "ec514aa234ccddfa5913ae333d2219171d4267d1b6bb47fbd871be2e9d9f283a",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 78,
+      "singleReturn": 60,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 39,
+      "sceneHits": 37,
+      "switchTapGuard": 3,
+      "modalBoxes": 23,
+      "initialBoxes": 2,
+      "coldBoxes": 8,
+      "inputMaps": 39,
+      "autoMouth": 1,
+      "transitionRevision": 1,
+      "ambientFlow": 2
+    }
+  }
 }

@@ -895,5 +895,50 @@
     }
   },
   "showcaseSummary": "星夜分支往返 · 水坛和衣装开关 · 两处滑杆 · 原声菜单",
-  "releaseSummary": "点击不同道具进入星夜分支。水坛与衣装各有点按开关和竖向滑杆。主画面点按右侧近景蓝色水灯打开 AzurLane 语音菜单。"
+  "releaseSummary": "点击不同道具进入星夜分支。水坛与衣装各有点按开关和竖向滑杆。主画面点按右侧近景蓝色水灯打开 AzurLane 语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "af74492d91e00d3a5f9fdc3f0cf5ff09a6227cbcf790fa1f9c0e892cc3d1d9cc",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchIdle27": "scene_client_26"
+    },
+    "changes": {
+      "interruptibleToggle": 4,
+      "singleReturn": 54,
+      "menuReopen": 1,
+      "standbyUnlock": 46,
+      "sceneHits": 26,
+      "returnOnClip": 1,
+      "pressClick": 1,
+      "standbyBorders": 1,
+      "standbyVariants": 2,
+      "panelPress": 1,
+      "guardedBoxes": 1,
+      "modalBoxes": 28,
+      "initialBoxes": 2,
+      "coldBoxes": 6,
+      "inputMaps": 46
+    }
+  }
 }

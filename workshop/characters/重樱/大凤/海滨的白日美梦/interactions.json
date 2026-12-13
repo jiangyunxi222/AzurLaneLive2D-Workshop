@@ -577,5 +577,52 @@
     "ParamForearmRAngle"
   ],
   "showcaseSummary": "原沙滩与近景 · 七条原互动 · 相机与饮料原声菜单",
-  "releaseSummary": "保留原沙滩画面、两处取景和七条源互动。点击沙滩垫上的相机与饮料可打开 AzurLane 原声菜单。"
+  "releaseSummary": "保留原沙滩画面、两处取景和七条源互动。点击沙滩垫上的相机与饮料可打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "e2b38489f3371ad9103b3d9a0bf5bf046e9a7ed47bc8bd8c11b63400aecf1d85",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag4": "ex_tap_TouchDrag4",
+      "TouchDrag5": "ex_tap_TouchDrag5",
+      "TouchIdle": "ex_tap_TouchIdle",
+      "TouchIdle1": "ex_tap_TouchIdle1",
+      "TouchDrag3": "ex_tap_TouchDrag3"
+    },
+    "changes": {
+      "shortStroke": 1,
+      "duplicateRelease": 7,
+      "singleReturn": 42,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "sceneHits": 2,
+      "clockEventsRemoved": 47,
+      "holdClick": 6,
+      "standbyBorders": 6,
+      "standbyVariants": 2,
+      "modalBoxes": 48,
+      "initialBoxes": 2,
+      "coldBoxes": 11,
+      "inputMaps": 4
+    }
+  }
 }

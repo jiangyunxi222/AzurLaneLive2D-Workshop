@@ -358,6 +358,49 @@
       "xDirection": -1
     }
   },
-  "showcaseSummary": "水池场景往返 · 两处横拖保持触发 · 原声菜单",
-  "releaseSummary": "两处原触框沿左向横拖并短暂停留即可触发原动作。点按原落点切换并返回水池场景。点按右侧白色坐垫上的小黄鸡打开 AzurLane 原声菜单。"
+  "showcaseSummary": "水池场景往返 · 两处单击动作 · 原声菜单",
+  "releaseSummary": "单击两处动作触框即可播放对应动作。点按场景入口进入或返回水池，点击右侧白色坐垫上的小黄鸡打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "02b88a38a33e71ec194cea52c0d615e35b3bb0e8957c05a7673bbb7077d21e41",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag1": "ex_tap_TouchDrag1",
+      "TouchDrag2": "ex_tap_TouchDrag2"
+    },
+    "changes": {
+      "shortStroke": 2,
+      "duplicateRelease": 2,
+      "singleReturn": 27,
+      "menuReopen": 1,
+      "standbyUnlock": 4,
+      "profileLipSync": 7,
+      "sceneHits": 2,
+      "holdClick": 2,
+      "modalBoxes": 28,
+      "initialBoxes": 2,
+      "coldBoxes": 7,
+      "inputMaps": 4
+    }
+  }
 }

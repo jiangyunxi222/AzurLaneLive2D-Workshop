@@ -641,5 +641,46 @@
       "Param232",
       "Param233"
     ]
+  },
+  "viewerEx": {
+    "wpkSha256": "4aa4bc2a5bfdad08528b952aa9b096fa450ccdde5f65f04875b76f96ab0f3a09",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateRelease": 2,
+      "interruptibleToggle": 12,
+      "singleReturn": 36,
+      "parameterTargets": 14,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "sceneHits": 4,
+      "guardedBoxes": 2,
+      "modalBoxes": 32,
+      "initialBoxes": 2,
+      "coldBoxes": 5,
+      "inputMaps": 9
+    }
   }
 }

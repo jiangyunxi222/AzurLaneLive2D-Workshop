@@ -406,8 +406,8 @@
     ]
   },
   "acceptancePaths": [],
-  "showcaseSummary": "青瓷花瓶语音菜单 · 两套待机与原拖动",
-  "releaseSummary": "点击柜顶青瓷花瓶打开 AzurLane 语音菜单。保留原位置的道具拖动、点按开关和两套待机间的长拖切换。",
+  "showcaseSummary": "青瓷花瓶语音菜单 · 道具拖动与两套待机",
+  "releaseSummary": "点击脚部触框切换场景，点击返回触框回到主场景。道具仍支持拖动。点击柜顶的青瓷花瓶打开语音菜单。",
   "dialoguePools": {
     "body": [
       "main_1",
@@ -420,5 +420,61 @@
       "main_2",
       "main_3"
     ]
+  },
+  "viewerEx": {
+    "wpkSha256": "3ed3ced5a27d715b841471b360a461c7d3f983ef16a9575380a69b5304a1ed65",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchIdle": "scene_client_04",
+      "TouchIdle1": "scene_client_05"
+    },
+    "changes": {
+      "dragSample20ms": 1,
+      "duplicateRelease": 2,
+      "duplicateTap": 1,
+      "fullStroke": 2,
+      "toggleTimer": 4,
+      "interruptibleToggle": 4,
+      "singleReturn": 25,
+      "menuReopen": 1,
+      "subtract": 2,
+      "continuousHold": 2,
+      "noDragTween": 2,
+      "immediateRelease": 2,
+      "backgroundTap": 1,
+      "rearmDrag": 2,
+      "holdFallback": 1,
+      "framing": 1,
+      "clockEventsRemoved": 65,
+      "menuOrder": 1,
+      "returnOnClip": 7,
+      "holdClick": 2,
+      "shoeScene": 1,
+      "modalBoxes": 20,
+      "initialBoxes": 1,
+      "coldBoxes": 10,
+      "inputMaps": 4
+    }
   }
 }

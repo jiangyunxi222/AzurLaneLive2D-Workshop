@@ -622,5 +622,50 @@
     ]
   },
   "showcaseSummary": "骰桌与翻牌连段 · 原物理入口 · 兔耳啾啾原声菜单",
-  "releaseSummary": "沿右下兔耳啾啾打开 AzurLane 原声菜单。保留原骰桌、翻牌路线和角色动作带出的原场景入口。"
+  "releaseSummary": "沿右下兔耳啾啾打开 AzurLane 原声菜单。保留原骰桌、翻牌路线和角色动作带出的原场景入口。",
+  "viewerEx": {
+    "wpkSha256": "3067943eece6e5bef7df81535ddfc4c4abda83cb291ca7b9988d2e147459c4ea",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 8,
+      "singleReturn": 41,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 24,
+      "sceneHits": 10,
+      "switchTapGuard": 1,
+      "guardedBoxes": 2,
+      "modalBoxes": 31,
+      "initialBoxes": 2,
+      "coldBoxes": 8,
+      "inputMaps": 24,
+      "autoMouth": 1,
+      "transitionRevision": 1,
+      "ambientFlow": 9,
+      "cameraMatch": 1
+    }
+  }
 }

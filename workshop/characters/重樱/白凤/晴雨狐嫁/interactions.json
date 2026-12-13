@@ -1392,5 +1392,51 @@
     "effect"
   ],
   "showcaseSummary": "晴雨庭院 · 两组原生面板 · 香炉与衣襟拖动 · 原声菜单",
-  "releaseSummary": "点按原道具打开晴雨庭院、香炉和场景分支。两侧衣襟保留原拖动方向和松手回位。点按庭院右上方的一簇红枫叶打开 AzurLane 原声菜单。"
+  "releaseSummary": "点按原道具打开晴雨庭院、香炉和场景分支。两侧衣襟保留原拖动方向和松手回位。点按庭院右上方的一簇红枫叶打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "4ae5e5095f5d5f5818dd22b5b9364536122a6fc7ecf3d79572827852602a7ded",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 156,
+      "singleReturn": 157,
+      "parameterTargets": 132,
+      "meshTargets": 45,
+      "menuReopen": 1,
+      "standbyUnlock": 44,
+      "sceneHits": 119,
+      "singlePostReturn": 1,
+      "standbyBorders": 5,
+      "standbyVariants": 2,
+      "panelPress": 3,
+      "switchTapGuard": 3,
+      "guardedBoxes": 132,
+      "modalBoxes": 40,
+      "initialBoxes": 2,
+      "coldBoxes": 15,
+      "inputMaps": 44
+    }
+  }
 }

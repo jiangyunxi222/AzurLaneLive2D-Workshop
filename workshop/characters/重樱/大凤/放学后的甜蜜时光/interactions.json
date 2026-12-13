@@ -284,5 +284,41 @@
     "MB_xiantiaobianhuaC"
   ],
   "showcaseSummary": "教室原待机 · 两处纵拖 · 书包提带原声菜单",
-  "releaseSummary": "保留原登录、教室待机与两处纵向互动。点右侧书包提带打开 AzurLane 原声菜单。"
+  "releaseSummary": "保留原登录、教室待机与两处纵向互动。点右侧书包提带打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "d3cafb4e7bbdc69e8809fbf1d4f5ab4006b5db2c80ca49cae1929965e43d0ec4",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "shortStroke": 2,
+      "singleReturn": 22,
+      "parameterTargets": 2,
+      "menuReopen": 1,
+      "openingHits": 2,
+      "modalBoxes": 20,
+      "initialBoxes": 1,
+      "coldBoxes": 6,
+      "inputMaps": 2
+    }
+  }
 }

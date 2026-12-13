@@ -356,5 +356,43 @@
   "extraActions": [],
   "acceptancePaths": [],
   "showcaseSummary": "原海滩待机 · 双侧横向拖动 · 机械龙尾原声菜单",
-  "releaseSummary": "首次导入播放原登录并回到海滩。保留两处横向拖动与松手归位。点按右侧海面机械龙尾的下段打开 AzurLane 原声菜单。"
+  "releaseSummary": "首次导入播放原登录并回到海滩。保留两处横向拖动与松手归位。点按右侧海面机械龙尾的下段打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "21c1d7ae471a2dfb12a25ca0bb1079841b027f8fa596d36123d368cbf5aa0e33",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateRelease": 2,
+      "singleReturn": 23,
+      "menuReopen": 1,
+      "directFollow": 2,
+      "openingBorders": 2,
+      "openingHits": 2,
+      "modalBoxes": 21,
+      "initialBoxes": 2,
+      "coldBoxes": 6,
+      "inputMaps": 3
+    }
+  }
 }

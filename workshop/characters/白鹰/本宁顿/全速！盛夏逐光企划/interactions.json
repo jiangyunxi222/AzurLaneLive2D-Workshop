@@ -1521,5 +1521,52 @@
     }
   ],
   "showcaseSummary": "车载手机 · 多分支场景 · 赛车小游戏 · 后视镜语音菜单",
-  "releaseSummary": "点击车内右侧打开手机，选择互动分支。赛车游戏要在目标亮起时点按。点击挡风玻璃上方的车内后视镜打开语音菜单。"
+  "releaseSummary": "点击车内右侧打开手机，选择互动分支。赛车游戏要在目标亮起时点按。点击挡风玻璃上方的车内后视镜打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "ce3041941e24a527f6fbec17f209f44809c1428badecff9f09b319eb2929cda9",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 65,
+      "toggleTimer": 17,
+      "interruptibleToggle": 17,
+      "singleReturn": 72,
+      "menuReopen": 1,
+      "standbyUnlock": 56,
+      "sceneHits": 52,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "singlePostReturn": 1,
+      "panelPress": 4,
+      "stowDuringClip": 1,
+      "guardedBoxes": 12,
+      "modalBoxes": 25,
+      "initialBoxes": 1,
+      "coldBoxes": 69,
+      "inputMaps": 56,
+      "autoMouth": 1
+    }
+  }
 }

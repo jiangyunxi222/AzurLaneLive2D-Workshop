@@ -401,6 +401,47 @@
     "expyun2",
     "expyun3"
   ],
-  "showcaseSummary": "泳池原场景进出 · 两处原短点与横拖过线 · 游泳圈啾啾原声菜单",
-  "releaseSummary": "点左侧泳圈上的小啾啾打开原声菜单。保留原场景进出、两处短点和右侧横拖触发。"
+  "showcaseSummary": "泳池场景往返 · 点按互动 · 游泳圈啾啾语音菜单",
+  "releaseSummary": "点按场景入口进出泳池，单击右侧动作触框触发互动。点击左侧泳圈上的小啾啾打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "3ac1de8c73a86f8973306a3f0ca880169286e899b7db63476fbe8a4fa75cd11f",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag3": "ex_tap_TouchDrag3"
+    },
+    "changes": {
+      "duplicateRelease": 1,
+      "singleReturn": 41,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 6,
+      "sceneHits": 2,
+      "holdClick": 2,
+      "modalBoxes": 41,
+      "initialBoxes": 2,
+      "coldBoxes": 8,
+      "inputMaps": 6
+    }
+  }
 }

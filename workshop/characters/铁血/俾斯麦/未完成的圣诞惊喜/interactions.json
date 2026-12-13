@@ -750,5 +750,51 @@
     }
   ],
   "showcaseSummary": "圣诞圆盘分档 · 三条隐藏分支 · 原声菜单",
-  "releaseSummary": "点开左侧圆盘开关，沿圆周转动并松手选档，关闭圆盘后点按对应入口。保留两处到位后触发的下拉。右侧黄色玩偶打开 AzurLane 原声菜单。"
+  "releaseSummary": "打开左侧圆盘，沿圆周转动并松手选档。关闭圆盘后单击对应入口，另有两处单击动作。点击右侧黄色玩偶打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "df0322f335285033855b9822cabcf7637268a27402ca1d2c6fd0774284ad7479",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchIdle2": "ex_tap_TouchIdle2",
+      "TouchIdle3": "ex_tap_TouchIdle3"
+    },
+    "changes": {
+      "shortStroke": 2,
+      "duplicateRelease": 2,
+      "interruptibleToggle": 46,
+      "singleReturn": 29,
+      "parameterTargets": 9,
+      "menuReopen": 1,
+      "standbyUnlock": 12,
+      "singlePostReturn": 4,
+      "holdClick": 2,
+      "guardedBoxes": 3,
+      "modalBoxes": 36,
+      "initialBoxes": 2,
+      "reverseSlider": 2,
+      "coldBoxes": 17,
+      "inputMaps": 12
+    }
+  }
 }

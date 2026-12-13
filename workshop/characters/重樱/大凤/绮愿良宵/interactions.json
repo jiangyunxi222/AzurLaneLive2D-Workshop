@@ -1008,5 +1008,43 @@
     "fenshangxuanzhuang"
   ],
   "showcaseSummary": "原台球桌与照片分支 · 35 条源规则 · 酒杯原声菜单",
-  "releaseSummary": "保留台球计时、五个原判定区间、照片分支及原位连续拖动。点击台球桌左上方的酒杯可打开 AzurLane 原声菜单。"
+  "releaseSummary": "保留台球计时、五个原判定区间、照片分支及原位连续拖动。点击台球桌左上方的酒杯可打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "2baf961a03da22101622a518ff6ddfb80a3f72acac678ef40390603999d885ec",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 62,
+      "singleReturn": 53,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 30,
+      "sceneHits": 29,
+      "modalBoxes": 24,
+      "initialBoxes": 2,
+      "coldBoxes": 11,
+      "inputMaps": 30
+    }
+  }
 }

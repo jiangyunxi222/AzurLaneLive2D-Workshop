@@ -406,8 +406,8 @@
     ]
   },
   "acceptancePaths": [],
-  "showcaseSummary": "HX 原模型与动作 · 青瓷花瓶语音菜单 · 两套待机",
-  "releaseSummary": "柜顶青瓷花瓶打开 AzurLane 菜单。按原 HX 规则，原特殊触框与身体触框共用闲聊和普通触摸，保留原道具拖动与两套待机。",
+  "showcaseSummary": "HX · 青瓷花瓶语音菜单 · 两套待机",
+  "releaseSummary": "点击脚部触框切换场景，点击返回触框回到主场景。点击柜顶的青瓷花瓶打开语音菜单。HX 版保留独立模型和触摸语音。",
   "dialoguePools": {
     "body": [
       "main_1",
@@ -432,5 +432,60 @@
       "login",
       "mission_complete"
     ]
+  },
+  "viewerEx": {
+    "wpkSha256": "8bdf46fb9f2677b343221216e245cf83558e0838c49e152f7dd09cee675e4fe6",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchIdle": "scene_client_04",
+      "TouchIdle1": "scene_client_05"
+    },
+    "changes": {
+      "dragSample20ms": 1,
+      "duplicateRelease": 2,
+      "duplicateTap": 1,
+      "fullStroke": 2,
+      "toggleTimer": 4,
+      "interruptibleToggle": 4,
+      "singleReturn": 24,
+      "menuReopen": 1,
+      "subtract": 2,
+      "continuousHold": 2,
+      "noDragTween": 2,
+      "immediateRelease": 2,
+      "backgroundTap": 1,
+      "rearmDrag": 2,
+      "holdFallback": 1,
+      "framing": 1,
+      "clockEventsRemoved": 65,
+      "menuOrder": 1,
+      "returnOnClip": 7,
+      "holdClick": 2,
+      "shoeScene": 1,
+      "modalBoxes": 19,
+      "initialBoxes": 1,
+      "coldBoxes": 10,
+      "inputMaps": 4
+    }
   }
 }

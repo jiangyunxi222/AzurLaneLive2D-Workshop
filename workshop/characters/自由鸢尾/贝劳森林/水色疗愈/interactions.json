@@ -846,5 +846,50 @@
     "effect"
   ],
   "showcaseSummary": "水疗分支 · 两处双轴拖动 · 原始累积进度 · 原声菜单",
-  "releaseSummary": "点击原触点进入水疗分支，保留不同场景的双轴拖动和复位方式。原进度通过往返拖动累积。主待机点击右侧漂浮托盘上的小杯打开语音菜单。"
+  "releaseSummary": "点击原触点进入水疗分支，保留不同场景的双轴拖动和复位方式。原进度通过往返拖动累积。主待机点击右侧漂浮托盘上的小杯打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "aedd3e5f82360c9b2d73acdd62f3982863c07e69244670038f21e4bbde3ea1b6",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag1": "ex_tap_TouchDrag1"
+    },
+    "changes": {
+      "shortStroke": 3,
+      "interruptibleToggle": 12,
+      "singleReturn": 42,
+      "parameterTargets": 8,
+      "menuReopen": 1,
+      "standbyUnlock": 28,
+      "sceneHits": 11,
+      "singlePostReturn": 2,
+      "holdClick": 1,
+      "guardedBoxes": 2,
+      "modalBoxes": 35,
+      "initialBoxes": 2,
+      "coldBoxes": 6,
+      "inputMaps": 28,
+      "cameraBlink": 1
+    }
+  }
 }

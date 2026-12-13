@@ -376,6 +376,49 @@
     "TouchDrag2": "xiongdai4",
     "TouchDrag3": "zuotuishi"
   },
-  "showcaseSummary": "三处上拉停留 · 原登场与水下待机 · 原声菜单",
-  "releaseSummary": "沿三处原触框向上拖动并短暂停留，触发各自原动作。右侧拱门底下的白色石块打开 AzurLane 原声菜单。"
+  "showcaseSummary": "三处单击动作 · 水下待机 · 原声菜单",
+  "releaseSummary": "单击三处动作触框即可播放对应动作。点击右侧拱门下的白色石块打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "d788f52242c75e2826b23361e925e6b8bceff6e2333e84d4837942b55c0f9d73",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag1": "ex_tap_TouchDrag1",
+      "TouchDrag2": "ex_tap_TouchDrag2",
+      "TouchDrag3": "ex_tap_TouchDrag3"
+    },
+    "changes": {
+      "shortStroke": 3,
+      "duplicateRelease": 3,
+      "singleReturn": 26,
+      "menuReopen": 1,
+      "openingBorders": 4,
+      "openingHits": 1,
+      "holdClick": 3,
+      "modalBoxes": 29,
+      "initialBoxes": 2,
+      "coldBoxes": 7,
+      "inputMaps": 2
+    }
+  }
 }
