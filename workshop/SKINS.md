@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 157 · WPK 已发布但未上架 114
+Steam 创意工坊 · 已上架 158 · WPK 已发布但未上架 113
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -167,7 +167,7 @@ Steam 创意工坊 · 已上架 157 · WPK 已发布但未上架 114
 | 克莱蒙梭 | 金日煦风 | 905021 | `kelaimengsuo_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E5%85%8B%E8%8E%B1%E8%92%99%E6%A2%AD/%E9%87%91%E6%97%A5%E7%85%A6%E9%A3%8E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971163) |
 | 恶毒 | 秘密基地的Mercredi | 901112 | `edu_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E7%A7%98%E5%AF%86%E5%9F%BA%E5%9C%B0%E7%9A%84Mercredi/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971554) |
 | 恶毒 | 秘密基地的Mercredi（HX版） | 901112 | `edu_3_hx` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E7%A7%98%E5%AF%86%E5%9F%BA%E5%9C%B0%E7%9A%84Mercredi/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3851752218) |
-| 恶毒 | 懒懒的白兔 | 901113 | `edu_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E6%87%92%E6%87%92%E7%9A%84%E7%99%BD%E5%85%94/release.json) | 未上架 |
+| 恶毒 | 懒懒的白兔 | 901113 | `edu_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%81%B6%E6%AF%92/%E6%87%92%E6%87%92%E7%9A%84%E7%99%BD%E5%85%94/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855346269) |
 | 拉·加利索尼埃 | 春晓醉梦 | 902012 | `jialisuoniye_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%8B%89%C2%B7%E5%8A%A0%E5%88%A9%E7%B4%A2%E5%B0%BC%E5%9F%83/%E6%98%A5%E6%99%93%E9%86%89%E6%A2%A6/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852392350) |
 | 拉·加利索尼埃 | 黑猫与南瓜之夜 | 902013 | `jialisuoniye_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%8B%89%C2%B7%E5%8A%A0%E5%88%A9%E7%B4%A2%E5%B0%BC%E5%9F%83/%E9%BB%91%E7%8C%AB%E4%B8%8E%E5%8D%97%E7%93%9C%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3854844203) |
 | 拉·加利索尼埃 | 黑猫与南瓜之夜（HX版） | 902013 | `jialisuoniye_3_hx` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%8B%89%C2%B7%E5%8A%A0%E5%88%A9%E7%B4%A2%E5%B0%BC%E5%9F%83/%E9%BB%91%E7%8C%AB%E4%B8%8E%E5%8D%97%E7%93%9C%E4%B9%8B%E5%A4%9C/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855339966) |
