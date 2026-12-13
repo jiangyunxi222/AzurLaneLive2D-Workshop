@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 161 · WPK 已发布但未上架 110
+Steam 创意工坊 · 已上架 162 · WPK 已发布但未上架 109
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -65,7 +65,7 @@ Steam 创意工坊 · 已上架 161 · WPK 已发布但未上架 110
 | 本宁顿 | 全速！盛夏逐光企划 | 107201 | `benningdun_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E6%9C%AC%E5%AE%81%E9%A1%BF/%E5%85%A8%E9%80%9F%EF%BC%81%E7%9B%9B%E5%A4%8F%E9%80%90%E5%85%89%E4%BC%81%E5%88%92/release.json) | 未上架 |
 | 企业 | Wind Catcher | 107066 | `qiye_7` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/Wind%20Catcher/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853293778) |
 | 企业 | Wind Catcher（HX版） | 107066 | `qiye_7_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/Wind%20Catcher/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855337647) |
-| 企业 | 天际的潜水者 | 137060 | `qiye_9` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85/release.json) | 未上架 |
+| 企业 | 天际的潜水者 | 137060 | `qiye_9` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E5%A4%A9%E9%99%85%E7%9A%84%E6%BD%9C%E6%B0%B4%E8%80%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855590661) |
 | 企业 | 雨霁于心晴之时 | 137061 | `qiye_10` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E4%BC%81%E4%B8%9A/%E9%9B%A8%E9%9C%81%E4%BA%8E%E5%BF%83%E6%99%B4%E4%B9%8B%E6%97%B6/release.json) | 未上架 |
 | 克利夫兰 | 骑士之夜 | 102092 | `kelifulan_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E9%AA%91%E5%A3%AB%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849892119) |
 | 克利夫兰 | 休息室的意外邂逅？ | 102097 | `kelifulan_8` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E5%85%8B%E5%88%A9%E5%A4%AB%E5%85%B0/%E4%BC%91%E6%81%AF%E5%AE%A4%E7%9A%84%E6%84%8F%E5%A4%96%E9%82%82%E9%80%85%EF%BC%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150639) |
