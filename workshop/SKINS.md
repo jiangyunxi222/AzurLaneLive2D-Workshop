@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 158 · WPK 已发布但未上架 113
+Steam 创意工坊 · 已上架 161 · WPK 已发布但未上架 110
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -37,10 +37,10 @@ Steam 创意工坊 · 已上架 158 · WPK 已发布但未上架 113
 | --- | --- | --- | --- | --- | --- |
 | 喀琅施塔得 | 突击行动开始！ | 718011 | `kalangshitade_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%96%80%E7%90%85%E6%96%BD%E5%A1%94%E5%BE%97/%E7%AA%81%E5%87%BB%E8%A1%8C%E5%8A%A8%E5%BC%80%E5%A7%8B%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852894912) |
 | 基洛夫 | 疾速截击 | 702042 | `jiluofu_3` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%9F%BA%E6%B4%9B%E5%A4%AB/%E7%96%BE%E9%80%9F%E6%88%AA%E5%87%BB/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847839147) |
-| 威严 | 囚牢里的危险兔 | 701021 | `weiyan_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E5%9B%9A%E7%89%A2%E9%87%8C%E7%9A%84%E5%8D%B1%E9%99%A9%E5%85%94/release.json) | 未上架 |
+| 威严 | 囚牢里的危险兔 | 701021 | `weiyan_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E5%9B%9A%E7%89%A2%E9%87%8C%E7%9A%84%E5%8D%B1%E9%99%A9%E5%85%94/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855347771) |
 | 威严 | 突袭！暗黑基地！ | 701023 | `weiyan_4` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E7%AA%81%E8%A2%AD%EF%BC%81%E6%9A%97%E9%BB%91%E5%9F%BA%E5%9C%B0%EF%BC%81/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855339445) |
 | 威严 | 突袭！暗黑基地！（HX版） | 701023 | `weiyan_4_hx` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E7%AA%81%E8%A2%AD%EF%BC%81%E6%9A%97%E9%BB%91%E5%9F%BA%E5%9C%B0%EF%BC%81/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855339587) |
-| 威严 | 野兔和蒸汽房 | 701025 | `weiyan_6` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E9%87%8E%E5%85%94%E5%92%8C%E8%92%B8%E6%B1%BD%E6%88%BF/release.json) | 未上架 |
+| 威严 | 野兔和蒸汽房 | 701025 | `weiyan_6` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%A8%81%E4%B8%A5/%E9%87%8E%E5%85%94%E5%92%8C%E8%92%B8%E6%B1%BD%E6%88%BF/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855347858) |
 | 库尔斯克 | 雾中雪狼 | 703021 | `kuersike_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B/%E9%9B%BE%E4%B8%AD%E9%9B%AA%E7%8B%BC/release.json) | 未上架 |
 | 纳希莫夫海军上将 | 聚光灯下的初体验 | 799021 | `naximofu_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E7%BA%B3%E5%B8%8C%E8%8E%AB%E5%A4%AB%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E8%81%9A%E5%85%89%E7%81%AF%E4%B8%8B%E7%9A%84%E5%88%9D%E4%BD%93%E9%AA%8C/release.json) | 未上架 |
 | 苏维埃同盟 | 天幕危机 | 705021 | `suweiaitongmeng_2` | [已发布](characters/%E5%8C%97%E6%96%B9%E8%81%94%E5%90%88/%E8%8B%8F%E7%BB%B4%E5%9F%83%E5%90%8C%E7%9B%9F/%E5%A4%A9%E5%B9%95%E5%8D%B1%E6%9C%BA/release.json) | 未上架 |
@@ -277,7 +277,7 @@ Steam 创意工坊 · 已上架 158 · WPK 已发布但未上架 113
 | Z13 | 战略性约会进行时  | 401131 | `z13_2` | [已发布](characters/%E9%93%81%E8%A1%80/Z13/%E6%88%98%E7%95%A5%E6%80%A7%E7%BA%A6%E4%BC%9A%E8%BF%9B%E8%A1%8C%E6%97%B6/release.json) | 未上架 |
 | Z23 | 默认衣装 | 401230 | `Z23` | [已发布](characters/%E9%93%81%E8%A1%80/Z23/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855338995) |
 | Z23 | 默认衣装（HX版） | 401230 | `z23_hx` | [已发布](characters/%E9%93%81%E8%A1%80/Z23/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855339056) |
-| Z46 | 夏之初体验 | 401461 | `Z46_2` | [已发布](characters/%E9%93%81%E8%A1%80/Z46/%E5%A4%8F%E4%B9%8B%E5%88%9D%E4%BD%93%E9%AA%8C/release.json) | 未上架 |
+| Z46 | 夏之初体验 | 401461 | `Z46_2` | [已发布](characters/%E9%93%81%E8%A1%80/Z46/%E5%A4%8F%E4%B9%8B%E5%88%9D%E4%BD%93%E9%AA%8C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855347664) |
 | Z46 | 少女的借物竞赛 | 401462 | `Z46_3` | [已发布](characters/%E9%93%81%E8%A1%80/Z46/%E5%B0%91%E5%A5%B3%E7%9A%84%E5%80%9F%E7%89%A9%E7%AB%9E%E8%B5%9B/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855339143) |
 | Z46 | 未知的闪亮舞台 | 401463 | `z46_4` | [已发布](characters/%E9%93%81%E8%A1%80/Z46/%E6%9C%AA%E7%9F%A5%E7%9A%84%E9%97%AA%E4%BA%AE%E8%88%9E%E5%8F%B0/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853294575) |
 | 乌尔里希·冯·胡滕 | Mädchen Trümmer | 405031 | `wuerlixi_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E4%B9%8C%E5%B0%94%E9%87%8C%E5%B8%8C%C2%B7%E5%86%AF%C2%B7%E8%83%A1%E6%BB%95/M%C3%A4dchen%20Tr%C3%BCmmer/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853293883) |
