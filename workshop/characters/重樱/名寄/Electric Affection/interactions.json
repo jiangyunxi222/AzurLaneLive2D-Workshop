@@ -1487,5 +1487,50 @@
     },
     "event": "OnAnimEvent",
     "unityBundleSha256": "56b9699e876616bd9daf2a295d40ab1b3da66359fa42f7859506ed0b9bd5b39f"
+  },
+  "viewerEx": {
+    "wpkSha256": "7b583c315f2909d6ae8ef011b8a90b1e14b89278da270e4d5f9f6bbf008a0ea9",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "interruptibleToggle": 8,
+      "singleReturn": 63,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 93,
+      "sceneHits": 37,
+      "standbyBorders": 1,
+      "standbyVariants": 3,
+      "guardedBoxes": 5,
+      "modalBoxes": 26,
+      "initialBoxes": 2,
+      "reverseSlider": 3,
+      "coldBoxes": 10,
+      "inputMaps": 93,
+      "seedSwitch": 1,
+      "transitionRevision": 1,
+      "ambientFlow": 5
+    }
   }
 }

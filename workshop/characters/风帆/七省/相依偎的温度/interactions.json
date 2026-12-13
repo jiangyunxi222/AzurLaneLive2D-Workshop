@@ -669,5 +669,47 @@
     "saveScene": "https://github.com/AzurLaneTools/AzurLaneLuaScripts/blob/16308ab6bf815bdf746da9c3ee4e43021d2fab17/CN/view/ship/live2d.lua#L849-L878"
   },
   "showcaseSummary": "窗边主待机 · 八个原待机场景 · 分档拖动与点按切换",
-  "releaseSummary": "保留原场景入口、返回和分档拖动。点击左下方黄色花朵打开 AzurLane 原声菜单。"
+  "releaseSummary": "保留原场景入口、返回和分档拖动。点击左下方黄色花朵打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "fb8132bed1c2b0fc355be2185fa872e0b685ff388f3aca4bdbec2a21ecd5b49a",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 2,
+      "toggleTimer": 4,
+      "interruptibleToggle": 4,
+      "singleReturn": 44,
+      "parameterTargets": 44,
+      "menuReopen": 1,
+      "standbyUnlock": 24,
+      "initialBoxes": 2,
+      "reverseSlider": 1,
+      "coldBoxes": 11,
+      "inputMaps": 24,
+      "transitionRevision": 1,
+      "cameraMatch": 6,
+      "positionMatch": 5
+    }
+  }
 }

@@ -1968,8 +1968,8 @@
       ]
     }
   ],
-  "showcaseSummary": "自由落体原场景 · 手机分支 · 双侧拖动和长按",
-  "releaseSummary": "保留空中原场景、手机选项、气球和双侧手势。画面右上方浅色发梢打开 AzurLane 原声菜单。",
+  "showcaseSummary": "自由落体 · 手机分支 · 双侧点按互动",
+  "releaseSummary": "点按手机选项、气球和两侧的互动区域。点击画面右上方浅色发梢打开语音菜单。",
   "dialoguePools": {
     "body": [
       "main_1",
@@ -2119,5 +2119,56 @@
       }
     ],
     "nativeBankMatch": null
+  },
+  "viewerEx": {
+    "wpkSha256": "cc95cbf056f1d5aef45128b4bf6b2e52762719017283f0ef6b86e9c33c344cf2",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag9": "scene_client_62",
+      "TouchDrag10": "scene_client_63",
+      "TouchDrag7": "ex_tap_TouchDrag7",
+      "TouchDrag8": "ex_tap_TouchDrag8"
+    },
+    "changes": {
+      "shortStroke": 2,
+      "interruptibleToggle": 13,
+      "singleReturn": 77,
+      "meshTargets": 178,
+      "menuReopen": 1,
+      "standbyUnlock": 93,
+      "singlePostReturn": 2,
+      "pressClick": 2,
+      "holdClick": 2,
+      "panelCooldown": 12,
+      "panelPress": 6,
+      "guardedBoxes": 18,
+      "modalBoxes": 81,
+      "initialBoxes": 2,
+      "coldBoxes": 10,
+      "inputMaps": 93,
+      "seedSwitch": 1
+    }
   }
 }

@@ -736,5 +736,47 @@
     }
   ],
   "showcaseSummary": "原场景分支 · 两处道具拖动 · 粉色小瓶语音菜单",
-  "releaseSummary": "点按主场景躺椅边上的粉色小瓶打开 AzurLane 菜单。"
+  "releaseSummary": "点按主场景躺椅边上的粉色小瓶打开 AzurLane 菜单。",
+  "viewerEx": {
+    "wpkSha256": "6874e6554c1c06a94947925eeab4cc4d080dc8eb545eba08d491a54a46008052",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "release100ms": 1,
+      "singleReturn": 32,
+      "menuReopen": 1,
+      "sceneHits": 18,
+      "menuOrder": 1,
+      "menuAdded": 4,
+      "menuRecordings": 1,
+      "standbyBorders": 4,
+      "standbyVariants": 2,
+      "modalBoxes": 18,
+      "initialBoxes": 1,
+      "coldBoxes": 5,
+      "inputMaps": 22
+    }
+  }
 }

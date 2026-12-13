@@ -1020,6 +1020,51 @@
       }
     }
   ],
-  "showcaseSummary": "首次登录 · 舞台五档互动 · 道具拖动 · 12 项语音菜单",
-  "releaseSummary": "点击旋梯进入舞台。横向滑动控制台展开档位，再拨动选择器并点击亮起的入口。点击控制台的啾啾可打开语音菜单。"
+  "showcaseSummary": "首次登录 · 舞台五档互动 · 道具拖动 · 22 项语音菜单",
+  "releaseSummary": "点击旋梯进入舞台。横向滑动控制台展开档位，再拨动选择器并点击亮起的入口。点击控制台的啾啾可打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "4325ec71c24be2840632880b0da8039c6e4e7401e1d7c63a5b491012731d353a",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊四",
+      "闲聊五",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 7,
+      "interruptibleToggle": 24,
+      "singleReturn": 27,
+      "menuReopen": 1,
+      "loopSelfEdge": 7,
+      "sceneHits": 12,
+      "menuOrder": 1,
+      "menuAdded": 10,
+      "menuRecordings": 7,
+      "guardedBoxes": 5,
+      "modalBoxes": 20,
+      "initialBoxes": 1,
+      "reverseSlider": 13,
+      "coldBoxes": 11,
+      "inputMaps": 14
+    }
+  }
 }

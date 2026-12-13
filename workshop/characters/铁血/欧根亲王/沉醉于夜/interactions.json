@@ -340,13 +340,55 @@
   "controllerSceneWitnesses": {
     "TouchDrag": "ArtMesh419"
   },
-  "showcaseSummary": "夜景吧台 · 酒杯上拉停留 · 花饰原声菜单",
-  "releaseSummary": "在原酒杯触框向上拖动，在原阈值内累计半秒以上触发原动作。点击左侧吧台的花饰打开 AzurLane 原声菜单。",
+  "showcaseSummary": "夜景吧台 · 点击酒杯 · 花饰语音菜单",
+  "releaseSummary": "单击酒杯触发互动。点击左侧吧台的花饰打开语音菜单。",
   "timingCarrier": "lquncji",
   "timingPeriodMs": 1500,
   "timingVariables": {
     "contact": "ougen_night_contact",
     "dwell": "ougen_night_dwell",
     "busy": "ougen_night_busy"
+  },
+  "viewerEx": {
+    "wpkSha256": "07884f3408b9e3c7d5c5718f3027b5f40f4aeb7469e1faa2932350808b3bb182",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag": "ex_tap_TouchDrag"
+    },
+    "changes": {
+      "duplicateRelease": 1,
+      "parameterTargets": 23,
+      "singleReturn": 22,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "directFollow": 1,
+      "clockEventsRemoved": 44,
+      "singlePostReturn": 1,
+      "holdClick": 1,
+      "modalBoxes": 24,
+      "initialBoxes": 2,
+      "coldBoxes": 5,
+      "inputMaps": 3
+    }
   }
 }

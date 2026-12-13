@@ -1476,5 +1476,56 @@
   },
   "extraActions": [],
   "showcaseSummary": "十三种原待机 · 原点按、切场和镜头横拖 · 烛台原声菜单",
-  "releaseSummary": "保留原场景分支、开关、动作联动和横向镜头拖动。回主待机时过场黑幕退场，点右上方烛台可打开 AzurLane 原声菜单。"
+  "releaseSummary": "保留原场景分支、开关、动作联动和横向镜头拖动。回主待机时过场黑幕退场，点右上方烛台可打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "ea283cb9653fb99bf5d41b5a6c108429d206044d4a37a161a0342874c4fdf89f",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag6": "scene_client_35",
+      "TouchDrag7": "scene_client_36",
+      "TouchDrag19": "scene_client_37"
+    },
+    "changes": {
+      "duplicatePress": 3,
+      "duplicateRelease": 1,
+      "duplicateTap": 12,
+      "toggleTimer": 46,
+      "interruptibleToggle": 46,
+      "parameterTargets": 51,
+      "singleReturn": 29,
+      "menuReopen": 1,
+      "meshTargets": 2,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 39,
+      "clockEventsRemoved": 45,
+      "menuOrder": 1,
+      "singlePostReturn": 22,
+      "pressClick": 3,
+      "modalBoxes": 48,
+      "initialBoxes": 2,
+      "coldBoxes": 20,
+      "inputMaps": 39
+    }
+  }
 }

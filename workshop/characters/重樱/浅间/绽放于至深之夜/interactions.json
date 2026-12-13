@@ -1151,5 +1151,46 @@
     }
   },
   "showcaseSummary": "十一种原待机 · 茶壶分支与三路水流 · 方灯原声菜单",
-  "releaseSummary": "保留原茶壶、手鞠、点按场景和三路水流联动。登录回待机后原夜景可见，点左上方的方灯打开 AzurLane 原声菜单。"
+  "releaseSummary": "保留原茶壶、手鞠、点按场景和三路水流联动。登录回待机后原夜景可见，点左上方的方灯打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "a51f89a8b15e6cbafdd9068f3ae100c55543100fcc52653afdcf4588fb4aecc2",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag10": "scene_client_17"
+    },
+    "changes": {
+      "duplicatePress": 1,
+      "singleReturn": 58,
+      "parameterTargets": 58,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "standbyUnlock": 33,
+      "menuOrder": 1,
+      "pressClick": 1,
+      "initialBoxes": 2,
+      "coldBoxes": 9,
+      "inputMaps": 33
+    }
+  }
 }

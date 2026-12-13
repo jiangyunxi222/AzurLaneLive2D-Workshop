@@ -383,6 +383,51 @@
     "dwell": "vanguard_dwell",
     "busy": "vanguard_busy"
   },
-  "showcaseSummary": "花房红椅 · 裙摆下拉停留 · 画框原声菜单",
-  "releaseSummary": "向下拖动原裙摆触区，超过四分之三行程后累计停留半秒触发原动作。点击右侧天空画框的上沿打开 AzurLane 原声菜单。"
+  "showcaseSummary": "花房红椅 · 点击裙摆 · 画框语音菜单",
+  "releaseSummary": "单击裙摆触发互动。点击右侧天空画框上沿打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "4bda155f402278c3a9ad1d5cf62231213ff85d616a15a0abb0141c0bab1d494a",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "闲聊五",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag": "ex_tap_TouchDrag"
+    },
+    "changes": {
+      "duplicateRelease": 1,
+      "parameterTargets": 27,
+      "singleReturn": 26,
+      "menuReopen": 1,
+      "loopSelfEdge": 2,
+      "controllerName": 1,
+      "directFollow": 1,
+      "clockEventsRemoved": 44,
+      "singlePostReturn": 1,
+      "holdClick": 1,
+      "modalBoxes": 28,
+      "initialBoxes": 2,
+      "coldBoxes": 5,
+      "inputMaps": 3
+    }
+  }
 }

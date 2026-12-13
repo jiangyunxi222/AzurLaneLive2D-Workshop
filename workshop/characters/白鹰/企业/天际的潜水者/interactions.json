@@ -273,6 +273,49 @@
       ]
     }
   ],
-  "showcaseSummary": "首次登录 · 4 处原始拖动 · 10 项语音菜单",
-  "releaseSummary": "首次导入会播放登录动作。保留四处原始拖动与角色触控。点击右侧啾啾的潜水镜可打开语音菜单。"
+  "showcaseSummary": "首次登录 · 点按与拖动 · 19 项语音菜单",
+  "releaseSummary": "首次导入会播放登录动作。保留点按、拖动与角色触控。点击右侧啾啾的潜水镜可打开语音菜单。",
+  "viewerEx": {
+    "wpkSha256": "de7b20c1cf7e05075a0591bd0b809867275435e6dfa8fa71e7239be411a20b04",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {
+      "TouchDrag3": "ex_tap_TouchDrag3",
+      "TouchDrag4": "ex_tap_TouchDrag4"
+    },
+    "changes": {
+      "release100ms": 2,
+      "duplicateRelease": 2,
+      "singleReturn": 15,
+      "menuReopen": 1,
+      "loopSelfEdge": 1,
+      "menuOrder": 1,
+      "menuAdded": 9,
+      "menuRecordings": 7,
+      "holdClick": 2,
+      "modalBoxes": 20,
+      "initialBoxes": 1,
+      "coldBoxes": 8,
+      "inputMaps": 2
+    }
+  }
 }

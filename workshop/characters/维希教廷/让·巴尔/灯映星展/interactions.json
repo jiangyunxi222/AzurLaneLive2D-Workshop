@@ -766,5 +766,45 @@
     "source": "CN Unity OnAnimEvent"
   },
   "showcaseSummary": "灯下主待机 · 七个待机场景 · 五处月亮入口",
-  "releaseSummary": "点亮纸灯笼后可选择五处月亮进入分支。主待机右上方的小纸灯笼打开 AzurLane 原声菜单。"
+  "releaseSummary": "点亮纸灯笼后可选择五处月亮进入分支。主待机右上方的小纸灯笼打开 AzurLane 原声菜单。",
+  "viewerEx": {
+    "wpkSha256": "341920c9c18339b277ec22f3ed4d42e0700c24203844aea565be6a4d81f3ab96",
+    "voiceMenu": [
+      "登录",
+      "任务提醒",
+      "任务完成",
+      "邮件提醒",
+      "回港",
+      "誓约",
+      "委托完成",
+      "闲聊一",
+      "闲聊二",
+      "闲聊三",
+      "触摸",
+      "摸头",
+      "特殊触摸",
+      "获得皮肤",
+      "查看详情",
+      "好感度·爱",
+      "出击",
+      "战斗失败",
+      "技能",
+      "MVP"
+    ],
+    "clickBindings": {},
+    "changes": {
+      "duplicateTap": 5,
+      "singleReturn": 35,
+      "menuReopen": 1,
+      "standbyUnlock": 21,
+      "nativeClick": 5,
+      "guardedBoxes": 5,
+      "initialBoxes": 2,
+      "coldBoxes": 10,
+      "inputMaps": 21,
+      "autoMouth": 1,
+      "transitionRevision": 1,
+      "ambientFlow": 16
+    }
+  }
 }
