@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 162 · WPK 已发布但未上架 109
+Steam 创意工坊 · 已上架 163 · WPK 已发布但未上架 108
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -106,7 +106,7 @@ Steam 创意工坊 · 已上架 162 · WPK 已发布但未上架 109
 | 火奴鲁鲁 | 盛夏的「灾难」 | 102122 | `huonululu_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E7%9B%9B%E5%A4%8F%E7%9A%84%E3%80%8C%E7%81%BE%E9%9A%BE%E3%80%8D/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850150932) |
 | 火奴鲁鲁 | 两人的夏日祭 | 102124 | `huonululu_5` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%81%AB%E5%A5%B4%E9%B2%81%E9%B2%81/%E4%B8%A4%E4%BA%BA%E7%9A%84%E5%A4%8F%E6%97%A5%E7%A5%AD/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3850149850) |
 | 科本斯 | 心动营养灌输中 | 107251 | `kebensi_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%A7%91%E6%9C%AC%E6%96%AF/%E5%BF%83%E5%8A%A8%E8%90%A5%E5%85%BB%E7%81%8C%E8%BE%93%E4%B8%AD/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838678) |
-| 约克城II | 交错的温柔时光 | 107102 | `yuekechengII_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%BA%A6%E5%85%8B%E5%9F%8EII/%E4%BA%A4%E9%94%99%E7%9A%84%E6%B8%A9%E6%9F%94%E6%97%B6%E5%85%89/release.json) | 未上架 |
+| 约克城II | 交错的温柔时光 | 107102 | `yuekechengII_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E7%BA%A6%E5%85%8B%E5%9F%8EII/%E4%BA%A4%E9%94%99%E7%9A%84%E6%B8%A9%E6%9F%94%E6%97%B6%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3856536107) |
 | 艾伦·萨姆纳 | Charming Rabbit | 101451 | `ailunsamuna_2` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/Charming%20Rabbit/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849891942) |
 | 艾伦·萨姆纳 | Charming Rabbit（HX版） | 101451 | `ailunsamuna_2_hx` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/Charming%20Rabbit/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849891874) |
 | 艾伦·萨姆纳 | 双面侠盗 | 101452 | `ailunsamuna_3` | [已发布](characters/%E7%99%BD%E9%B9%B0/%E8%89%BE%E4%BC%A6%C2%B7%E8%90%A8%E5%A7%86%E7%BA%B3/%E5%8F%8C%E9%9D%A2%E4%BE%A0%E7%9B%97/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3849891785) |
