@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 163 · WPK 已发布但未上架 108
+Steam 创意工坊 · 已上架 166 · WPK 已发布但未上架 105
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -17,7 +17,7 @@ Steam 创意工坊 · 已上架 163 · WPK 已发布但未上架 108
 | 平海 | 甜蜜嫣红 | 502035 | `pinghai_6` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%B9%B3%E6%B5%B7/%E7%94%9C%E8%9C%9C%E5%AB%A3%E7%BA%A2/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853294470) |
 | 应瑞 | 松戏梅·其上 | 502042 | `yingrui_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BA%94%E7%91%9E/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8A/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853294777) |
 | 建武 | 妆点，只为今夜 | 503011 | `jianwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BB%BA%E6%AD%A6/%E5%A6%86%E7%82%B9%EF%BC%8C%E5%8F%AA%E4%B8%BA%E4%BB%8A%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3851751977) |
-| 彰武 | 一枝春欲放 | 503021 | `zhangwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BD%B0%E6%AD%A6/%E4%B8%80%E6%9E%9D%E6%98%A5%E6%AC%B2%E6%94%BE/release.json) | 未上架 |
+| 彰武 | 一枝春欲放 | 503021 | `zhangwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BD%B0%E6%AD%A6/%E4%B8%80%E6%9E%9D%E6%98%A5%E6%AC%B2%E6%94%BE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3856537502) |
 | 济安 | 异域绮梦 | 502092 | `jian_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E6%B5%8E%E5%AE%89/%E5%BC%82%E5%9F%9F%E7%BB%AE%E6%A2%A6/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838934) |
 | 肇和 | 松戏梅·其下 | 502052 | `zhaohe_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E8%82%87%E5%92%8C/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8B/release.json) | 未上架 |
 | 龙武 | 腾龙新春宴 | 501051 | `longwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E9%BE%99%E6%AD%A6/%E8%85%BE%E9%BE%99%E6%96%B0%E6%98%A5%E5%AE%B4/release.json) | 未上架 |
@@ -145,7 +145,7 @@ Steam 创意工坊 · 已上架 163 · WPK 已发布但未上架 108
 | 特拉法尔加 | 海风与夜语 | 201381 | `telafaerjia_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%89%B9%E6%8B%89%E6%B3%95%E5%B0%94%E5%8A%A0/%E6%B5%B7%E9%A3%8E%E4%B8%8E%E5%A4%9C%E8%AF%AD/release.json) | 未上架 |
 | 独角兽 | 憧憬的约会日 | 206033 | `dujiaoshou_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AC%E8%A7%92%E5%85%BD/%E6%86%A7%E6%86%AC%E7%9A%84%E7%BA%A6%E4%BC%9A%E6%97%A5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855337980) |
 | 独角兽 | 天使的My Night | 206035 | `dujiaoshou_6` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AC%E8%A7%92%E5%85%BD/%E5%A4%A9%E4%BD%BF%E7%9A%84My%20Night/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3851752977) |
-| 狮 | 沙滩的慵懒主宰 | 205161 | `shi_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E6%B2%99%E6%BB%A9%E7%9A%84%E6%85%B5%E6%87%92%E4%B8%BB%E5%AE%B0/release.json) | 未上架 |
+| 狮 | 沙滩的慵懒主宰 | 205161 | `shi_2` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E6%B2%99%E6%BB%A9%E7%9A%84%E6%85%B5%E6%87%92%E4%B8%BB%E5%AE%B0/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3856537322) |
 | 狮 | 夜巷中的诱引者 | 205162 | `shi_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%8B%AE/%E5%A4%9C%E5%B7%B7%E4%B8%AD%E7%9A%84%E8%AF%B1%E5%BC%95%E8%80%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848970947) |
 | 百眼巨人 | 特训中的威严之人 | 206023 | `baiyanjuren_4` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%99%BE%E7%9C%BC%E5%B7%A8%E4%BA%BA/%E7%89%B9%E8%AE%AD%E4%B8%AD%E7%9A%84%E5%A8%81%E4%B8%A5%E4%B9%8B%E4%BA%BA/release.json) | 未上架 |
 | 皇家方舟 | 晚会的守护者 | 207022 | `huangjiafangzhou_3` | [已发布](characters/%E7%9A%87%E5%AE%B6/%E7%9A%87%E5%AE%B6%E6%96%B9%E8%88%9F/%E6%99%9A%E4%BC%9A%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3848971486) |
@@ -326,7 +326,7 @@ Steam 创意工坊 · 已上架 163 · WPK 已发布但未上架 108
 
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
-| Merkuriy | 天使降临之日 | 9600171 | `shuixinghao_2` | [已发布](characters/%E9%A3%8E%E5%B8%86/Merkuriy/%E5%A4%A9%E4%BD%BF%E9%99%8D%E4%B8%B4%E4%B9%8B%E6%97%A5/release.json) | 未上架 |
+| Merkuriy | 天使降临之日 | 9600171 | `shuixinghao_2` | [已发布](characters/%E9%A3%8E%E5%B8%86/Merkuriy/%E5%A4%A9%E4%BD%BF%E9%99%8D%E4%B8%B4%E4%B9%8B%E6%97%A5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3856537205) |
 | Selimiye | 自投罗网的预言家？ | 9600191 | `sailimiye_2` | [已发布](characters/%E9%A3%8E%E5%B8%86/Selimiye/%E8%87%AA%E6%8A%95%E7%BD%97%E7%BD%91%E7%9A%84%E9%A2%84%E8%A8%80%E5%AE%B6%EF%BC%9F/release.json) | 未上架 |
 | 七省 | 相依偎的温度 | 1102011 | `qisheng_2` | [已发布](characters/%E9%A3%8E%E5%B8%86/%E4%B8%83%E7%9C%81/%E7%9B%B8%E4%BE%9D%E5%81%8E%E7%9A%84%E6%B8%A9%E5%BA%A6/release.json) | 未上架 |
 | 冈依沙瓦号 | 真我的显影 | 9600072 | `gangyishawa_3` | [已发布](characters/%E9%A3%8E%E5%B8%86/%E5%86%88%E4%BE%9D%E6%B2%99%E7%93%A6%E5%8F%B7/%E7%9C%9F%E6%88%91%E7%9A%84%E6%98%BE%E5%BD%B1/release.json) | 未上架 |
