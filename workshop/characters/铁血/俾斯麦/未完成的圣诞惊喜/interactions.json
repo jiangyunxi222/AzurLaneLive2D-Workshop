@@ -752,7 +752,7 @@
   "showcaseSummary": "圣诞圆盘分档 · 三条隐藏分支 · 原声菜单",
   "releaseSummary": "打开左侧圆盘，沿圆周转动并松手选档。关闭圆盘后单击对应入口，另有两处单击动作。点击右侧黄色玩偶打开语音菜单。",
   "viewerEx": {
-    "wpkSha256": "df0322f335285033855b9822cabcf7637268a27402ca1d2c6fd0774284ad7479",
+    "wpkSha256": "157537d9562a8f1009209b6e579b634a4d183003064dcc56499a607acb5d323b",
     "voiceMenu": [
       "登录",
       "任务提醒",
@@ -795,6 +795,43 @@
       "reverseSlider": 2,
       "coldBoxes": 17,
       "inputMaps": 12
+    },
+    "rotaryRevision": {
+      "date": "2026-12-19",
+      "mesh": "TouchDrag6",
+      "parameter": "touch_drag6",
+      "centersByScene": {
+        "0": [
+          4.95151,
+          3.409039
+        ],
+        "1": [
+          5.846331,
+          4.433026
+        ],
+        "2": [
+          5.846331,
+          4.433026
+        ],
+        "3": [
+          5.020343,
+          3.729036
+        ],
+        "4": [
+          5.020343,
+          3.729036
+        ],
+        "5": [
+          4.95151,
+          3.409039
+        ]
+      },
+      "clockMs": 120,
+      "followMs": 0,
+      "snapMs": 0,
+      "deadRadius": 0.15,
+      "detentStep": 0.5,
+      "releaseSample": true
     }
   }
 }

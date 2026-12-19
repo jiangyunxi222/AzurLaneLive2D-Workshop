@@ -9,19 +9,27 @@
   "release": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/tag/azurlane-405013-workshop",
   "wpk": {
     "url": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405013-workshop/azurlane_405013_Workshop.wpk",
-    "sha256": "df0322f335285033855b9822cabcf7637268a27402ca1d2c6fd0774284ad7479",
-    "bytes": 28011217
+    "sha256": "157537d9562a8f1009209b6e579b634a4d183003064dcc56499a607acb5d323b",
+    "bytes": 28045531
   },
   "authoring": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405013-workshop/authoring.json",
   "sources": "https://github.com/jiangyunxi222/AzurLaneLive2D-Workshop/releases/download/azurlane-405013-workshop/sources.md",
   "verified": [
-    "Live2DViewerEX 本地导入与配置检查"
+    "Live2DViewerEX 配置转换与本地导入校验",
+    "Cubism 轮盘逐角度与松手选档校验",
+    "Live2DViewerEX Windows 接口模拟坐标回放"
   ],
-  "authoringSha256": "4c553fe78bb190b5b78d5de70ef5824ce360826703da209b75570e3660329d81",
+  "authoringSha256": "4feb2c1a2968987be7db16aa675435048fccf27e8da41304bfcf7ac7aab1ef4b",
   "previousVerification": {
-    "sha256": "eaa145405be6e13639d114292aad6a47bd71539e873dd6ece174565072073ed9",
+    "sha256": "df0322f335285033855b9822cabcf7637268a27402ca1d2c6fd0774284ad7479",
     "verified": [
-      "LuvPet Android 模拟器"
-    ]
+      "Live2DViewerEX 本地导入与配置检查"
+    ],
+    "previousVerification": {
+      "sha256": "eaa145405be6e13639d114292aad6a47bd71539e873dd6ece174565072073ed9",
+      "verified": [
+        "LuvPet Android 模拟器"
+      ]
+    }
   }
 }
