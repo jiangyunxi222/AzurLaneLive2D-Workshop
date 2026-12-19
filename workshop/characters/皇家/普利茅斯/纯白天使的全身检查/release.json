@@ -28,5 +28,10 @@
       "桌面 Live2DViewerEX 原生口型与滑条反向位移，LuvPet Windows 同包实拖和水杯时序"
     ]
   },
-  "authoringSha256": "0662b1cf9411c3010ebdc40bc9358d2c5a5804d3563874170ba946aacb5a2877"
+  "authoringSha256": "0662b1cf9411c3010ebdc40bc9358d2c5a5804d3563874170ba946aacb5a2877",
+  "steam": {
+    "id": "3858675474",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858675474",
+    "sourceWpkSha256": "22128de650ea36bfc33054b8c2c624424514a38ddf9e75aa1d6ee45da749f8a7"
+  }
 }
