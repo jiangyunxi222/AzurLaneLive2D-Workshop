@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 222 · WPK 已发布但未上架 49
+Steam 创意工坊 · 已上架 230 · WPK 已发布但未上架 41
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -27,7 +27,7 @@ Steam 创意工坊 · 已上架 222 · WPK 已发布但未上架 49
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
 | 安妮女王复仇号 | 隐秘之拥的呼唤 | 9600121 | `anninvwang_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E5%AE%89%E5%A6%AE%E5%A5%B3%E7%8E%8B%E5%A4%8D%E4%BB%87%E5%8F%B7/%E9%9A%90%E7%A7%98%E4%B9%8B%E6%8B%A5%E7%9A%84%E5%91%BC%E5%94%A4/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847839265) |
-| 玛莉萝丝 | 热气蒸腾的女神 | 10600012 | `maliluosi_3_doa` | [已发布](characters/%E5%85%B6%E4%BB%96/%E7%8E%9B%E8%8E%89%E8%90%9D%E4%B8%9D/%E7%83%AD%E6%B0%94%E8%92%B8%E8%85%BE%E7%9A%84%E5%A5%B3%E7%A5%9E/release.json) | 未上架 |
+| 玛莉萝丝 | 热气蒸腾的女神 | 10600012 | `maliluosi_3_doa` | [已发布](characters/%E5%85%B6%E4%BB%96/%E7%8E%9B%E8%8E%89%E8%90%9D%E4%B8%9D/%E7%83%AD%E6%B0%94%E8%92%B8%E8%85%BE%E7%9A%84%E5%A5%B3%E7%A5%9E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858673921) |
 | 珍珠号 | 魔堡中的堕天使 | 9600141 | `zhenzhuhao_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E7%8F%8D%E7%8F%A0%E5%8F%B7/%E9%AD%94%E5%A0%A1%E4%B8%AD%E7%9A%84%E5%A0%95%E5%A4%A9%E4%BD%BF/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847839388) |
 | 金鹿号 | 古堡中的恐怖淑女 | 9600031 | `jinluhao_2` | [已发布](characters/%E5%85%B6%E4%BB%96/%E9%87%91%E9%B9%BF%E5%8F%B7/%E5%8F%A4%E5%A0%A1%E4%B8%AD%E7%9A%84%E6%81%90%E6%80%96%E6%B7%91%E5%A5%B3/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858662923) |
 
@@ -174,9 +174,9 @@ Steam 创意工坊 · 已上架 222 · WPK 已发布但未上架 49
 | 敦刻尔克 | “甜蜜”夏日 | 904011 | `dunkeerke_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B/%E2%80%9C%E7%94%9C%E8%9C%9C%E2%80%9D%E5%A4%8F%E6%97%A5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3854242788) |
 | 斯特拉斯堡 | 赛场上的电子妖精 | 904021 | `sitelasibao_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%96%AF%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1/%E8%B5%9B%E5%9C%BA%E4%B8%8A%E7%9A%84%E7%94%B5%E5%AD%90%E5%A6%96%E7%B2%BE/release.json) | 未上架 |
 | 斯特拉斯堡 | 赛场上的电子妖精（HX版） | 904021 | `sitelasibao_2_hx` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E6%96%AF%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1/%E8%B5%9B%E5%9C%BA%E4%B8%8A%E7%9A%84%E7%94%B5%E5%AD%90%E5%A6%96%E7%B2%BE/release-hx.json) | 未上架 |
-| 莫加多尔 | 静谧一隅的燥热 | 901071 | `mojiaduoer_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E9%9D%99%E8%B0%A7%E4%B8%80%E9%9A%85%E7%9A%84%E7%87%A5%E7%83%AD/release.json) | 未上架 |
+| 莫加多尔 | 静谧一隅的燥热 | 901071 | `mojiaduoer_2` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E9%9D%99%E8%B0%A7%E4%B8%80%E9%9A%85%E7%9A%84%E7%87%A5%E7%83%AD/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858674627) |
 | 莫加多尔 | 嗅诊的护理天使 | 901072 | `mojiaduoer_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E5%97%85%E8%AF%8A%E7%9A%84%E6%8A%A4%E7%90%86%E5%A4%A9%E4%BD%BF/release.json) | 未上架 |
-| 莫加多尔 | 共坠的渴慕 | 901073 | `mojiaduoer_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E5%85%B1%E5%9D%A0%E7%9A%84%E6%B8%B4%E6%85%95/release.json) | 未上架 |
+| 莫加多尔 | 共坠的渴慕 | 901073 | `mojiaduoer_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%8E%AB%E5%8A%A0%E5%A4%9A%E5%B0%94/%E5%85%B1%E5%9D%A0%E7%9A%84%E6%B8%B4%E6%85%95/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858674794) |
 | 让·巴尔 | 秘密的Après midi | 905012 | `rangbaer_3` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%AE%A9%C2%B7%E5%B7%B4%E5%B0%94/%E7%A7%98%E5%AF%86%E7%9A%84Apr%C3%A8s%20midi/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3854242710) |
 | 让·巴尔 | 舶刀Première neige | 905013 | `rangbaer_4` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%AE%A9%C2%B7%E5%B7%B4%E5%B0%94/%E8%88%B6%E5%88%80Premi%C3%A8re%20neige/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852895087) |
 | 让·巴尔 | 灯映星展 | 905014 | `rangbaer_5` | [已发布](characters/%E7%BB%B4%E5%B8%8C%E6%95%99%E5%BB%B7/%E8%AE%A9%C2%B7%E5%B7%B4%E5%B0%94/%E7%81%AF%E6%98%A0%E6%98%9F%E5%B1%95/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858664953) |
@@ -201,7 +201,7 @@ Steam 创意工坊 · 已上架 222 · WPK 已发布但未上架 49
 | 路易九世 | 微醺的静谧时光 | 899013 | `luyijiushi_4` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E8%B7%AF%E6%98%93%E4%B9%9D%E4%B8%96/%E5%BE%AE%E9%86%BA%E7%9A%84%E9%9D%99%E8%B0%A7%E6%97%B6%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858673669) |
 | 阿尔萨斯 | 盛夏的圣迹 | 805031 | `aersasi_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E7%9B%9B%E5%A4%8F%E7%9A%84%E5%9C%A3%E8%BF%B9/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603192) |
 | 阿尔萨斯 | 圣宵之鬼的微醺 | 805032 | `aersasi_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%98%BF%E5%B0%94%E8%90%A8%E6%96%AF/%E5%9C%A3%E5%AE%B5%E4%B9%8B%E9%AC%BC%E7%9A%84%E5%BE%AE%E9%86%BA/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846603247) |
-| 马塞纳 | 醉甜之泉 | 804011 | `masaina_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%A9%AC%E5%A1%9E%E7%BA%B3/%E9%86%89%E7%94%9C%E4%B9%8B%E6%B3%89/release.json) | 未上架 |
+| 马塞纳 | 醉甜之泉 | 804011 | `masaina_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%A9%AC%E5%A1%9E%E7%BA%B3/%E9%86%89%E7%94%9C%E4%B9%8B%E6%B3%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858674087) |
 | 黎塞留 | 潮风的Fleuron | 805011 | `lisailiu_2` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%BB%8E%E5%A1%9E%E7%95%99/%E6%BD%AE%E9%A3%8E%E7%9A%84Fleuron/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3854242321) |
 | 黎塞留 | 常緑Rêve prophétique | 805012 | `lisailiu_3` | [已发布](characters/%E8%87%AA%E7%94%B1%E9%B8%A2%E5%B0%BE/%E9%BB%8E%E5%A1%9E%E7%95%99/%E5%B8%B8%E7%B7%91R%C3%AAve%20proph%C3%A9tique/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852894276) |
 
@@ -219,7 +219,7 @@ Steam 创意工坊 · 已上架 222 · WPK 已发布但未上架 49
 | 信浓 | 幻梦奇术 | 307084 | `xinnong_5` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E4%BF%A1%E6%B5%93/%E5%B9%BB%E6%A2%A6%E5%A5%87%E6%9C%AF/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858666306) |
 | 信浓 | 相融一梦 | 307085 | `xinnong_6` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E4%BF%A1%E6%B5%93/%E7%9B%B8%E8%9E%8D%E4%B8%80%E6%A2%A6/release.json) | 未上架 |
 | 初月 | 八月恋夏 | 301891 | `chuyue_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%88%9D%E6%9C%88/%E5%85%AB%E6%9C%88%E6%81%8B%E5%A4%8F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858669170) |
-| 名寄 | Electric Affection | 302291 | `mingji_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%8D%E5%AF%84/Electric%20Affection/release.json) | 未上架 |
+| 名寄 | Electric Affection | 302291 | `mingji_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%8D%E5%AF%84/Electric%20Affection/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858674422) |
 | 吹雪 | Music Pixy | 301013 | `chuixue_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%B9%E9%9B%AA/Music%20Pixy/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852394754) |
 | 吾妻 | 细语春霞 | 399041 | `wuqi_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%BE%E5%A6%BB/%E7%BB%86%E8%AF%AD%E6%98%A5%E9%9C%9E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853764783) |
 | 吾妻 | 心向何方的指导课 | 399042 | `wuqi_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%BE%E5%A6%BB/%E5%BF%83%E5%90%91%E4%BD%95%E6%96%B9%E7%9A%84%E6%8C%87%E5%AF%BC%E8%AF%BE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858665781) |
@@ -255,7 +255,7 @@ Steam 创意工坊 · 已上架 222 · WPK 已发布但未上架 49
 | 绫波 | 黯然礼装 | 331051 | `lingbo_10` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%BB%AB%E6%B3%A2/%E9%BB%AF%E7%84%B6%E7%A4%BC%E8%A3%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852893881) |
 | 翔鹤 | 散花舞鹤 | 307051 | `xianghe_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E7%BF%94%E9%B9%A4/%E6%95%A3%E8%8A%B1%E8%88%9E%E9%B9%A4/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852894770) |
 | 能代 | 祭典的秘境? | 302211 | `nengdai_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%83%BD%E4%BB%A3/%E7%A5%AD%E5%85%B8%E7%9A%84%E7%A7%98%E5%A2%83%EF%BC%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3851753568) |
-| 能代 | 阳光·沙滩·假日 | 302216 | `nengdai_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%83%BD%E4%BB%A3/%E9%98%B3%E5%85%89%C2%B7%E6%B2%99%E6%BB%A9%C2%B7%E5%81%87%E6%97%A5/release.json) | 未上架 |
+| 能代 | 阳光·沙滩·假日 | 302216 | `nengdai_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%83%BD%E4%BB%A3/%E9%98%B3%E5%85%89%C2%B7%E6%B2%99%E6%BB%A9%C2%B7%E5%81%87%E6%97%A5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858675023) |
 | 赤城 | 朝凰来仪 | 307014 | `chicheng_5` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%B5%A4%E5%9F%8E/%E6%9C%9D%E5%87%B0%E6%9D%A5%E4%BB%AA/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853293460) |
 | 近江 | 逃脱失败……？ | 305161 | `jinjiang_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E8%BF%91%E6%B1%9F/%E9%80%83%E8%84%B1%E5%A4%B1%E8%B4%A5%E2%80%A6%E2%80%A6%EF%BC%9F/release.json) | 未上架 |
 | 酒匂 | 团子的诱惑 | 302231 | `jiuyun_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E9%85%92%E5%8C%82/%E5%9B%A2%E5%AD%90%E7%9A%84%E8%AF%B1%E6%83%91/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853294667) |
@@ -306,12 +306,12 @@ Steam 创意工坊 · 已上架 222 · WPK 已发布但未上架 49
 | 格奈森瑙 | 梦魇魅影 | 404021 | `genaisennao_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%A0%BC%E5%A5%88%E6%A3%AE%E7%91%99/%E6%A2%A6%E9%AD%87%E9%AD%85%E5%BD%B1/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852395240) |
 | 梅克伦堡 | 作茧自缚 | 499101 | `meikelunbao_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%A2%85%E5%85%8B%E4%BC%A6%E5%A0%A1/%E4%BD%9C%E8%8C%A7%E8%87%AA%E7%BC%9A/release.json) | 未上架 |
 | 欧根亲王 | Final Lap | 403034 | `ougen_5` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/Final%20Lap/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765020) |
-| 欧根亲王 | 沉醉于夜 | 403035 | `ougen_6` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/%E6%B2%89%E9%86%89%E4%BA%8E%E5%A4%9C/release.json) | 未上架 |
+| 欧根亲王 | 沉醉于夜 | 403035 | `ougen_6` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/%E6%B2%89%E9%86%89%E4%BA%8E%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858675147) |
 | 欧根亲王 | 沉醉于夜（HX版） | 403035 | `ougen_6_hx` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/%E6%B2%89%E9%86%89%E4%BA%8E%E5%A4%9C/release-hx.json) | 未上架 |
 | 欧根亲王 | 微醺与试探的距离 | 403037 | `ougen_8` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/%E5%BE%AE%E9%86%BA%E4%B8%8E%E8%AF%95%E6%8E%A2%E7%9A%84%E8%B7%9D%E7%A6%BB/release.json) | 未上架 |
 | 海因里希亲王 | 泳池边的救生兔(?) | 403092 | `haiyinlixi_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%B5%B7%E5%9B%A0%E9%87%8C%E5%B8%8C%E4%BA%B2%E7%8E%8B/%E6%B3%B3%E6%B1%A0%E8%BE%B9%E7%9A%84%E6%95%91%E7%94%9F%E5%85%94%28%EF%BC%9F%29/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3854844430) |
 | 罗恩 | 苍翠的安眠曲 | 499012 | `luoen_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E7%BD%97%E6%81%A9/%E8%8B%8D%E7%BF%A0%E7%9A%84%E5%AE%89%E7%9C%A0%E6%9B%B2/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853764660) |
-| 美因茨 | 静雅之所的安逸 | 499033 | `meiyinci_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E7%BE%8E%E5%9B%A0%E8%8C%A8/%E9%9D%99%E9%9B%85%E4%B9%8B%E6%89%80%E7%9A%84%E5%AE%89%E9%80%B8/release.json) | 未上架 |
+| 美因茨 | 静雅之所的安逸 | 499033 | `meiyinci_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E7%BE%8E%E5%9B%A0%E8%8C%A8/%E9%9D%99%E9%9B%85%E4%B9%8B%E6%89%80%E7%9A%84%E5%AE%89%E9%80%B8/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858674229) |
 | 腓特烈·卡尔 | 夏日防晒计划 | 403142 | `feiteliekaer_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E5%B0%94/%E5%A4%8F%E6%97%A5%E9%98%B2%E6%99%92%E8%AE%A1%E5%88%92/release.json) | 未上架 |
 | 腓特烈·卡尔 | 午夜频道 | 403143 | `feiteliekaer_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E5%B0%94/%E5%8D%88%E5%A4%9C%E9%A2%91%E9%81%93/release.json) | 未上架 |
 | 腓特烈大帝 | 相会于盛夏之夜 | 499022 | `feiteliedadi_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%E5%A4%A7%E5%B8%9D/%E7%9B%B8%E4%BC%9A%E4%BA%8E%E7%9B%9B%E5%A4%8F%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858670688) |
