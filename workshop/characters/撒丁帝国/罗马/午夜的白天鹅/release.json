@@ -23,5 +23,10 @@
     "verified": [
       "LuvPet Android 模拟器拖动与松手行为"
     ]
+  },
+  "steam": {
+    "id": "3858663934",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858663934",
+    "sourceWpkSha256": "f548ad9c28cfadf5a4b089601ad0ca8a2708f455e550237d16b24b54c0599dd0"
   }
 }
