@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 238 · WPK 已发布但未上架 33
+Steam 创意工坊 · 已上架 242 · WPK 已发布但未上架 29
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -224,16 +224,16 @@ Steam 创意工坊 · 已上架 238 · WPK 已发布但未上架 33
 | 吾妻 | 细语春霞 | 399041 | `wuqi_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%BE%E5%A6%BB/%E7%BB%86%E8%AF%AD%E6%98%A5%E9%9C%9E/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853764783) |
 | 吾妻 | 心向何方的指导课 | 399042 | `wuqi_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%BE%E5%A6%BB/%E5%BF%83%E5%90%91%E4%BD%95%E6%96%B9%E7%9A%84%E6%8C%87%E5%AF%BC%E8%AF%BE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858665781) |
 | 吾妻 | 心向何方的指导课（HX版） | 399042 | `wuqi_3_hx` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%90%BE%E5%A6%BB/%E5%BF%83%E5%90%91%E4%BD%95%E6%96%B9%E7%9A%84%E6%8C%87%E5%AF%BC%E8%AF%BE/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858666079) |
-| 四万十 | 优哉游哉的龙神大人 | 399062 | `siwanshi_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%9B%9B%E4%B8%87%E5%8D%81/%E4%BC%98%E5%93%89%E6%B8%B8%E5%93%89%E7%9A%84%E9%BE%99%E7%A5%9E%E5%A4%A7%E4%BA%BA/release.json) | 未上架 |
+| 四万十 | 优哉游哉的龙神大人 | 399062 | `siwanshi_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%9B%9B%E4%B8%87%E5%8D%81/%E4%BC%98%E5%93%89%E6%B8%B8%E5%93%89%E7%9A%84%E9%BE%99%E7%A5%9E%E5%A4%A7%E4%BA%BA/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858676878) |
 | 大凤 | 毒苹果 | 307071 | `dafeng_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A7%E5%87%A4/%E6%AF%92%E8%8B%B9%E6%9E%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765070) |
 | 大凤 | 毒苹果（HX版） | 307071 | `dafeng_2_hx` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A7%E5%87%A4/%E6%AF%92%E8%8B%B9%E6%9E%9C/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855338676) |
 | 大凤 | 凤鸣春晓 | 307072 | `dafeng_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A7%E5%87%A4/%E5%87%A4%E9%B8%A3%E6%98%A5%E6%99%93/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852395420) |
 | 大凤 | 放学后的甜蜜时光 | 307074 | `dafeng_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A7%E5%87%A4/%E6%94%BE%E5%AD%A6%E5%90%8E%E7%9A%84%E7%94%9C%E8%9C%9C%E6%97%B6%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858669364) |
 | 大凤 | 海滨的白日美梦 | 307075 | `dafeng_6` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A7%E5%87%A4/%E6%B5%B7%E6%BB%A8%E7%9A%84%E7%99%BD%E6%97%A5%E7%BE%8E%E6%A2%A6/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858669562) |
 | 大凤 | 绮愿良宵 | 307076 | `dafeng_7` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A7%E5%87%A4/%E7%BB%AE%E6%84%BF%E8%89%AF%E5%AE%B5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858669751) |
-| 天城 | 红鸢的闲暇片刻 | 304052 | `tiancheng_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A9%E5%9F%8E/%E7%BA%A2%E9%B8%A2%E7%9A%84%E9%97%B2%E6%9A%87%E7%89%87%E5%88%BB/release.json) | 未上架 |
+| 天城 | 红鸢的闲暇片刻 | 304052 | `tiancheng_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A9%E5%9F%8E/%E7%BA%A2%E9%B8%A2%E7%9A%84%E9%97%B2%E6%9A%87%E7%89%87%E5%88%BB/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858677099) |
 | 天城 | 落于王座之花 | 307151 | `tiancheng_cv_2` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A9%E5%9F%8E/%E8%90%BD%E4%BA%8E%E7%8E%8B%E5%BA%A7%E4%B9%8B%E8%8A%B1/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858665392) |
-| 天城 | 碧波绮尾 | 307152 | `tiancheng_cv_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A9%E5%9F%8E/%E7%A2%A7%E6%B3%A2%E7%BB%AE%E5%B0%BE/release.json) | 未上架 |
+| 天城 | 碧波绮尾 | 307152 | `tiancheng_cv_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%A4%A9%E5%9F%8E/%E7%A2%A7%E6%B3%A2%E7%BB%AE%E5%B0%BE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858677249) |
 | 尾张 | 愿望为“爱” | 305132 | `weizhang_3` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B0%BE%E5%BC%A0/%E6%84%BF%E6%9C%9B%E4%B8%BA%E2%80%9C%E7%88%B1%E2%80%9D/release.json) | 未上架 |
 | 岛风 | 最速兔兔的邀请函(?) | 301291 | `daofeng_4` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B2%9B%E9%A3%8E/%E6%9C%80%E9%80%9F%E5%85%94%E5%85%94%E7%9A%84%E9%82%80%E8%AF%B7%E5%87%BD%28%EF%BC%9F%29/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3851752108) |
 | 岛风 | 不思议国度的白兔 | 301292 | `daofeng_5` | [已发布](characters/%E9%87%8D%E6%A8%B1/%E5%B2%9B%E9%A3%8E/%E4%B8%8D%E6%80%9D%E8%AE%AE%E5%9B%BD%E5%BA%A6%E7%9A%84%E7%99%BD%E5%85%94/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858669983) |
@@ -273,7 +273,7 @@ Steam 创意工坊 · 已上架 238 · WPK 已发布但未上架 33
 | 角色 | 皮肤 | 皮肤 ID | 模型 | GitHub WPK | Steam 创意工坊 |
 | --- | --- | --- | --- | --- | --- |
 | Götz von Berlichingen | 赤红之月的幻想 | 405071 | `gezi_2` | [已发布](characters/%E9%93%81%E8%A1%80/G%C3%B6tz%20von%20Berlichingen/%E8%B5%A4%E7%BA%A2%E4%B9%8B%E6%9C%88%E7%9A%84%E5%B9%BB%E6%83%B3/release.json) | 未上架 |
-| U-2501 | 水幕后的珍宝 | 408151 | `u2501_2` | [已发布](characters/%E9%93%81%E8%A1%80/U-2501/%E6%B0%B4%E5%B9%95%E5%90%8E%E7%9A%84%E7%8F%8D%E5%AE%9D/release.json) | 未上架 |
+| U-2501 | 水幕后的珍宝 | 408151 | `u2501_2` | [已发布](characters/%E9%93%81%E8%A1%80/U-2501/%E6%B0%B4%E5%B9%95%E5%90%8E%E7%9A%84%E7%8F%8D%E5%AE%9D/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858677691) |
 | Z13 | 战略性约会进行时  | 401131 | `z13_2` | [已发布](characters/%E9%93%81%E8%A1%80/Z13/%E6%88%98%E7%95%A5%E6%80%A7%E7%BA%A6%E4%BC%9A%E8%BF%9B%E8%A1%8C%E6%97%B6/release.json) | 未上架 |
 | Z23 | 默认衣装 | 401230 | `Z23` | [已发布](characters/%E9%93%81%E8%A1%80/Z23/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855338995) |
 | Z23 | 默认衣装（HX版） | 401230 | `z23_hx` | [已发布](characters/%E9%93%81%E8%A1%80/Z23/%E9%BB%98%E8%AE%A4%E8%A1%A3%E8%A3%85/release-hx.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3855339056) |
