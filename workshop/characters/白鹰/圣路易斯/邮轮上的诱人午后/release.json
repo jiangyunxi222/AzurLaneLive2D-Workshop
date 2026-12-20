@@ -17,11 +17,6 @@
   "verified": [
     "Live2DViewerEX 配置转换与 WPK 资源校验"
   ],
-  "steam": {
-    "id": "3849993906",
-    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849993906",
-    "sourceWpkSha256": "5cf79c77e0716e992c6f61cc7e27078e505113fcb2b477189d1627ec5e56c393"
-  },
   "previousVerification": {
     "sha256": "5cf79c77e0716e992c6f61cc7e27078e505113fcb2b477189d1627ec5e56c393",
     "verified": [
