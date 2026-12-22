@@ -3,7 +3,7 @@
 上游共有 271 个模型入口。已确认 245 个不同的皮肤 ID。同皮肤的 HX 变体单独列出。
 
 GitHub WPK · 已发布 271 · 测试包 0 · 待制作 0 · 待核对皮肤 0
-Steam 创意工坊 · 已上架 251 · WPK 已发布但未上架 20
+Steam 创意工坊 · 已上架 254 · WPK 已发布但未上架 17
 
 [封面与下载](SHOWCASE.md) · [素材索引](index.json) · [制作与验收流程](WORKFLOW.md)
 
@@ -19,7 +19,7 @@ Steam 创意工坊 · 已上架 251 · WPK 已发布但未上架 20
 | 建武 | 妆点，只为今夜 | 503011 | `jianwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BB%BA%E6%AD%A6/%E5%A6%86%E7%82%B9%EF%BC%8C%E5%8F%AA%E4%B8%BA%E4%BB%8A%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3851751977) |
 | 彰武 | 一枝春欲放 | 503021 | `zhangwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E5%BD%B0%E6%AD%A6/%E4%B8%80%E6%9E%9D%E6%98%A5%E6%AC%B2%E6%94%BE/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3856537502) |
 | 济安 | 异域绮梦 | 502092 | `jian_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E6%B5%8E%E5%AE%89/%E5%BC%82%E5%9F%9F%E7%BB%AE%E6%A2%A6/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3847838934) |
-| 肇和 | 松戏梅·其下 | 502052 | `zhaohe_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E8%82%87%E5%92%8C/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8B/release.json) | 未上架 |
+| 肇和 | 松戏梅·其下 | 502052 | `zhaohe_3` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E8%82%87%E5%92%8C/%E6%9D%BE%E6%88%8F%E6%A2%85%C2%B7%E5%85%B6%E4%B8%8B/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3860878328) |
 | 龙武 | 腾龙新春宴 | 501051 | `longwu_2` | [已发布](characters/%E4%B8%9C%E7%85%8C/%E9%BE%99%E6%AD%A6/%E8%85%BE%E9%BE%99%E6%96%B0%E6%98%A5%E5%AE%B4/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858663694) |
 
 ## 其他
@@ -302,7 +302,7 @@ Steam 创意工坊 · 已上架 251 · WPK 已发布但未上架 20
 | 提尔比茨 | 冰雪消融的夏日 | 405021 | `tierbici_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%8F%90%E5%B0%94%E6%AF%94%E8%8C%A8/%E5%86%B0%E9%9B%AA%E6%B6%88%E8%9E%8D%E7%9A%84%E5%A4%8F%E6%97%A5/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3854242512) |
 | 斯佩伯爵海军上将 | 铁血♥最可爱 | 403054 | `sipeibojue_5` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%96%AF%E4%BD%A9%E4%BC%AF%E7%88%B5%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E9%93%81%E8%A1%80%E2%99%A5%E6%9C%80%E5%8F%AF%E7%88%B1/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3851753326) |
 | 易北 | 清纯的“反派小姐”？ | 406022 | `yibei_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%98%93%E5%8C%97/%E6%B8%85%E7%BA%AF%E7%9A%84%E2%80%9C%E5%8F%8D%E6%B4%BE%E5%B0%8F%E5%A7%90%E2%80%9D%EF%BC%9F/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858666601) |
-| 曾克海军上将 | 心动审讯练习中  | 404071 | `zengkehaijunshangjiang_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%9B%BE%E5%85%8B%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E5%BF%83%E5%8A%A8%E5%AE%A1%E8%AE%AF%E7%BB%83%E4%B9%A0%E4%B8%AD/release.json) | 未上架 |
+| 曾克海军上将 | 心动审讯练习中  | 404071 | `zengkehaijunshangjiang_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%9B%BE%E5%85%8B%E6%B5%B7%E5%86%9B%E4%B8%8A%E5%B0%86/%E5%BF%83%E5%8A%A8%E5%AE%A1%E8%AE%AF%E7%BB%83%E4%B9%A0%E4%B8%AD/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3860878120) |
 | 格奈森瑙 | 梦魇魅影 | 404021 | `genaisennao_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%A0%BC%E5%A5%88%E6%A3%AE%E7%91%99/%E6%A2%A6%E9%AD%87%E9%AD%85%E5%BD%B1/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3852395240) |
 | 梅克伦堡 | 作茧自缚 | 499101 | `meikelunbao_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%A2%85%E5%85%8B%E4%BC%A6%E5%A0%A1/%E4%BD%9C%E8%8C%A7%E8%87%AA%E7%BC%9A/release.json) | 未上架 |
 | 欧根亲王 | Final Lap | 403034 | `ougen_5` | [已发布](characters/%E9%93%81%E8%A1%80/%E6%AC%A7%E6%A0%B9%E4%BA%B2%E7%8E%8B/Final%20Lap/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765020) |
@@ -313,7 +313,7 @@ Steam 创意工坊 · 已上架 251 · WPK 已发布但未上架 20
 | 罗恩 | 苍翠的安眠曲 | 499012 | `luoen_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E7%BD%97%E6%81%A9/%E8%8B%8D%E7%BF%A0%E7%9A%84%E5%AE%89%E7%9C%A0%E6%9B%B2/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3853764660) |
 | 美因茨 | 静雅之所的安逸 | 499033 | `meiyinci_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E7%BE%8E%E5%9B%A0%E8%8C%A8/%E9%9D%99%E9%9B%85%E4%B9%8B%E6%89%80%E7%9A%84%E5%AE%89%E9%80%B8/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858674229) |
 | 腓特烈·卡尔 | 夏日防晒计划 | 403142 | `feiteliekaer_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E5%B0%94/%E5%A4%8F%E6%97%A5%E9%98%B2%E6%99%92%E8%AE%A1%E5%88%92/release.json) | 未上架 |
-| 腓特烈·卡尔 | 午夜频道 | 403143 | `feiteliekaer_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E5%B0%94/%E5%8D%88%E5%A4%9C%E9%A2%91%E9%81%93/release.json) | 未上架 |
+| 腓特烈·卡尔 | 午夜频道 | 403143 | `feiteliekaer_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E5%B0%94/%E5%8D%88%E5%A4%9C%E9%A2%91%E9%81%93/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3860878748) |
 | 腓特烈大帝 | 相会于盛夏之夜 | 499022 | `feiteliedadi_3` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%E5%A4%A7%E5%B8%9D/%E7%9B%B8%E4%BC%9A%E4%BA%8E%E7%9B%9B%E5%A4%8F%E4%B9%8B%E5%A4%9C/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858670688) |
 | 腓特烈大帝 | 红封之礼 | 499023 | `feiteliedadi_4` | [已发布](characters/%E9%93%81%E8%A1%80/%E8%85%93%E7%89%B9%E7%83%88%E5%A4%A7%E5%B8%9D/%E7%BA%A2%E5%B0%81%E4%B9%8B%E7%A4%BC/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3858670897) |
 | 阿达尔伯特亲王 | 闭店后的特别时光 | 403101 | `adaerbote_2` | [已发布](characters/%E9%93%81%E8%A1%80/%E9%98%BF%E8%BE%BE%E5%B0%94%E4%BC%AF%E7%89%B9%E4%BA%B2%E7%8E%8B/%E9%97%AD%E5%BA%97%E5%90%8E%E7%9A%84%E7%89%B9%E5%88%AB%E6%97%B6%E5%85%89/release.json) | [已上架](https://steamcommunity.com/sharedfiles/filedetails/?id=3846606870) |
