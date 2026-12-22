@@ -23,5 +23,10 @@
     "verified": [
       "LuvPet Android 模拟器"
     ]
+  },
+  "steam": {
+    "id": "3860877616",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860877616",
+    "sourceWpkSha256": "de44b7e250b97b286570671304aec958eddf7e01f8ec3eaf1355ca9de345a1db"
   }
 }
